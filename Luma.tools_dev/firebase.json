@@ -1,0 +1,28 @@
+{
+  "hosting": {
+    "public": "public",
+    "predeploy": "python3 scripts/pre_deploy.py",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/tools/**",
+      "**/release/**",
+      "**/node_modules/**"
+    ]
+  },
+  "emulators": {
+    "auth": {
+      "port": 9099
+    },
+    "functions": {
+      "port": 5001
+    },
+    "hosting": {
+      "port": 5000
+    },
+    "ui": {
+      "enabled": true
+    },
+    "singleProjectMode": true
+  }
+}

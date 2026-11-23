@@ -1,0 +1,188 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Luma-Mu Tools</title>
+<!-- The Luma-1 page's stylesheet carries the design language (see DESIGN.md); mu.css adds what is only here -->
+<link rel="stylesheet" href="../css/luma.css"><link rel="stylesheet" href="css/mu.css">
+<script>if(window.parent!==window)document.documentElement.classList.add('embedded');</script>
+<script src="js/codecs.mjs"></script><script src="js/jszip.min.js"></script><script src="js/wav.js"></script><script src="js/aiff.js"></script><script src="js/flac.js"></script>
+<script src="js/resample_sinc.js"></script><script src="js/luma_percussion_dsp.js"></script><script src="js/luma_sound.js"></script><script src="js/luma_core.js"></script><script src="js/luma_audio.js"></script><script src="js/luma_waveform.js"></script><script src="js/luma_selection.js"></script><script src="js/luma_editor.js"></script><script src="js/luma_files.js"></script><script src="js/picorom.js"></script><script src="js/luma_picorom.js"></script><script src="js/luma_embed.js"></script>
+<!-- Shared with the Luma-1 editor -->
+<script src="../js/luma_binformat.js"></script><script src="../js/luma_chop.js"></script><script src="../js/luma_drumsynth.js"></script><script src="../js/luma_settings.js"></script>
+</head><body onload="luma1_init()">
+<main id="sample_editor_tab">
+
+<div class="editor_waveform" ondragover="dragOverHandler(event)" ondragleave="dragLeaveHandler(event)" ondrop="dropHandler(event)"><canvas id="editor_canvas" width="1100" height="220" tabindex="0" aria-label="Sample waveform. Drag to select; drag the selection down to a slot to copy it."></canvas><canvas id="scrollbar_canvas" width="1100" height="14" aria-label="Waveform scrollbar"></canvas><button class="clear-box" id="clear_editor" aria-label="Clear Sample Editor" title="Clear the Sample Editor" onclick="clearSample()">×</button></div>
+
+<!-- Editing: undo, the selection, tools, zoom; the logotype at the right -->
+<div class="toolbar editor_tools">
+  <div class="toolbar-group">
+    <button id="editor_undo" class="ctl-1" onclick="undoEdit()">Undo</button>
+    <button id="editor_crop_selection" class="ctl-1" onclick="cropSample()" title="Keep only the selection">Crop</button>
+  </div>
+  <div class="toolbar-group">
+    <label class="field"><span class="lead-label">Sel Index</span><input class="numeric" id="in_point" type="number" min="0" value="0" aria-label="Selection start"></label>
+    <span>–</span><input class="numeric" id="out_point" type="number" min="0" value="0" aria-label="Selection end">
+    <span id="sample_count" class="note">0 samples</span>
+  </div>
+  <div class="toolbar-group">
+    <button class="ctl-1" onclick="resetRange();onEditorSelectionChanged()">Select All</button>
+    <button id="zero_crossing_snap_button" class="ctl-1" onclick="toggleZeroCrossingSnap()">Snap Zero Off</button>
+    <select id="function_picker" class="ctl-1" onchange="handleFunctionPicker(this)" aria-label="Tools"><option value="">Tools</option><option>Normalize</option><option>Reverse</option><option value="Delete selection">Delete Selection</option><option value="Silence selection">Silence Selection</option><option>Stretch to 16k</option><option value="Duplicate to fill">Duplicate to Fill</option></select>
+  </div>
+  <div class="toolbar-group">
+    <span>Zoom</span>
+    <button class="square" id="editor_zoom_out" onclick="zoomOut()" aria-label="Zoom out">−</button>
+    <button class="square" id="editor_zoom_in" onclick="zoomIn()" aria-label="Zoom in">+</button>
+    <button onclick="zoomAll()">All</button>
+    <button onclick="zoomToSelection()">Selection</button>
+  </div>
+  <img class="editor_logo" src="../images/lumatools_logo.png" alt="Luma Tools">
+</div>
+
+<!-- Hearing it: preview, the pitch it goes to a slot at, Luma-Sim; Auto Chop at the right end -->
+<div class="toolbar editor_toolbar">
+  <div class="toolbar-group">
+    <button id="editor_preview" class="ctl-1" onclick="playAudio()">▶ Preview</button>
+    <button id="loop_playback_button" class="ctl-1" onclick="toggleLoopPlayback()">Loop Off</button>
+  </div>
+  <div class="toolbar-group">
+    <label class="field" title="The pitch the selection plays at, and goes to a slot at, with the knob at noon"><span class="lead-label">Pitch</span><input id="editor_pitch" type="range" min="-24" max="24" step="0.1" value="0"></label>
+    <output id="editor_pitch_value" class="note">0.0 st</output>
+    <button id="editor_pitch_reset" class="ctl-1" onclick="setEditorPitch(0)">Reset</button>
+  </div>
+  <div class="toolbar-group">
+    <button id="emu_enable" class="ctl-1" title="Play through a model of the Luma-Mu's playback, with its pitch knob (an approximation)">Luma-Sim Off</button>
+    <span id="emu_controls" class="emu_controls" hidden><label class="field" title="The Luma-Mu's pitch knob. Double-click for noon.">Knob<input id="emu_pitch" type="range" min="0" max="100" step="0.5" value="49"></label><output id="emu_pitchval" class="note">49% · 0.0 st</output></span>
+  </div>
+  <!-- Auto Chop: its sliders show to the left of the button, so the button doesn't move -->
+  <div class="toolbar-group toolbar-end chop_group">
+    <span id="chop_sliders" class="chop_sliders" hidden>
+      <label class="field" title="How small a jump or swell in loudness starts a new sound: higher finds more sounds">Sensitivity<input type="range" id="chop_sensitivity" min="1" max="10" step="1"><span id="chop_sensitivity_value" class="chop_value"></span></label>
+      <label class="field" title="How far below the loudest point counts as silence between sounds: lower finds gaps in quieter tails">Silence<input type="range" id="chop_silence" min="20" max="60" step="2"><span id="chop_silence_value" class="chop_value"></span></label>
+    </span>
+    <input type="button" id="auto_chop_button" class="ctl-1" value="Auto Chop Off" onclick="toggleAutoChop()"
+      title="Find the separate sounds in a multisample: click one to select it, or drag it to a slot">
+  </div>
+</div>
+
+<!-- Where it goes: a slot, its name; Load and Save -->
+<div class="toolbar sample_toolbar">
+  <div class="toolbar-group">
+    <button class="ctl-2" id="copy_selection_mu" onclick="copyWaveFormBetweenSlots(255,Number(de('slotId_mu').value))">Add Selection to Slot</button>
+  </div>
+  <div class="toolbar-group">
+    <label class="field"><span class="lead-label">Which Slot</span><select id="slotId_mu" class="ctl-1" aria-label="Destination slot"></select></label>
+    <label class="field">Sample Name<input type="text" id="sample_name_mu" class="ctl-1" value="untitled" maxlength="80" oninput="sampleName=this.value"></label>
+  </div>
+  <div class="toolbar-group">
+    <label class="field" title="How the bytes of a .bin are read. The editor guesses; change it if the sound is wrong. In a slot every sound becomes 8-bit uLaw.">Raw Sample Format<select id="binaryFormat" class="ctl-1" onchange="changeBinFormat()" disabled>
+      <option value="ulaw_u8">UInt8 uLaw</option><option value="pcm_u8">UInt8 PCM</option><option value="pcm_s8">Int8 PCM</option></select></label>
+  </div>
+  <div class="toolbar-group">
+    <button id="fit_selection" onclick="fitSelection()" hidden>Fit Selection</button>
+    <span id="selection_status" class="note">Drop audio above to begin.</span>
+  </div>
+  <div class="toolbar-group toolbar-end">
+    <button class="storage_button own-storage" onclick="de('open_file').click()">Load Sample</button>
+    <button class="storage_button own-storage" id="export_selection" onclick="exportSample()">Save Sample</button>
+    <button class="storage_button shell-storage" hidden onclick="shellRequest('loadSample')">Load Sample</button>
+    <button class="storage_button shell-storage" id="shell_save_sample" hidden onclick="shellRequest('saveSample')">Save Sample</button>
+  </div>
+</div>
+
+<!-- Low-Pass Gate: shapes the selection into a hit -->
+<hr class="section-rule">
+<details id="editor_percussion_panel" class="processor" ontoggle="drawLpgPreview()"><summary class="section-heading">Low-Pass Gate <span class="note">turn a slice into a hit</span></summary>
+  <div class="toolbar">
+    <div class="toolbar-group">
+      <label class="field"><span class="lead-label">Decay</span><input id="percussion_decay" type="range" min="0" max="100" value="55"></label><output id="percussion_decay_value" class="note">55%</output>
+      <label class="field">Damping<input id="percussion_damping" type="range" min="0" max="100" value="55"></label><output id="percussion_damping_value" class="note">55%</output>
+    </div>
+    <span class="note">A natural fade that becomes darker as it closes.</span>
+  </div>
+  <canvas id="percussion_canvas" height="64" aria-label="Original and proposed low-pass gate waveform"></canvas>
+  <div class="toolbar">
+    <div class="toolbar-group">
+      <button id="percussion_before" class="ctl-1" onclick="previewLpg(true)">Before</button>
+      <button id="percussion_preview" class="ctl-1" onclick="previewLpg()">▶ Preview</button>
+      <button id="percussion_apply" class="ctl-1" onclick="applyLpg(false)">Apply Fade</button>
+      <button id="percussion_make_hit" class="ctl-1" onclick="applyLpg(true)" title="Apply the fade and crop to this selection in one undoable step">Make Hit</button>
+    </div>
+    <span class="note">Make Hit applies the fade and crops. Space previews here.</span>
+  </div>
+</details>
+
+<!-- Drum Synth: makes a sound into the editor (../js/luma_drumsynth.js) -->
+<div id="drum_synth" class="drum_synth">
+  <hr class="section-rule">
+  <button type="button" class="section-heading ds_toggle" id="ds_toggle" aria-expanded="false">Drum Synth</button>
+  <div class="toolbar ds_open_only">
+    <div class="toolbar-group">
+      <label class="field">Preset<select id="ds_preset"
+        title="Start from a sound like one of the Luma-1's: sets every control"></select></label>
+      <span id="ds_header_controls"></span>
+      <input type="button" id="ds_generate" value="Generate"
+        title="Make the sound into the editor and play it. Changing a control does this too.">
+      <input type="button" id="ds_undo" value="Undo" disabled title="Undo the last change to the synth's settings">
+      <input type="button" id="ds_redo" value="Redo" disabled title="Redo a change to the synth's settings">
+    </div>
+    <div class="toolbar-group">
+      <input type="button" id="ds_repeat" class="ctl-1" value="Repeat Off" title="Play the sound over and over, so you hear each change as you make it">
+      <label class="field" title="How often Repeat plays it">every<input type="range" id="ds_repeat_ms" min="100" max="2000" step="50" value="500"><span id="ds_repeat_ms_value" class="ds_value"></span></label>
+    </div>
+  </div>
+  <div id="drum_synth_controls" class="ds_controls ds_open_only"></div>
+</div>
+
+<div class="waveform_slots">
+  <hr class="section-rule">
+  <div class="section-heading" id="bank_title">Voice Bank</div>
+  <div class="toolbar">
+    <div class="toolbar-group">
+      <button class="ctl-2" id="read_picorom" onclick="readFromPicoROMClicked()">Read Bank from PicoROM</button>
+    </div>
+    <div class="toolbar-group">
+      <label class="field"><span class="lead-label">Bank Name</span><input type="text" id="bank_name_mu" class="ctl-2" value="Untitled" maxlength="80"></label>
+    </div>
+    <div class="toolbar-group toolbar-end">
+      <button class="storage_button own-storage" onclick="de('open_file').click()">Load Bank</button>
+      <button class="storage_button own-storage" id="export_bank_zip" onclick="exportBankAsZip()">Save Bank</button>
+      <button class="storage_button own-storage" id="export_bank_rom" onclick="exportBankAsRomMu()" title="Save the bank as a ROM image (.bin)">Save ROM</button>
+      <button class="storage_button shell-storage" hidden onclick="shellRequest('loadBank')">Load Bank</button>
+      <button class="storage_button shell-storage" hidden onclick="shellRequest('saveBank')">Save Bank</button>
+      <button class="storage_button" onclick="saveProject()" title="Save the editor and the bank with their original sounds, edits and pitches, to pick up later">Save Project</button>
+      <input type="button" class="red_button device_write" id="program_picorom" value="Write Bank to PicoROM" onclick="uploadToPicoROMClicked()">
+    </div>
+  </div>
+  <ul id="slot_container" class="lumamu_layout"></ul>
+  <div class="toolbar slot-pitch-row" id="slot_pitch_panel">
+    <div class="toolbar-group">
+      <label class="field">Which Slot<select id="repitch_slot" class="ctl-1" aria-label="Slot to pitch" onchange="selectPitchSlot(Number(this.value))"></select></label>
+      <label class="field">Pitch<input id="slot_pitch" type="range" min="-24" max="24" step="0.1" value="0"></label><output id="slot_pitch_value" class="note">0.0 st</output>
+    </div>
+    <div class="toolbar-group">
+      <button id="slot_pitch_preview" class="ctl-1" onclick="playSlotAudio(selectedSlotId)">▶ Preview</button>
+      <button id="slot_pitch_apply" class="ctl-1" onclick="applySlotPitch()">Apply Pitch</button>
+      <button id="slot_pitch_reset" class="ctl-1" onclick="resetSlotPitch()">Reset</button>
+    </div>
+    <span class="note" id="slot_pitch_status">Choose a sound to adjust.</span>
+  </div>
+</div>
+
+<p id="app_status" class="note" role="status" aria-live="polite">Ready.</p>
+
+<hr class="section-rule">
+<div id="help_text">
+  Drag a ROM image (.bin, 128 KB, or either half of a 256 KB image), any other .bin (8-bit uLaw or PCM, signed or unsigned: see Raw Sample Format), WAV, AIFF, MP3 or FLAC file, or a zip archive of a bank onto the editor above.<br>
+  Every slot holds 16 KB of 8-bit uLaw, the Luma-Mu's one format: a sound going into a slot is converted, and a shorter one ends in silence.<br>
+  Select part of it, shape it, then drag the selection down onto a slot (or choose a slot and Add Selection to Slot). Dragging sideways inside the selection starts a new one; Control-drag picks it up from anywhere, Option-drag moves it.<br>
+  Space plays the editor, the Low-Pass Gate or a slot; keys 1–8 play the slots; Command-Z or Ctrl-Z undoes an edit; Escape stops playback or cancels a drag.<br>
+  Pitch always works from the original sound: the editor's Pitch goes with the selection to a slot, and a slot's pitch is kept when you Apply Pitch.<br>
+  Save Project keeps the original sounds, edits, selections and pitches, to pick up later. Save Bank and Write Bank to PicoROM use the sounds as they are in the slots.<br>
+  Pitches are set for the knob at noon, about 12,908 samples per second (measured from a strobe-tuner test); Luma-Sim is a listening approximation.
+</div>
+
+<div class="note footer mu_footer"><span>Luma-Mu Tools <span id="deployed_date">2.0.2</span></span><span>16 KB per slot</span></div>
+<input type="file" id="open_file" hidden accept=".wav,.aif,.aiff,.aifc,.mp3,.flac,.bin,.rom,.zip">
+</main>
+<dialog id="rom_half_dialog"><div class="section-heading">Choose Eight Slots</div><p>This image holds two banks.</p><form method="dialog" class="toolbar-group"><button class="ctl-1" value="0">First Bank</button><button class="ctl-1" value="1">Second Bank</button><button class="ctl-1" value="cancel">Cancel</button></form></dialog>
+</body></html>
