@@ -88,6 +88,22 @@ How luma.tools talks to the Luma-1, checked against its Z-80 ROM (v1.31) and its
   4k, 8k or 32k.
 - **Bank zips** can carry the patterns: a patterns file next to `BANKNAME.TXT` loads into the Pattern
   Editor with the samples ("Bank zip with patterns" in Save Bank).
+- **Luma-1 Banks** (firmware 0.948 and later). The **Luma-1 Banks…** button (Voice Bank row; in the Pattern Editor, the
+  last entry of the Pattern Bank menu) lists the voice banks and pattern banks on the SD card by name, using the bank-list
+  SysEx: request `0E` with the list type (0 voice banks, 1 pattern banks), reply `06` with a 32-byte
+  header (count 100, the loaded voice bank) and 100 entries of 32 bytes (bit 0 of byte 0 = in use,
+  bytes 1–24 = the name: `BANKNAME.TXT` for a voice bank, the file name for a pattern bank). The two
+  lists are asked for one after the other, as the Luma-1 reads about 100 SD folders for each.
+  **Read** copies a bank into the Sample Editor or Pattern Editor; **Load** and **Select on Luma-1**
+  remote-control the Luma-1 with Bank Select MSB (CC 0) and Program Change 0–99 on the chosen MIDI
+  channel: CC 0 = 0 selects a pattern (at the end of the current one while playing; not while CHAIN is
+  on or recording), 1 loads a voice bank, 2 loads a pattern bank (not while playing, recording or in the
+  menu; the Z-80 restarts). The Luma-1 acts on them only with MENU 79 "MIDI Prog Change" set to 01, and
+  the Luma-1's own voice-bank loads now send CC 0 = 1 + Program Change too.
+  Firmware 0.949 also reports MENU 79 and its MIDI channel in the list reply (header bytes 4 and 5,
+  valid when byte 6 is 1): the window then shows whether Program Change receive is on, offers
+  **Turn On** (SysEx parameter `0x0A` set to 1, read back), refuses Load and Select while it is off,
+  and sends on the Luma-1's channel. With 0.948 the channel is read with parameter `0x01`.
 
 ## Luma-Sim
 Luma-Sim previews samples through a model of the playback hardware (µ-law conversion and a 555-timer sample clock with drift and jitter). The pitch knob is relative to noon (49% = the sample's own pitch). It is available in the Luma-1 Sample Editor and, separately, in the Pattern Editor.
@@ -107,7 +123,7 @@ Now you can drag samples in from the desktop (WAV, AIFF, FLAC, MP3, PCM) into th
 ## How it works
 The project is a client-side-only web application. It uses **WebMIDI** to communicate with the Luma-1 hardware, **Web Serial** to communicate with PicoROM/Luma-mu devices, and **WebAudio** for processing and playback. It is currently hosted on Firebase, but can be hosted anywhere since there are no server-side dependencies.
 
-- `public/luma1/` — the app shell, Luma-1 Sample Editor (`luma_core.js`, `luma_audio.js`, `luma_waveform.js`, `luma_files.js`), MIDI (`luma_midi.js`), Pattern Editor (`luma_sequencer.js`), Librarian, Firmware.
+- `public/luma1/` — the app shell, Luma-1 Sample Editor (`luma_core.js`, `luma_audio.js`, `luma_waveform.js`, `luma_files.js`), MIDI (`luma_midi.js`, Luma-1 Banks `luma_banklist.js`), Pattern Editor (`luma_sequencer.js`), Librarian, Firmware.
 - `public/luma1/mu/` — the Luma-mu editor (its own page, shown in an iframe in Luma-mu mode). The shell and Librarian talk to it with `postMessage` (`mu/js/luma_embed.js` ↔ `lumaMuBridge()` in `luma_core.js`).
 - `public/luma1/data/` — tooltips (`tooltips.en.js`), the default pattern bank (`default_ram.js`) and the firmware list. Data the app needs is shipped as scripts rather than fetched, so it also works when opened from disk.
 

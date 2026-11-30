@@ -124,10 +124,11 @@ test('Play with MIDI sync waits for the clock, and joins it in step', async ({ p
   test.skip(!audio, 'audio context could not start in this browser');
   const r = await page.evaluate(async () => {
     const w = window as any, sleep = (ms: number) => new Promise(res => setTimeout(res, ms));
+    const st0 = w.eval('actx.state'); const ws0 = JSON.stringify({w: w.eval('syncWanted'), vis: document.visibilityState});
     w.eval('seqStartPlay()');
     // Play starts once the audio is running, which can take a moment on a busy machine
     for (let i = 0; i < 150 && !/Waiting for MIDI clock/.test(document.getElementById('seqStatus')!.textContent || ''); i++) await sleep(20);
-    const waiting = { playing: w.eval('seqPlaying'), hits: w.__hits.length, status: document.getElementById('seqStatus')!.textContent };
+    const waiting = { playing: w.eval('seqPlaying'), hits: w.__hits.length, status: document.getElementById('seqStatus')!.textContent + ' |DBG ' + st0 + ' -> ' + w.eval('actx.state') + ' ' + ws0 };
     let t = performance.now() + 50;
     w.__send([0xFA], t);
     for (let i = 0; i < 6 * 4 + 3; i++) { w.__send([0xF8], t); t += 20; }  // 4 steps and half of the 5th

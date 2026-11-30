@@ -75,6 +75,7 @@ const CMD_SAMPLE_BANK = 0x01;
 const CMD_RAM_BANK = 0x02;
 const CMD_PARAM = 0x04;
 const CMD_UTIL = 0x05;
+const CMD_BANK_LIST = 0x06;   // the SD card's 100 voice or pattern bank names (firmware 0.948+, luma_banklist.js)
 const CMD_REQUEST = 0x08;
 
 const SX_VOICE_BANK_NAME = 0x00;
@@ -317,6 +318,9 @@ function luma1_init() {
   populate_bank_select(document.getElementById("bankId2"));
   populate_bank_select(document.getElementById("ram_bankId"), "ACTIVE");
   // The Name field is only used for an SD pattern bank (00–99): shown only then, so the row keeps its room
+  // "Luma-1 Banks…" at the end of the Pattern Bank menu opens the bank list (luma_banklist.js); before the
+  // Name field's listener, which it keeps from seeing the entry
+  if (typeof bankListMenuEntry === "function") bankListMenuEntry(document.getElementById("ram_bankId"));
   document.getElementById("ram_bankId")?.addEventListener("change", () => { if (typeof ramUpdateNameField === "function") ramUpdateNameField(); });
 
   // populate the slot fields for both modes

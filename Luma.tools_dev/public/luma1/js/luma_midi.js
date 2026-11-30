@@ -138,6 +138,10 @@ function onMIDIMessageReceived(event) {
       // Notify step sequencer
       if (typeof seqOnRamReceived === 'function')
         seqOnRamReceived(ram_dump, `Luma-1 ${ramBank === 255 ? "active RAM" : "bank " + String(ramBank).padStart(2, "0")}` + (ramName ? `: ${ramName}` : ""));
+    } else if (type == CMD_PARAM) {
+      if (typeof paramOnReply === 'function') paramOnReply(data);
+    } else if (type == CMD_BANK_LIST) {
+      if (typeof bankListOnReply === 'function') bankListOnReply(data);
     } else {
       console.log("unsupported Luma packet type=" + type);
     }

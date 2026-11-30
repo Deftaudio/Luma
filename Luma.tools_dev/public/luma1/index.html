@@ -24,6 +24,7 @@
   <script src="js/luma_history.js"></script>
   <script src="js/luma_drumsynth.js"></script>
   <script src="js/luma_midi.js"></script>
+  <script src="js/luma_banklist.js"></script>
   <script src="js/luma_binformat.js"></script>
   <script src="js/luma_files.js"></script>
   <script src="js/luma_librarian.js"></script>
@@ -225,6 +226,7 @@
             data-tooltip="btn_read_bank" />
           <label class="field"><span class="lead-label">Which Bank</span><select id='bankId2' class="ctl-1" data-tooltip="select_bank_id"></select></label>
           <label class="field">Bank Name <input type='text' class="ctl-2" value='Untitled' id='bank_name' data-tooltip="input_bank_name" /></label>
+          <input type='button' class="ctl-2" value="Luma-1 Banks…" onclick="showBankList()" data-tooltip="btn_bank_list" />
         </div>
         <div class="toolbar-group toolbar-end">
           <input type='button' class="storage_button" value="Load Bank" onclick="showLoadDialog('bank')"
