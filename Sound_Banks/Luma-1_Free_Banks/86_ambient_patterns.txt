@@ -1,0 +1,419 @@
+Ambient Percussion — 100 patterns for the Luma-1
+================================================
+
+Soft, sparse pulses for drones and pads (written fresh): a felt kick heartbeat, brush breaths, finger snaps, rain on a shaker, chimes, a frame drum played with the fingers, tuned water drops, a singing bowl and a wood tick — slow 3-3-2 tunes, 3/4 and 5/4 drifts, dub echoes and drops that land a few ticks off the grid.
+
+Tempo: 60–90 BPM (written at 72). Kit: 86_ambient_kit.zip (synthesised, soft attacks and long tails: felt kick, brush swish, shimmer hi-hat loop, finger snap, rain shaker, chimes, frame drum (TOM slot), water drop (CONGA slot), singing bowl (COWBELL slot), wood tick).
+
+Voices: BD felt kick · SN brush swish · HH shimmer · CP finger snap · CB rain (CABASA slot) · TB chimes (TAMB slot) · TH/TL frame drum high/low (TOM slot) · CH/CL water drop high/low (CONGA slot) · CW singing bowl (COWBELL slot) · RM wood tick
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Heartbeat
+    32 steps · 19 bytes
+    A slow heartbeat on the felt kick (lub on 1, a soft dub a 16th-and-a-half later), the singing bowl once, rain now and then.
+
+01  A Heartbeat · ghosts
+    32 steps · 73 bytes
+    A with rain grains, chimes and stray drops. (+24 ghost notes to fill memory)
+
+02  A Heartbeat · fill
+    32 steps · 83 bytes
+    A, its last beat a fill: water drops high, low, high. (+34 ghost notes to fill memory)
+
+03  A Heartbeat · chorus
+    32 steps · 102 bytes
+    A for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+22 ghost notes to fill memory)
+
+04  A Heartbeat · breakdown
+    32 steps · 16 bytes
+    A as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+05  B Pulse
+    32 steps · 30 bytes
+    A soft kick on 1 and 3, the shimmer on each beat (a 6-stroke swell on the last), a low water drop late in each bar.
+
+06  B Pulse · ghosts
+    32 steps · 98 bytes
+    B with rain grains, chimes and stray drops. (+31 ghost notes to fill memory)
+
+07  B Pulse · fill
+    32 steps · 91 bytes
+    B, its last beat a fill: rain swelling from soft 16ths to loud 32nds. (+34 ghost notes to fill memory)
+
+08  B Pulse · chorus
+    32 steps · 107 bytes
+    B for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+20 ghost notes to fill memory)
+
+09  B Pulse · breakdown
+    32 steps · 30 bytes
+    B as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+10  C Rain
+    32 steps · 44 bytes
+    Rain on the shaker in an uneven soft patter, drops landing a few ticks off the grid, one felt kick.
+
+11  C Rain · ghosts
+    32 steps · 80 bytes
+    C with rain grains, chimes and stray drops. (+16 ghost notes to fill memory)
+
+12  C Rain · fill
+    32 steps · 83 bytes
+    C, its last beat a fill: a brush swish on the "and". (+22 ghost notes to fill memory)
+
+13  C Rain · chorus
+    32 steps · 103 bytes
+    C for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+12 ghost notes to fill memory)
+
+14  C Rain · breakdown
+    32 steps · 44 bytes
+    C as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+15  D Breath
+    32 steps · 77 bytes
+    A brush swirl on 3 like a breath (12 soft strokes), chimes on 1 of bar 1, the shimmer soft in 8ths.
+
+16  D Breath · ghosts
+    32 steps · 131 bytes
+    D with rain grains, chimes and stray drops. (+23 ghost notes to fill memory)
+
+17  D Breath · fill
+    32 steps · 133 bytes
+    D, its last beat a fill: wood ticks, the second a little late. (+30 ghost notes to fill memory)
+
+18  D Breath · chorus
+    32 steps · 138 bytes
+    D for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+20 ghost notes to fill memory)
+
+19  D Breath · breakdown
+    32 steps · 33 bytes
+    D as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+20  E Frame Drum
+    32 steps · 32 bytes
+    A frame drum played with the fingers: low on 1, the "and" of 2 and 3, high on the "a"s between, finger rolls (triplets) on the "and" of 4 and the "and" of 3, the shimmer on 1.
+
+21  E Frame Drum · ghosts
+    32 steps · 93 bytes
+    E with rain grains, chimes and stray drops. (+31 ghost notes to fill memory)
+
+22  E Frame Drum · fill
+    32 steps · 106 bytes
+    E, its last beat a fill: a finger roll on the frame drum: high in triplets, low in 32nds. (+36 ghost notes to fill memory)
+
+23  E Frame Drum · chorus
+    32 steps · 111 bytes
+    E for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+19 ghost notes to fill memory)
+
+24  E Frame Drum · breakdown
+    32 steps · 22 bytes
+    E as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+25  F Water
+    32 steps · 22 bytes
+    A tune of water drops (high and low) in a slow 3-3-2, a soft kick on 1.
+
+26  F Water · ghosts
+    32 steps · 87 bytes
+    F with rain grains, chimes and stray drops. (+31 ghost notes to fill memory)
+
+27  F Water · fill
+    32 steps · 87 bytes
+    F, its last beat a fill: a finger snap on the "and". (+37 ghost notes to fill memory)
+
+28  F Water · chorus
+    32 steps · 103 bytes
+    F for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+20 ghost notes to fill memory)
+
+29  F Water · breakdown
+    32 steps · 20 bytes
+    F as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+30  G Slow Tick
+    32 steps · 24 bytes
+    A wood tick on 1 and 3, laid back a couple of ticks, a soft kick on 1, the shimmer on the "and" of 4.
+
+31  G Slow Tick · ghosts
+    32 steps · 86 bytes
+    G with rain grains, chimes and stray drops. (+31 ghost notes to fill memory)
+
+32  G Slow Tick · fill
+    32 steps · 72 bytes
+    G, its last beat a fill: a lub-dub on the kick. (+26 ghost notes to fill memory)
+
+33  G Slow Tick · chorus
+    32 steps · 103 bytes
+    G for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+20 ghost notes to fill memory)
+
+34  G Slow Tick · breakdown
+    32 steps · 22 bytes
+    G as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+35  H Bowl & Bell
+    32 steps · 66 bytes
+    The singing bowl on 1 of bar 1, a chime cascade on 1 (12 strokes), soft chimes on 2 and 4, rain on the "a" of 4, a soft kick.
+
+36  H Bowl & Bell · ghosts
+    32 steps · 121 bytes
+    H with rain grains, chimes and stray drops. (+24 ghost notes to fill memory)
+
+37  H Bowl & Bell · fill
+    32 steps · 155 bytes
+    H, its last beat a fill: a bell-tree cascade on the chimes (12 strokes), then a soft one (6). (+31 ghost notes to fill memory)
+
+38  H Bowl & Bell · chorus
+    32 steps · 117 bytes
+    H for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+16 ghost notes to fill memory)
+
+39  H Bowl & Bell · breakdown
+    32 steps · 64 bytes
+    H as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+40  I Heart & Rain
+    32 steps · 40 bytes
+    The heartbeat under soft rain in 8ths, a high drop on the "a" of 2.
+
+41  I Heart & Rain · ghosts
+    32 steps · 85 bytes
+    I with rain grains, chimes and stray drops. (+19 ghost notes to fill memory)
+
+42  I Heart & Rain · fill
+    32 steps · 85 bytes
+    I, its last beat a fill: the singing bowl. (+26 ghost notes to fill memory)
+
+43  I Heart & Rain · chorus
+    32 steps · 99 bytes
+    I for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+21 ghost notes to fill memory)
+
+44  I Heart & Rain · breakdown
+    32 steps · 36 bytes
+    I as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+45  J Snap Pulse
+    32 steps · 38 bytes
+    Finger snaps on 2 and 4, the soft kick on 1, the shimmer in 8ths, chimes on the "and" of 4.
+
+46  J Snap Pulse · ghosts
+    32 steps · 90 bytes
+    J with rain grains, chimes and stray drops. (+21 ghost notes to fill memory)
+
+47  J Snap Pulse · fill
+    32 steps · 81 bytes
+    J, its last beat a fill: a beat of stillness. (+25 ghost notes to fill memory)
+
+48  J Snap Pulse · chorus
+    32 steps · 98 bytes
+    J for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+18 ghost notes to fill memory)
+
+49  J Snap Pulse · breakdown
+    32 steps · 34 bytes
+    J as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+50  K Drift
+    24 steps · 48 bytes
+    Two bars of 3/4: the soft kick on 1 (and 3 in bar 1), a low drop on 2, the shimmer in 8ths swelling (12 strokes) on the last 8th.
+
+51  K Drift · ghosts
+    24 steps · 93 bytes
+    K with rain grains, chimes and stray drops. (+19 ghost notes to fill memory)
+
+52  K Drift · fill
+    24 steps · 75 bytes
+    K, its last beat a fill: water drops high, low, high. (+27 ghost notes to fill memory)
+
+53  K Drift · chorus
+    24 steps · 116 bytes
+    K for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+24 ghost notes to fill memory)
+
+54  K Drift · breakdown
+    24 steps · 48 bytes
+    K as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+55  L Five Breaths
+    20 steps · 11 bytes
+    One bar of 5/4: the soft kick on 1 and 4, brush swishes on 3 and 5, the bowl on 1.
+
+56  L Five Breaths · ghosts
+    20 steps · 51 bytes
+    L with rain grains, chimes and stray drops. (+16 ghost notes to fill memory)
+
+57  L Five Breaths · fill
+    20 steps · 55 bytes
+    L, its last beat a fill: rain swelling from soft 16ths to loud 32nds. (+18 ghost notes to fill memory)
+
+58  L Five Breaths · chorus
+    20 steps · 65 bytes
+    L for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+11 ghost notes to fill memory)
+
+59  L Five Breaths · breakdown
+    20 steps · 8 bytes
+    L as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+60  M Dub Pulse
+    32 steps · 28 bytes
+    Half-time: the kick on 1, a brush on 3, wood ticks echoing after it (softer and later), the shimmer on the off-beats.
+
+61  M Dub Pulse · ghosts
+    32 steps · 94 bytes
+    M with rain grains, chimes and stray drops. (+29 ghost notes to fill memory)
+
+62  M Dub Pulse · fill
+    32 steps · 94 bytes
+    M, its last beat a fill: a brush swish on the "and". (+35 ghost notes to fill memory)
+
+63  M Dub Pulse · chorus
+    32 steps · 99 bytes
+    M for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+21 ghost notes to fill memory)
+
+64  M Dub Pulse · breakdown
+    32 steps · 22 bytes
+    M as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+65  N Glacier
+    32 steps · 28 bytes
+    Almost still: the soft kick on 1, the bowl on 1 of bar 1, a chime in the middle of bar 2, the shimmer on each beat.
+
+66  N Glacier · ghosts
+    32 steps · 99 bytes
+    N with rain grains, chimes and stray drops. (+31 ghost notes to fill memory)
+
+67  N Glacier · fill
+    32 steps · 101 bytes
+    N, its last beat a fill: wood ticks, the second a little late. (+37 ghost notes to fill memory)
+
+68  N Glacier · chorus
+    32 steps · 104 bytes
+    N for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+20 ghost notes to fill memory)
+
+69  N Glacier · breakdown
+    32 steps · 28 bytes
+    N as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+70  O Tide
+    32 steps · 96 bytes
+    Everything at its softest: kick on 1 and 3, brush on 2 and 4, rain in 16ths swelling to 32nds at the end, the frame drum low on the "and" of 4, a drop, the shimmer in 8ths with a 12-stroke swell on the last 8th.
+
+71  O Tide · ghosts
+    32 steps · 118 bytes
+    O with rain grains, chimes and stray drops. (+9 ghost notes to fill memory)
+
+72  O Tide · fill
+    32 steps · 93 bytes
+    O, its last beat a fill: a finger roll on the frame drum: high in triplets, low in 32nds. (+13 ghost notes to fill memory)
+
+73  O Tide · chorus
+    32 steps · 139 bytes
+    O for the chorus: soft rain in 8ths, a 12-stroke chime cascade on 1, a low frame drum on the middle of the pattern (unless a drop or drum is there). (+12 ghost notes to fill memory)
+
+74  O Tide · breakdown
+    32 steps · 94 bytes
+    O as a breakdown: kick and brush out; shimmer, rain, chimes, drops, bowl and ticks float.
+
+75  Fill · A chime cascade
+    32 steps · 112 bytes
+    Two bars of A (Heartbeat), the second ending in a bell-tree cascade on the chimes (12 strokes), then a soft one (6). (+33 ghost notes to fill memory)
+
+76  Fill · B bowl
+    32 steps · 88 bytes
+    Two bars of B (Pulse), the second ending in the singing bowl. (+38 ghost notes to fill memory)
+
+77  Fill · C still
+    32 steps · 81 bytes
+    Two bars of C (Rain), the second ending in a beat of stillness. (+21 ghost notes to fill memory)
+
+78  Fill · D drops
+    32 steps · 131 bytes
+    Two bars of D (Breath), the second ending in water drops high, low, high. (+30 ghost notes to fill memory)
+
+79  Fill · E rain swell
+    32 steps · 99 bytes
+    Two bars of E (Frame Drum), the second ending in rain swelling from soft 16ths to loud 32nds. (+34 ghost notes to fill memory)
+
+80  Fill · F swish
+    32 steps · 84 bytes
+    Two bars of F (Water), the second ending in a brush swish on the "and". (+36 ghost notes to fill memory)
+
+81  Fill · G ticks
+    32 steps · 70 bytes
+    Two bars of G (Slow Tick), the second ending in wood ticks, the second a little late. (+25 ghost notes to fill memory)
+
+82  Fill · H finger roll
+    32 steps · 129 bytes
+    Two bars of H (Bowl & Bell), the second ending in a finger roll on the frame drum: high in triplets, low in 32nds. (+30 ghost notes to fill memory)
+
+83  Fill · I snap
+    32 steps · 80 bytes
+    Two bars of I (Heart & Rain), the second ending in a finger snap on the "and". (+24 ghost notes to fill memory)
+
+84  Fill · J heartbeat
+    32 steps · 89 bytes
+    Two bars of J (Snap Pulse), the second ending in a lub-dub on the kick. (+28 ghost notes to fill memory)
+
+85  Fill · K chime cascade
+    24 steps · 103 bytes
+    Two bars of K (Drift), the second ending in a bell-tree cascade on the chimes (12 strokes), then a soft one (6). (+25 ghost notes to fill memory)
+
+86  Fill · L bowl
+    20 steps · 52 bytes
+    Two bars of L (Five Breaths), the second ending in the singing bowl. (+22 ghost notes to fill memory)
+
+87  Fill · M still
+    32 steps · 84 bytes
+    Two bars of M (Dub Pulse), the second ending in a beat of stillness. (+30 ghost notes to fill memory)
+
+88  Intro · bowl
+    32 steps · 14 bytes
+    The singing bowl alone, then the shimmer.
+
+89  Intro · rain
+    32 steps · 24 bytes
+    Rain starting: a few grains, then a soft patter.
+
+90  Intro · heartbeat
+    32 steps · 16 bytes
+    The heartbeat alone.
+
+91  Outro · drops
+    32 steps · 16 bytes
+    Drops getting further apart.
+
+92  Outro · fade
+    32 steps · 14 bytes
+    The shimmer on each beat, then on 1 only.
+
+93  Ending · bowl
+    32 steps · 13 bytes
+    A soft kick and the bowl together, then silence.
+
+94  Breakdown · chimes
+    32 steps · 18 bytes
+    Chimes alone, soft, drifting.
+
+95  Breakdown · water
+    32 steps · 20 bytes
+    The water drops alone.
+
+96  Breathing Space
+    32 steps · 70 bytes
+    Inhale (a soft 12-stroke brush swirl) on 1, exhale (rain swell) across beat 3, over two bars.
+
+97  Tidal Five
+    20 steps · 23 bytes
+    One bar of 5/4: a frame drum on 1 and 4, rain in 8ths, chimes on 3.
+
+98  Distant Thunder
+    32 steps · 97 bytes
+    The frame drum low rolling softly in 32nds, a kick under it, the bowl at the end. (+35 ghost notes to fill memory)
+
+99  Candle
+    32 steps · 16 bytes
+    A single high drop and a wood tick swaying around the beat (early, late).

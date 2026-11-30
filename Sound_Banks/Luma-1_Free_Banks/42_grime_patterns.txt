@@ -1,0 +1,419 @@
+Grime — 100 patterns for the Luma-1
+===================================
+
+Early-2000s London grime at 140 BPM (written fresh): stark, half-time patterns with the snare on 3 — or double-time on 2 and 4 — and square-wave sounds: square toms and blips that play little riffs at two pitches, gunshots and 8-bar space for MCs.
+
+Tempo: 138–142 BPM. Kit: 42_grime_kit.zip (synthesised, square-wave flavoured: hard kick, sharp snare, square hi-hat loop, clap, shaker, tambourine, square-wave tom (TOM slot), square blip (CONGA slot), gunshot (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL square tom (TOM slot) · CH/CL square blip (CONGA slot) · CW gunshot (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Eskibeat
+    32 steps · 70 bytes
+    The template: stark 140 — kick on 1 and the "and" of 2, snare + clap on 3 (half-time), square blips (CONGA slot) high on the "a" of 1 and low on the "and" of 4, hats on the 8ths. (+16 ghost notes to fill memory)
+
+01  A Eskibeat · ghosts
+    32 steps · 108 bytes
+    A with soft rims, ghost snares and soft blips. (+34 ghost notes to fill memory)
+
+02  A Eskibeat · fill
+    32 steps · 129 bytes
+    A, its last beat a fill: a 32nd snare roll. (+45 ghost notes to fill memory)
+
+03  A Eskibeat · chorus
+    32 steps · 108 bytes
+    A for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+40 ghost notes to fill memory)
+
+04  A Eskibeat · breakdown
+    32 steps · 26 bytes
+    A as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+05  B Square Toms
+    32 steps · 34 bytes
+    Square-wave toms play a riff (high on 1 and the "a" of 1, low on the "and" of 2 and the "e" of 4), kick 1, snare on 3, no hats. (+6 ghost notes to fill memory)
+
+06  B Square Toms · ghosts
+    32 steps · 70 bytes
+    B with soft rims, ghost snares and soft blips. (+24 ghost notes to fill memory)
+
+07  B Square Toms · fill
+    32 steps · 75 bytes
+    B, its last beat a fill: blips high, low, high, low. (+30 ghost notes to fill memory)
+
+08  B Square Toms · chorus
+    32 steps · 109 bytes
+    B for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+38 ghost notes to fill memory)
+
+09  B Square Toms · breakdown
+    32 steps · 28 bytes
+    B as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+10  C Gunshot
+    32 steps · 97 bytes
+    A gunshot (COWBELL slot) on 1 of bar 1, kick on 1 and the "a" of 2, snare on 3, 16th hats. (+16 ghost notes to fill memory)
+
+11  C Gunshot · ghosts
+    32 steps · 105 bytes
+    C with soft rims, ghost snares and soft blips. (+23 ghost notes to fill memory)
+
+12  C Gunshot · fill
+    32 steps · 105 bytes
+    C, its last beat a fill: kicks on the "and" and "a". (+26 ghost notes to fill memory)
+
+13  C Gunshot · chorus
+    32 steps · 106 bytes
+    C for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+24 ghost notes to fill memory)
+
+14  C Gunshot · breakdown
+    32 steps · 22 bytes
+    C as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+15  D Stark
+    32 steps · 32 bytes
+    Just the bones: kick on 1, snare on 3, a clap on the "a" of 4, nothing else. (+6 ghost notes to fill memory)
+
+16  D Stark · ghosts
+    32 steps · 58 bytes
+    D with soft rims, ghost snares and soft blips. (+20 ghost notes to fill memory)
+
+17  D Stark · fill
+    32 steps · 66 bytes
+    D, its last beat a fill: a 64th snare burst on the beat. (+25 ghost notes to fill memory)
+
+18  D Stark · chorus
+    32 steps · 103 bytes
+    D for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+38 ghost notes to fill memory)
+
+19  D Stark · breakdown
+    32 steps · 22 bytes
+    D as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+20  E Blip Riff
+    32 steps · 71 bytes
+    Square blips play a 3-3-2 riff (high, high, low …), kick 1 and the "and" of 3, snare on 3, hats on the off-beats. (+16 ghost notes to fill memory)
+
+21  E Blip Riff · ghosts
+    32 steps · 107 bytes
+    E with soft rims, ghost snares and soft blips. (+34 ghost notes to fill memory)
+
+22  E Blip Riff · fill
+    32 steps · 107 bytes
+    E, its last beat a fill: square toms high, high, low. (+38 ghost notes to fill memory)
+
+23  E Blip Riff · chorus
+    32 steps · 115 bytes
+    E for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+39 ghost notes to fill memory)
+
+24  E Blip Riff · breakdown
+    32 steps · 34 bytes
+    E as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+25  F Double-Time Grime
+    32 steps · 80 bytes
+    Double-time: snare + clap on 2 and 4, kick on 1, the "a" of 2 and the "and" of 3, hats 8ths. (+22 ghost notes to fill memory)
+
+26  F Double-Time Grime · ghosts
+    32 steps · 116 bytes
+    F with soft rims, ghost snares and soft blips. (+38 ghost notes to fill memory)
+
+27  F Double-Time Grime · fill
+    32 steps · 112 bytes
+    F, its last beat a fill: claps in 16th triplets on the beat. (+41 ghost notes to fill memory)
+
+28  F Double-Time Grime · chorus
+    32 steps · 119 bytes
+    F for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+44 ghost notes to fill memory)
+
+29  F Double-Time Grime · breakdown
+    32 steps · 32 bytes
+    F as a breakdown: the square riff and the snare only. (+8 ghost notes to fill memory)
+
+30  G Clap Grime
+    32 steps · 36 bytes
+    Claps in 16th triplets on 3, kick on 1 and the "a" of 1, rims on the "e" of 2 and 4. (+4 ghost notes to fill memory)
+
+31  G Clap Grime · ghosts
+    32 steps · 64 bytes
+    G with soft rims, ghost snares and soft blips. (+18 ghost notes to fill memory)
+
+32  G Clap Grime · fill
+    32 steps · 66 bytes
+    G, its last beat a fill: rims on the "e", "and" and "a". (+21 ghost notes to fill memory)
+
+33  G Clap Grime · chorus
+    32 steps · 99 bytes
+    G for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+30 ghost notes to fill memory)
+
+34  G Clap Grime · breakdown
+    32 steps · 12 bytes
+    G as a breakdown: the square riff and the snare only.
+
+35  H Tom Hook
+    32 steps · 100 bytes
+    A square-tom hook on the "a"s (high, low, high, low), kick on 1 and 3, snare on 3, hats 16ths. (+14 ghost notes to fill memory)
+
+36  H Tom Hook · ghosts
+    32 steps · 104 bytes
+    H with soft rims, ghost snares and soft blips. (+17 ghost notes to fill memory)
+
+37  H Tom Hook · fill
+    32 steps · 100 bytes
+    H, its last beat a fill: a gunshot on the "and". (+20 ghost notes to fill memory)
+
+38  H Tom Hook · chorus
+    32 steps · 105 bytes
+    H for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+18 ghost notes to fill memory)
+
+39  H Tom Hook · breakdown
+    32 steps · 30 bytes
+    H as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+40  I Riddim
+    32 steps · 70 bytes
+    A riddim: kick 1, the "e" of 2 and the "and" of 3, snare on 3, blip low on every "and" of 4, open hat on the "and" of 2. (+16 ghost notes to fill memory)
+
+41  I Riddim · ghosts
+    32 steps · 106 bytes
+    I with soft rims, ghost snares and soft blips. (+32 ghost notes to fill memory)
+
+42  I Riddim · fill
+    32 steps · 95 bytes
+    I, its last beat a fill: a stop: silence. (+34 ghost notes to fill memory)
+
+43  I Riddim · chorus
+    32 steps · 110 bytes
+    I for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+40 ghost notes to fill memory)
+
+44  I Riddim · breakdown
+    32 steps · 26 bytes
+    I as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+45  J Reload
+    32 steps · 62 bytes
+    Stop-start: one bar of kick + snare, then a gunshot and a 32nd snare roll on beat 4 of bar 2. (+15 ghost notes to fill memory)
+
+46  J Reload · ghosts
+    32 steps · 94 bytes
+    J with soft rims, ghost snares and soft blips. (+32 ghost notes to fill memory)
+
+47  J Reload · fill
+    32 steps · 81 bytes
+    J, its last beat a fill: hats in triplets on every 16th. (+24 ghost notes to fill memory)
+
+48  J Reload · chorus
+    32 steps · 126 bytes
+    J for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+44 ghost notes to fill memory)
+
+49  J Reload · breakdown
+    32 steps · 52 bytes
+    J as a breakdown: the square riff and the snare only. (+12 ghost notes to fill memory)
+
+50  K Grime Roll
+    32 steps · 112 bytes
+    Hats in 16ths with triplet rolls on the "a" of 2 and 4, kick 1 and the "and" of 2, snare + clap on 3. (+16 ghost notes to fill memory)
+
+51  K Grime Roll · ghosts
+    32 steps · 120 bytes
+    K with soft rims, ghost snares and soft blips. (+22 ghost notes to fill memory)
+
+52  K Grime Roll · fill
+    32 steps · 138 bytes
+    K, its last beat a fill: a 32nd snare roll. (+31 ghost notes to fill memory)
+
+53  K Grime Roll · chorus
+    32 steps · 121 bytes
+    K for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+24 ghost notes to fill memory)
+
+54  K Grime Roll · breakdown
+    32 steps · 22 bytes
+    K as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+55  L Cold Riff
+    32 steps · 42 bytes
+    Blips high on 1 and the "and" of 1, low on the "and" of 3, kick 1 and the "a" of 2, snare on 3 a tick early. (+8 ghost notes to fill memory)
+
+56  L Cold Riff · ghosts
+    32 steps · 70 bytes
+    L with soft rims, ghost snares and soft blips. (+23 ghost notes to fill memory)
+
+57  L Cold Riff · fill
+    32 steps · 76 bytes
+    L, its last beat a fill: blips high, low, high, low. (+27 ghost notes to fill memory)
+
+58  L Cold Riff · chorus
+    32 steps · 115 bytes
+    L for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+38 ghost notes to fill memory)
+
+59  L Cold Riff · breakdown
+    32 steps · 32 bytes
+    L as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+60  M Sparse Bars
+    32 steps · 36 bytes
+    For bars: kick on 1, snare on 3, a rim on the "a" of 2 and a clap on the "e" of 4, hats on beats 2 and 4. (+6 ghost notes to fill memory)
+
+61  M Sparse Bars · ghosts
+    32 steps · 70 bytes
+    M with soft rims, ghost snares and soft blips. (+23 ghost notes to fill memory)
+
+62  M Sparse Bars · fill
+    32 steps · 69 bytes
+    M, its last beat a fill: kicks on the "and" and "a". (+26 ghost notes to fill memory)
+
+63  M Sparse Bars · chorus
+    32 steps · 103 bytes
+    M for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+36 ghost notes to fill memory)
+
+64  M Sparse Bars · breakdown
+    32 steps · 22 bytes
+    M as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+65  N War Dub
+    32 steps · 42 bytes
+    A war dub: kick 1, the "and" of 2 and the "a" of 3, snare + clap on 3, gunshots on the "and" of 4 of bar 2, square toms low on the "e" of 2. (+10 ghost notes to fill memory)
+
+66  N War Dub · ghosts
+    32 steps · 76 bytes
+    N with soft rims, ghost snares and soft blips. (+27 ghost notes to fill memory)
+
+67  N War Dub · fill
+    32 steps · 86 bytes
+    N, its last beat a fill: a 64th snare burst on the beat. (+34 ghost notes to fill memory)
+
+68  N War Dub · chorus
+    32 steps · 111 bytes
+    N for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+40 ghost notes to fill memory)
+
+69  N War Dub · breakdown
+    32 steps · 24 bytes
+    N as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+70  O Eight-Bar
+    32 steps · 66 bytes
+    Built for 8-bar flows: kick 1 and the "and" of 3, snare on 3, 8th hats, a blip on the last "a" of bar 2. (+16 ghost notes to fill memory)
+
+71  O Eight-Bar · ghosts
+    32 steps · 105 bytes
+    O with soft rims, ghost snares and soft blips. (+34 ghost notes to fill memory)
+
+72  O Eight-Bar · fill
+    32 steps · 103 bytes
+    O, its last beat a fill: square toms high, high, low. (+39 ghost notes to fill memory)
+
+73  O Eight-Bar · chorus
+    32 steps · 106 bytes
+    O for the chorus: a clap on 3, hats on the 8ths and a gunshot on the last "and". (+40 ghost notes to fill memory)
+
+74  O Eight-Bar · breakdown
+    32 steps · 24 bytes
+    O as a breakdown: the square riff and the snare only. (+4 ghost notes to fill memory)
+
+75  Fill · A gunshot
+    16 steps · 52 bytes
+    One bar of A (Eskibeat) turning into a gunshot on the "and". (+22 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 33 bytes
+    One bar of B (Square Toms) turning into a stop: silence. (+14 ghost notes to fill memory)
+
+77  Fill · C hat triplets
+    16 steps · 67 bytes
+    One bar of C (Gunshot) turning into hats in triplets on every 16th. (+13 ghost notes to fill memory)
+
+78  Fill · D snare roll
+    16 steps · 58 bytes
+    One bar of D (Stark) turning into a 32nd snare roll. (+21 ghost notes to fill memory)
+
+79  Fill · E blip run
+    16 steps · 48 bytes
+    One bar of E (Blip Riff) turning into blips high, low, high, low. (+15 ghost notes to fill memory)
+
+80  Fill · F kick pickup
+    16 steps · 52 bytes
+    One bar of F (Double-Time Grime) turning into kicks on the "and" and "a". (+21 ghost notes to fill memory)
+
+81  Fill · G snare 64ths
+    16 steps · 48 bytes
+    One bar of G (Clap Grime) turning into a 64th snare burst on the beat. (+18 ghost notes to fill memory)
+
+82  Fill · H square toms
+    16 steps · 46 bytes
+    One bar of H (Tom Hook) turning into square toms high, high, low. (+9 ghost notes to fill memory)
+
+83  Fill · I clap triplets
+    16 steps · 52 bytes
+    One bar of I (Riddim) turning into claps in 16th triplets on the beat. (+20 ghost notes to fill memory)
+
+84  Fill · J rim run
+    16 steps · 33 bytes
+    One bar of J (Reload) turning into rims on the "e", "and" and "a". (+12 ghost notes to fill memory)
+
+85  Fill · K gunshot
+    16 steps · 50 bytes
+    One bar of K (Grime Roll) turning into a gunshot on the "and". (+14 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 33 bytes
+    One bar of L (Cold Riff) turning into a stop: silence. (+12 ghost notes to fill memory)
+
+87  Fill · M hat triplets
+    16 steps · 56 bytes
+    One bar of M (Sparse Bars) turning into hats in triplets on every 16th. (+16 ghost notes to fill memory)
+
+88  Intro · gunshot
+    32 steps · 14 bytes
+    A gunshot on 1, then the snare on 3.
+
+89  Intro · blips
+    32 steps · 24 bytes
+    The square blip riff alone.
+
+90  Intro · toms
+    32 steps · 20 bytes
+    The square-tom riff alone.
+
+91  Outro · eskibeat
+    32 steps · 26 bytes
+    One bar of Eskibeat, then a kick + snare on 1.
+
+92  Outro · snare out
+    32 steps · 14 bytes
+    Kick and snare thinning to the snare alone.
+
+93  Ending · gunshot
+    32 steps · 16 bytes
+    Kick + snare on 1 and a gunshot on the "and" of 2, silence.
+
+94  Breakdown · blips
+    32 steps · 26 bytes
+    Blips and rims.
+
+95  Breakdown · hats
+    32 steps · 80 bytes
+    Hats with triplet rolls, nothing else.
+
+96  Pull-up
+    32 steps · 161 bytes
+    A pull-up: snare 16ths then 32nds over bar 2, a gunshot on the last "a". (+56 ghost notes to fill memory)
+
+97  Clash
+    32 steps · 72 bytes
+    For a clash: kick 1 and the "and" of 2, snare + clap on 3, square toms and blips trading on the "a"s. (+30 ghost notes to fill memory)
+
+98  Triplet grime
+    32 steps · 100 bytes
+    Hats and kick in triplets: kick triplet on 1, snare on 3, hat triplets on every beat. (+30 ghost notes to fill memory)
+
+99  Sino
+    32 steps · 88 bytes
+    Sino-grime: square blips in a pentatonic-feeling line on the 8ths, kick 1, snare on 3. (+30 ghost notes to fill memory)

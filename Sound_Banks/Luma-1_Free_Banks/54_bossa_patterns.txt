@@ -1,0 +1,419 @@
+Bossa Nova / Samba Machine — 100 patterns for the Luma-1
+========================================================
+
+Brazilian rhythms in the manner of a classic rhythm box (written fresh, on traditional patterns). A–H are bossa nova: the cross-stick on the bossa clave (3-2 or 2-3), a soft dotted-quarter + 8th kick, shaker or brush 16ths. I–O are samba: surdos (TOM slot) high and low, tamborim in 16ths, agogô high and low (CONGA slot), cuíca, partido alto, samba-reggae and batucada.
+
+Tempo: Bossa about 70 BPM in 4/4 (140 in two); samba 95–110 BPM. Kit: 54_bossa_kit.zip (synthesised: soft kick, brush snare, soft hi-hat loop, clap, shaker (ganzá), tamborim (TAMB slot), surdo (TOM slot), agogô (CONGA slot), cuíca (COWBELL slot), cross-stick).
+
+Voices: BD kick (and the samba surdo marcação where the agogô plays) · SN brush / snare · HH hi-hat · CP clap · CB shaker / ganzá (CABASA slot) · TB tamborim (TAMB slot) · TH/TL surdo high/low (TOM slot) · CH/CL agogô high/low (CONGA slot) · CW cuíca (COWBELL slot) · RM cross-stick
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Bossa Nova
+    32 steps · 64 bytes
+    The rhythm-box bossa: cross-stick on the bossa clave (3-2, the last note late), a soft kick in the dotted-quarter + 8th pattern, shaker 16ths with accents on the beats.
+
+01  A Bossa Nova · ghosts
+    32 steps · 86 bytes
+    A with soft cross-sticks, brush taps and soft tamborim. (+8 ghost notes to fill memory)
+
+02  A Bossa Nova · fill
+    32 steps · 88 bytes
+    A, its last beat a fill: surdo high, high, low, low. (+13 ghost notes to fill memory)
+
+03  A Bossa Nova · chorus
+    32 steps · 96 bytes
+    A for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+11 ghost notes to fill memory)
+
+04  A Bossa Nova · breakdown
+    32 steps · 64 bytes
+    A as a breakdown: the cross-stick, shaker and agogô only.
+
+05  B Bossa 2-3
+    32 steps · 64 bytes
+    The bossa clave reversed (2-3), soft kick pattern, shaker 16ths, a closed hat on the off-beat 8ths.
+
+06  B Bossa 2-3 · ghosts
+    32 steps · 86 bytes
+    B with soft cross-sticks, brush taps and soft tamborim. (+8 ghost notes to fill memory)
+
+07  B Bossa 2-3 · fill
+    32 steps · 88 bytes
+    B, its last beat a fill: a stop: just the shaker. (+12 ghost notes to fill memory)
+
+08  B Bossa 2-3 · chorus
+    32 steps · 98 bytes
+    B for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+09  B Bossa 2-3 · breakdown
+    32 steps · 64 bytes
+    B as a breakdown: the cross-stick, shaker and agogô only.
+
+10  C Brush Bossa
+    32 steps · 64 bytes
+    Brushed: the snare (brush) swishing softly in 16ths with accents on the "and"s, cross-stick clave, soft kick.
+
+11  C Brush Bossa · ghosts
+    32 steps · 88 bytes
+    C with soft cross-sticks, brush taps and soft tamborim. (+6 ghost notes to fill memory)
+
+12  C Brush Bossa · fill
+    32 steps · 90 bytes
+    C, its last beat a fill: a 32nd snare roll into the "a". (+12 ghost notes to fill memory)
+
+13  C Brush Bossa · chorus
+    32 steps · 98 bytes
+    C for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+14  C Brush Bossa · breakdown
+    32 steps · 20 bytes
+    C as a breakdown: the cross-stick, shaker and agogô only.
+
+15  D Rhythm Box Bossa
+    32 steps · 36 bytes
+    Like an organ-top rhythm box: kick in the bossa pattern, cross-stick clave, hats on every 8th, a conga-like agogô low on the "a" of 4.
+
+16  D Rhythm Box Bossa · ghosts
+    32 steps · 72 bytes
+    D with soft cross-sticks, brush taps and soft tamborim. (+12 ghost notes to fill memory)
+
+17  D Rhythm Box Bossa · fill
+    32 steps · 69 bytes
+    D, its last beat a fill: claps on the "e" and "and". (+18 ghost notes to fill memory)
+
+18  D Rhythm Box Bossa · chorus
+    32 steps · 98 bytes
+    D for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+19  D Rhythm Box Bossa · breakdown
+    32 steps · 20 bytes
+    D as a breakdown: the cross-stick, shaker and agogô only.
+
+20  E Partido Bossa
+    32 steps · 48 bytes
+    Lighter bossa: cross-stick on the "a" of 1, the "and" of 2 and 4 every bar, kick on 1 and 3, shaker on the off-beats.
+
+21  E Partido Bossa · ghosts
+    32 steps · 72 bytes
+    E with soft cross-sticks, brush taps and soft tamborim. (+10 ghost notes to fill memory)
+
+22  E Partido Bossa · fill
+    32 steps · 72 bytes
+    E, its last beat a fill: cross-sticks on the "e", "and" and "a". (+12 ghost notes to fill memory)
+
+23  E Partido Bossa · chorus
+    32 steps · 98 bytes
+    E for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+24  E Partido Bossa · breakdown
+    32 steps · 42 bytes
+    E as a breakdown: the cross-stick, shaker and agogô only.
+
+25  F Jazz Bossa
+    32 steps · 32 bytes
+    Jazz bossa: a ride-like cymbal on the hats (the decay pot long) in 8ths, cross-stick clave, soft kick pattern.
+
+26  F Jazz Bossa · ghosts
+    32 steps · 68 bytes
+    F with soft cross-sticks, brush taps and soft tamborim. (+12 ghost notes to fill memory)
+
+27  F Jazz Bossa · fill
+    32 steps · 79 bytes
+    F, its last beat a fill: tamborim in 32nds. (+18 ghost notes to fill memory)
+
+28  F Jazz Bossa · chorus
+    32 steps · 98 bytes
+    F for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+29  F Jazz Bossa · breakdown
+    32 steps · 20 bytes
+    F as a breakdown: the cross-stick, shaker and agogô only.
+
+30  G Bossa Surdo
+    32 steps · 66 bytes
+    A surdo (TOM slot) adds the low pulse on 3, cross-stick clave, shaker 16ths, soft kick on 1.
+
+31  G Bossa Surdo · ghosts
+    32 steps · 90 bytes
+    G with soft cross-sticks, brush taps and soft tamborim. (+10 ghost notes to fill memory)
+
+32  G Bossa Surdo · fill
+    32 steps · 108 bytes
+    G, its last beat a fill: a long brush swish (12 strokes) on the beat. (+13 ghost notes to fill memory)
+
+33  G Bossa Surdo · chorus
+    32 steps · 100 bytes
+    G for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+34  G Bossa Surdo · breakdown
+    32 steps · 64 bytes
+    G as a breakdown: the cross-stick, shaker and agogô only.
+
+35  H Slow Bossa
+    32 steps · 32 bytes
+    Slow and intimate: cross-stick on the "and" of 2 and 4, kick on 1 and 3 soft, shaker 8ths, triangle-like cuíca off.
+
+36  H Slow Bossa · ghosts
+    32 steps · 68 bytes
+    H with soft cross-sticks, brush taps and soft tamborim. (+12 ghost notes to fill memory)
+
+37  H Slow Bossa · fill
+    32 steps · 72 bytes
+    H, its last beat a fill: agogô high, low, high, low. (+18 ghost notes to fill memory)
+
+38  H Slow Bossa · chorus
+    32 steps · 98 bytes
+    H for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+39  H Slow Bossa · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: the cross-stick, shaker and agogô only.
+
+40  I Samba
+    32 steps · 88 bytes
+    Samba batucada: the surdo on the kick (marcação: loud on 2 and 4, soft on 1 and 3), tamborim in 16ths (x.xx.xx.), agogô high-low, shaker 16ths.
+
+41  I Samba · ghosts
+    32 steps · 100 bytes
+    I with soft cross-sticks, brush taps and soft tamborim. (+3 ghost notes to fill memory)
+
+42  I Samba · fill
+    32 steps · 99 bytes
+    I, its last beat a fill: the cuíca on the "e" and "a". (+10 ghost notes to fill memory)
+
+43  I Samba · chorus
+    32 steps · 102 bytes
+    I for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+6 ghost notes to fill memory)
+
+44  I Samba · breakdown
+    32 steps · 88 bytes
+    I as a breakdown: the cross-stick, shaker and agogô only.
+
+45  J Samba Kick
+    32 steps · 80 bytes
+    Samba on the kit: kick on every beat with the "a"s (surdo feel), snare 16ths with accents on the "e"s, agogô, cross-stick on 2 and 4.
+
+46  J Samba Kick · ghosts
+    32 steps · 104 bytes
+    J with soft cross-sticks, brush taps and soft tamborim. (+6 ghost notes to fill memory)
+
+47  J Samba Kick · fill
+    32 steps · 98 bytes
+    J, its last beat a fill: kicks on the "and" and "a". (+12 ghost notes to fill memory)
+
+48  J Samba Kick · chorus
+    32 steps · 106 bytes
+    J for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+49  J Samba Kick · breakdown
+    32 steps · 36 bytes
+    J as a breakdown: the cross-stick, shaker and agogô only.
+
+50  K Partido Alto
+    32 steps · 74 bytes
+    Partido alto: claps and cross-stick on the partido pattern (the "e" of 1, the "and" of 2, the "a" of 3 …), surdo on 2 and 4, shaker 16ths.
+
+51  K Partido Alto · ghosts
+    32 steps · 98 bytes
+    K with soft cross-sticks, brush taps and soft tamborim. (+8 ghost notes to fill memory)
+
+52  K Partido Alto · fill
+    32 steps · 99 bytes
+    K, its last beat a fill: surdo high, high, low, low. (+14 ghost notes to fill memory)
+
+53  K Partido Alto · chorus
+    32 steps · 105 bytes
+    K for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+12 ghost notes to fill memory)
+
+54  K Partido Alto · breakdown
+    32 steps · 64 bytes
+    K as a breakdown: the cross-stick, shaker and agogô only.
+
+55  L Bossa-Samba
+    32 steps · 52 bytes
+    Samba-canção: kick in the bossa pattern, tamborim 16ths, cuíca (COWBELL slot) on the "and" of 2 and 4, surdo low on 2.
+
+56  L Bossa-Samba · ghosts
+    32 steps · 72 bytes
+    L with soft cross-sticks, brush taps and soft tamborim. (+6 ghost notes to fill memory)
+
+57  L Bossa-Samba · fill
+    32 steps · 80 bytes
+    L, its last beat a fill: a stop: just the shaker. (+14 ghost notes to fill memory)
+
+58  L Bossa-Samba · chorus
+    32 steps · 100 bytes
+    L for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+6 ghost notes to fill memory)
+
+59  L Bossa-Samba · breakdown
+    32 steps · 40 bytes
+    L as a breakdown: the cross-stick, shaker and agogô only.
+
+60  M Cuíca Samba
+    32 steps · 60 bytes
+    The cuíca sings on the "e" of 1, the "and" of 2 and the "a" of 3, the surdo on the kick (loud on 2 and 4), tamborim, agogô high on the beats.
+
+61  M Cuíca Samba · ghosts
+    32 steps · 80 bytes
+    M with soft cross-sticks, brush taps and soft tamborim. (+6 ghost notes to fill memory)
+
+62  M Cuíca Samba · fill
+    32 steps · 84 bytes
+    M, its last beat a fill: a 32nd snare roll into the "a". (+12 ghost notes to fill memory)
+
+63  M Cuíca Samba · chorus
+    32 steps · 104 bytes
+    M for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+6 ghost notes to fill memory)
+
+64  M Cuíca Samba · breakdown
+    32 steps · 48 bytes
+    M as a breakdown: the cross-stick, shaker and agogô only.
+
+65  N Samba Reggae
+    32 steps · 76 bytes
+    Samba-reggae: surdos in the Bahian pattern (low on 1 and the "and" of 2, high on 3 and the "a" of 3), snare roll on the "a" of 4, shaker.
+
+66  N Samba Reggae · ghosts
+    32 steps · 98 bytes
+    N with soft cross-sticks, brush taps and soft tamborim. (+9 ghost notes to fill memory)
+
+67  N Samba Reggae · fill
+    32 steps · 95 bytes
+    N, its last beat a fill: claps on the "e" and "and". (+13 ghost notes to fill memory)
+
+68  N Samba Reggae · chorus
+    32 steps · 106 bytes
+    N for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+11 ghost notes to fill memory)
+
+69  N Samba Reggae · breakdown
+    32 steps · 64 bytes
+    N as a breakdown: the cross-stick, shaker and agogô only.
+
+70  O Batucada
+    32 steps · 90 bytes
+    Full batucada: the surdo on the kick, tamborim, agogô, shaker, snare 16ths, a whistle-like cuíca on the "a" of 4.
+
+71  O Batucada · ghosts
+    32 steps · 100 bytes
+    O with soft cross-sticks, brush taps and soft tamborim. (+1 ghost note to fill memory)
+
+72  O Batucada · fill
+    32 steps · 98 bytes
+    O, its last beat a fill: cross-sticks on the "e", "and" and "a". (+7 ghost notes to fill memory)
+
+73  O Batucada · chorus
+    32 steps · 100 bytes
+    O for the chorus: shaker 16ths, a tamborim on the off-beats and the agogô low on the "a" of 4. (+5 ghost notes to fill memory)
+
+74  O Batucada · breakdown
+    32 steps · 88 bytes
+    O as a breakdown: the cross-stick, shaker and agogô only.
+
+75  Fill · A agogô
+    16 steps · 56 bytes
+    One bar of A (Bossa Nova) turning into agogô high, low, high, low. (+13 ghost notes to fill memory)
+
+76  Fill · B cuíca
+    16 steps · 52 bytes
+    One bar of B (Bossa 2-3) turning into the cuíca on the "e" and "a". (+13 ghost notes to fill memory)
+
+77  Fill · C kick pickup
+    16 steps · 50 bytes
+    One bar of C (Brush Bossa) turning into kicks on the "and" and "a". (+11 ghost notes to fill memory)
+
+78  Fill · D surdo run
+    16 steps · 54 bytes
+    One bar of D (Rhythm Box Bossa) turning into surdo high, high, low, low. (+18 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 48 bytes
+    One bar of E (Partido Bossa) turning into a stop: just the shaker. (+11 ghost notes to fill memory)
+
+80  Fill · F snare roll
+    16 steps · 52 bytes
+    One bar of F (Jazz Bossa) turning into a 32nd snare roll into the "a". (+15 ghost notes to fill memory)
+
+81  Fill · G clap pair
+    16 steps · 54 bytes
+    One bar of G (Bossa Surdo) turning into claps on the "e" and "and". (+13 ghost notes to fill memory)
+
+82  Fill · H rim run
+    16 steps · 50 bytes
+    One bar of H (Slow Bossa) turning into cross-sticks on the "e", "and" and "a". (+16 ghost notes to fill memory)
+
+83  Fill · I tamborim roll
+    16 steps · 61 bytes
+    One bar of I (Samba) turning into tamborim in 32nds. (+7 ghost notes to fill memory)
+
+84  Fill · J brush swish
+    16 steps · 75 bytes
+    One bar of J (Samba Kick) turning into a long brush swish (12 strokes) on the beat. (+11 ghost notes to fill memory)
+
+85  Fill · K agogô
+    16 steps · 60 bytes
+    One bar of K (Partido Alto) turning into agogô high, low, high, low. (+13 ghost notes to fill memory)
+
+86  Fill · L cuíca
+    16 steps · 46 bytes
+    One bar of L (Bossa-Samba) turning into the cuíca on the "e" and "a". (+13 ghost notes to fill memory)
+
+87  Fill · M kick pickup
+    16 steps · 50 bytes
+    One bar of M (Cuíca Samba) turning into kicks on the "and" and "a". (+13 ghost notes to fill memory)
+
+88  Intro · clave
+    32 steps · 20 bytes
+    The bossa clave on the cross-stick alone.
+
+89  Intro · shaker
+    32 steps · 64 bytes
+    Shaker 16ths and a soft kick.
+
+90  Intro · apito
+    32 steps · 24 bytes
+    A samba call: surdo and cuíca, then the batucada.
+
+91  Outro · bossa
+    32 steps · 38 bytes
+    One bar of Bossa Nova, then a kick + cross-stick on 1.
+
+92  Outro · shaker out
+    32 steps · 64 bytes
+    Shaker and clave, the clave leaving in bar 2.
+
+93  Ending · samba
+    32 steps · 20 bytes
+    Samba ending: kick + snare + agogô on 1, the "and" of 2 and 4, then 1.
+
+94  Breakdown · agogô
+    32 steps · 32 bytes
+    The agogô alone.
+
+95  Breakdown · tamborim
+    32 steps · 84 bytes
+    Tamborim and shaker.
+
+96  Rhythm box · bossa
+    32 steps · 32 bytes
+    The simplest rhythm-box bossa: kick, cross-stick clave, hats on the 8ths.
+
+97  Rhythm box · samba
+    32 steps · 64 bytes
+    The rhythm-box samba: kick on every beat and its "a", snare 16ths soft, cross-stick on 2 and 4.
+
+98  Baião
+    32 steps · 36 bytes
+    Baião: kick on 1 and the "a" of 1 and 3, triangle-like cuíca on the off-beats, cross-stick on 2 and 4.
+
+99  Carnival
+    32 steps · 90 bytes
+    Everything at the carnival: the surdo on the kick, tamborim, agogô, snare, shaker, cuíca, claps on the partido.

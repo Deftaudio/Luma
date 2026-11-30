@@ -1,0 +1,419 @@
+Minneapolis Sound — 100 patterns for the Luma-1
+===============================================
+
+Dry, punchy and sparse, after the early-80s Minneapolis funk-pop sound (written fresh, not copied): a tuned-down snare doubled by sharp claps, off-beat hats and lots of space. Grooves lean on micro-timing — late snares, pushed hats — and the kick often plays the bass line.
+
+Tempo: 100–124 BPM (Slow Burn at about 90). Kit: 11_minneapolis_kit.zip (synthesised, dry, no reverb: short kick, tuned-down snare, sharp clap, dry hi-hat loop, cabasa, tambourine, dry toms, congas, cowbell, rimshot).
+
+Voices: BD kick · SN tuned-down snare · HH hi-hat · CP clap · CB cabasa · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Dry Space
+    32 steps · 34 bytes
+    The sound of the style: kick on 1 and the "and" of 3, tuned-down snare and a sharp clap together on 2 and 4, hats only on the off-beat 8ths. Everything else is space.
+
+01  A Dry Space · ghosts
+    32 steps · 89 bytes
+    A with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+28 ghost notes to fill memory)
+
+02  A Dry Space · fill
+    32 steps · 89 bytes
+    A, its last beat a fill: two dry toms, high then low, on the last two 16ths. (+37 ghost notes to fill memory)
+
+03  A Dry Space · chorus
+    32 steps · 84 bytes
+    A for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+21 ghost notes to fill memory)
+
+04  A Dry Space · breakdown
+    32 steps · 30 bytes
+    A as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+05  B Linn Strut
+    32 steps · 76 bytes
+    A strutting 16th hat with accents on the off-beats, kick on 1 and the "a" of 2, snare + clap 2/4 sitting two ticks late (behind the beat).
+
+06  B Linn Strut · ghosts
+    32 steps · 104 bytes
+    B with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+16 ghost notes to fill memory)
+
+07  B Linn Strut · fill
+    32 steps · 99 bytes
+    B, its last beat a fill: an open hat on the "and" and a kick pickup on the last 16th. (+23 ghost notes to fill memory)
+
+08  B Linn Strut · chorus
+    32 steps · 96 bytes
+    B for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+09  B Linn Strut · breakdown
+    32 steps · 72 bytes
+    B as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+10  C Clap Only
+    32 steps · 32 bytes
+    No snare: a hard clap on 2 and 4 with a flam on the second, kick 1 and the "e" of 3, open hat on the "and" of 4, and a lot of air.
+
+11  C Clap Only · ghosts
+    32 steps · 87 bytes
+    C with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+29 ghost notes to fill memory)
+
+12  C Clap Only · fill
+    32 steps · 77 bytes
+    C, its last beat a fill: a beat of silence — the band stops dead. (+30 ghost notes to fill memory)
+
+13  C Clap Only · chorus
+    32 steps · 80 bytes
+    C for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+20 ghost notes to fill memory)
+
+14  C Clap Only · breakdown
+    32 steps · 32 bytes
+    C as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+15  D Low Snare
+    32 steps · 36 bytes
+    Half-time on the tuned-down snare: one big low snare on 3, claps alone on 2 and 4 around it, 8th hats with a soft one on every "and".
+
+16  D Low Snare · ghosts
+    32 steps · 85 bytes
+    D with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+22 ghost notes to fill memory)
+
+17  D Low Snare · fill
+    32 steps · 88 bytes
+    D, its last beat a fill: a rimshot triplet across the last beat. (+30 ghost notes to fill memory)
+
+18  D Low Snare · chorus
+    32 steps · 80 bytes
+    D for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+18 ghost notes to fill memory)
+
+19  D Low Snare · breakdown
+    32 steps · 36 bytes
+    D as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+20  E Lazy Push
+    32 steps · 40 bytes
+    Snare dragged late, hats pushed early: the snare + clap sit 3 ticks behind 2 and 4 while the off-beat hats come 1 tick early, so the groove leans back.
+
+21  E Lazy Push · ghosts
+    32 steps · 96 bytes
+    E with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+28 ghost notes to fill memory)
+
+22  E Lazy Push · fill
+    32 steps · 93 bytes
+    E, its last beat a fill: a soft snare drag (ratcheted ghost) into a hard snare. (+33 ghost notes to fill memory)
+
+23  E Lazy Push · chorus
+    32 steps · 98 bytes
+    E for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+22 ghost notes to fill memory)
+
+24  E Lazy Push · breakdown
+    32 steps · 36 bytes
+    E as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+25  F Bare Bones
+    32 steps · 30 bytes
+    The minimum: kick on 1, clap on 2 and 4, one off-beat hat per beat and a single rimshot on the "a" of 4. Leave room for the guitar.
+
+26  F Bare Bones · ghosts
+    32 steps · 86 bytes
+    F with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+29 ghost notes to fill memory)
+
+27  F Bare Bones · fill
+    32 steps · 86 bytes
+    F, its last beat a fill: cowbell on the "e" and "a" with a kick on the "and". (+35 ghost notes to fill memory)
+
+28  F Bare Bones · chorus
+    32 steps · 80 bytes
+    F for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+21 ghost notes to fill memory)
+
+29  F Bare Bones · breakdown
+    32 steps · 28 bytes
+    F as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+30  G Cabasa Funk
+    32 steps · 68 bytes
+    16th cabasa accented on the "e" and "a", a syncopated kick that skips beat 3, snare + clap 2/4 and a tambourine on 4.
+
+31  G Cabasa Funk · ghosts
+    32 steps · 94 bytes
+    G with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+16 ghost notes to fill memory)
+
+32  G Cabasa Funk · fill
+    32 steps · 90 bytes
+    G, its last beat a fill: snare + clap stabs on the "e" and the "a". (+19 ghost notes to fill memory)
+
+33  G Cabasa Funk · chorus
+    32 steps · 88 bytes
+    G for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+34  G Cabasa Funk · breakdown
+    32 steps · 24 bytes
+    G as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+35  H Swing Hat
+    32 steps · 52 bytes · shuffle HH 16:58%
+    Off-beat hats and 16th ghosts with a 58% shuffle against a straight kick and snare: the tension between swung hats and a square backbeat.
+
+36  H Swing Hat · ghosts
+    32 steps · 101 bytes · shuffle HH 16:58%
+    H with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+22 ghost notes to fill memory)
+
+37  H Swing Hat · fill
+    32 steps · 102 bytes · shuffle HH 16:58%
+    H, its last beat a fill: a clap roll doubling up to 32nds. (+29 ghost notes to fill memory)
+
+38  H Swing Hat · chorus
+    32 steps · 94 bytes · shuffle HH 16:58%
+    H for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+17 ghost notes to fill memory)
+
+39  H Swing Hat · breakdown
+    32 steps · 48 bytes · shuffle HH 16:58%
+    H as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+40  I Rim Talk
+    32 steps · 38 bytes
+    Rimshots answer the claps on the "a"s, the kick lands on 1 and the "and" of 2, hats on the off-beats and a cowbell on the last 16th.
+
+41  I Rim Talk · ghosts
+    32 steps · 86 bytes
+    I with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+26 ghost notes to fill memory)
+
+42  I Rim Talk · fill
+    32 steps · 88 bytes
+    I, its last beat a fill: high and low conga slaps across the last beat. (+33 ghost notes to fill memory)
+
+43  I Rim Talk · chorus
+    32 steps · 81 bytes
+    I for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+18 ghost notes to fill memory)
+
+44  I Rim Talk · breakdown
+    32 steps · 28 bytes
+    I as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+45  J Tom Answer
+    32 steps · 37 bytes
+    Dry toms answer the kick: low tom on the "and" of 2, high tom on the "a" of 4; snare + clap 2/4; hats off-beat.
+
+46  J Tom Answer · ghosts
+    32 steps · 92 bytes
+    J with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+28 ghost notes to fill memory)
+
+47  J Tom Answer · fill
+    32 steps · 92 bytes
+    J, its last beat a fill: four dry toms in 16ths, high, high, low, low. (+34 ghost notes to fill memory)
+
+48  J Tom Answer · chorus
+    32 steps · 85 bytes
+    J for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+22 ghost notes to fill memory)
+
+49  J Tom Answer · breakdown
+    32 steps · 28 bytes
+    J as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+50  K Stop-Start
+    32 steps · 35 bytes
+    Groove in bar 1, then holes in bar 2: the band stops on 3 and only a clap and a hat answer, before the kick picks it back up.
+
+51  K Stop-Start · ghosts
+    32 steps · 91 bytes
+    K with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+30 ghost notes to fill memory)
+
+52  K Stop-Start · fill
+    32 steps · 89 bytes
+    K, its last beat a fill: two dry toms, high then low, on the last two 16ths. (+36 ghost notes to fill memory)
+
+53  K Stop-Start · chorus
+    32 steps · 83 bytes
+    K for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+20 ghost notes to fill memory)
+
+54  K Stop-Start · breakdown
+    32 steps · 32 bytes
+    K as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+55  L Bass Kick
+    32 steps · 44 bytes
+    The kick plays a synth-bass line in 16ths (1, "e" of 2, "and" of 2, 3, "a" of 3) under snare + clap 2/4 and off-beat hats.
+
+56  L Bass Kick · ghosts
+    32 steps · 94 bytes
+    L with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+27 ghost notes to fill memory)
+
+57  L Bass Kick · fill
+    32 steps · 93 bytes
+    L, its last beat a fill: an open hat on the "and" and a kick pickup on the last 16th. (+33 ghost notes to fill memory)
+
+58  L Bass Kick · chorus
+    32 steps · 88 bytes
+    L for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+18 ghost notes to fill memory)
+
+59  L Bass Kick · breakdown
+    32 steps · 40 bytes
+    L as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+60  M Slow Burn
+    32 steps · 32 bytes
+    A slow, sparse jam: kick on 1, low snare + clap on 3, hats on the "and"s, a single conga slap on the "a" of 2 — at 90 BPM it breathes.
+
+61  M Slow Burn · ghosts
+    32 steps · 85 bytes
+    M with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+29 ghost notes to fill memory)
+
+62  M Slow Burn · fill
+    32 steps · 77 bytes
+    M, its last beat a fill: a beat of silence — the band stops dead. (+29 ghost notes to fill memory)
+
+63  M Slow Burn · chorus
+    32 steps · 88 bytes
+    M for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+21 ghost notes to fill memory)
+
+64  M Slow Burn · breakdown
+    32 steps · 26 bytes
+    M as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+65  N Tamb Strut
+    32 steps · 81 bytes · shuffle TB 16:58%
+    A 16th tambourine shuffle (58%), kick on 1 and the "a" of 2, snare 2/4 with a soft ghost before beat 4, open hat on the "and" of 4.
+
+66  N Tamb Strut · ghosts
+    32 steps · 113 bytes · shuffle TB 16:58%
+    N with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+10 ghost notes to fill memory)
+
+67  N Tamb Strut · fill
+    32 steps · 111 bytes · shuffle TB 16:58%
+    N, its last beat a fill: a rimshot triplet across the last beat. (+17 ghost notes to fill memory)
+
+68  N Tamb Strut · chorus
+    32 steps · 113 bytes · shuffle TB 16:58%
+    N for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+69  N Tamb Strut · breakdown
+    32 steps · 20 bytes · shuffle TB 16:58%
+    N as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+70  O Party Floor
+    32 steps · 68 bytes
+    The dance-floor version: four kicks, claps on 2 and 4 doubled by the snare, off-beat open hats and 16th cabasa.
+
+71  O Party Floor · ghosts
+    32 steps · 96 bytes
+    O with funky snare ghosts on the "e"s and "a"s, soft 16th hats and tambourine grace notes. (+18 ghost notes to fill memory)
+
+72  O Party Floor · fill
+    32 steps · 93 bytes
+    O, its last beat a fill: a soft snare drag (ratcheted ghost) into a hard snare. (+21 ghost notes to fill memory)
+
+73  O Party Floor · chorus
+    32 steps · 88 bytes
+    O for the chorus: claps doubled on every backbeat, a tambourine on the off-beats and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+74  O Party Floor · breakdown
+    32 steps · 36 bytes
+    O as a breakdown: just the kick, the claps and one hat: the snare, toms and percussion drop out.
+
+75  Fill · A clap roll
+    32 steps · 93 bytes
+    Two bars of A (Dry Space), the second ending in a clap roll doubling up to 32nds. (+37 ghost notes to fill memory)
+
+76  Fill · B conga slaps
+    32 steps · 101 bytes
+    Two bars of B (Linn Strut), the second ending in high and low conga slaps across the last beat. (+23 ghost notes to fill memory)
+
+77  Fill · C tom 16ths
+    32 steps · 88 bytes
+    Two bars of C (Clap Only), the second ending in four dry toms in 16ths, high, high, low, low. (+34 ghost notes to fill memory)
+
+78  Fill · D dry tom pair
+    32 steps · 85 bytes
+    Two bars of D (Low Snare), the second ending in two dry toms, high then low, on the last two 16ths. (+30 ghost notes to fill memory)
+
+79  Fill · E open hat lift
+    32 steps · 94 bytes
+    Two bars of E (Lazy Push), the second ending in an open hat on the "and" and a kick pickup on the last 16th. (+36 ghost notes to fill memory)
+
+80  Fill · F silence
+    32 steps · 77 bytes
+    Two bars of F (Bare Bones), the second ending in a beat of silence — the band stops dead. (+31 ghost notes to fill memory)
+
+81  Fill · G rim triplet
+    32 steps · 96 bytes
+    Two bars of G (Cabasa Funk), the second ending in a rimshot triplet across the last beat. (+23 ghost notes to fill memory)
+
+82  Fill · H snare drag
+    32 steps · 102 bytes · shuffle HH 16:58%
+    Two bars of H (Swing Hat), the second ending in a soft snare drag (ratcheted ghost) into a hard snare. (+29 ghost notes to fill memory)
+
+83  Fill · I cowbell + kick
+    32 steps · 86 bytes
+    Two bars of I (Rim Talk), the second ending in cowbell on the "e" and "a" with a kick on the "and". (+32 ghost notes to fill memory)
+
+84  Fill · J clap + snare stab
+    32 steps · 89 bytes
+    Two bars of J (Tom Answer), the second ending in snare + clap stabs on the "e" and the "a". (+33 ghost notes to fill memory)
+
+85  Fill · K clap roll
+    32 steps · 93 bytes
+    Two bars of K (Stop-Start), the second ending in a clap roll doubling up to 32nds. (+36 ghost notes to fill memory)
+
+86  Fill · L conga slaps
+    32 steps · 95 bytes
+    Two bars of L (Bass Kick), the second ending in high and low conga slaps across the last beat. (+33 ghost notes to fill memory)
+
+87  Fill · M tom 16ths
+    32 steps · 88 bytes
+    Two bars of M (Slow Burn), the second ending in four dry toms in 16ths, high, high, low, low. (+33 ghost notes to fill memory)
+
+88  Intro · clap count
+    32 steps · 22 bytes
+    Four claps on the beats, then the off-beat hats come in for bar 2.
+
+89  Intro · kick and space
+    32 steps · 14 bytes
+    Kick on 1 only, with a single rimshot on the "a" of 4: the leanest possible start.
+
+90  Intro · cowbell call
+    32 steps · 26 bytes
+    Cowbell on the off-beats with a conga answer in bar 2.
+
+91  Outro · stop on 1
+    32 steps · 23 bytes
+    One bar of groove, then kick, snare and clap on 1 and silence.
+
+92  Outro · claps out
+    32 steps · 18 bytes
+    Claps on 2 and 4 alone, then one last open hat.
+
+93  Ending · tom hit
+    32 steps · 21 bytes
+    A last fill on the dry toms ending on a kick + clap on the final 16th.
+
+94  Breakdown · hat and clap
+    32 steps · 26 bytes
+    Only an off-beat hat and the claps: the whole groove implied by two sounds.
+
+95  Breakdown · conga jam
+    32 steps · 38 bytes
+    Congas and cowbell play the groove while the kit rests; kick only on 1.
+
+96  Guitar break
+    32 steps · 86 bytes
+    A space for a guitar solo: kick on 1 and 3, clap on 4, hats on the off-beats with an open hat on the "and" of 4. (+36 ghost notes to fill memory)
+
+97  Funk riser
+    32 steps · 142 bytes
+    Two bars that build: 16th hats, then a clap roll in 32nds, a cowbell on every beat and a kick pickup. (+18 ghost notes to fill memory)
+
+98  Snare + clap hits
+    32 steps · 46 bytes
+    Accents with the band: snare + clap hits on 1, the "and" of 2 and 4, with crash-like cowbell, then silence. (+16 ghost notes to fill memory)
+
+99  Half-time strut
+    32 steps · 104 bytes
+    Half-time: kick on 1, low snare + clap on 3, off-beat hats and a 16th tambourine. (+22 ghost notes to fill memory)

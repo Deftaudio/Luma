@@ -1,0 +1,419 @@
+Krautrock / Motorik — 100 patterns for the Luma-1
+=================================================
+
+Krautrock and the motorik beat (written fresh): kick on 1, the "and" of 2 and 3, snare on 2 and 4, straight 8ths — played like a machine for minutes on end — with its variations on 16th hats, floor tom, ride bell, tambourine, four-on-the-floor, half-time and kosmische floating grooves.
+
+Tempo: 110–140 BPM. Kit: 70_motorik_kit.zip (synthesised, dry 70s kit: round kick, dry snare, hi-hat loop, clap, shaker, tambourine, rack tom (TOM slot), floor tom (CONGA slot), ride bell (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL rack tom (TOM slot) · CH/CL floor tom (CONGA slot) · CW ride bell (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Motorik
+    32 steps · 40 bytes
+    The motorik beat: kick on 1, the "and" of 2 and 3, snare on 2 and 4, straight 8th hats — the same bar forever, no fills, the drummer as a machine. (+4 ghost notes to fill memory)
+
+01  A Motorik · ghosts
+    32 steps · 88 bytes
+    A with soft hats between the 8ths and soft snares. (+32 ghost notes to fill memory)
+
+02  A Motorik · fill
+    32 steps · 86 bytes
+    A, its last beat a fill: floor toms on every 16th. (+33 ghost notes to fill memory)
+
+03  A Motorik · chorus
+    32 steps · 104 bytes
+    A for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+36 ghost notes to fill memory)
+
+04  A Motorik · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: the kick and hats only — the motor running.
+
+05  B Motorik 16ths
+    32 steps · 72 bytes
+    The motorik kick and snare with 16th hats accented on the 8ths. (+4 ghost notes to fill memory)
+
+06  B Motorik 16ths · ghosts
+    32 steps · 88 bytes
+    B with soft hats between the 8ths and soft snares. (+18 ghost notes to fill memory)
+
+07  B Motorik 16ths · fill
+    32 steps · 84 bytes
+    B, its last beat a fill: an open hat on the "and". (+21 ghost notes to fill memory)
+
+08  B Motorik 16ths · chorus
+    32 steps · 104 bytes
+    B for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+20 ghost notes to fill memory)
+
+09  B Motorik 16ths · breakdown
+    32 steps · 64 bytes
+    B as a breakdown: the kick and hats only — the motor running.
+
+10  C Open Road
+    32 steps · 40 bytes
+    The motorik beat with an open hat on the "and" of 4 (the road opening up). (+4 ghost notes to fill memory)
+
+11  C Open Road · ghosts
+    32 steps · 88 bytes
+    C with soft hats between the 8ths and soft snares. (+32 ghost notes to fill memory)
+
+12  C Open Road · fill
+    32 steps · 82 bytes
+    C, its last beat a fill: ride bells on the "e" and "a". (+33 ghost notes to fill memory)
+
+13  C Open Road · chorus
+    32 steps · 104 bytes
+    C for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+36 ghost notes to fill memory)
+
+14  C Open Road · breakdown
+    32 steps · 32 bytes
+    C as a breakdown: the kick and hats only — the motor running.
+
+15  D Floor Tom Motorik
+    32 steps · 50 bytes
+    The floor tom (CONGA slot) on every 8th instead of hats, the motorik kick, snare 2/4. (+4 ghost notes to fill memory)
+
+16  D Floor Tom Motorik · ghosts
+    32 steps · 98 bytes
+    D with soft hats between the 8ths and soft snares. (+30 ghost notes to fill memory)
+
+17  D Floor Tom Motorik · fill
+    32 steps · 95 bytes
+    D, its last beat a fill: rack toms high, high, low, low. (+33 ghost notes to fill memory)
+
+18  D Floor Tom Motorik · chorus
+    32 steps · 99 bytes
+    D for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+36 ghost notes to fill memory)
+
+19  D Floor Tom Motorik · breakdown
+    32 steps · 20 bytes
+    D as a breakdown: the kick and hats only — the motor running.
+
+20  E Ride Motorik
+    32 steps · 50 bytes
+    A ride bell (COWBELL slot) on every 8th, the motorik kick and snare. (+4 ghost notes to fill memory)
+
+21  E Ride Motorik · ghosts
+    32 steps · 98 bytes
+    E with soft hats between the 8ths and soft snares. (+30 ghost notes to fill memory)
+
+22  E Ride Motorik · fill
+    32 steps · 95 bytes
+    E, its last beat a fill: rack toms then floor tom. (+33 ghost notes to fill memory)
+
+23  E Ride Motorik · chorus
+    32 steps · 99 bytes
+    E for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+36 ghost notes to fill memory)
+
+24  E Ride Motorik · breakdown
+    32 steps · 38 bytes
+    E as a breakdown: the kick and hats only — the motor running.
+
+25  F Four on the Floor
+    32 steps · 40 bytes
+    The motorik with the kick on every beat as well (1, 2, the "and" of 2, 3, 4), snare 2/4, 8th hats. (+4 ghost notes to fill memory)
+
+26  F Four on the Floor · ghosts
+    32 steps · 88 bytes
+    F with soft hats between the 8ths and soft snares. (+32 ghost notes to fill memory)
+
+27  F Four on the Floor · fill
+    32 steps · 84 bytes
+    F, its last beat a fill: kicks on the "and" and "a". (+34 ghost notes to fill memory)
+
+28  F Four on the Floor · chorus
+    32 steps · 104 bytes
+    F for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+36 ghost notes to fill memory)
+
+29  F Four on the Floor · breakdown
+    32 steps · 32 bytes
+    F as a breakdown: the kick and hats only — the motor running.
+
+30  G Tambourine Drive
+    32 steps · 56 bytes
+    Tambourine on every 8th with the hats, motorik kick and snare. (+4 ghost notes to fill memory)
+
+31  G Tambourine Drive · ghosts
+    32 steps · 104 bytes
+    G with soft hats between the 8ths and soft snares. (+32 ghost notes to fill memory)
+
+32  G Tambourine Drive · fill
+    32 steps · 120 bytes
+    G, its last beat a fill: a tambourine shake on the beat. (+35 ghost notes to fill memory)
+
+33  G Tambourine Drive · chorus
+    32 steps · 104 bytes
+    G for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+36 ghost notes to fill memory)
+
+34  G Tambourine Drive · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: the kick and hats only — the motor running.
+
+35  H Kraut Groove
+    32 steps · 68 bytes
+    A busier kraut groove: kick 1, the "and" of 1, the "and" of 2, 3; snare 2 and 4 with a ghost on the "a" of 4; 16th hats. (+2 ghost notes to fill memory)
+
+36  H Kraut Groove · ghosts
+    32 steps · 80 bytes
+    H with soft hats between the 8ths and soft snares. (+14 ghost notes to fill memory)
+
+37  H Kraut Groove · fill
+    32 steps · 80 bytes
+    H, its last beat a fill: the snare on the beat and the "and". (+18 ghost notes to fill memory)
+
+38  H Kraut Groove · chorus
+    32 steps · 96 bytes
+    H for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+39  H Kraut Groove · breakdown
+    32 steps · 64 bytes
+    H as a breakdown: the kick and hats only — the motor running.
+
+40  I Hypnotic
+    32 steps · 64 bytes
+    Hypnotic: the motorik kick, rims on 2 and 4 instead of the snare, shaker 16ths.
+
+41  I Hypnotic · ghosts
+    32 steps · 80 bytes
+    I with soft hats between the 8ths and soft snares. (+16 ghost notes to fill memory)
+
+42  I Hypnotic · fill
+    32 steps · 80 bytes
+    I, its last beat a fill: a stop: the hats alone. (+18 ghost notes to fill memory)
+
+43  I Hypnotic · chorus
+    32 steps · 96 bytes
+    I for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+44  I Hypnotic · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: the kick and hats only — the motor running.
+
+45  J Tom Motorik
+    32 steps · 40 bytes
+    Rack toms on the "and"s, floor tom on the beats, the motorik kick, snare on 4.
+
+46  J Tom Motorik · ghosts
+    32 steps · 88 bytes
+    J with soft hats between the 8ths and soft snares. (+26 ghost notes to fill memory)
+
+47  J Tom Motorik · fill
+    32 steps · 87 bytes
+    J, its last beat a fill: snare on every 16th. (+30 ghost notes to fill memory)
+
+48  J Tom Motorik · chorus
+    32 steps · 89 bytes
+    J for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+32 ghost notes to fill memory)
+
+49  J Tom Motorik · breakdown
+    32 steps · 20 bytes
+    J as a breakdown: the kick and hats only — the motor running.
+
+50  K Kosmische
+    32 steps · 34 bytes
+    Kosmische: a soft kick on every beat, closed hats on the off-beats, a ride bell on 1 — floating.
+
+51  K Kosmische · ghosts
+    32 steps · 82 bytes
+    K with soft hats between the 8ths and soft snares. (+26 ghost notes to fill memory)
+
+52  K Kosmische · fill
+    32 steps · 82 bytes
+    K, its last beat a fill: floor toms on every 16th. (+30 ghost notes to fill memory)
+
+53  K Kosmische · chorus
+    32 steps · 96 bytes
+    K for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+32 ghost notes to fill memory)
+
+54  K Kosmische · breakdown
+    32 steps · 34 bytes
+    K as a breakdown: the kick and hats only — the motor running.
+
+55  L Machine Motorik
+    32 steps · 68 bytes
+    On the drum machine: motorik kick, snare + clap on 2 and 4, 16th hats all at one level.
+
+56  L Machine Motorik · ghosts
+    32 steps · 84 bytes
+    L with soft hats between the 8ths and soft snares. (+14 ghost notes to fill memory)
+
+57  L Machine Motorik · fill
+    32 steps · 81 bytes
+    L, its last beat a fill: an open hat on the "and". (+18 ghost notes to fill memory)
+
+58  L Machine Motorik · chorus
+    32 steps · 96 bytes
+    L for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+59  L Machine Motorik · breakdown
+    32 steps · 64 bytes
+    L as a breakdown: the kick and hats only — the motor running.
+
+60  M Half Motorik
+    32 steps · 32 bytes
+    Half-time: kick on 1 and the "and" of 2, snare on 3, 8th hats.
+
+61  M Half Motorik · ghosts
+    32 steps · 80 bytes
+    M with soft hats between the 8ths and soft snares. (+28 ghost notes to fill memory)
+
+62  M Half Motorik · fill
+    32 steps · 76 bytes
+    M, its last beat a fill: ride bells on the "e" and "a". (+30 ghost notes to fill memory)
+
+63  M Half Motorik · chorus
+    32 steps · 96 bytes
+    M for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+32 ghost notes to fill memory)
+
+64  M Half Motorik · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: the kick and hats only — the motor running.
+
+65  N Snare Motorik
+    32 steps · 40 bytes
+    The snare on every 8th soft with accents on 2 and 4, the motorik kick, ride on the beats.
+
+66  N Snare Motorik · ghosts
+    32 steps · 88 bytes
+    N with soft hats between the 8ths and soft snares. (+26 ghost notes to fill memory)
+
+67  N Snare Motorik · fill
+    32 steps · 87 bytes
+    N, its last beat a fill: rack toms high, high, low, low. (+30 ghost notes to fill memory)
+
+68  N Snare Motorik · chorus
+    32 steps · 96 bytes
+    N for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+32 ghost notes to fill memory)
+
+69  N Snare Motorik · breakdown
+    32 steps · 24 bytes
+    N as a breakdown: the kick and hats only — the motor running.
+
+70  O Full Kraut
+    32 steps · 48 bytes
+    Everything: motorik kick, snare + clap 2/4, 8th hats, tambourine 8ths, floor tom on the beats.
+
+71  O Full Kraut · ghosts
+    32 steps · 96 bytes
+    O with soft hats between the 8ths and soft snares. (+28 ghost notes to fill memory)
+
+72  O Full Kraut · fill
+    32 steps · 94 bytes
+    O, its last beat a fill: rack toms then floor tom. (+30 ghost notes to fill memory)
+
+73  O Full Kraut · chorus
+    32 steps · 96 bytes
+    O for the chorus: tambourine 8ths, a clap on 2 and 4 and an open hat on the last "and". (+32 ghost notes to fill memory)
+
+74  O Full Kraut · breakdown
+    32 steps · 32 bytes
+    O as a breakdown: the kick and hats only — the motor running.
+
+75  Fill · A snare 8ths
+    32 steps · 80 bytes
+    Two bars of A (Motorik), the second ending in the snare on the beat and the "and". (+32 ghost notes to fill memory)
+
+76  Fill · B stop
+    32 steps · 80 bytes
+    Two bars of B (Motorik 16ths), the second ending in a stop: the hats alone. (+18 ghost notes to fill memory)
+
+77  Fill · C snare 16ths
+    32 steps · 80 bytes
+    Two bars of C (Open Road), the second ending in snare on every 16th. (+30 ghost notes to fill memory)
+
+78  Fill · D floor tom 16ths
+    32 steps · 89 bytes
+    Two bars of D (Floor Tom Motorik), the second ending in floor toms on every 16th. (+30 ghost notes to fill memory)
+
+79  Fill · E open hat
+    32 steps · 87 bytes
+    Two bars of E (Ride Motorik), the second ending in an open hat on the "and". (+32 ghost notes to fill memory)
+
+80  Fill · F ride bell
+    32 steps · 76 bytes
+    Two bars of F (Four on the Floor), the second ending in ride bells on the "e" and "a". (+30 ghost notes to fill memory)
+
+81  Fill · G rack toms
+    32 steps · 94 bytes
+    Two bars of G (Tambourine Drive), the second ending in rack toms high, high, low, low. (+30 ghost notes to fill memory)
+
+82  Fill · H tom drop
+    32 steps · 80 bytes
+    Two bars of H (Kraut Groove), the second ending in rack toms then floor tom. (+16 ghost notes to fill memory)
+
+83  Fill · I kick double
+    32 steps · 78 bytes
+    Two bars of I (Hypnotic), the second ending in kicks on the "and" and "a". (+17 ghost notes to fill memory)
+
+84  Fill · J tamb shake
+    32 steps · 107 bytes
+    Two bars of J (Tom Motorik), the second ending in a tambourine shake on the beat. (+32 ghost notes to fill memory)
+
+85  Fill · K snare 8ths
+    32 steps · 82 bytes
+    Two bars of K (Kosmische), the second ending in the snare on the beat and the "and". (+32 ghost notes to fill memory)
+
+86  Fill · L stop
+    32 steps · 83 bytes
+    Two bars of L (Machine Motorik), the second ending in a stop: the hats alone. (+18 ghost notes to fill memory)
+
+87  Fill · M snare 16ths
+    32 steps · 80 bytes
+    Two bars of M (Half Motorik), the second ending in snare on every 16th. (+30 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 32 bytes
+    8th hats alone.
+
+89  Intro · kick
+    32 steps · 20 bytes
+    The motorik kick alone.
+
+90  Intro · fade in
+    32 steps · 32 bytes
+    Kick and hats soft, then loud.
+
+91  Outro · motorik
+    32 steps · 22 bytes
+    One bar of Motorik, then a kick + snare on 1.
+
+92  Outro · fade
+    32 steps · 32 bytes
+    The beat fading: loud, then soft.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + ride on 1, silence.
+
+94  Breakdown · floor tom
+    32 steps · 32 bytes
+    The floor tom on every 8th alone.
+
+95  Breakdown · ride
+    32 steps · 32 bytes
+    The ride bell on every 8th alone.
+
+96  Acceleration
+    32 steps · 80 bytes
+    The hats going from 8ths to 16ths and the kick doubling — the motor speeding up. (+24 ghost notes to fill memory)
+
+97  Long jam
+    32 steps · 80 bytes
+    The motorik with one change in bar 2: the snare on every beat. (+32 ghost notes to fill memory)
+
+98  Mechanical
+    32 steps · 80 bytes
+    Pure machine: kick, snare and hats all on 8ths at one level, the kick on every 8th. (+32 ghost notes to fill memory)
+
+99  Space
+    32 steps · 64 bytes
+    Very sparse: a kick on 1, a ride bell on 3, hats on 2 and 4. (+32 ghost notes to fill memory)

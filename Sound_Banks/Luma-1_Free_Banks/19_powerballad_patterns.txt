@@ -1,0 +1,419 @@
+80s Power Ballad — 100 patterns for the Luma-1
+==============================================
+
+A huge gated snare, big tom fills across four drums (rack toms in the TOM slot, floor toms in the CONGA slot) and crashes, in slow 6/8 and 4/4. 6/8 patterns are 24 steps (two bars of 12 sixteenths). Written fresh in the style of mid-to-late-80s rock ballads.
+
+Tempo: 4/4 at 60–80 BPM; 6/8 at about 120–140 eighth notes per minute (set the tempo so a dotted quarter feels like a slow beat). Kit: 19_powerballad_kit.zip (synthesised: big kick, huge gated snare, hi-hat loop, gated clap, shaker, tambourine, rack toms, floor toms, long crash, cross-stick).
+
+Voices: BD kick · SN gated snare · HH hi-hat · CP gated clap · CB shaker (CABASA slot) · TB tambourine · TH/TL rack tom high/low · CH/CL floor tom high/low (CONGA slot) · CW crash (COWBELL slot) · RM cross-stick
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A 6/8 Anthem
+    24 steps · 69 bytes
+    6/8: kick on 1, the huge gated snare + clap on the second dotted beat (step 7), 8th hats, a crash on 1 of bar 1. The classic slow-dance power ballad. (+30 ghost notes to fill memory)
+
+01  A 6/8 Anthem · ghosts
+    24 steps · 73 bytes
+    A with soft snare drags, kick ghosts and tambourine grace notes. (+26 ghost notes to fill memory)
+
+02  A 6/8 Anthem · fill
+    24 steps · 75 bytes
+    A, its last beat a fill: rack toms → floor toms in 16ths across the kit (four drums). (+32 ghost notes to fill memory)
+
+03  A 6/8 Anthem · chorus
+    24 steps · 69 bytes
+    A for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+17 ghost notes to fill memory)
+
+04  A 6/8 Anthem · breakdown
+    24 steps · 18 bytes
+    A as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+05  B 6/8 Verse
+    24 steps · 63 bytes
+    6/8 verse: cross-stick on the second beat, soft kick on 1, a shaker on the 8ths — space for the vocal. (+27 ghost notes to fill memory)
+
+06  B 6/8 Verse · ghosts
+    24 steps · 67 bytes
+    B with soft snare drags, kick ghosts and tambourine grace notes. (+23 ghost notes to fill memory)
+
+07  B 6/8 Verse · fill
+    24 steps · 70 bytes
+    B, its last beat a fill: kick and crash on the "and", a gated snare on the "a". (+30 ghost notes to fill memory)
+
+08  B 6/8 Verse · chorus
+    24 steps · 65 bytes
+    B for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+15 ghost notes to fill memory)
+
+09  B 6/8 Verse · breakdown
+    24 steps · 26 bytes
+    B as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+10  C 6/8 Triplet Toms
+    24 steps · 69 bytes
+    6/8 with floor toms (CONGA slot) on every 8th of the second beat, the gated snare on beat 2 of bar 2 only, kick on 1. (+32 ghost notes to fill memory)
+
+11  C 6/8 Triplet Toms · ghosts
+    24 steps · 73 bytes
+    C with soft snare drags, kick ghosts and tambourine grace notes. (+28 ghost notes to fill memory)
+
+12  C 6/8 Triplet Toms · fill
+    24 steps · 83 bytes
+    C, its last beat a fill: kick and gated snare together on every 16th. (+38 ghost notes to fill memory)
+
+13  C 6/8 Triplet Toms · chorus
+    24 steps · 67 bytes
+    C for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+19 ghost notes to fill memory)
+
+14  C 6/8 Triplet Toms · breakdown
+    24 steps · 18 bytes
+    C as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+15  D 6/8 Big Chorus
+    24 steps · 65 bytes
+    6/8 chorus: kick on 1 and the 3rd 8th, gated snare + clap on beat 2 with a ghost before it, crash every bar, tambourine 8ths. (+19 ghost notes to fill memory)
+
+16  D 6/8 Big Chorus · ghosts
+    24 steps · 65 bytes
+    D with soft snare drags, kick ghosts and tambourine grace notes. (+14 ghost notes to fill memory)
+
+17  D 6/8 Big Chorus · fill
+    24 steps · 70 bytes
+    D, its last beat a fill: high rack tom, low floor tom, gated snare + clap. (+22 ghost notes to fill memory)
+
+18  D 6/8 Big Chorus · chorus
+    24 steps · 65 bytes
+    D for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+19 ghost notes to fill memory)
+
+19  D 6/8 Big Chorus · breakdown
+    24 steps · 18 bytes
+    D as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+20  E 6/8 Ride
+    24 steps · 69 bytes
+    6/8 with the hats on every 16th (soft-loud), kick on 1 and the "and" of beat 2, gated snare on beat 2. (+19 ghost notes to fill memory)
+
+21  E 6/8 Ride · ghosts
+    24 steps · 73 bytes
+    E with soft snare drags, kick ghosts and tambourine grace notes. (+15 ghost notes to fill memory)
+
+22  E 6/8 Ride · fill
+    24 steps · 82 bytes
+    E, its last beat a fill: floor-tom triplets (high, low). (+24 ghost notes to fill memory)
+
+23  E 6/8 Ride · chorus
+    24 steps · 68 bytes
+    E for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+4 ghost notes to fill memory)
+
+24  E 6/8 Ride · breakdown
+    24 steps · 18 bytes
+    E as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+25  F 6/8 Half Bar Fill
+    24 steps · 70 bytes
+    6/8 groove whose bar 2 ends with rack-tom 16ths down to the floor toms. (+30 ghost notes to fill memory)
+
+26  F 6/8 Half Bar Fill · ghosts
+    24 steps · 74 bytes
+    F with soft snare drags, kick ghosts and tambourine grace notes. (+27 ghost notes to fill memory)
+
+27  F 6/8 Half Bar Fill · fill
+    24 steps · 78 bytes
+    F, its last beat a fill: rack toms high, high, low, low with ratchets. (+32 ghost notes to fill memory)
+
+28  F 6/8 Half Bar Fill · chorus
+    24 steps · 70 bytes
+    F for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+18 ghost notes to fill memory)
+
+29  F 6/8 Half Bar Fill · breakdown
+    24 steps · 18 bytes
+    F as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+30  G 6/8 Shuffle Rock
+    24 steps · 68 bytes
+    6/8 rock: kick on every dotted beat plus pickups, gated snare + clap on beat 2, crash on 1 of bar 2, open hat on the last 8th. (+29 ghost notes to fill memory)
+
+31  G 6/8 Shuffle Rock · ghosts
+    24 steps · 72 bytes
+    G with soft snare drags, kick ghosts and tambourine grace notes. (+25 ghost notes to fill memory)
+
+32  G 6/8 Shuffle Rock · fill
+    24 steps · 99 bytes
+    G, its last beat a fill: floor toms in 32nds (12-stroke roll on the last). (+31 ghost notes to fill memory)
+
+33  G 6/8 Shuffle Rock · chorus
+    24 steps · 68 bytes
+    G for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+16 ghost notes to fill memory)
+
+34  G 6/8 Shuffle Rock · breakdown
+    24 steps · 18 bytes
+    G as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+35  H Slow Gate
+    32 steps · 94 bytes
+    4/4 at about 70 BPM: kick on 1 and the "and" of 2, a massive gated snare + clap on 2 and 4, 8th hats, crash on 1 of bar 1. (+41 ghost notes to fill memory)
+
+36  H Slow Gate · ghosts
+    32 steps · 98 bytes
+    H with soft snare drags, kick ghosts and tambourine grace notes. (+37 ghost notes to fill memory)
+
+37  H Slow Gate · fill
+    32 steps · 101 bytes
+    H, its last beat a fill: gated snare flam and a low floor-tom pair. (+44 ghost notes to fill memory)
+
+38  H Slow Gate · chorus
+    32 steps · 92 bytes
+    H for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+22 ghost notes to fill memory)
+
+39  H Slow Gate · breakdown
+    32 steps · 22 bytes
+    H as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+40  I Half-Time Thunder
+    32 steps · 88 bytes
+    Half-time: kick on 1 and the "a" of 2, gated snare on 3 only — huge and slow — 8th hats, crash every bar. (+34 ghost notes to fill memory)
+
+41  I Half-Time Thunder · ghosts
+    32 steps · 92 bytes
+    I with soft snare drags, kick ghosts and tambourine grace notes. (+30 ghost notes to fill memory)
+
+42  I Half-Time Thunder · fill
+    32 steps · 101 bytes
+    I, its last beat a fill: a gated snare roll to 32nds. (+37 ghost notes to fill memory)
+
+43  I Half-Time Thunder · chorus
+    32 steps · 88 bytes
+    I for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+18 ghost notes to fill memory)
+
+44  I Half-Time Thunder · breakdown
+    32 steps · 18 bytes
+    I as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+45  J Cross-Stick Verse
+    32 steps · 80 bytes
+    4/4 verse: cross-stick on 2 and 4, soft kick on 1 and the "and" of 3, shaker 16ths, a tambourine on 4. (+14 ghost notes to fill memory)
+
+46  J Cross-Stick Verse · ghosts
+    32 steps · 84 bytes
+    J with soft snare drags, kick ghosts and tambourine grace notes. (+10 ghost notes to fill memory)
+
+47  J Cross-Stick Verse · fill
+    32 steps · 86 bytes
+    J, its last beat a fill: a crash + kick on the beat, then silence. (+21 ghost notes to fill memory)
+
+48  J Cross-Stick Verse · chorus
+    32 steps · 84 bytes
+    J for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+2 ghost notes to fill memory)
+
+49  J Cross-Stick Verse · breakdown
+    32 steps · 66 bytes
+    J as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+50  K Tom Groove
+    32 steps · 98 bytes
+    Floor toms carry the groove (low floor tom on the beats, high floor on the "and" of 4), gated snare on 2 and 4, kick on 1. (+49 ghost notes to fill memory)
+
+51  K Tom Groove · ghosts
+    32 steps · 102 bytes
+    K with soft snare drags, kick ghosts and tambourine grace notes. (+45 ghost notes to fill memory)
+
+52  K Tom Groove · fill
+    32 steps · 100 bytes
+    K, its last beat a fill: rack toms → floor toms in 16ths across the kit (four drums). (+48 ghost notes to fill memory)
+
+53  K Tom Groove · chorus
+    32 steps · 92 bytes
+    K for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+31 ghost notes to fill memory)
+
+54  K Tom Groove · breakdown
+    32 steps · 18 bytes
+    K as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+55  L Arena Chorus
+    32 steps · 88 bytes
+    The arena chorus: kick on 1, the "and" of 2 and 3; gated snare + clap 2/4; crash on 1; tambourine 8ths; open hat on the "and" of 4. (+24 ghost notes to fill memory)
+
+56  L Arena Chorus · ghosts
+    32 steps · 92 bytes
+    L with soft snare drags, kick ghosts and tambourine grace notes. (+20 ghost notes to fill memory)
+
+57  L Arena Chorus · fill
+    32 steps · 94 bytes
+    L, its last beat a fill: kick and crash on the "and", a gated snare on the "a". (+29 ghost notes to fill memory)
+
+58  L Arena Chorus · chorus
+    32 steps · 92 bytes
+    L for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+26 ghost notes to fill memory)
+
+59  L Arena Chorus · breakdown
+    32 steps · 22 bytes
+    L as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+60  M Build Verse
+    32 steps · 88 bytes
+    Second verse building: kick on 1 and 3, cross-stick on 2 and gated snare on 4, 16th hats soft-loud. (+22 ghost notes to fill memory)
+
+61  M Build Verse · ghosts
+    32 steps · 92 bytes
+    M with soft snare drags, kick ghosts and tambourine grace notes. (+18 ghost notes to fill memory)
+
+62  M Build Verse · fill
+    32 steps · 99 bytes
+    M, its last beat a fill: kick and gated snare together on every 16th. (+28 ghost notes to fill memory)
+
+63  M Build Verse · chorus
+    32 steps · 88 bytes
+    M for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+4 ghost notes to fill memory)
+
+64  M Build Verse · breakdown
+    32 steps · 18 bytes
+    M as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+65  N Power Eighths
+    32 steps · 104 bytes
+    Driving 8th kicks under the last chorus, gated snare + clap 2/4, crash on 1 of each bar, tambourine 16ths. (+20 ghost notes to fill memory)
+
+66  N Power Eighths · ghosts
+    32 steps · 108 bytes
+    N with soft snare drags, kick ghosts and tambourine grace notes. (+16 ghost notes to fill memory)
+
+67  N Power Eighths · fill
+    32 steps · 107 bytes
+    N, its last beat a fill: high rack tom, low floor tom, gated snare + clap. (+24 ghost notes to fill memory)
+
+68  N Power Eighths · chorus
+    32 steps · 108 bytes
+    N for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+22 ghost notes to fill memory)
+
+69  N Power Eighths · breakdown
+    32 steps · 34 bytes
+    N as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+70  O Piano Ballad
+    32 steps · 85 bytes
+    Sparse piano-ballad drums: kick on 1, one gated snare on 3 of bar 2, a shaker and a crash swell on 1 of bar 1. (+35 ghost notes to fill memory)
+
+71  O Piano Ballad · ghosts
+    32 steps · 89 bytes
+    O with soft snare drags, kick ghosts and tambourine grace notes. (+31 ghost notes to fill memory)
+
+72  O Piano Ballad · fill
+    32 steps · 99 bytes
+    O, its last beat a fill: floor-tom triplets (high, low). (+39 ghost notes to fill memory)
+
+73  O Piano Ballad · chorus
+    32 steps · 86 bytes
+    O for the chorus: a crash on 1 of each bar, claps doubling the gated snare and the tambourine on the 8ths. (+19 ghost notes to fill memory)
+
+74  O Piano Ballad · breakdown
+    32 steps · 34 bytes
+    O as a breakdown: only the kick and a cross-stick or shaker hold the time — the snare, crash and toms rest. (+2 ghost notes to fill memory)
+
+75  Fill · A snare + floor
+    24 steps · 78 bytes
+    Two bars of A (6/8 Anthem), the second ending in gated snare flam and a low floor-tom pair. (+34 ghost notes to fill memory)
+
+76  Fill · B snare roll
+    24 steps · 75 bytes
+    Two bars of B (6/8 Verse), the second ending in a gated snare roll to 32nds. (+29 ghost notes to fill memory)
+
+77  Fill · C big stop
+    24 steps · 73 bytes
+    Two bars of C (6/8 Triplet Toms), the second ending in a crash + kick on the beat, then silence. (+34 ghost notes to fill memory)
+
+78  Fill · D tom avalanche
+    24 steps · 67 bytes
+    Two bars of D (6/8 Big Chorus), the second ending in rack toms → floor toms in 16ths across the kit (four drums). (+19 ghost notes to fill memory)
+
+79  Fill · E crash + kick
+    24 steps · 75 bytes
+    Two bars of E (6/8 Ride), the second ending in kick and crash on the "and", a gated snare on the "a". (+23 ghost notes to fill memory)
+
+80  Fill · F kick + snare unison
+    24 steps · 82 bytes
+    Two bars of F (6/8 Half Bar Fill), the second ending in kick and gated snare together on every 16th. (+36 ghost notes to fill memory)
+
+81  Fill · G tom + snare
+    24 steps · 76 bytes
+    Two bars of G (6/8 Shuffle Rock), the second ending in high rack tom, low floor tom, gated snare + clap. (+33 ghost notes to fill memory)
+
+82  Fill · H floor tom triplets
+    32 steps · 105 bytes
+    Two bars of H (Slow Gate), the second ending in floor-tom triplets (high, low). (+43 ghost notes to fill memory)
+
+83  Fill · I rack toms
+    32 steps · 98 bytes
+    Two bars of I (Half-Time Thunder), the second ending in rack toms high, high, low, low with ratchets. (+36 ghost notes to fill memory)
+
+84  Fill · J floor thunder
+    32 steps · 112 bytes
+    Two bars of J (Cross-Stick Verse), the second ending in floor toms in 32nds (12-stroke roll on the last). (+20 ghost notes to fill memory)
+
+85  Fill · K snare + floor
+    32 steps · 104 bytes
+    Two bars of K (Tom Groove), the second ending in gated snare flam and a low floor-tom pair. (+51 ghost notes to fill memory)
+
+86  Fill · L snare roll
+    32 steps · 100 bytes
+    Two bars of L (Arena Chorus), the second ending in a gated snare roll to 32nds. (+29 ghost notes to fill memory)
+
+87  Fill · M big stop
+    32 steps · 90 bytes
+    Two bars of M (Build Verse), the second ending in a crash + kick on the beat, then silence. (+25 ghost notes to fill memory)
+
+88  Intro · crash swell
+    32 steps · 33 bytes
+    A crash on 1 and a shaker in 8ths, the kick entering in bar 2 (4/4).
+
+89  Intro · 6/8 cross-stick
+    24 steps · 16 bytes
+    6/8 count-in: cross-stick on the second beat and a soft kick.
+
+90  Intro · tom roll in
+    32 steps · 31 bytes
+    A two-bar tom roll building into the first chorus (4/4).
+
+91  Outro · last hit
+    32 steps · 26 bytes
+    One bar of Slow Gate, then a crash + kick + gated snare on 1 left ringing.
+
+92  Outro · 6/8 fade
+    24 steps · 22 bytes
+    6/8: the shaker and cross-stick thin out to a final crash.
+
+93  Ending · arena stop
+    32 steps · 51 bytes
+    The big ending: two bars of tom triplets across all four toms, crash + kick + snare on the last 16th.
+
+94  Breakdown · heartbeat
+    32 steps · 42 bytes
+    Only the kick, in a heartbeat (1 and the "e" of 1), and a shaker (4/4). (+2 ghost notes to fill memory)
+
+95  Breakdown · 6/8 floor toms
+    24 steps · 22 bytes
+    6/8: floor toms alone on the 8ths of beat 2, a soft kick on 1. (+2 ghost notes to fill memory)
+
+96  Big tom fill · 4/4
+    32 steps · 71 bytes
+    A full bar of 16th toms around the kit, then a crash on 1 and a gated snare on 2. (+25 ghost notes to fill memory)
+
+97  Big tom fill · 6/8
+    24 steps · 70 bytes
+    6/8: a bar of tom triplets down the kit, then the crash on 1. (+20 ghost notes to fill memory)
+
+98  Guitar solo bed
+    32 steps · 94 bytes
+    Under the guitar solo: 8th kicks, gated snare 2/4, crash every bar and 8th hats (4/4). (+40 ghost notes to fill memory)
+
+99  Key-change lift
+    32 steps · 87 bytes
+    The key-change bar: kick + gated snare on every beat of bar 1, a snare roll and a crash into bar 2. (+37 ghost notes to fill memory)

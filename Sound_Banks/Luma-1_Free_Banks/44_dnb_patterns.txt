@@ -1,0 +1,419 @@
+Drum & Bass (Liquid / Neurofunk / Halftime) — 100 patterns for the Luma-1
+=========================================================================
+
+Drum & bass at 174 BPM built on programmed two-step patterns, not chopped breaks (written fresh). Grooves A–E are liquid (ride, ghost snares, soft hats), F–J neurofunk (tight, loud 16th hats, layered snare + clap, stutters) and K–O halftime (snare on 3 only); "Switch" moves from halftime to two-step.
+
+Tempo: 170–176 BPM. Kit: 44_dnb_kit.zip (synthesised: punchy kick, cracking snare, crisp hi-hat loop, clap, shaker, tambourine, toms, bongo/perc (CONGA slot), ride (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL bongo / perc (CONGA slot) · CW ride (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Liquid Two-Step
+    32 steps · 72 bytes
+    Liquid: the two-step — kick on 1 and the "and" of 3, snare on 2 and 4 — with ghost snares on the "a" of 2 and the "e" of 4, 16th hats soft, a ride (COWBELL slot) on the "and"s.
+
+01  A Liquid Two-Step · ghosts
+    32 steps · 86 bytes
+    A with ghost snares, soft kicks and rims between the two-step. (+5 ghost notes to fill memory)
+
+02  A Liquid Two-Step · fill
+    32 steps · 93 bytes
+    A, its last beat a fill: a 32nd snare roll. (+7 ghost notes to fill memory)
+
+03  A Liquid Two-Step · chorus
+    32 steps · 94 bytes
+    A for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+7 ghost notes to fill memory)
+
+04  A Liquid Two-Step · breakdown
+    32 steps · 72 bytes
+    A as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+05  B Liquid Roll
+    32 steps · 72 bytes
+    Liquid roller: kick 1, the "and" of 3 and the "a" of 4, snare 2/4, shaker 16ths, ride on the beats, rim ghosts.
+
+06  B Liquid Roll · ghosts
+    32 steps · 78 bytes
+    B with ghost snares, soft kicks and rims between the two-step. (+3 ghost notes to fill memory)
+
+07  B Liquid Roll · fill
+    32 steps · 79 bytes
+    B, its last beat a fill: kicks on the "and" and "a". (+6 ghost notes to fill memory)
+
+08  B Liquid Roll · chorus
+    32 steps · 88 bytes
+    B for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+4 ghost notes to fill memory)
+
+09  B Liquid Roll · breakdown
+    32 steps · 72 bytes
+    B as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+10  C Soul Step
+    32 steps · 50 bytes
+    Soulful: kick 1 and the "a" of 2 + the "and" of 3 in bar 2, snare 2/4 with a ghost before 4, tambourine 8ths, bongo on the "e" of 3.
+
+11  C Soul Step · ghosts
+    32 steps · 90 bytes
+    C with ghost snares, soft kicks and rims between the two-step. (+18 ghost notes to fill memory)
+
+12  C Soul Step · fill
+    32 steps · 91 bytes
+    C, its last beat a fill: bongos high, low, high, low. (+21 ghost notes to fill memory)
+
+13  C Soul Step · chorus
+    32 steps · 90 bytes
+    C for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+21 ghost notes to fill memory)
+
+14  C Soul Step · breakdown
+    32 steps · 36 bytes
+    C as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+15  D Ride Liquid
+    32 steps · 56 bytes
+    A ride pattern in 8ths with a bell accent on every "and" of 4, two-step kick, snare 2/4, closed hats on the "e"s.
+
+16  D Ride Liquid · ghosts
+    32 steps · 88 bytes
+    D with ghost snares, soft kicks and rims between the two-step. (+12 ghost notes to fill memory)
+
+17  D Ride Liquid · fill
+    32 steps · 89 bytes
+    D, its last beat a fill: rims in triplets on the beat. (+17 ghost notes to fill memory)
+
+18  D Ride Liquid · chorus
+    32 steps · 88 bytes
+    D for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+16 ghost notes to fill memory)
+
+19  D Ride Liquid · breakdown
+    32 steps · 48 bytes
+    D as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+20  E Atmospheric
+    32 steps · 64 bytes
+    Atmospheric: kick 1 only and the "and" of 3 in bar 2, snare 2/4 soft, shaker 16ths, rim on the "a" of 3.
+
+21  E Atmospheric · ghosts
+    32 steps · 80 bytes
+    E with ghost snares, soft kicks and rims between the two-step. (+8 ghost notes to fill memory)
+
+22  E Atmospheric · fill
+    32 steps · 82 bytes
+    E, its last beat a fill: toms high, high, low, low. (+10 ghost notes to fill memory)
+
+23  E Atmospheric · chorus
+    32 steps · 96 bytes
+    E for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+8 ghost notes to fill memory)
+
+24  E Atmospheric · breakdown
+    32 steps · 64 bytes
+    E as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+25  F Neuro
+    32 steps · 73 bytes
+    Neurofunk: tight kick 1 and the "and" of 3 with a 32nd double on the "a" of 3, hard snare 2/4 with a clap layered, 16th hats loud, metallic rims on the "e"s. (+1 ghost note to fill memory)
+
+26  F Neuro · ghosts
+    32 steps · 88 bytes
+    F with ghost snares, soft kicks and rims between the two-step. (+8 ghost notes to fill memory)
+
+27  F Neuro · fill
+    32 steps · 89 bytes
+    F, its last beat a fill: a 64th snare burst on the "and". (+10 ghost notes to fill memory)
+
+28  F Neuro · chorus
+    32 steps · 100 bytes
+    F for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+8 ghost notes to fill memory)
+
+29  F Neuro · breakdown
+    32 steps · 64 bytes
+    F as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+30  G Techstep
+    32 steps · 40 bytes
+    Techstep: kick 1, the "e" of 2 and the "and" of 3, snare 2/4, hats on the 8ths, ride bell on the "a" of 4.
+
+31  G Techstep · ghosts
+    32 steps · 78 bytes
+    G with ghost snares, soft kicks and rims between the two-step. (+16 ghost notes to fill memory)
+
+32  G Techstep · fill
+    32 steps · 79 bytes
+    G, its last beat a fill: snare + clap on the "e" and "a". (+20 ghost notes to fill memory)
+
+33  G Techstep · chorus
+    32 steps · 98 bytes
+    G for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+22 ghost notes to fill memory)
+
+34  G Techstep · breakdown
+    32 steps · 36 bytes
+    G as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+35  H Neuro Ghost
+    32 steps · 44 bytes
+    Neuro ghosts: snare 2/4 with ghosts on the "e" of 2, the "a" of 3 and the "and" of 4, kick 1 and the "and" of 3, toms low on the "a" of 2.
+
+36  H Neuro Ghost · ghosts
+    32 steps · 74 bytes
+    H with ghost snares, soft kicks and rims between the two-step. (+10 ghost notes to fill memory)
+
+37  H Neuro Ghost · fill
+    32 steps · 74 bytes
+    H, its last beat a fill: ghost snares into a loud snare on the "a". (+14 ghost notes to fill memory)
+
+38  H Neuro Ghost · chorus
+    32 steps · 90 bytes
+    H for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+16 ghost notes to fill memory)
+
+39  H Neuro Ghost · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+40  I Stutter Neuro
+    32 steps · 72 bytes
+    Stutters: snare 32nds on the "a" of 4, kick 32nds on the "and" of 3, snare 2/4, 16th hats.
+
+41  I Stutter Neuro · ghosts
+    32 steps · 88 bytes
+    I with ghost snares, soft kicks and rims between the two-step. (+8 ghost notes to fill memory)
+
+42  I Stutter Neuro · fill
+    32 steps · 84 bytes
+    I, its last beat a fill: a stop: one ride hit. (+10 ghost notes to fill memory)
+
+43  I Stutter Neuro · chorus
+    32 steps · 104 bytes
+    I for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+8 ghost notes to fill memory)
+
+44  I Stutter Neuro · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+45  J Dark Roller
+    32 steps · 74 bytes
+    Dark: kick 1, the "and" of 1 and the "and" of 3, snare 2/4 with a clap flam, shaker 16ths, a perc hit (CONGA slot) low on the "a" of 4.
+
+46  J Dark Roller · ghosts
+    32 steps · 90 bytes
+    J with ghost snares, soft kicks and rims between the two-step. (+8 ghost notes to fill memory)
+
+47  J Dark Roller · fill
+    32 steps · 103 bytes
+    J, its last beat a fill: hats in triplets on every 16th. (+8 ghost notes to fill memory)
+
+48  J Dark Roller · chorus
+    32 steps · 98 bytes
+    J for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+8 ghost notes to fill memory)
+
+49  J Dark Roller · breakdown
+    32 steps · 66 bytes
+    J as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+50  K Halftime
+    32 steps · 72 bytes
+    Halftime at 174: kick on 1 and the "a" of 2, snare on 3 only, 16th hats, ride on the "and"s.
+
+51  K Halftime · ghosts
+    32 steps · 88 bytes
+    K with ghost snares, soft kicks and rims between the two-step. (+8 ghost notes to fill memory)
+
+52  K Halftime · fill
+    32 steps · 95 bytes
+    K, its last beat a fill: a 32nd snare roll. (+8 ghost notes to fill memory)
+
+53  K Halftime · chorus
+    32 steps · 96 bytes
+    K for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+8 ghost notes to fill memory)
+
+54  K Halftime · breakdown
+    32 steps · 72 bytes
+    K as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+55  L Halftime Heavy
+    32 steps · 40 bytes
+    Heavy halftime: kick on 1 and the "and" of 3, snare + clap on 3, toms high on the "a" of 3 and low on the "and" of 4, hats in 8ths.
+
+56  L Halftime Heavy · ghosts
+    32 steps · 78 bytes
+    L with ghost snares, soft kicks and rims between the two-step. (+14 ghost notes to fill memory)
+
+57  L Halftime Heavy · fill
+    32 steps · 79 bytes
+    L, its last beat a fill: kicks on the "and" and "a". (+21 ghost notes to fill memory)
+
+58  L Halftime Heavy · chorus
+    32 steps · 94 bytes
+    L for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+22 ghost notes to fill memory)
+
+59  L Halftime Heavy · breakdown
+    32 steps · 32 bytes
+    L as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+60  M Halftime Swing
+    32 steps · 68 bytes · shuffle HH 16:62%, CB 16:62%
+    Swung halftime (62%): kick on 1 and the "e" of 2, snare on 3, swung 16th hats and shaker.
+
+61  M Halftime Swing · ghosts
+    32 steps · 104 bytes · shuffle HH 16:62%, CB 16:62%
+    M with ghost snares, soft kicks and rims between the two-step. (+13 ghost notes to fill memory)
+
+62  M Halftime Swing · fill
+    32 steps · 106 bytes · shuffle HH 16:62%, CB 16:62%
+    M, its last beat a fill: bongos high, low, high, low. (+20 ghost notes to fill memory)
+
+63  M Halftime Swing · chorus
+    32 steps · 124 bytes · shuffle HH 16:62%, CB 16:62%
+    M for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+20 ghost notes to fill memory)
+
+64  M Halftime Swing · breakdown
+    32 steps · 64 bytes · shuffle HH 16:62%, CB 16:62%
+    M as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+65  N Halftime Roll
+    32 steps · 48 bytes
+    Halftime with rolls: kick 1 and the "and" of 3, snare on 3, hats 8ths with 32nd rolls on the "a" of 2 and 4.
+
+66  N Halftime Roll · ghosts
+    32 steps · 84 bytes
+    N with ghost snares, soft kicks and rims between the two-step. (+14 ghost notes to fill memory)
+
+67  N Halftime Roll · fill
+    32 steps · 86 bytes
+    N, its last beat a fill: rims in triplets on the beat. (+20 ghost notes to fill memory)
+
+68  N Halftime Roll · chorus
+    32 steps · 102 bytes
+    N for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+19 ghost notes to fill memory)
+
+69  N Halftime Roll · breakdown
+    32 steps · 48 bytes
+    N as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+70  O Switch
+    32 steps · 64 bytes
+    Halftime in bar 1 (snare on 3), two-step in bar 2 (snare on 2 and 4): the switch.
+
+71  O Switch · ghosts
+    32 steps · 78 bytes
+    O with ghost snares, soft kicks and rims between the two-step. (+7 ghost notes to fill memory)
+
+72  O Switch · fill
+    32 steps · 80 bytes
+    O, its last beat a fill: toms high, high, low, low. (+9 ghost notes to fill memory)
+
+73  O Switch · chorus
+    32 steps · 94 bytes
+    O for the chorus: a tambourine on the off-beats, a ride on the beats and a clap under every snare. (+7 ghost notes to fill memory)
+
+74  O Switch · breakdown
+    32 steps · 64 bytes
+    O as a breakdown: the hats, ride and percussion only — the kick and snare drop out.
+
+75  Fill · A ghost run
+    16 steps · 49 bytes
+    One bar of A (Liquid Two-Step) turning into ghost snares into a loud snare on the "a". (+7 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 45 bytes
+    One bar of B (Liquid Roll) turning into a stop: one ride hit. (+8 ghost notes to fill memory)
+
+77  Fill · C hat triplets
+    16 steps · 66 bytes
+    One bar of C (Soul Step) turning into hats in triplets on every 16th. (+12 ghost notes to fill memory)
+
+78  Fill · D snare roll
+    16 steps · 57 bytes
+    One bar of D (Ride Liquid) turning into a 32nd snare roll. (+10 ghost notes to fill memory)
+
+79  Fill · E kick double
+    16 steps · 44 bytes
+    One bar of E (Atmospheric) turning into kicks on the "and" and "a". (+8 ghost notes to fill memory)
+
+80  Fill · F bongo run
+    16 steps · 45 bytes
+    One bar of F (Neuro) turning into bongos high, low, high, low. (+7 ghost notes to fill memory)
+
+81  Fill · G rim triplets
+    16 steps · 48 bytes
+    One bar of G (Techstep) turning into rims in triplets on the beat. (+14 ghost notes to fill memory)
+
+82  Fill · H tom drop
+    16 steps · 49 bytes
+    One bar of H (Neuro Ghost) turning into toms high, high, low, low. (+13 ghost notes to fill memory)
+
+83  Fill · I snare 64ths
+    16 steps · 52 bytes
+    One bar of I (Stutter Neuro) turning into a 64th snare burst on the "and". (+9 ghost notes to fill memory)
+
+84  Fill · J clap + snare
+    16 steps · 46 bytes
+    One bar of J (Dark Roller) turning into snare + clap on the "e" and "a". (+7 ghost notes to fill memory)
+
+85  Fill · K ghost run
+    16 steps · 49 bytes
+    One bar of K (Halftime) turning into ghost snares into a loud snare on the "a". (+7 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 46 bytes
+    One bar of L (Halftime Heavy) turning into a stop: one ride hit. (+15 ghost notes to fill memory)
+
+87  Fill · M hat triplets
+    16 steps · 76 bytes · shuffle HH 16:62%, CB 16:62%
+    One bar of M (Halftime Swing) turning into hats in triplets on every 16th. (+13 ghost notes to fill memory)
+
+88  Intro · ride
+    32 steps · 32 bytes
+    Ride 8ths alone.
+
+89  Intro · hats
+    32 steps · 64 bytes
+    16th hats and a snare on 4 of bar 2.
+
+90  Intro · two-step
+    32 steps · 20 bytes
+    The two-step kick and snare alone.
+
+91  Outro · two-step
+    32 steps · 42 bytes
+    One bar of Liquid Two-Step, then a kick + snare on 1.
+
+92  Outro · ride out
+    32 steps · 24 bytes
+    The ride thinning out.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + ride on 1, silence.
+
+94  Breakdown · bongos
+    32 steps · 74 bytes
+    Bongos and shaker.
+
+95  Breakdown · ghosts
+    32 steps · 40 bytes
+    Only ghost snares and hats.
+
+96  Drop
+    32 steps · 70 bytes
+    The drop: kick + ride on 1, two-step, snare + clap 2/4, 16th hats, shaker.
+
+97  Build · snare
+    32 steps · 94 bytes
+    Snare in 8ths, then 16ths, then 32nds over a kick on 1. (+11 ghost notes to fill memory)
+
+98  Jump-up
+    32 steps · 76 bytes
+    Jump-up bounce: kick 1, the "a" of 1 and the "and" of 3, snare + clap 2/4, 8th hats. (+18 ghost notes to fill memory)
+
+99  Minimal roller
+    32 steps · 62 bytes
+    Just kick, snare and one rim: two-step with a rim on the "a" of 2. (+21 ghost notes to fill memory)

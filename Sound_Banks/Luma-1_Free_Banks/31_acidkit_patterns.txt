@@ -1,0 +1,419 @@
+Acid Kit — 100 patterns for the Luma-1
+======================================
+
+A user-contributed acid house kit and its 36 original patterns with their 8 chains (slots 00–35 and chains 1–8, kept exactly as programmed), expanded to 100: each of the eight original grooves (Squelch, Off-beat, Swung 16ths, Two-bar Line, Stab Groove, Ride Groove, Broken Kick, Acid Accent) gets a two-bar version, a snare build, a ghost-note version, the original house stab (or the groove without it), the ride added or taken out, a kick drop, a break-in and a 303 solo. The 303 is in the TOM (squelch), CONGA (note) and RIMSHOT (accent) slots, tuned to A. The kit's own playback settings come with it (124 BPM, hi-hat decay 80 ms, tom and conga pitches).
+
+Tempo: 120–128 BPM (saved at 124). Kit: 31_acidkit_kit.zip (user samples: 909-style Kick, Snare, Hat and Clap, House Shaker in the CABASA slot, 909-style Ride in the TAMB slot, 303 Squelch A1 in the TOM slot, 303 Note A1 in the CONGA slot, House Stab Am9 in the COWBELL slot, 303 Accent A2 in the RIMSHOT slot).
+
+Voices: BD 909 kick · SN 909 snare · HH 909 hat · CP 909 clap · CB house shaker (CABASA slot) · TB 909 ride (TAMB slot) · TH/TL 303 squelch high/low (TOM slot) · CH/CL 303 note high/low (CONGA slot) · CW house stab Am9 (COWBELL slot) · RM 303 accent (RIMSHOT slot)
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 00 00 00 00 01 01 01 01 01 01 01 01 02 02 02 02 03 03 03 03 02 02 03 03 04 04 04 04 04 04 04 06 05 05 05 05 05 05 05 06 03 03 03 03 04 04 04 04 02 02 03 03 04 04 03 06 01 01 00 00 00 07
+Chain 2: 11 11 11 11 08 08 08 08 08 08 08 09 09 09 09 09 10 10 10 06 08 08 09 09 08 09 09 09 10 10 11 07
+Chain 3: 15 15 15 15 12 12 12 12 12 12 12 13 13 13 13 13 14 14 14 06 12 13 12 13 13 13 13 13 14 14 15 07
+Chain 4: 19 19 16 16 16 16 17 17 17 17 18 18 06 16 16 17 17 17 17 18 19 07
+Chain 5: 00 00 22 22 22 22 20 20 20 20 20 20 20 21 21 21 21 21 23 23 23 06 20 21 20 21 21 21 21 21 23 23 22 07
+Chain 6: 27 27 27 27 24 24 24 24 24 24 24 24 25 25 25 25 25 25 25 25 26 26 26 26 24 24 25 25 25 25 26 26 27 07
+Chain 7: 31 31 31 31 28 28 28 28 28 28 28 29 29 29 29 29 30 30 30 06 28 29 28 29 29 29 29 29 30 31 31 07
+Chain 8: 00 00 00 00 32 32 32 32 32 32 32 32 33 33 33 33 33 33 33 06 35 35 35 35 35 35 35 06 34 34 34 34 33 33 33 33 32 32 33 06 34 34 34 34 33 33 00 07
+
+00  Squelch · intro
+    16 steps · 32 bytes · shuffle HH 16:54%, CB 16:54%
+    The intro: four on the floor, 909 hats swung 54% (open on the "and"s) and the shaker in 16ths. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; shaker every 16th.
+
+01  Squelch · 303 line
+    16 steps · 45 bytes · shuffle HH 16:54%, CB 16:54%, CL 16:54%
+    The 303 comes in: squelch and note pitches trading, an accent on the "and" of 3. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; shaker every 16th; 303 squelch high the "a" of 2 and the "and" of 4; 303 squelch low the "e" of 2 and 4; 303 note high the "and" of 1 and the "a" of 4; 303 note low 7 hits a bar; 303 accent the "and" of 3.
+
+02  Squelch
+    16 steps · 45 bytes · shuffle HH 16:54%, CB 16:54%, CL 16:54%
+    The main groove: the 303 line with the clap on 2 and 4 and the ride on every beat. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; ride every beat; 303 squelch high the "a" of 2 and the "and" of 4; 303 squelch low the "e" of 2 and 4; 303 note high the "and" of 1 and the "a" of 4; 303 note low 7 hits a bar; 303 accent the "and" of 3.
+
+03  Squelch · variation
+    16 steps · 46 bytes · shuffle HH 16:54%, CB 16:54%, CH 16:54%, CL 16:54%
+    The groove with a second 303 line, more notes on the low pitch. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; ride every beat; 303 squelch high the "a" of 3; 303 squelch low the "and" of 2 and the "and" of 4; 303 note high the "a" of 1 and the "e" of 4; 303 note low 7 hits a bar; 303 accent 3.
+
+04  Squelch · stab
+    16 steps · 46 bytes · shuffle HH 16:54%, CB 16:54%, CL 16:54%
+    The groove with the Am9 house stab on the "and" of 1, the "and" of 3 and the "and" of 4. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; ride every beat; 303 squelch high the "a" of 2 and the "and" of 4; 303 squelch low the "e" of 2 and 4; 303 note high the "and" of 1 and the "a" of 4; 303 note low 7 hits a bar; house stab the "and" of 1, the "and" of 3 and the "and" of 4; 303 accent the "and" of 3.
+
+05  Squelch Break
+    16 steps · 45 bytes · shuffle CB 16:54%, CH 16:54%, CL 16:54%
+    Break: no kick or hats, the clap and shaker under the second 303 line, one stab on 1. Original user pattern. clap 2 and 4; shaker every 16th; 303 squelch high the "a" of 3; 303 squelch low the "and" of 2 and the "and" of 4; 303 note high the "a" of 1 and the "e" of 4; 303 note low 7 hits a bar; house stab 1; 303 accent 3.
+
+06  Snare Roll
+    16 steps · 54 bytes · shuffle SN 16:54%, CB 16:54%, CL 16:54%
+    The build-up: the snare in 8ths, then 16ths, then ratchets of 2, 2, 3 and 4, with the low 303 note on the off-beats. Original user pattern. snare 12 hits a bar (ratchets); shaker every 16th; 303 note low 8 hits a bar; 303 accent every 8th.
+
+07  Ending · stab
+    16 steps · 7 bytes
+    Kick, clap, ride, low 303 note and stab together on 1, then silence. Original user pattern. kick 1; clap 1; ride 1; 303 note low 1; house stab 1.
+
+08  Off-beat
+    16 steps · 33 bytes
+    Open hats on the off-beats, kick and clap, a nudged 303 line. Original user pattern. kick every beat; hats the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; 303 squelch high the "a" of 3; 303 squelch low the "e" of 2; 303 note high the "a" of 1 and the "and" of 4; 303 note low 1, the "and" of 1, the "and" of 2, 3, 4 and the "a" of 4; 303 accent the "e" of 3.
+
+09  Off-beat · shaker
+    16 steps · 41 bytes · shuffle CB 16:54%
+    The off-beat groove with the shaker and another 303 line. Original user pattern. kick every beat; hats the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; 303 squelch high 4; 303 squelch low the "e" of 2; 303 note high 2 and the "and" of 4; 303 note low 1, the "and" of 1, the "and" of 2, 3 and the "e" of 4; 303 accent the "e" of 3.
+
+10  Off-beat Break
+    16 steps · 42 bytes · shuffle CB 16:54%
+    Break: no kick or hats, the shaker under the 303 line. Original user pattern. shaker every 16th; 303 squelch high the "a" of 3; 303 squelch low the "e" of 2; 303 note high the "a" of 1 and the "and" of 4; 303 note low 1, the "and" of 1, the "and" of 2, 3, 4 and the "a" of 4; 303 accent the "e" of 3.
+
+11  Off-beat · intro
+    16 steps · 32 bytes · shuffle CB 16:54%
+    The intro: kick, open off-beat hats and the shaker. Original user pattern. kick every beat; hats the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; shaker every 16th.
+
+12  Swung 16ths
+    16 steps · 47 bytes · shuffle HH 16:58%, CL 16:58%
+    Soft 16th hats swung 58%, the ride on every beat, the clap on 2 and 4, a busy 303 line. Original user pattern. kick every beat; hats every 16th; clap 2 and 4; ride every beat; 303 squelch high the "a" of 2 and the "and" of 4; 303 squelch low 2 and 4; 303 note high the "and" of 1, the "and" of 2 and the "e" of 4; 303 note low 8 hits a bar; 303 accent the "and" of 3.
+
+13  Swung 16ths · variation
+    16 steps · 47 bytes · shuffle HH 16:58%, CH 16:58%, CL 16:58%
+    A second 303 line and a stab on the "and" of 1. Original user pattern. kick every beat; hats every 16th; clap 2 and 4; ride every beat; 303 squelch high 2 and the "and" of 4; 303 squelch low the "and" of 2 and 4; 303 note high the "e" of 1 and the "a" of 3; 303 note low 9 hits a bar; house stab the "and" of 1; 303 accent the "e" of 3.
+
+14  Swung 16ths Break
+    16 steps · 47 bytes · shuffle HH 16:58%, CH 16:58%, CL 16:58%
+    Break: no kick, the clap on every beat, the hats and the 303 line. Original user pattern. hats every 16th; clap every beat; 303 squelch high 2 and the "and" of 4; 303 squelch low the "and" of 2 and 4; 303 note high the "e" of 1 and the "a" of 3; 303 note low 9 hits a bar; 303 accent the "e" of 3.
+
+15  Swung 16ths · intro
+    16 steps · 32 bytes · shuffle HH 16:58%
+    The intro: kick and swung 16th hats, a soft snare pickup on the "and" of 4. Original user pattern. kick every beat; snare the "and" of 4; hats every 16th.
+
+16  Two-bar Line
+    32 steps · 42 bytes
+    Two bars, half time: a broken kick, snare and clap on 3, open hats on the "and"s, a two-bar 303 line. Original user pattern. kick (two bars) 1 and the "and" of 3; snare (two bars) 3; hats (two bars) every 8th, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap (two bars) 3; 303 squelch high (two bars) the "and" of 4; 303 squelch low (two bars) the "and" of 2; 303 note high (two bars) undefined; 303 note low (two bars) 1, 2 and 3; 303 accent (two bars) undefined.
+
+17  Two-bar Line · variation
+    32 steps · 50 bytes · shuffle CL 16:54%
+    The two-bar line with a stab on 1, a late rim accent and the shuffled low note. Original user pattern. kick (two bars) 1 and the "and" of 3; snare (two bars) 3; hats (two bars) every 8th, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap (two bars) 3; 303 squelch high (two bars) the "and" of 4; 303 squelch low (two bars) the "and" of 2; 303 note high (two bars) the "a" of 3; 303 note low (two bars) 1, the "a" of 1 and 3; house stab (two bars) 1; 303 accent (two bars) undefined.
+
+18  Two-bar Line Break
+    32 steps · 73 bytes · shuffle CB 16:54%
+    Break: no kick or hats, the shaker in 16ths under the snare and the 303 line. Original user pattern. snare (two bars) 3; shaker (two bars) every 16th; 303 squelch high (two bars) the "and" of 4; 303 squelch low (two bars) the "and" of 2; 303 note high (two bars) undefined; 303 note low (two bars) 1, 2 and 3; 303 accent (two bars) undefined.
+
+19  Two-bar Line · intro
+    32 steps · 32 bytes
+    The intro: the broken kick and the hats. Original user pattern. kick (two bars) 1 and the "and" of 3; hats (two bars) every 8th, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4.
+
+20  Stab Groove
+    16 steps · 42 bytes
+    The stab on every "and", over kick, hats, clap, shaker and a short 303 line. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; 303 squelch high the "and" of 4; 303 note high 3; 303 note low 1, the "a" of 1, the "and" of 2 and the "a" of 3; house stab the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4.
+
+21  Stab Groove · ride
+    16 steps · 41 bytes
+    The stab groove with the ride on every beat, an accent on the "a" of 1 and another 303 line. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; ride every beat; 303 squelch low 3; 303 note high the "and" of 4; 303 note low 1, the "and" of 2 and the "a" of 3; house stab the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; 303 accent the "a" of 1.
+
+22  Stab Groove · no stab
+    16 steps · 40 bytes
+    The stab groove before the stab comes in. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; 303 squelch high the "and" of 4; 303 note high 3; 303 note low 1, the "a" of 1, the "and" of 2 and the "a" of 3.
+
+23  Stab Break
+    16 steps · 18 bytes
+    Break: the clap, the stab, the 303 line and an accent. Original user pattern. clap 2 and 4; 303 squelch low 3; 303 note high the "and" of 4; 303 note low 1, the "and" of 2 and the "a" of 3; house stab 1, the "and" of 2 and the "and" of 3; 303 accent the "a" of 1.
+
+24  Ride Groove
+    16 steps · 40 bytes · shuffle CB 16:54%
+    The ride in 8ths, the shaker, a clap on 4 only and a low 303 line. Original user pattern. kick every beat; clap 4; shaker every 16th; ride every 8th; 303 squelch high 4; 303 squelch low the "and" of 2; 303 note low 1, 2, 3 and the "and" of 4.
+
+25  Ride Groove · variation
+    16 steps · 40 bytes · shuffle CB 16:54%
+    The ride groove with open hats on the off-beats and the clap on 2 and 4. Original user pattern. kick every beat; hats the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; ride every 8th; 303 squelch high 4; 303 squelch low the "and" of 2 and the "and" of 4; 303 note high the "and" of 3; 303 note low 1, 2 and 3.
+
+26  Ride Break
+    16 steps · 16 bytes
+    Break: the ride, the 303 line and a stab on 1. Original user pattern. ride every 8th; 303 squelch high 4; 303 squelch low the "and" of 2 and the "and" of 4; 303 note high the "and" of 3; 303 note low 1, 2 and 3; house stab 1.
+
+27  Ride Groove · intro
+    16 steps · 20 bytes
+    The intro: kick and the ride in 8ths. Original user pattern. kick every beat; ride every 8th.
+
+28  Broken Kick
+    16 steps · 42 bytes
+    A broken kick (1, the "a" of 1, the "and" of 2, the "and" of 3, 4), snare and clap on 2 and 4, soft 8th hats, 303 accents. Original user pattern. kick 1, the "a" of 1, the "and" of 2, the "and" of 3 and 4; snare 2 and 4; hats 9 hits a bar; clap 2 and 4; shaker every 16th; 303 squelch high 2; 303 squelch low the "and" of 3; 303 note high the "a" of 2; 303 note low 1, the "and" of 1, the "e" of 2, 3, the "a" of 3 and the "a" of 4; 303 accent the "e" of 1 and 4.
+
+29  Broken Kick · variation
+    16 steps · 42 bytes
+    The broken kick busier, a stab on 1, another 303 line. Original user pattern. kick 1, the "a" of 1, the "and" of 2, 3, the "and" of 3 and the "and" of 4; snare 2 and 4; hats 9 hits a bar; clap 2 and 4; shaker every 16th; 303 squelch high 2 and the "and" of 4; 303 squelch low the "and" of 3; 303 note high 3; 303 note low 1, the "a" of 1, the "e" of 2, the "e" of 3 and the "a" of 3; house stab 1; 303 accent the "e" of 1 and 4.
+
+30  Broken Kick Break
+    16 steps · 33 bytes
+    Break: no kick, the snare, hats, 303 line and accents. Original user pattern. snare 2 and 4; hats 9 hits a bar; 303 squelch high 2 and the "and" of 4; 303 squelch low the "and" of 3; 303 note high 3; 303 note low 1, the "a" of 1, the "e" of 2, the "e" of 3 and the "a" of 3; 303 accent the "e" of 1 and 4.
+
+31  Broken Kick · intro
+    16 steps · 20 bytes
+    The intro: the broken kick and the hats. Original user pattern. kick 1, the "a" of 1, the "and" of 2, the "and" of 3 and 4; hats 9 hits a bar.
+
+32  Acid Accent
+    16 steps · 47 bytes
+    Kick, hats, clap, shaker and ride under a dense 303 line, an accent on the "and" of 4. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; ride every beat; 303 squelch high the "a" of 2 and 4; 303 squelch low 2; 303 note high the "e" of 1, the "e" of 2, the "e" of 3 and the "e" of 4; 303 note low 8 hits a bar; 303 accent the "and" of 4.
+
+33  Acid Accent · variation
+    16 steps · 53 bytes
+    The accents rolling: 32nds on the "a" of 1 and the "a" of 2, a triplet on the "and" of 4. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; ride every beat; 303 squelch high the "a" of 3; 303 squelch low 2 and 4; 303 note high the "e" of 1, the "e" of 2, the "e" of 3 and the "e" of 4; 303 note low 1, the "and" of 1, the "and" of 2, 3, the "and" of 3 and the "a" of 4; 303 accent the "a" of 1, the "a" of 2 and the "and" of 4 (ratchets).
+
+34  Acid Accent · stab
+    16 steps · 49 bytes
+    The variation with a stab on 1 and the "and" of 3. Original user pattern. kick every beat; hats 12 hits a bar, open on the "and" of 1, the "and" of 2, the "and" of 3 and the "and" of 4; clap 2 and 4; shaker every 16th; 303 squelch high the "a" of 3; 303 squelch low 2 and 4; 303 note high the "e" of 1, the "e" of 2, the "e" of 3 and the "e" of 4; 303 note low 1, the "and" of 1, the "and" of 2, 3, the "and" of 3 and the "a" of 4; house stab 1 and the "and" of 3; 303 accent the "a" of 1, the "a" of 2 and the "and" of 4 (ratchets).
+
+35  Acid Accent Break
+    16 steps · 47 bytes
+    Break: no kick or hats, the clap and shaker under the 303 line. Original user pattern. clap 2 and 4; shaker every 16th; 303 squelch high the "a" of 2 and 4; 303 squelch low 2; 303 note high the "e" of 1, the "e" of 2, the "e" of 3 and the "e" of 4; 303 note low 8 hits a bar; 303 accent the "and" of 4.
+
+36  Squelch · 2 bars
+    32 steps · 104 bytes · shuffle HH 16:54%, CB 16:54%, CH 16:54%, CL 16:54%
+    Two bars: the original Squelch (slot 2) then its variation (slot 3). (+6 ghost notes to fill memory)
+
+37  Squelch · snare build
+    32 steps · 120 bytes · shuffle HH 16:54%, CB 16:54%, CH 16:54%, CL 16:54%
+    Two bars: the variation (slot 3), its last beat a snare roll in 32nds, triplets, 64ths and 6 strokes. (+5 ghost notes to fill memory)
+
+38  Squelch · ghosts
+    32 steps · 102 bytes · shuffle HH 16:54%, CB 16:54%, CL 16:54%
+    Two bars: Squelch with ghost notes added in the memory fill (soft snares, kicks, hats and ride). (+6 ghost notes to fill memory)
+
+39  Squelch · stab
+    32 steps · 106 bytes · shuffle HH 16:54%, CB 16:54%, CH 16:54%, CL 16:54%
+    Two bars: Squelch with the original house stab on the "and" of 1, the "and" of 3 and the "and" of 4. (+6 ghost notes to fill memory)
+
+40  Squelch · no ride
+    32 steps · 103 bytes · shuffle HH 16:54%, CB 16:54%, CH 16:54%, CL 16:54%
+    Two bars: Squelch without the ride: kick, hats, clap and the 303. (+6 ghost notes to fill memory)
+
+41  Squelch · kick drop
+    32 steps · 100 bytes · shuffle HH 16:54%, CB 16:54%, CL 16:54%
+    Two bars: Squelch, the kick out for the last two beats — a gap before the next phrase. (+5 ghost notes to fill memory)
+
+42  Squelch · break in
+    32 steps · 99 bytes · shuffle CB 16:54%, CH 16:54%, CL 16:54%, HH 16:54%
+    Two bars: the original break (slot 5), then the groove comes back (slot 2). (+5 ghost notes to fill memory)
+
+43  Squelch · 303 solo
+    32 steps · 81 bytes · shuffle HH 16:54%, CB 16:54%, CH 16:54%, CL 16:54%
+    Two bars: the 303 alone with the hats: the squelch, note and accent lines of Squelch and its variation.
+
+44  Off-beat · 2 bars
+    32 steps · 89 bytes · shuffle CB 16:54%
+    Two bars: the original Off-beat (slot 8) then its variation (slot 9). (+8 ghost notes to fill memory)
+
+45  Off-beat · snare build
+    32 steps · 115 bytes · shuffle CB 16:54%
+    Two bars: the variation (slot 9), its last beat a snare roll in 32nds, triplets, 64ths and 6 strokes. (+7 ghost notes to fill memory)
+
+46  Off-beat · ghosts
+    32 steps · 80 bytes
+    Two bars: Off-beat with ghost notes added in the memory fill (soft snares, kicks, hats and ride). (+7 ghost notes to fill memory)
+
+47  Off-beat · stab
+    32 steps · 90 bytes · shuffle CB 16:54%
+    Two bars: Off-beat with the original house stab on the "and" of 1, the "and" of 3 and the "and" of 4. (+7 ghost notes to fill memory)
+
+48  Off-beat · ride
+    32 steps · 90 bytes · shuffle CB 16:54%
+    Two bars: Off-beat with the 909 ride in 8ths. (+7 ghost notes to fill memory)
+
+49  Off-beat · kick drop
+    32 steps · 76 bytes
+    Two bars: Off-beat, the kick out for the last two beats — a gap before the next phrase. (+6 ghost notes to fill memory)
+
+50  Off-beat · break in
+    32 steps · 87 bytes · shuffle CB 16:54%
+    Two bars: the original break (slot 10), then the groove comes back (slot 8). (+6 ghost notes to fill memory)
+
+51  Off-beat · 303 solo
+    32 steps · 52 bytes · shuffle CB 16:54%
+    Two bars: the 303 alone with the hats: the squelch, note and accent lines of Off-beat and its variation.
+
+52  Swung 16ths · 2 bars
+    32 steps · 107 bytes · shuffle HH 16:58%, CH 16:58%, CL 16:58%
+    Two bars: the original Swung 16ths (slot 12) then its variation (slot 13). (+6 ghost notes to fill memory)
+
+53  Swung 16ths · snare build
+    32 steps · 124 bytes · shuffle HH 16:58%, CH 16:58%, CL 16:58%
+    Two bars: the variation (slot 13), its last beat a snare roll in 32nds, triplets, 64ths and 6 strokes. (+6 ghost notes to fill memory)
+
+54  Swung 16ths · ghosts
+    32 steps · 106 bytes · shuffle HH 16:58%, CL 16:58%
+    Two bars: Swung 16ths with ghost notes added in the memory fill (soft snares, kicks, hats and ride). (+6 ghost notes to fill memory)
+
+55  Swung 16ths · stab
+    32 steps · 108 bytes · shuffle HH 16:58%, CH 16:58%, CL 16:58%
+    Two bars: Swung 16ths with the original house stab on the "and" of 1, the "and" of 3 and the "and" of 4. (+6 ghost notes to fill memory)
+
+56  Swung 16ths · no ride
+    32 steps · 107 bytes · shuffle HH 16:58%, CH 16:58%, CL 16:58%
+    Two bars: Swung 16ths without the ride: kick, hats, clap and the 303. (+6 ghost notes to fill memory)
+
+57  Swung 16ths · kick drop
+    32 steps · 104 bytes · shuffle HH 16:58%, CL 16:58%
+    Two bars: Swung 16ths, the kick out for the last two beats — a gap before the next phrase. (+5 ghost notes to fill memory)
+
+58  Swung 16ths · break in
+    32 steps · 105 bytes · shuffle HH 16:58%, CH 16:58%, CL 16:58%
+    Two bars: the original break (slot 14), then the groove comes back (slot 12). (+5 ghost notes to fill memory)
+
+59  Swung 16ths · 303 solo
+    32 steps · 95 bytes · shuffle HH 16:58%, CH 16:58%, CL 16:58%
+    Two bars: the 303 alone with the hats: the squelch, note and accent lines of Swung 16ths and its variation.
+
+60  Two-bar Line · 2 bars
+    32 steps · 59 bytes · shuffle CL 16:54%
+    Bar 1 of the original Two-bar Line (slot 16), bar 2 of its variation (slot 17). (+6 ghost notes to fill memory)
+
+61  Two-bar Line · snare build
+    32 steps · 85 bytes · shuffle CL 16:54%
+    The variation (slot 17), its last beat a snare roll in 32nds, triplets, 64ths and 6 strokes. (+6 ghost notes to fill memory)
+
+62  Two-bar Line · ghosts
+    32 steps · 54 bytes
+    Two-bar Line with ghost notes added in the memory fill (soft snares, kicks, hats and ride). (+6 ghost notes to fill memory)
+
+63  Two-bar Line · stab
+    32 steps · 63 bytes · shuffle CL 16:54%
+    Two-bar Line with the original house stab on the "and" of 1, the "and" of 3 and the "and" of 4. (+6 ghost notes to fill memory)
+
+64  Two-bar Line · ride
+    32 steps · 66 bytes · shuffle CL 16:54%
+    Two-bar Line with the 909 ride in 8ths. (+6 ghost notes to fill memory)
+
+65  Two-bar Line · kick drop
+    32 steps · 52 bytes
+    Two-bar Line, the kick out for the last two beats — a gap before the next phrase. (+5 ghost notes to fill memory)
+
+66  Two-bar Line · break in
+    32 steps · 70 bytes · shuffle CB 16:54%
+    Bar 1 of the original break (slot 18), then bar 2 of the groove (slot 16). (+6 ghost notes to fill memory)
+
+67  Two-bar Line · 303 solo
+    32 steps · 46 bytes · shuffle CL 16:54%
+    The 303 alone with the hats: the squelch, note and accent lines of Two-bar Line and its variation.
+
+68  Stab Groove · 2 bars
+    32 steps · 85 bytes
+    Two bars: the original Stab Groove (slot 20) then its variation (slot 21). (+2 ghost notes to fill memory)
+
+69  Stab Groove · snare build
+    32 steps · 102 bytes
+    Two bars: the variation (slot 21), its last beat a snare roll in 32nds, triplets, 64ths and 6 strokes.
+
+70  Stab Groove · ghosts
+    32 steps · 84 bytes
+    Two bars: Stab Groove with ghost notes added in the memory fill (soft snares, kicks, hats and ride).
+
+71  Stab Groove · clean
+    32 steps · 80 bytes
+    Two bars: Stab Groove without the house stab.
+
+72  Stab Groove · ride
+    32 steps · 83 bytes
+    Two bars: Stab Groove with the 909 ride in 8ths.
+
+73  Stab Groove · kick drop
+    32 steps · 84 bytes
+    Two bars: Stab Groove, the kick out for the last two beats — a gap before the next phrase.
+
+74  Stab Groove · break in
+    32 steps · 71 bytes
+    Two bars: the original break (slot 23), then the groove comes back (slot 20). (+6 ghost notes to fill memory)
+
+75  Stab Groove · 303 solo
+    32 steps · 59 bytes
+    Two bars: the 303 alone with the hats: the squelch, note and accent lines of Stab Groove and its variation.
+
+76  Ride Groove · 2 bars
+    32 steps · 92 bytes · shuffle CB 16:54%
+    Two bars: the original Ride Groove (slot 25) then its variation (slot 24). (+6 ghost notes to fill memory)
+
+77  Ride Groove · snare build
+    32 steps · 112 bytes · shuffle CB 16:54%
+    Two bars: the variation (slot 24), its last beat a snare roll in 32nds, triplets, 64ths and 6 strokes. (+6 ghost notes to fill memory)
+
+78  Ride Groove · ghosts
+    32 steps · 92 bytes · shuffle CB 16:54%
+    Two bars: Ride Groove with ghost notes added in the memory fill (soft snares, kicks, hats and ride). (+6 ghost notes to fill memory)
+
+79  Ride Groove · stab
+    32 steps · 92 bytes · shuffle CB 16:54%
+    Two bars: Ride Groove with the original house stab on the "and" of 1, the "and" of 3 and the "and" of 4. (+6 ghost notes to fill memory)
+
+80  Ride Groove · no ride
+    32 steps · 89 bytes · shuffle CB 16:54%
+    Two bars: Ride Groove without the ride: kick, hats, clap and the 303. (+6 ghost notes to fill memory)
+
+81  Ride Groove · kick drop
+    32 steps · 92 bytes · shuffle CB 16:54%
+    Two bars: Ride Groove, the kick out for the last two beats — a gap before the next phrase. (+6 ghost notes to fill memory)
+
+82  Ride Groove · break in
+    32 steps · 68 bytes · shuffle CB 16:54%
+    Two bars: the original break (slot 26), then the groove comes back (slot 25). (+6 ghost notes to fill memory)
+
+83  Ride Groove · 303 solo
+    32 steps · 31 bytes · shuffle CB 16:54%
+    Two bars: the 303 alone with the hats: the squelch, note and accent lines of Ride Groove and its variation.
+
+84  Broken Kick · 2 bars
+    32 steps · 84 bytes
+    Two bars: the original Broken Kick (slot 28) then its variation (slot 29).
+
+85  Broken Kick · snare build
+    32 steps · 104 bytes
+    Two bars: the variation (slot 29), its last beat a snare roll in 32nds, triplets, 64ths and 6 strokes.
+
+86  Broken Kick · ghosts
+    32 steps · 84 bytes
+    Two bars: Broken Kick with ghost notes added in the memory fill (soft snares, kicks, hats and ride).
+
+87  Broken Kick · stab
+    32 steps · 86 bytes
+    Two bars: Broken Kick with the original house stab on the "and" of 1, the "and" of 3 and the "and" of 4.
+
+88  Broken Kick · ride
+    32 steps · 88 bytes
+    Two bars: Broken Kick with the 909 ride in 8ths.
+
+89  Broken Kick · kick drop
+    32 steps · 84 bytes
+    Two bars: Broken Kick, the kick out for the last two beats — a gap before the next phrase.
+
+90  Broken Kick · break in
+    32 steps · 83 bytes
+    Two bars: the original break (slot 30), then the groove comes back (slot 28). (+6 ghost notes to fill memory)
+
+91  Broken Kick · 303 solo
+    32 steps · 65 bytes
+    Two bars: the 303 alone with the hats: the squelch, note and accent lines of Broken Kick and its variation.
+
+92  Acid Accent · 2 bars
+    32 steps · 100 bytes
+    Two bars: the original Acid Accent (slot 32) then its variation (slot 33).
+
+93  Acid Accent · snare build
+    32 steps · 121 bytes
+    Two bars: the variation (slot 33), its last beat a snare roll in 32nds, triplets, 64ths and 6 strokes.
+
+94  Acid Accent · ghosts
+    32 steps · 94 bytes
+    Two bars: Acid Accent with ghost notes added in the memory fill (soft snares, kicks, hats and ride).
+
+95  Acid Accent · stab
+    32 steps · 102 bytes
+    Two bars: Acid Accent with the original house stab on the "and" of 1, the "and" of 3 and the "and" of 4.
+
+96  Acid Accent · no ride
+    32 steps · 100 bytes
+    Two bars: Acid Accent without the ride: kick, hats, clap and the 303.
+
+97  Acid Accent · kick drop
+    32 steps · 94 bytes
+    Two bars: Acid Accent, the kick out for the last two beats — a gap before the next phrase.
+
+98  Acid Accent · break in
+    32 steps · 94 bytes
+    Two bars: the original break (slot 35), then the groove comes back (slot 32).
+
+99  Acid Accent · 303 solo
+    32 steps · 92 bytes
+    Two bars: the 303 alone with the hats: the squelch, note and accent lines of Acid Accent and its variation.

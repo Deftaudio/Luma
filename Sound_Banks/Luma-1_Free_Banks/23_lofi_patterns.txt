@@ -1,0 +1,419 @@
+Lo-Fi Hip-Hop — 100 patterns for the Luma-1
+===========================================
+
+Wobbly, detuned and filtered hits with drunk timing: swing at 58–62% plus hits pushed a few ticks late or early, so the beat sways like a worn tape (written fresh). Snares sit softly behind the beat, rims and brush-like shakers replace the backbeat in places, and the kit is low-passed, detuned and saturated.
+
+Tempo: 70–90 BPM. Kit: 23_lofi_kit.zip (synthesised, low-passed, detuned and saturated: soft kick, dull snare, dark hi-hat loop, snap-clap, shaker, tambourine, detuned toms, bongos, bell (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap/snap · CB shaker (CABASA slot) · TB tambourine · TH/TL detuned tom · CH/CL bongo (CONGA slot) · CW soft bell (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Lo-Fi Loop
+    32 steps · 42 bytes · shuffle HH 16:62%, BD 16:62%
+    The template: kick on 1 and the "and" of 3, a soft snare late on 2 and 4, swung hats with a drunk lilt (the "and"s pulled a little early).
+
+01  A Lo-Fi Loop · ghosts
+    32 steps · 92 bytes · shuffle HH 16:62%, BD 16:62%
+    A with soft late snares, sleepy kicks and soft shaker taps. (+19 ghost notes to fill memory)
+
+02  A Lo-Fi Loop · fill
+    32 steps · 86 bytes · shuffle HH 16:62%, BD 16:62%
+    A, its last beat a fill: a soft 32nd snare drag into the snare. (+23 ghost notes to fill memory)
+
+03  A Lo-Fi Loop · chorus
+    32 steps · 106 bytes · shuffle HH 16:62%, BD 16:62%, TB 16:62%
+    A for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+26 ghost notes to fill memory)
+
+04  A Lo-Fi Loop · breakdown
+    32 steps · 32 bytes · shuffle HH 16:62%, BD 16:62%
+    A as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+05  B Rainy Day
+    32 steps · 46 bytes · shuffle CB 16:62%, BD 16:62%
+    Rim click instead of a snare on 2, the snare on 4 only; kick on 1 and the "a" of 2; swung 16th shaker brushing underneath.
+
+06  B Rainy Day · ghosts
+    32 steps · 84 bytes · shuffle CB 16:62%, BD 16:62%
+    B with soft late snares, sleepy kicks and soft shaker taps. (+15 ghost notes to fill memory)
+
+07  B Rainy Day · fill
+    32 steps · 82 bytes · shuffle CB 16:62%, BD 16:62%
+    B, its last beat a fill: an open hat on the "and". (+20 ghost notes to fill memory)
+
+08  B Rainy Day · chorus
+    32 steps · 104 bytes · shuffle CB 16:62%, BD 16:62%, TB 16:62%
+    B for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+19 ghost notes to fill memory)
+
+09  B Rainy Day · breakdown
+    32 steps · 38 bytes · shuffle CB 16:62%, BD 16:62%
+    B as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+10  C Study Beat
+    32 steps · 64 bytes · shuffle HH 16:58%, BD 16:58%
+    Kick 1, "e" of 2 and "and" of 3; snare 2/4; hats in swung 16ths at mostly soft level.
+
+11  C Study Beat · ghosts
+    32 steps · 96 bytes · shuffle HH 16:58%, BD 16:58%
+    C with soft late snares, sleepy kicks and soft shaker taps. (+16 ghost notes to fill memory)
+
+12  C Study Beat · fill
+    32 steps · 92 bytes · shuffle HH 16:58%, BD 16:58%
+    C, its last beat a fill: a stop: a single soft kick on the "a". (+17 ghost notes to fill memory)
+
+13  C Study Beat · chorus
+    32 steps · 106 bytes · shuffle HH 16:58%, BD 16:58%, TB 16:62%
+    C for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+14  C Study Beat · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%, BD 16:58%
+    C as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+15  D Tape Wobble
+    32 steps · 40 bytes
+    Everything drifts: kick late on the "and" of 3, snare early on 4, hats alternating early and late — like a stretched tape.
+
+16  D Tape Wobble · ghosts
+    32 steps · 84 bytes
+    D with soft late snares, sleepy kicks and soft shaker taps. (+16 ghost notes to fill memory)
+
+17  D Tape Wobble · fill
+    32 steps · 87 bytes
+    D, its last beat a fill: kick on the beat, clap on the "a". (+25 ghost notes to fill memory)
+
+18  D Tape Wobble · chorus
+    32 steps · 101 bytes · shuffle TB 16:62%
+    D for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+22 ghost notes to fill memory)
+
+19  D Tape Wobble · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+20  E Vinyl Crackle
+    32 steps · 68 bytes · shuffle CB 16:58%
+    Sparse: kick on 1 and the "a" of 3, snare on 4 only, soft cabasa 16ths like crackle, an open hat on the "and" of 2.
+
+21  E Vinyl Crackle · ghosts
+    32 steps · 106 bytes · shuffle CB 16:58%
+    E with soft late snares, sleepy kicks and soft shaker taps. (+17 ghost notes to fill memory)
+
+22  E Vinyl Crackle · fill
+    32 steps · 106 bytes · shuffle CB 16:58%
+    E, its last beat a fill: toms high on the "e", low on the "a". (+22 ghost notes to fill memory)
+
+23  E Vinyl Crackle · chorus
+    32 steps · 116 bytes · shuffle CB 16:58%, TB 16:62%
+    E for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+19 ghost notes to fill memory)
+
+24  E Vinyl Crackle · breakdown
+    32 steps · 64 bytes · shuffle CB 16:58%
+    E as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+25  F Jazz Hop
+    32 steps · 52 bytes · shuffle HH 16:62%, BD 16:62%
+    Jazzy: a ride-like swung pattern on the hats ("x.ox.o"), snare soft on 2 and loud on 4, kick feathered on 1 and the "a" of 2.
+
+26  F Jazz Hop · ghosts
+    32 steps · 92 bytes · shuffle HH 16:62%, BD 16:62%
+    F with soft late snares, sleepy kicks and soft shaker taps. (+17 ghost notes to fill memory)
+
+27  F Jazz Hop · fill
+    32 steps · 95 bytes · shuffle HH 16:62%, BD 16:62%
+    F, its last beat a fill: bongos high, high, low, low. (+21 ghost notes to fill memory)
+
+28  F Jazz Hop · chorus
+    32 steps · 102 bytes · shuffle HH 16:62%, BD 16:62%, TB 16:62%
+    F for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+20 ghost notes to fill memory)
+
+29  F Jazz Hop · breakdown
+    32 steps · 40 bytes · shuffle HH 16:62%, BD 16:62%
+    F as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+30  G Sleepy Kick
+    32 steps · 48 bytes · shuffle HH 16:62%, BD 16:62%
+    A lazy double kick (1 and the "e" of 1), snare late on 2 and 4, rims on the "a" of 3, hats on the 8ths.
+
+31  G Sleepy Kick · ghosts
+    32 steps · 98 bytes · shuffle HH 16:62%, BD 16:62%
+    G with soft late snares, sleepy kicks and soft shaker taps. (+19 ghost notes to fill memory)
+
+32  G Sleepy Kick · fill
+    32 steps · 118 bytes · shuffle HH 16:62%, BD 16:62%
+    G, its last beat a fill: a soft tambourine shake on the beat. (+26 ghost notes to fill memory)
+
+33  G Sleepy Kick · chorus
+    32 steps · 106 bytes · shuffle HH 16:62%, BD 16:62%, TB 16:62%
+    G for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+24 ghost notes to fill memory)
+
+34  G Sleepy Kick · breakdown
+    32 steps · 36 bytes · shuffle HH 16:62%, BD 16:62%
+    G as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+35  H Bongo Haze
+    32 steps · 48 bytes · shuffle CH 16:62%, CL 16:62%
+    Soft bongos (CONGA slot) wander between the drums, kick 1 and the "and" of 3, snare 2/4.
+
+36  H Bongo Haze · ghosts
+    32 steps · 108 bytes · shuffle CH 16:62%, CL 16:62%
+    H with soft late snares, sleepy kicks and soft shaker taps. (+24 ghost notes to fill memory)
+
+37  H Bongo Haze · fill
+    32 steps · 106 bytes · shuffle CH 16:62%, CL 16:62%
+    H, its last beat a fill: a soft kick on the "and", loud on the "a". (+30 ghost notes to fill memory)
+
+38  H Bongo Haze · chorus
+    32 steps · 117 bytes · shuffle CH 16:62%, CL 16:62%, TB 16:62%
+    H for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+30 ghost notes to fill memory)
+
+39  H Bongo Haze · breakdown
+    32 steps · 16 bytes · shuffle CH 16:62%, CL 16:62%
+    H as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+40  I Night Drive
+    32 steps · 42 bytes · shuffle TB 16:62%, HH 16:62%, BD 16:62%
+    Kick 1, "and" of 2, "and" of 3; clap + snare on 4; snare alone on 2; tambourine on the "and"s, swung.
+
+41  I Night Drive · ghosts
+    32 steps · 94 bytes · shuffle TB 16:62%, HH 16:62%, BD 16:62%
+    I with soft late snares, sleepy kicks and soft shaker taps. (+20 ghost notes to fill memory)
+
+42  I Night Drive · fill
+    32 steps · 98 bytes · shuffle TB 16:62%, HH 16:62%, BD 16:62%
+    I, its last beat a fill: rims in 16th triplets on the beat. (+28 ghost notes to fill memory)
+
+43  I Night Drive · chorus
+    32 steps · 94 bytes · shuffle TB 16:62%, HH 16:62%, BD 16:62%
+    I for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+26 ghost notes to fill memory)
+
+44  I Night Drive · breakdown
+    32 steps · 40 bytes · shuffle TB 16:62%, HH 16:62%, BD 16:62%
+    I as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+45  J Coffee Shop
+    32 steps · 64 bytes · shuffle CB 16:58%, BD 16:58%
+    Brushed: snare soft on 2, rim on 4, shaker 16ths swung, kick on 1 and the "and" of 3 with a soft one on the "a" of 4.
+
+46  J Coffee Shop · ghosts
+    32 steps · 96 bytes · shuffle CB 16:58%, BD 16:58%
+    J with soft late snares, sleepy kicks and soft shaker taps. (+14 ghost notes to fill memory)
+
+47  J Coffee Shop · fill
+    32 steps · 94 bytes · shuffle CB 16:58%, BD 16:58%
+    J, its last beat a fill: a snare dragging late on the "and". (+18 ghost notes to fill memory)
+
+48  J Coffee Shop · chorus
+    32 steps · 106 bytes · shuffle CB 16:58%, BD 16:58%, TB 16:62%
+    J for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+49  J Coffee Shop · breakdown
+    32 steps · 64 bytes · shuffle CB 16:58%, BD 16:58%
+    J as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+50  K Detuned Toms
+    32 steps · 42 bytes · shuffle HH 16:62%, BD 16:62%
+    Toms (detuned) answer on the "a" of 2 and the "and" of 4; kick 1 and the "e" of 3; snare 2/4.
+
+51  K Detuned Toms · ghosts
+    32 steps · 92 bytes · shuffle HH 16:62%, BD 16:62%
+    K with soft late snares, sleepy kicks and soft shaker taps. (+20 ghost notes to fill memory)
+
+52  K Detuned Toms · fill
+    32 steps · 89 bytes · shuffle HH 16:62%, BD 16:62%
+    K, its last beat a fill: a soft 32nd snare drag into the snare. (+24 ghost notes to fill memory)
+
+53  K Detuned Toms · chorus
+    32 steps · 101 bytes · shuffle HH 16:62%, BD 16:62%, TB 16:62%
+    K for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+26 ghost notes to fill memory)
+
+54  K Detuned Toms · breakdown
+    32 steps · 32 bytes · shuffle HH 16:62%, BD 16:62%
+    K as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+55  L Half-Time Haze
+    32 steps · 68 bytes · shuffle HH 16:62%, BD 16:62%
+    Half-time: kick 1 and the "a" of 2, snare late on 3, swung 16th hats.
+
+56  L Half-Time Haze · ghosts
+    32 steps · 112 bytes · shuffle HH 16:62%, BD 16:62%
+    L with soft late snares, sleepy kicks and soft shaker taps. (+18 ghost notes to fill memory)
+
+57  L Half-Time Haze · fill
+    32 steps · 106 bytes · shuffle HH 16:62%, BD 16:62%
+    L, its last beat a fill: an open hat on the "and". (+22 ghost notes to fill memory)
+
+58  L Half-Time Haze · chorus
+    32 steps · 120 bytes · shuffle HH 16:62%, BD 16:62%, TB 16:62%
+    L for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+21 ghost notes to fill memory)
+
+59  L Half-Time Haze · breakdown
+    32 steps · 64 bytes · shuffle HH 16:62%, BD 16:62%
+    L as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+60  M Snap Loop
+    32 steps · 44 bytes · shuffle CP 16:62%, HH 16:62%
+    Finger-snap-like claps on 2 and 4, a ghost clap a 16th before, kick 1 and the "and" of 3, soft hats.
+
+61  M Snap Loop · ghosts
+    32 steps · 88 bytes · shuffle CP 16:62%, HH 16:62%
+    M with soft late snares, sleepy kicks and soft shaker taps. (+16 ghost notes to fill memory)
+
+62  M Snap Loop · fill
+    32 steps · 83 bytes · shuffle CP 16:62%, HH 16:62%
+    M, its last beat a fill: a stop: a single soft kick on the "a". (+21 ghost notes to fill memory)
+
+63  M Snap Loop · chorus
+    32 steps · 96 bytes · shuffle CP 16:62%, HH 16:62%, TB 16:62%
+    M for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+22 ghost notes to fill memory)
+
+64  M Snap Loop · breakdown
+    32 steps · 32 bytes · shuffle CP 16:62%, HH 16:62%
+    M as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+65  N Drunk Drummer
+    32 steps · 48 bytes
+    Every voice off the grid by a different amount: kick late, snare early on 2 and late on 4, hats wobbling — the drunk feel.
+
+66  N Drunk Drummer · ghosts
+    32 steps · 90 bytes
+    N with soft late snares, sleepy kicks and soft shaker taps. (+16 ghost notes to fill memory)
+
+67  N Drunk Drummer · fill
+    32 steps · 95 bytes
+    N, its last beat a fill: kick on the beat, clap on the "a". (+25 ghost notes to fill memory)
+
+68  N Drunk Drummer · chorus
+    32 steps · 109 bytes · shuffle TB 16:62%
+    N for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+22 ghost notes to fill memory)
+
+69  N Drunk Drummer · breakdown
+    32 steps · 32 bytes
+    N as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+70  O Window Rain
+    32 steps · 52 bytes · shuffle CB 16:62%
+    Very soft: kick on 1, rims on 2 and 4, cabasa on every "e" and "a", a tambourine on the last "and".
+
+71  O Window Rain · ghosts
+    32 steps · 96 bytes · shuffle CB 16:62%
+    O with soft late snares, sleepy kicks and soft shaker taps. (+16 ghost notes to fill memory)
+
+72  O Window Rain · fill
+    32 steps · 91 bytes · shuffle CB 16:62%
+    O, its last beat a fill: toms high on the "e", low on the "a". (+22 ghost notes to fill memory)
+
+73  O Window Rain · chorus
+    32 steps · 109 bytes · shuffle CB 16:62%, TB 16:62%
+    O for the chorus: a clap layered on the second backbeat, a soft tambourine on the "and"s and an open hat on the last "and". (+22 ghost notes to fill memory)
+
+74  O Window Rain · breakdown
+    32 steps · 46 bytes · shuffle CB 16:62%
+    O as a breakdown: only the hats and the soft percussion — like the beat filtered away.
+
+75  Fill · A kick pickup
+    16 steps · 54 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of A (Lo-Fi Loop) turning into a soft kick on the "and", loud on the "a". (+18 ghost notes to fill memory)
+
+76  Fill · B rim triplet
+    16 steps · 62 bytes · shuffle CB 16:62%, BD 16:62%
+    One bar of B (Rainy Day) turning into rims in 16th triplets on the beat. (+20 ghost notes to fill memory)
+
+77  Fill · C snare late
+    16 steps · 46 bytes · shuffle HH 16:58%, BD 16:58%
+    One bar of C (Study Beat) turning into a snare dragging late on the "and". (+10 ghost notes to fill memory)
+
+78  Fill · D snare drag
+    16 steps · 48 bytes
+    One bar of D (Tape Wobble) turning into a soft 32nd snare drag into the snare. (+14 ghost notes to fill memory)
+
+79  Fill · E open hat
+    16 steps · 58 bytes · shuffle CB 16:58%
+    One bar of E (Vinyl Crackle) turning into an open hat on the "and". (+15 ghost notes to fill memory)
+
+80  Fill · F stop
+    16 steps · 50 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of F (Jazz Hop) turning into a stop: a single soft kick on the "a". (+14 ghost notes to fill memory)
+
+81  Fill · G clap + kick
+    16 steps · 53 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of G (Sleepy Kick) turning into kick on the beat, clap on the "a". (+16 ghost notes to fill memory)
+
+82  Fill · H tom drift
+    16 steps · 58 bytes · shuffle CH 16:62%, CL 16:62%
+    One bar of H (Bongo Haze) turning into toms high on the "e", low on the "a". (+19 ghost notes to fill memory)
+
+83  Fill · I bongo roll
+    16 steps · 59 bytes · shuffle TB 16:62%, HH 16:62%, BD 16:62%
+    One bar of I (Night Drive) turning into bongos high, high, low, low. (+19 ghost notes to fill memory)
+
+84  Fill · J tamb shake
+    16 steps · 75 bytes · shuffle CB 16:58%, BD 16:58%
+    One bar of J (Coffee Shop) turning into a soft tambourine shake on the beat. (+14 ghost notes to fill memory)
+
+85  Fill · K kick pickup
+    16 steps · 53 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of K (Detuned Toms) turning into a soft kick on the "and", loud on the "a". (+17 ghost notes to fill memory)
+
+86  Fill · L rim triplet
+    16 steps · 62 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of L (Half-Time Haze) turning into rims in 16th triplets on the beat. (+15 ghost notes to fill memory)
+
+87  Fill · M snare late
+    16 steps · 49 bytes · shuffle CP 16:62%, HH 16:62%
+    One bar of M (Snap Loop) turning into a snare dragging late on the "and". (+15 ghost notes to fill memory)
+
+88  Intro · crackle
+    32 steps · 64 bytes · shuffle CB 16:58%
+    Soft cabasa 16ths like vinyl crackle, a snare on the last 4.
+
+89  Intro · hats
+    32 steps · 32 bytes · shuffle HH 16:62%
+    Drunk hats alone, a kick on 1 of bar 2.
+
+90  Intro · bongos
+    32 steps · 38 bytes · shuffle CH 16:62%, CL 16:62%
+    Soft bongos and rims alone.
+
+91  Outro · stop
+    32 steps · 26 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of Lo-Fi Loop, then a soft kick and silence.
+
+92  Outro · fade
+    32 steps · 28 bytes · shuffle HH 16:62%
+    The kit fades: kick and hats, then the hats alone, quieter.
+
+93  Ending · tape stop
+    32 steps · 16 bytes
+    Snare and kick slowing: hits further and further late, then silence.
+
+94  Breakdown · rims
+    32 steps · 20 bytes
+    Rims and a soft kick only.
+
+95  Breakdown · filtered
+    32 steps · 64 bytes · shuffle HH 16:62%, CB 16:62%
+    Only the soft hats and shaker — the drums filtered out.
+
+96  Beat tape
+    32 steps · 64 bytes · shuffle HH 16:62%, BD 16:62%
+    Kick, snare and a swung 16th hat at full level: the beat-tape centre piece.
+
+97  Lazy triplets
+    32 steps · 56 bytes
+    Hats in lazy 16th triplets on the beats, kick 1 and 3, snare 2/4 late.
+
+98  Late night
+    32 steps · 40 bytes · shuffle TB 16:62%
+    Kick 1, rim on 2, snare on 4, soft tambourine 8ths, all very quiet.
+
+99  Skippy
+    32 steps · 40 bytes · shuffle HH 16:62%, BD 16:62%
+    A skippy kick (1, "and" of 1, "a" of 2, "e" of 4), snare 2/4, hats swung.

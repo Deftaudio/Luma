@@ -1,0 +1,419 @@
+Drill (UK/NY) — 100 patterns for the Luma-1
+===========================================
+
+UK and NY drill, written fresh: about 142 BPM in half-time, with the distinctive off-beat snare — on beat 3, then pulled to the "a" of 2 or pushed to the "e" of 4 — hats skipping in 3-3-2 and triplet groups, and sliding 808s done with tuning: the TOM slot holds a straight 808 and the CONGA slot an 808 that glides down, each at a high and low pitch.
+
+Tempo: 138–146 BPM, half-time feel. Kit: 27_drill_kit.zip (synthesised: tight kick, sharp snare, crisp hi-hat loop, clap, shaker, tambourine, long 808 (TOM slot), sliding 808 (CONGA slot), high tick (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL 808 high/low (TOM slot) · CH/CL sliding 808 high/low (CONGA slot) · CW high tick (COWBELL slot) · RM rim
+
+Pattern memory: 7056 of 7064 bytes used (8 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Drill
+    32 steps · 63 bytes
+    The template: snare on 3 in bar 1, then early on the "a" of 2 and late on the "e" of 4 in bar 2 (the off-beat drill snare); kick on 1 and the "and" of 2; the 808 low on 1, sliding high on the "and" of 3, low again on the "a" of 4; hats skipping in triplets. (+5 ghost notes to fill memory)
+
+01  A Drill · ghosts
+    32 steps · 101 bytes
+    A with soft hat taps, rim ticks and ghost snares on the off-beats. (+24 ghost notes to fill memory)
+
+02  A Drill · fill
+    32 steps · 111 bytes
+    A, its last beat a fill: hats in 16th triplets on every 16th. (+25 ghost notes to fill memory)
+
+03  A Drill · chorus
+    32 steps · 108 bytes
+    A for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+26 ghost notes to fill memory)
+
+04  A Drill · breakdown
+    32 steps · 26 bytes
+    A as a breakdown: only the 808 slides and the snares. (+3 ghost notes to fill memory)
+
+05  B UK Bounce
+    32 steps · 62 bytes
+    Snare on 3 and on the "e" of 4 both bars, kick 1 and the "a" of 2, 808 slide low on the "and" of 3, hats in a 3-3-2 rhythm with a triplet on the "a" of 4. (+6 ghost notes to fill memory)
+
+06  B UK Bounce · ghosts
+    32 steps · 94 bytes
+    B with soft hat taps, rim ticks and ghost snares on the off-beats. (+23 ghost notes to fill memory)
+
+07  B UK Bounce · fill
+    32 steps · 98 bytes
+    B, its last beat a fill: a 32nd-triplet hat roll on the beat. (+27 ghost notes to fill memory)
+
+08  B UK Bounce · chorus
+    32 steps · 104 bytes
+    B for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+24 ghost notes to fill memory)
+
+09  B UK Bounce · breakdown
+    32 steps · 28 bytes
+    B as a breakdown: only the 808 slides and the snares. (+4 ghost notes to fill memory)
+
+10  C NY Drill
+    32 steps · 72 bytes
+    The NY variant: harder, with a clap + snare on 3 and the "a" of 3 in bar 2, kick 1, "and" of 1, "and" of 3; 808 high on the "a" of 2, sliding low on the "and" of 4; 16th hats with triplet rolls. (+5 ghost notes to fill memory)
+
+11  C NY Drill · ghosts
+    32 steps · 100 bytes
+    C with soft hat taps, rim ticks and ghost snares on the off-beats. (+18 ghost notes to fill memory)
+
+12  C NY Drill · fill
+    32 steps · 110 bytes
+    C, its last beat a fill: snares in 32nds into a loud snare. (+26 ghost notes to fill memory)
+
+13  C NY Drill · chorus
+    32 steps · 110 bytes
+    C for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+21 ghost notes to fill memory)
+
+14  C NY Drill · breakdown
+    32 steps · 28 bytes
+    C as a breakdown: only the 808 slides and the snares. (+3 ghost notes to fill memory)
+
+15  D Slide Line
+    32 steps · 66 bytes
+    The 808 plays the whole line with slides (low, slide high, high, slide low) on 1, the "a" of 1, the "and" of 2 and the "and" of 3; snare on 3 and the "a" of 4 in bar 2; sparse triplet hats. (+5 ghost notes to fill memory)
+
+16  D Slide Line · ghosts
+    32 steps · 102 bytes
+    D with soft hat taps, rim ticks and ghost snares on the off-beats. (+23 ghost notes to fill memory)
+
+17  D Slide Line · fill
+    32 steps · 96 bytes
+    D, its last beat a fill: an open hat on the "and". (+27 ghost notes to fill memory)
+
+18  D Slide Line · chorus
+    32 steps · 111 bytes
+    D for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+24 ghost notes to fill memory)
+
+19  D Slide Line · breakdown
+    32 steps · 30 bytes
+    D as a breakdown: only the 808 slides and the snares. (+3 ghost notes to fill memory)
+
+20  E Skippy Hats
+    32 steps · 74 bytes
+    The hats skip in triplet groups (ratchet x3 on the "and"s), snare on 3 and the "a" of 2 in bar 2, kick + 808 on 1 and the "e" of 3. (+4 ghost notes to fill memory)
+
+21  E Skippy Hats · ghosts
+    32 steps · 116 bytes
+    E with soft hat taps, rim ticks and ghost snares on the off-beats. (+23 ghost notes to fill memory)
+
+22  E Skippy Hats · fill
+    32 steps · 116 bytes
+    E, its last beat a fill: snares on the "e" and "a" (displaced). (+30 ghost notes to fill memory)
+
+23  E Skippy Hats · chorus
+    32 steps · 123 bytes
+    E for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+27 ghost notes to fill memory)
+
+24  E Skippy Hats · breakdown
+    32 steps · 24 bytes
+    E as a breakdown: only the 808 slides and the snares. (+2 ghost notes to fill memory)
+
+25  F Dark Drill
+    32 steps · 44 bytes
+    Dark: rims on the "e" of 2 and 4, snare on 3 only in bar 1 and on the "e" of 4 in bar 2, 808 low on 1, sliding low on the "a" of 3. (+4 ghost notes to fill memory)
+
+26  F Dark Drill · ghosts
+    32 steps · 84 bytes
+    F with soft hat taps, rim ticks and ghost snares on the off-beats. (+26 ghost notes to fill memory)
+
+27  F Dark Drill · fill
+    32 steps · 90 bytes
+    F, its last beat a fill: rims in triplets on the "e" and "a". (+27 ghost notes to fill memory)
+
+28  F Dark Drill · chorus
+    32 steps · 95 bytes
+    F for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+26 ghost notes to fill memory)
+
+29  F Dark Drill · breakdown
+    32 steps · 22 bytes
+    F as a breakdown: only the 808 slides and the snares. (+2 ghost notes to fill memory)
+
+30  G Gliding Kick
+    32 steps · 60 bytes
+    The kick doubled by sliding 808s on 1 and the "and" of 2 (high then low), snare on 3 and the "e" of 4, triplet hat roll on beat 4. (+6 ghost notes to fill memory)
+
+31  G Gliding Kick · ghosts
+    32 steps · 94 bytes
+    G with soft hat taps, rim ticks and ghost snares on the off-beats. (+22 ghost notes to fill memory)
+
+32  G Gliding Kick · fill
+    32 steps · 92 bytes
+    G, its last beat a fill: claps in triplets on the "and". (+27 ghost notes to fill memory)
+
+33  G Gliding Kick · chorus
+    32 steps · 104 bytes
+    G for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+24 ghost notes to fill memory)
+
+34  G Gliding Kick · breakdown
+    32 steps · 28 bytes
+    G as a breakdown: only the 808 slides and the snares. (+4 ghost notes to fill memory)
+
+35  H Stop-Start
+    32 steps · 52 bytes
+    Stop-start: the hats drop out on beat 2 of each bar, snare on 3 and the "a" of 2 in bar 2, kick 1 and the "and" of 3, 808 slide high on the "a" of 4. (+4 ghost notes to fill memory)
+
+36  H Stop-Start · ghosts
+    32 steps · 92 bytes
+    H with soft hat taps, rim ticks and ghost snares on the off-beats. (+25 ghost notes to fill memory)
+
+37  H Stop-Start · fill
+    32 steps · 80 bytes
+    H, its last beat a fill: the 808 high, then sliding low on the "a". (+26 ghost notes to fill memory)
+
+38  H Stop-Start · chorus
+    32 steps · 90 bytes
+    H for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+21 ghost notes to fill memory)
+
+39  H Stop-Start · breakdown
+    32 steps · 24 bytes
+    H as a breakdown: only the 808 slides and the snares. (+2 ghost notes to fill memory)
+
+40  I Clap Slide
+    32 steps · 54 bytes
+    Clap + snare on 3 with a clap ratchet on the "a" of 4, kick + 808 on 1, the "a" of 1, "and" of 3; hats 3-3-2. (+4 ghost notes to fill memory)
+
+41  I Clap Slide · ghosts
+    32 steps · 94 bytes
+    I with soft hat taps, rim ticks and ghost snares on the off-beats. (+22 ghost notes to fill memory)
+
+42  I Clap Slide · fill
+    32 steps · 89 bytes
+    I, its last beat a fill: a stop: one 808 slide on the "and". (+28 ghost notes to fill memory)
+
+43  I Clap Slide · chorus
+    32 steps · 104 bytes
+    I for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+26 ghost notes to fill memory)
+
+44  I Clap Slide · breakdown
+    32 steps · 24 bytes
+    I as a breakdown: only the 808 slides and the snares. (+2 ghost notes to fill memory)
+
+45  J Drill Shuffle
+    32 steps · 64 bytes
+    Hats in 16th triplets throughout (a triplet shuffle), snare on 3 and the "e" of 4 in bar 2, kick on 1, 808 sliding low on the "and" of 2. (+5 ghost notes to fill memory)
+
+46  J Drill Shuffle · ghosts
+    32 steps · 114 bytes
+    J with soft hat taps, rim ticks and ghost snares on the off-beats. (+29 ghost notes to fill memory)
+
+47  J Drill Shuffle · fill
+    32 steps · 109 bytes
+    J, its last beat a fill: kick on the "e", sliding 808 high on the "a". (+34 ghost notes to fill memory)
+
+48  J Drill Shuffle · chorus
+    32 steps · 124 bytes
+    J for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+31 ghost notes to fill memory)
+
+49  J Drill Shuffle · breakdown
+    32 steps · 24 bytes
+    J as a breakdown: only the 808 slides and the snares. (+3 ghost notes to fill memory)
+
+50  K Perc Drill
+    32 steps · 60 bytes
+    Percussive: a high tick (COWBELL slot) on the "and" of 1 and the "e" of 3, rim triplet on the "a" of 2, snare on 3, kick + 808 low on 1 and the "and" of 3. (+4 ghost notes to fill memory)
+
+51  K Perc Drill · ghosts
+    32 steps · 92 bytes
+    K with soft hat taps, rim ticks and ghost snares on the off-beats. (+20 ghost notes to fill memory)
+
+52  K Perc Drill · fill
+    32 steps · 108 bytes
+    K, its last beat a fill: hats in 16th triplets on every 16th. (+21 ghost notes to fill memory)
+
+53  K Perc Drill · chorus
+    32 steps · 102 bytes
+    K for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+24 ghost notes to fill memory)
+
+54  K Perc Drill · breakdown
+    32 steps · 24 bytes
+    K as a breakdown: only the 808 slides and the snares. (+2 ghost notes to fill memory)
+
+55  L Half-Bar Snare
+    32 steps · 58 bytes
+    Snare displaced to the "a" of 3 in bar 1 and on 3 in bar 2, kick 1 and the "e" of 2, 808 high on 1 sliding low on the "and" of 3, hats skipping. (+4 ghost notes to fill memory)
+
+56  L Half-Bar Snare · ghosts
+    32 steps · 98 bytes
+    L with soft hat taps, rim ticks and ghost snares on the off-beats. (+23 ghost notes to fill memory)
+
+57  L Half-Bar Snare · fill
+    32 steps · 108 bytes
+    L, its last beat a fill: a 32nd-triplet hat roll on the beat. (+27 ghost notes to fill memory)
+
+58  L Half-Bar Snare · chorus
+    32 steps · 109 bytes
+    L for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+25 ghost notes to fill memory)
+
+59  L Half-Bar Snare · breakdown
+    32 steps · 22 bytes
+    L as a breakdown: only the 808 slides and the snares. (+2 ghost notes to fill memory)
+
+60  M Roll Drill
+    32 steps · 86 bytes
+    A 32nd snare roll on the "e" of 4 in bar 2, snare on 3, kick + 808 on 1 and the "a" of 2, hats 3-3-2 with 32nd-triplet rolls. (+5 ghost notes to fill memory)
+
+61  M Roll Drill · ghosts
+    32 steps · 128 bytes
+    M with soft hat taps, rim ticks and ghost snares on the off-beats. (+26 ghost notes to fill memory)
+
+62  M Roll Drill · fill
+    32 steps · 124 bytes
+    M, its last beat a fill: snares in 32nds into a loud snare. (+31 ghost notes to fill memory)
+
+63  M Roll Drill · chorus
+    32 steps · 128 bytes
+    M for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+28 ghost notes to fill memory)
+
+64  M Roll Drill · breakdown
+    32 steps · 28 bytes
+    M as a breakdown: only the 808 slides and the snares. (+3 ghost notes to fill memory)
+
+65  N Minimal Drill
+    32 steps · 42 bytes
+    Minimal: 808 low on 1 and sliding low on the "a" of 2, snare on 3 and the "e" of 4, hats on quarter notes with one triplet on beat 4. (+4 ghost notes to fill memory)
+
+66  N Minimal Drill · ghosts
+    32 steps · 92 bytes
+    N with soft hat taps, rim ticks and ghost snares on the off-beats. (+28 ghost notes to fill memory)
+
+67  N Minimal Drill · fill
+    32 steps · 77 bytes
+    N, its last beat a fill: an open hat on the "and". (+28 ghost notes to fill memory)
+
+68  N Minimal Drill · chorus
+    32 steps · 102 bytes
+    N for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+31 ghost notes to fill memory)
+
+69  N Minimal Drill · breakdown
+    32 steps · 28 bytes
+    N as a breakdown: only the 808 slides and the snares. (+4 ghost notes to fill memory)
+
+70  O Drill Verse
+    32 steps · 50 bytes
+    For a verse: snare on 3 and the "a" of 2 in bar 2, kick 1, the "and" of 1 and the "e" of 3, 808 under the kick with a high slide on the "and" of 4, open hat on the "and" of 2. (+4 ghost notes to fill memory)
+
+71  O Drill Verse · ghosts
+    32 steps · 84 bytes
+    O with soft hat taps, rim ticks and ghost snares on the off-beats. (+18 ghost notes to fill memory)
+
+72  O Drill Verse · fill
+    32 steps · 88 bytes
+    O, its last beat a fill: snares on the "e" and "a" (displaced). (+25 ghost notes to fill memory)
+
+73  O Drill Verse · chorus
+    32 steps · 95 bytes
+    O for the chorus: a clap on every snare-3, a 32nd-triplet hat roll on the last "and" and a tick on the "and" of 1. (+23 ghost notes to fill memory)
+
+74  O Drill Verse · breakdown
+    32 steps · 26 bytes
+    O as a breakdown: only the 808 slides and the snares. (+2 ghost notes to fill memory)
+
+75  Fill · A slide down
+    16 steps · 47 bytes
+    One bar of A (Drill) turning into the 808 high, then sliding low on the "a". (+16 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 41 bytes
+    One bar of B (UK Bounce) turning into a stop: one 808 slide on the "and". (+14 ghost notes to fill memory)
+
+77  Fill · C kick + slide
+    16 steps · 50 bytes
+    One bar of C (NY Drill) turning into kick on the "e", sliding 808 high on the "a". (+13 ghost notes to fill memory)
+
+78  Fill · D triplet hats
+    16 steps · 62 bytes
+    One bar of D (Slide Line) turning into hats in 16th triplets on every 16th. (+11 ghost notes to fill memory)
+
+79  Fill · E 32nd-triplet roll
+    16 steps · 64 bytes
+    One bar of E (Skippy Hats) turning into a 32nd-triplet hat roll on the beat. (+15 ghost notes to fill memory)
+
+80  Fill · F snare roll
+    16 steps · 52 bytes
+    One bar of F (Dark Drill) turning into snares in 32nds into a loud snare. (+16 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 41 bytes
+    One bar of G (Gliding Kick) turning into an open hat on the "and". (+14 ghost notes to fill memory)
+
+82  Fill · H snare skip
+    16 steps · 36 bytes
+    One bar of H (Stop-Start) turning into snares on the "e" and "a" (displaced). (+12 ghost notes to fill memory)
+
+83  Fill · I rim triplets
+    16 steps · 50 bytes
+    One bar of I (Clap Slide) turning into rims in triplets on the "e" and "a". (+13 ghost notes to fill memory)
+
+84  Fill · J clap triplets
+    16 steps · 56 bytes
+    One bar of J (Drill Shuffle) turning into claps in triplets on the "and". (+17 ghost notes to fill memory)
+
+85  Fill · K slide down
+    16 steps · 48 bytes
+    One bar of K (Perc Drill) turning into the 808 high, then sliding low on the "a". (+13 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 49 bytes
+    One bar of L (Half-Bar Snare) turning into a stop: one 808 slide on the "and". (+13 ghost notes to fill memory)
+
+87  Fill · M kick + slide
+    16 steps · 53 bytes
+    One bar of M (Roll Drill) turning into kick on the "e", sliding 808 high on the "a". (+15 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 36 bytes
+    The 3-3-2 hats alone with a triplet at the end.
+
+89  Intro · 808 slides
+    32 steps · 20 bytes
+    The 808 line with slides alone.
+
+90  Intro · snares
+    32 steps · 21 bytes
+    The drill snare pattern alone over a tick.
+
+91  Outro · stop
+    32 steps · 32 bytes
+    One bar of Drill, then a kick + 808 on 1.
+
+92  Outro · slide out
+    32 steps · 14 bytes
+    The 808 sliding down twice, then silence.
+
+93  Ending · snare
+    32 steps · 18 bytes
+    Snare + clap on 1 and an 808 slide on the "and" of 2, silence.
+
+94  Breakdown · slides
+    32 steps · 18 bytes
+    Only the gliding 808 and rims.
+
+95  Breakdown · hats
+    32 steps · 56 bytes
+    Hats skipping in triplets, nothing else.
+
+96  Drop
+    32 steps · 68 bytes
+    Everything: kick + 808, sliding 808s, snare on 3 and the "e" of 4, clap, triplet hats, rim ticks. (+6 ghost notes to fill memory)
+
+97  Snare study
+    32 steps · 45 bytes
+    Kick on 1, snares only: on 3, on the "a" of 2, on the "e" of 4, on the "a" of 3 — the drill placements in turn. (+13 ghost notes to fill memory)
+
+98  Glide study
+    32 steps · 84 bytes
+    The four 808 notes in turn (low, high, slide high, slide low) on every beat, snare on 3. (+40 ghost notes to fill memory)
+
+99  Hat rolls
+    32 steps · 112 bytes
+    Hats only: 3-3-2 with rolls in triplets, 32nds and 32nd triplets. (+28 ghost notes to fill memory)

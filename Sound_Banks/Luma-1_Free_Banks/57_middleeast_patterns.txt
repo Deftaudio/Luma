@@ -1,0 +1,419 @@
+Middle Eastern Grooves — 100 patterns for the Luma-1
+====================================================
+
+Middle Eastern rhythms on tuned drums (traditional rhythms, patterns written fresh): maqsum, baladi, saidi, malfuf, ayoub, wahda, fallahi, chiftetelli, masmoudi saghir and zaffa. The darbuka is in the CONGA slot (low = dum, high = tek), the tabl/davul in the TOM slot, ka strokes on the rim, the riq on the tambourine, finger cymbals on the cowbell, plus handclaps and pop versions with kick and snare.
+
+Tempo: 90–120 BPM (malfuf and fallahi faster; wahda and chiftetelli slow). Kit: 57_middleeast_kit.zip (synthesised: deep davul kick, snare, riq-jingle hi-hat loop, handclap, shaker, riq (TAMB slot), tabl (TOM slot), darbuka dum/tek (CONGA slot), finger cymbals (COWBELL slot), ka (RIMSHOT slot)).
+
+Voices: BD davul / kick · SN snare · HH jingle loop · CP handclap · CB shaker (CABASA slot) · TB riq (TAMB slot) · TH/TL tabl high/low (TOM slot) · CL darbuka dum, CH darbuka tek (CONGA slot) · CW finger cymbals (COWBELL slot) · RM ka (RIMSHOT slot)
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Maqsum
+    32 steps · 76 bytes
+    Maqsum (D T - T D - T -): darbuka dum on 1 and 3, tek on the "and" of 1, the "and" of 2 and 4; riq on the 8ths; ka strokes filling the 16ths softly. (+6 ghost notes to fill memory)
+
+01  A Maqsum · ghosts
+    32 steps · 118 bytes
+    A with soft ka strokes and soft teks between the dums. (+28 ghost notes to fill memory)
+
+02  A Maqsum · fill
+    32 steps · 129 bytes
+    A, its last beat a fill: a tek roll in 32nds. (+35 ghost notes to fill memory)
+
+03  A Maqsum · chorus
+    32 steps · 92 bytes
+    A for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+6 ghost notes to fill memory)
+
+04  A Maqsum · breakdown
+    32 steps · 64 bytes
+    A as a breakdown: the darbuka (or tabl) alone, no riq or cymbals. (+6 ghost notes to fill memory)
+
+05  B Baladi
+    32 steps · 46 bytes
+    Baladi (D D - T D - T -): two dums at the start, tek on the "and" of 2 and 4, a deep davul (kick) with the dums, riq. (+4 ghost notes to fill memory)
+
+06  B Baladi · ghosts
+    32 steps · 122 bytes
+    B with soft ka strokes and soft teks between the dums. (+42 ghost notes to fill memory)
+
+07  B Baladi · fill
+    32 steps · 139 bytes
+    B, its last beat a fill: a riq shake (12 strokes) on the beat. (+47 ghost notes to fill memory)
+
+08  B Baladi · chorus
+    32 steps · 94 bytes
+    B for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+20 ghost notes to fill memory)
+
+09  B Baladi · breakdown
+    32 steps · 28 bytes
+    B as a breakdown: the darbuka (or tabl) alone, no riq or cymbals. (+4 ghost notes to fill memory)
+
+10  C Saidi
+    32 steps · 32 bytes
+    Saidi (D T - D D - T -): tabl (TOM slot) low with the dums on 1, the "and" of 2 and 3, high on the teks; the stick feel of Upper Egypt.
+
+11  C Saidi · ghosts
+    32 steps · 96 bytes
+    C with soft ka strokes and soft teks between the dums. (+34 ghost notes to fill memory)
+
+12  C Saidi · fill
+    32 steps · 98 bytes
+    C, its last beat a fill: handclaps on the "e", "and" and "a". (+40 ghost notes to fill memory)
+
+13  C Saidi · chorus
+    32 steps · 84 bytes
+    C for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+16 ghost notes to fill memory)
+
+14  C Saidi · breakdown
+    32 steps · 20 bytes
+    C as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+15  D Maqsum Ornamented
+    32 steps · 76 bytes
+    Maqsum with ornaments: teks rolled (16th triplets) on the "and" of 2, ka in 16ths between, finger cymbals on the beats. (+6 ghost notes to fill memory)
+
+16  D Maqsum Ornamented · ghosts
+    32 steps · 102 bytes
+    D with soft ka strokes and soft teks between the dums. (+22 ghost notes to fill memory)
+
+17  D Maqsum Ornamented · fill
+    32 steps · 102 bytes
+    D, its last beat a fill: a deep davul on the "and" and "a". (+28 ghost notes to fill memory)
+
+18  D Maqsum Ornamented · chorus
+    32 steps · 100 bytes
+    D for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+6 ghost notes to fill memory)
+
+19  D Maqsum Ornamented · breakdown
+    32 steps · 72 bytes
+    D as a breakdown: the darbuka (or tabl) alone, no riq or cymbals. (+6 ghost notes to fill memory)
+
+20  E Malfuf
+    32 steps · 48 bytes
+    Malfuf (D - - T - - T -, twice per bar): dum on 1 and 3, tek on the "a" of 1, the "and" of 2, the "a" of 3, the "and" of 4 — fast and driving. (+8 ghost notes to fill memory)
+
+21  E Malfuf · ghosts
+    32 steps · 102 bytes
+    E with soft ka strokes and soft teks between the dums. (+38 ghost notes to fill memory)
+
+22  E Malfuf · fill
+    32 steps · 103 bytes
+    E, its last beat a fill: tabl high, high, low, low. (+43 ghost notes to fill memory)
+
+23  E Malfuf · chorus
+    32 steps · 92 bytes
+    E for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+24 ghost notes to fill memory)
+
+24  E Malfuf · breakdown
+    32 steps · 40 bytes
+    E as a breakdown: the darbuka (or tabl) alone, no riq or cymbals. (+8 ghost notes to fill memory)
+
+25  F Ayoub
+    32 steps · 40 bytes
+    Ayoub (D - k D T -): dum on every beat, tek on the "and" of 2 and 4, ka on the "and" of 1 and 3 — the trance rhythm of the zar. (+4 ghost notes to fill memory)
+
+26  F Ayoub · ghosts
+    32 steps · 104 bytes
+    F with soft ka strokes and soft teks between the dums. (+36 ghost notes to fill memory)
+
+27  F Ayoub · fill
+    32 steps · 106 bytes
+    F, its last beat a fill: finger cymbals on every 16th. (+41 ghost notes to fill memory)
+
+28  F Ayoub · chorus
+    32 steps · 96 bytes
+    F for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+20 ghost notes to fill memory)
+
+29  F Ayoub · breakdown
+    32 steps · 40 bytes
+    F as a breakdown: the darbuka (or tabl) alone, no riq or cymbals. (+4 ghost notes to fill memory)
+
+30  G Wahda
+    32 steps · 40 bytes
+    Wahda (D - - - T - T -): a single dum on 1 and teks on 3 and 4, then space until the next dum; riq on the 8ths; slow and spacious. (+4 ghost notes to fill memory)
+
+31  G Wahda · ghosts
+    32 steps · 116 bytes
+    G with soft ka strokes and soft teks between the dums. (+42 ghost notes to fill memory)
+
+32  G Wahda · fill
+    32 steps · 115 bytes
+    G, its last beat a fill: ka strokes in 16ths into a tek. (+45 ghost notes to fill memory)
+
+33  G Wahda · chorus
+    32 steps · 88 bytes
+    G for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+20 ghost notes to fill memory)
+
+34  G Wahda · breakdown
+    32 steps · 18 bytes
+    G as a breakdown: the darbuka (or tabl) alone, no riq or cymbals. (+1 ghost note to fill memory)
+
+35  H Fallahi
+    32 steps · 40 bytes
+    Fallahi (a fast maqsum, twice per bar): dum on 1, the "and" of 2, 3 and the "and" of 4, teks between, claps on 2 and 4.
+
+36  H Fallahi · ghosts
+    32 steps · 97 bytes
+    H with soft ka strokes and soft teks between the dums. (+31 ghost notes to fill memory)
+
+37  H Fallahi · fill
+    32 steps · 100 bytes
+    H, its last beat a fill: dum, tek, tek, dum. (+36 ghost notes to fill memory)
+
+38  H Fallahi · chorus
+    32 steps · 80 bytes
+    H for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+16 ghost notes to fill memory)
+
+39  H Fallahi · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+40  I Chiftetelli
+    32 steps · 34 bytes
+    Chiftetelli (8/4 across the two bars, slow): dum on 1, tek on the "and" of 2 and 3, dum on 1 and 2 of bar 2, tek on 3 — a slow belly-dance rhythm.
+
+41  I Chiftetelli · ghosts
+    32 steps · 114 bytes
+    I with soft ka strokes and soft teks between the dums. (+35 ghost notes to fill memory)
+
+42  I Chiftetelli · fill
+    32 steps · 110 bytes
+    I, its last beat a fill: a stop: a single dum on the beat. (+40 ghost notes to fill memory)
+
+43  I Chiftetelli · chorus
+    32 steps · 104 bytes
+    I for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+16 ghost notes to fill memory)
+
+44  I Chiftetelli · breakdown
+    32 steps · 26 bytes
+    I as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+45  J Baladi Clap
+    32 steps · 70 bytes
+    Baladi with handclaps on the teks and the davul doubling the dums, riq 16ths.
+
+46  J Baladi Clap · ghosts
+    32 steps · 86 bytes
+    J with soft ka strokes and soft teks between the dums. (+14 ghost notes to fill memory)
+
+47  J Baladi Clap · fill
+    32 steps · 96 bytes
+    J, its last beat a fill: teks in triplets on the beat and the "and". (+19 ghost notes to fill memory)
+
+48  J Baladi Clap · chorus
+    32 steps · 86 bytes
+    J for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+16 ghost notes to fill memory)
+
+49  J Baladi Clap · breakdown
+    32 steps · 20 bytes
+    J as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+50  K Saidi Darbuka
+    32 steps · 36 bytes
+    Saidi on the darbuka: dums on 1, the "and" of 2 and 3, teks on the "and" of 1 and 4, rolls (32nds) on the "and" of 4, riq.
+
+51  K Saidi Darbuka · ghosts
+    32 steps · 112 bytes
+    K with soft ka strokes and soft teks between the dums. (+38 ghost notes to fill memory)
+
+52  K Saidi Darbuka · fill
+    32 steps · 117 bytes
+    K, its last beat a fill: a tek roll in 32nds. (+42 ghost notes to fill memory)
+
+53  K Saidi Darbuka · chorus
+    32 steps · 84 bytes
+    K for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+16 ghost notes to fill memory)
+
+54  K Saidi Darbuka · breakdown
+    32 steps · 28 bytes
+    K as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+55  L Maqsum Pop
+    32 steps · 72 bytes
+    Maqsum for Arabic pop: kick with the dums, snare on the teks of 2 and 4, darbuka, riq 16ths.
+
+56  L Maqsum Pop · ghosts
+    32 steps · 88 bytes
+    L with soft ka strokes and soft teks between the dums. (+13 ghost notes to fill memory)
+
+57  L Maqsum Pop · fill
+    32 steps · 111 bytes
+    L, its last beat a fill: a riq shake (12 strokes) on the beat. (+20 ghost notes to fill memory)
+
+58  L Maqsum Pop · chorus
+    32 steps · 88 bytes
+    L for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+16 ghost notes to fill memory)
+
+59  L Maqsum Pop · breakdown
+    32 steps · 20 bytes
+    L as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+60  M Zaffa
+    32 steps · 32 bytes
+    Wedding zaffa: tabl low on 1 and 3, high on the "and" of 2 and 4, finger cymbals on every 8th, riq.
+
+61  M Zaffa · ghosts
+    32 steps · 96 bytes
+    M with soft ka strokes and soft teks between the dums. (+34 ghost notes to fill memory)
+
+62  M Zaffa · fill
+    32 steps · 94 bytes
+    M, its last beat a fill: handclaps on the "e", "and" and "a". (+38 ghost notes to fill memory)
+
+63  M Zaffa · chorus
+    32 steps · 80 bytes
+    M for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+16 ghost notes to fill memory)
+
+64  M Zaffa · breakdown
+    32 steps · 24 bytes
+    M as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+65  N Masmoudi Saghir
+    32 steps · 52 bytes
+    Masmoudi saghir (the baladi family): dum dum on 1 and its "and", tek on 2 and the "and" of 3, dum on 3, ka filling.
+
+66  N Masmoudi Saghir · ghosts
+    32 steps · 80 bytes
+    N with soft ka strokes and soft teks between the dums. (+16 ghost notes to fill memory)
+
+67  N Masmoudi Saghir · fill
+    32 steps · 84 bytes
+    N, its last beat a fill: a deep davul on the "and" and "a". (+24 ghost notes to fill memory)
+
+68  N Masmoudi Saghir · chorus
+    32 steps · 80 bytes
+    N for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4.
+
+69  N Masmoudi Saghir · breakdown
+    32 steps · 52 bytes
+    N as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+70  O Takht
+    32 steps · 68 bytes
+    Full ensemble: darbuka maqsum, tabl doubling the dums low, riq 16ths, finger cymbals on 2 and 4, handclaps on the "and" of 4.
+
+71  O Takht · ghosts
+    32 steps · 84 bytes
+    O with soft ka strokes and soft teks between the dums. (+14 ghost notes to fill memory)
+
+72  O Takht · fill
+    32 steps · 88 bytes
+    O, its last beat a fill: tabl high, high, low, low. (+18 ghost notes to fill memory)
+
+73  O Takht · chorus
+    32 steps · 84 bytes
+    O for the chorus: riq 16ths, finger cymbals on the beats and a handclap on the "and" of 4. (+16 ghost notes to fill memory)
+
+74  O Takht · breakdown
+    32 steps · 20 bytes
+    O as a breakdown: the darbuka (or tabl) alone, no riq or cymbals.
+
+75  Fill · A dum tek
+    16 steps · 54 bytes
+    One bar of A (Maqsum) turning into dum, tek, tek, dum. (+14 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 54 bytes
+    One bar of B (Baladi) turning into a stop: a single dum on the beat. (+22 ghost notes to fill memory)
+
+77  Fill · C tek triplets
+    16 steps · 58 bytes
+    One bar of C (Saidi) turning into teks in triplets on the beat and the "and". (+21 ghost notes to fill memory)
+
+78  Fill · D tek roll
+    16 steps · 60 bytes
+    One bar of D (Maqsum Ornamented) turning into a tek roll in 32nds. (+13 ghost notes to fill memory)
+
+79  Fill · E riq shake
+    16 steps · 68 bytes
+    One bar of E (Malfuf) turning into a riq shake (12 strokes) on the beat. (+20 ghost notes to fill memory)
+
+80  Fill · F claps
+    16 steps · 52 bytes
+    One bar of F (Ayoub) turning into handclaps on the "e", "and" and "a". (+20 ghost notes to fill memory)
+
+81  Fill · G davul
+    16 steps · 51 bytes
+    One bar of G (Wahda) turning into a deep davul on the "and" and "a". (+21 ghost notes to fill memory)
+
+82  Fill · H tabl run
+    16 steps · 50 bytes
+    One bar of H (Fallahi) turning into tabl high, high, low, low. (+17 ghost notes to fill memory)
+
+83  Fill · I zills
+    16 steps · 58 bytes
+    One bar of I (Chiftetelli) turning into finger cymbals on every 16th. (+19 ghost notes to fill memory)
+
+84  Fill · J ka run
+    16 steps · 49 bytes
+    One bar of J (Baladi Clap) turning into ka strokes in 16ths into a tek. (+10 ghost notes to fill memory)
+
+85  Fill · K dum tek
+    16 steps · 55 bytes
+    One bar of K (Saidi Darbuka) turning into dum, tek, tek, dum. (+21 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 45 bytes
+    One bar of L (Maqsum Pop) turning into a stop: a single dum on the beat. (+12 ghost notes to fill memory)
+
+87  Fill · M tek triplets
+    16 steps · 56 bytes
+    One bar of M (Zaffa) turning into teks in triplets on the beat and the "and". (+20 ghost notes to fill memory)
+
+88  Intro · darbuka
+    32 steps · 32 bytes
+    A darbuka call: dum, tek, tek, then a roll.
+
+89  Intro · riq
+    32 steps · 64 bytes
+    The riq alone in 16ths with accents on the beats.
+
+90  Intro · zills
+    32 steps · 32 bytes
+    Finger cymbals on the 8ths and a dum on 1.
+
+91  Outro · maqsum
+    32 steps · 38 bytes
+    One bar of Maqsum, then a dum on 1.
+
+92  Outro · riq out
+    32 steps · 24 bytes
+    Riq and dums thinning out.
+
+93  Ending · qafla
+    32 steps · 19 bytes
+    The closing phrase (qafla): dum, tek, dum on 1, the "and" of 2 and 4 of bar 1, then a dum + davul + zill on 1.
+
+94  Breakdown · ka
+    32 steps · 40 bytes
+    Only soft ka strokes and the dums.
+
+95  Breakdown · tabl
+    32 steps · 20 bytes
+    Tabl alone in the saidi.
+
+96  Darbuka solo
+    32 steps · 108 bytes
+    A darbuka solo: teks in 16ths and 32nds around the dums. (+32 ghost notes to fill memory)
+
+97  Drum duel
+    32 steps · 80 bytes
+    Darbuka and tabl trading beats: darbuka maqsum in bar 1, tabl saidi in bar 2. (+38 ghost notes to fill memory)
+
+98  Dance build
+    32 steps · 102 bytes
+    Maqsum speeding up: 8th teks, then 16ths, claps on every beat in bar 2. (+35 ghost notes to fill memory)
+
+99  Pop maqsum
+    32 steps · 88 bytes
+    Modern pop: kick 4/4, snare on 2 and 4, darbuka maqsum, riq, claps on the teks. (+16 ghost notes to fill memory)

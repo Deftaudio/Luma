@@ -1,0 +1,419 @@
+Click & Metronome Kit — 100 patterns for the Luma-1
+===================================================
+
+Practice and live-sync tools (exact: no notes added to fill memory). Clicks in 4/4 (quarters, 8ths, 16ths, 8th and 16th triplets, swung 8ths and 16ths, 2 and 4, off-beats, gap clicks, dotted 8ths, accent shifts) and in 2/4, 3/4, 5/4, 6/8, 7/8 (two groupings), 9/8 (two groupings), 11/8, 12/8, 13/8 and 7/4 — each as beats, with 8ths and with 16ths; count-ins; polyrhythm trainers (3:2, 3:4, 4:3, 2:3, 4:5, 5:4, 3:8, hemiola, tick-placed triplets); sync pulses on the RIMSHOT out (1 per 16th, 8th, beat or bar, and 8, 12, 24 and 48 per quarter, straight or swung) for gear that takes an audio clock or trigger; and practice patterns (subdivision pyramids, upbeat 16ths, gaps, displaced downbeats, claves, phrase markers). Chains 1–4 are 4-, 8-, 12- and 16-bar phrase forms, 5–6 gap practice, 7 a count-in into a phrase, 8 four bars of 16th pulses.
+
+Tempo: any tempo (the kit sets 120). Kit: 93_click_kit.zip (synthesised: accent beep, beat beep, tick hi-hat loop, clap, soft tick, tambourine, beep high/low (TOM slot), woodblock high/low (CONGA slot), bar bell (COWBELL slot), 1 ms sync pulse (RIMSHOT slot)).
+
+Voices: BD accent beep · SN beat beep · HH subdivision tick · CP clap · CB second tick (CABASA slot) · TB tambourine · TH/TL beep high/low (TOM slot) · CH/CL woodblock high/low (CONGA slot) · CW bar bell (COWBELL slot) · RM sync pulse (RIMSHOT slot: use its individual output)
+
+Pattern memory: 2780 of 7064 bytes used (4284 free).
+
+Chain 1: 95 00 00 96
+Chain 2: 95 00 00 96 95 00 00 97
+Chain 3: 95 00 00 00 95 00 00 00 95 00 00 96
+Chain 4: 95 00 00 96 95 00 00 96 95 00 00 96 95 00 00 97
+Chain 5: 00 99 00 99 00 99 00 99
+Chain 6: 00 00 99 99 00 00 99 99
+Chain 7: 54 95 00 00 96
+Chain 8: 68 68 68 68
+
+00  4/4 · quarters
+    16 steps · 8 bytes
+    The beat: a high beep on 1, beeps on 2, 3, 4.
+
+01  4/4 · quarters, no accent
+    16 steps · 8 bytes
+    The same beep on all four beats.
+
+02  4/4 · 8ths
+    16 steps · 16 bytes
+    Quarters with ticks on the "and"s.
+
+03  4/4 · 16ths
+    16 steps · 32 bytes
+    Quarters with ticks on every 16th.
+
+04  4/4 · 8th triplets
+    16 steps · 24 bytes
+    Quarters with two ticks between, three even notes per beat (tick-placed).
+
+05  4/4 · 16th triplets
+    16 steps · 48 bytes
+    Six even notes per beat: ticks (HH) on the 8th triplets, the second tick (CABASA) between them.
+
+06  4/4 · swung 8ths
+    16 steps · 16 bytes · shuffle HH 8:66%
+    Quarters with the "and"s swung (8th shuffle 66%).
+
+07  4/4 · swung 16ths 58%
+    16 steps · 32 bytes · shuffle HH 16:58%
+    Quarters with 16th ticks lightly swung.
+
+08  4/4 · swung 16ths 66%
+    16 steps · 32 bytes · shuffle HH 16:66%
+    Quarters with 16th ticks swung hard (triplet feel).
+
+09  4/4 · 2 and 4
+    16 steps · 8 bytes
+    Clicks on 2 and 4 only — play the 1 and 3 yourself.
+
+10  4/4 · off-beats only
+    16 steps · 10 bytes
+    Clicks on the "and"s only.
+
+11  4/4 · half notes
+    16 steps · 8 bytes
+    Clicks on 1 and 3.
+
+12  4/4 · bar bell
+    16 steps · 8 bytes
+    A bell on 1 of every bar and beeps on the beats.
+
+13  4/4 · one bar on, one off
+    32 steps · 14 bytes
+    Two bars: the beat for a bar, then a bar of silence — keep time through the gap.
+
+14  4/4 · three beats on, one off
+    16 steps · 8 bytes
+    The click drops beat 4.
+
+15  4/4 · beat 1 only, 2 bars
+    32 steps · 12 bytes
+    Only the first beat of each bar.
+
+16  4/4 · dotted 8ths
+    16 steps · 16 bytes
+    The beat with ticks every three 16ths across the bar (a dotted-8th grid, for delay-style parts).
+
+17  4/4 · 16th accent shift
+    32 steps · 48 bytes
+    Two bars of 16ths with the accent moving: bar 1 on the "e"s, bar 2 on the "a"s.
+
+18  2/4 · beats
+    8 steps · 4 bytes
+    2/4: a high beep on 1, beeps on the beats.
+
+19  2/4 · 8ths
+    8 steps · 8 bytes
+    2/4: the beats with ticks on every 8th.
+
+20  2/4 · 16ths
+    8 steps · 16 bytes
+    2/4: the beats with ticks on every 16th.
+
+21  3/4 · beats
+    12 steps · 6 bytes
+    3/4: a high beep on 1, beeps on the beats.
+
+22  3/4 · 8ths
+    12 steps · 12 bytes
+    3/4: the beats with ticks on every 8th.
+
+23  3/4 · 16ths
+    12 steps · 24 bytes
+    3/4: the beats with ticks on every 16th.
+
+24  5/4 (3+2) · beats
+    20 steps · 10 bytes
+    5/4 (3+2): a high beep on 1, beeps on the beats.
+
+25  5/4 (3+2) · 8ths
+    20 steps · 20 bytes
+    5/4 (3+2): the beats with ticks on every 8th.
+
+26  5/4 (3+2) · 16ths
+    20 steps · 40 bytes
+    5/4 (3+2): the beats with ticks on every 16th.
+
+27  6/8 · beats
+    12 steps · 8 bytes
+    6/8: a high beep on 1, beeps on the groups.
+
+28  6/8 · 8ths
+    12 steps · 12 bytes
+    6/8: the groups with ticks on every 8th.
+
+29  6/8 · 16ths
+    12 steps · 24 bytes
+    6/8: the groups with ticks on every 16th.
+
+30  7/8 (2+2+3) · beats
+    14 steps · 8 bytes
+    7/8 (2+2+3): a high beep on 1, beeps on the groups.
+
+31  7/8 (2+2+3) · 8ths
+    14 steps · 14 bytes
+    7/8 (2+2+3): the groups with ticks on every 8th.
+
+32  7/8 (2+2+3) · 16ths
+    14 steps · 28 bytes
+    7/8 (2+2+3): the groups with ticks on every 16th.
+
+33  7/8 (3+2+2) · beats
+    14 steps · 8 bytes
+    7/8 (3+2+2): a high beep on 1, beeps on the groups.
+
+34  7/8 (3+2+2) · 8ths
+    14 steps · 14 bytes
+    7/8 (3+2+2): the groups with ticks on every 8th.
+
+35  7/8 (3+2+2) · 16ths
+    14 steps · 28 bytes
+    7/8 (3+2+2): the groups with ticks on every 16th.
+
+36  9/8 (2+2+2+3) · beats
+    18 steps · 10 bytes
+    9/8 (2+2+2+3): a high beep on 1, beeps on the groups.
+
+37  9/8 (2+2+2+3) · 8ths
+    18 steps · 18 bytes
+    9/8 (2+2+2+3): the groups with ticks on every 8th.
+
+38  9/8 (2+2+2+3) · 16ths
+    18 steps · 36 bytes
+    9/8 (2+2+2+3): the groups with ticks on every 16th.
+
+39  9/8 (3+3+3) · beats
+    18 steps · 12 bytes
+    9/8 (3+3+3): a high beep on 1, beeps on the groups.
+
+40  9/8 (3+3+3) · 8ths
+    18 steps · 18 bytes
+    9/8 (3+3+3): the groups with ticks on every 8th.
+
+41  9/8 (3+3+3) · 16ths
+    18 steps · 36 bytes
+    9/8 (3+3+3): the groups with ticks on every 16th.
+
+42  11/8 (3+3+3+2) · beats
+    22 steps · 14 bytes
+    11/8 (3+3+3+2): a high beep on 1, beeps on the groups.
+
+43  11/8 (3+3+3+2) · 8ths
+    22 steps · 22 bytes
+    11/8 (3+3+3+2): the groups with ticks on every 8th.
+
+44  11/8 (3+3+3+2) · 16ths
+    22 steps · 44 bytes
+    11/8 (3+3+3+2): the groups with ticks on every 16th.
+
+45  12/8 · beats
+    24 steps · 16 bytes
+    12/8: a high beep on 1, beeps on the groups.
+
+46  12/8 · 8ths
+    24 steps · 24 bytes
+    12/8: the groups with ticks on every 8th.
+
+47  12/8 · 16ths
+    24 steps · 48 bytes
+    12/8: the groups with ticks on every 16th.
+
+48  13/8 (3+3+3+2+2) · beats
+    26 steps · 16 bytes
+    13/8 (3+3+3+2+2): a high beep on 1, beeps on the groups.
+
+49  13/8 (3+3+3+2+2) · 8ths
+    26 steps · 26 bytes
+    13/8 (3+3+3+2+2): the groups with ticks on every 8th.
+
+50  13/8 (3+3+3+2+2) · 16ths
+    26 steps · 52 bytes
+    13/8 (3+3+3+2+2): the groups with ticks on every 16th.
+
+51  7/4 (4+3) · beats
+    28 steps · 14 bytes
+    7/4 (4+3): a high beep on 1, beeps on the beats.
+
+52  7/4 (4+3) · 8ths
+    28 steps · 28 bytes
+    7/4 (4+3): the beats with ticks on every 8th.
+
+53  7/4 (4+3) · 16ths
+    28 steps · 56 bytes
+    7/4 (4+3): the beats with ticks on every 16th.
+
+54  Count-in · 4/4, 1 bar
+    16 steps · 8 bytes
+    The bell and three beeps, then your downbeat.
+
+55  Count-in · 4/4, 2 bars
+    32 steps · 16 bytes
+    "1 · 2 · | 1 2 3 4": half notes, then quarters.
+
+56  Count-in · 3/4, 2 bars
+    24 steps · 12 bytes
+    Two bars of 3/4: 1 · · | 1 2 3.
+
+57  Count-in · 6/8, 2 bars
+    24 steps · 24 bytes
+    Two bars of 6/8 on the dotted beats.
+
+58  Count-in · claps
+    16 steps · 8 bytes
+    Claps on 2 and 4 with the accent beep on 1.
+
+59  Count-in · swing
+    32 steps · 18 bytes · shuffle HH 8:66%
+    Two bars: 2 and 4 on the beep, a swung pickup on the "and" of 4.
+
+60  Polyrhythm · 3 against 2
+    16 steps · 18 bytes
+    Half a bar repeated: beeps on the beats (2), the woodblock in quarter-note triplets (3), tick-placed.
+
+61  Polyrhythm · 3 against 4
+    16 steps · 13 bytes
+    One bar: beeps on the four beats, the woodblock in half-note triplets (3 per bar).
+
+62  Polyrhythm · 4 against 3
+    12 steps · 13 bytes
+    One bar of 3/4: beeps on the beats (3), the woodblock every three 16ths (4).
+
+63  Polyrhythm · 2 against 3
+    12 steps · 9 bytes
+    One bar of 3/4: beeps on the beats (3), the woodblock on 1 and halfway (2).
+
+64  Polyrhythm · 4 against 5
+    20 steps · 17 bytes
+    One bar of 5/4: beeps on the five beats, the woodblock every five 16ths (4).
+
+65  Polyrhythm · 5 against 4
+    20 steps · 17 bytes
+    Five-step beeps against the 4/4 beat over a bar of 20 16ths (the woodblock on the 4/4 beats, the beep every four).
+
+66  Polyrhythm · 3 against 8
+    32 steps · 25 bytes
+    Two bars: the beat beeps, the low woodblock in dotted quarters (every six 16ths).
+
+67  Polyrhythm · hemiola
+    24 steps · 18 bytes
+    Two bars of 6/8: the woodblock on the two dotted beats, the beep on three quarter notes.
+
+68  Sync · 1 per 16th
+    16 steps · 32 bytes
+    A pulse on every 16th (4 per quarter).
+
+69  Sync · 1 per 8th
+    16 steps · 16 bytes
+    A pulse on every 8th (2 per quarter).
+
+70  Sync · 1 per quarter
+    16 steps · 8 bytes
+    A pulse on every beat.
+
+71  Sync · 1 per bar
+    16 steps · 6 bytes
+    A pulse on 1 of every bar.
+
+72  Sync · 8 per quarter
+    16 steps · 64 bytes
+    Two pulses per 16th (32nds): 8 per quarter.
+
+73  Sync · 12 per quarter
+    16 steps · 96 bytes
+    Three pulses per 16th: 12 per quarter.
+
+74  Sync · 24 per quarter
+    16 steps · 192 bytes
+    Six pulses per 16th: 24 per quarter (24 PPQN).
+
+75  Sync · 48 per quarter
+    16 steps · 384 bytes
+    Twelve pulses per 16th: one per Luma-1 tick, 48 per quarter (48 PPQN).
+
+76  Sync · 16ths + bar bell
+    16 steps · 33 bytes
+    A pulse on every 16th (RIMSHOT out) and the bell on 1 (COWBELL out) as a bar marker.
+
+77  Sync · 24 PPQN + beat beep
+    16 steps · 192 bytes
+    24 pulses per quarter on the RIMSHOT out, beeps on the beats to listen to.
+
+78  Sync · swung 16ths
+    16 steps · 32 bytes · shuffle RM 16:58%
+    A pulse on every 16th with 58% shuffle, to swing a sequencer that steps on each pulse.
+
+79  Sync · swung 16ths 66%
+    16 steps · 32 bytes · shuffle RM 16:66%
+    A pulse on every 16th with 66% shuffle.
+
+80  Practice · subdivision pyramid
+    16 steps · 20 bytes
+    Each beat a different subdivision: 1 note, 2, 3 (tick-placed), 4.
+
+81  Practice · 8ths to triplets
+    32 steps · 40 bytes
+    Two bars: 8th ticks, then 8th triplets.
+
+82  Practice · triplets to 16ths
+    32 steps · 56 bytes
+    Two bars: 8th triplets, then 16ths.
+
+83  Practice · upbeat 16ths
+    16 steps · 16 bytes
+    Beats and the "a" of each beat only.
+
+84  Practice · "e" 16ths
+    16 steps · 16 bytes
+    Beats and the "e" of each beat only.
+
+85  Practice · gap 2 of 4
+    32 steps · 16 bytes
+    Two bars: the beat in bar 1, beats 1 and 2 only in bar 2.
+
+86  Practice · gap 3 of 4
+    32 steps · 14 bytes
+    Two bars: the beat in bar 1, beat 1 only in bar 2.
+
+87  Practice · displaced 1
+    16 steps · 10 bytes
+    The accent beep on the "and" of 4 — hear the bar start early.
+
+88  Practice · half-time feel
+    16 steps · 9 bytes
+    Beeps on 1 and 3, the clap on 3 only (half-time backbeat).
+
+89  Practice · double-time feel
+    16 steps · 20 bytes
+    Beeps on every 8th, the clap on every "and".
+
+90  Practice · son clave 3-2
+    16 steps · 16 bytes
+    Son clave, 3-2, on the woodblock, beeps on the beats.
+
+91  Practice · son clave 2-3
+    16 steps · 16 bytes
+    Son clave, 2-3, on the woodblock, beeps on the beats.
+
+92  Practice · rumba clave 3-2
+    16 steps · 16 bytes
+    Rumba clave, 3-2, on the woodblock, beeps on the beats.
+
+93  Practice · bossa clave
+    32 steps · 31 bytes
+    A bossa nova clave over two bars on the woodblock.
+
+94  Practice · shuffle quarters
+    16 steps · 16 bytes
+    Quarters with the swung "and" (12/8 feel) on the tick.
+
+95  Practice · 4-bar phrase marker
+    16 steps · 9 bytes
+    Use in chain 1: the bell starts each 4-bar phrase.
+
+96  Practice · bar 4 turnaround
+    16 steps · 10 bytes
+    Use as the 4th bar: the beat with claps on the "and" of 4 (a turnaround cue).
+
+97  Practice · bar 8 cue
+    16 steps · 12 bytes
+    Use as the 8th bar: beeps on every 8th in the second half, a cue that the phrase turns.
+
+98  Practice · stop on 1
+    16 steps · 6 bytes
+    Only the accent beep on 1, for stop-time practice.
+
+99  Practice · silence bar
+    16 steps · 6 bytes
+    One bar of silence, for longer gaps in a chain.

@@ -1,0 +1,419 @@
+Funk Drum Machine — 100 patterns for the Luma-1
+===============================================
+
+Funk on a drum machine (written fresh): tight 16th hats with accents, the snare on 2 and 4 surrounded by ghost notes played as soft (low-velocity) snare hits, syncopated kicks, open-hat accents, linear patterns, cowbell and congas.
+
+Tempo: 96–112 BPM. Kit: 58_funk_kit.zip (synthesised: tight dry kick, cracking snare (sounds good soft for ghosts), crisp hi-hat loop, clap, shaker, tambourine, toms, congas, cowbell, rim).
+
+Voices: BD kick · SN snare (soft = ghost) · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Funk Machine
+    32 steps · 72 bytes
+    The template: tight 16th hats accented on the 8ths, snare on 2 and 4 with soft ghost snares on the "e" of 2 and the "a" of 3, kick on 1, the "and" of 1 and the "a" of 2 and the "and" of 3. (+4 ghost notes to fill memory)
+
+01  A Funk Machine · ghosts
+    32 steps · 84 bytes
+    A with more ghost snares and soft kicks. (+10 ghost notes to fill memory)
+
+02  A Funk Machine · fill
+    32 steps · 90 bytes
+    A, its last beat a fill: ghost snares into a loud one on the "a". (+13 ghost notes to fill memory)
+
+03  A Funk Machine · chorus
+    32 steps · 100 bytes
+    A for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+14 ghost notes to fill memory)
+
+04  A Funk Machine · breakdown
+    32 steps · 72 bytes
+    A as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+05  B Ghost Pocket
+    32 steps · 56 bytes
+    Ghost snares on almost every free 16th around the backbeat, kick 1 and the "and" of 3, hats 8ths — the low-velocity snare as a groove of its own. (+4 ghost notes to fill memory)
+
+06  B Ghost Pocket · ghosts
+    32 steps · 76 bytes
+    B with more ghost snares and soft kicks. (+13 ghost notes to fill memory)
+
+07  B Ghost Pocket · fill
+    32 steps · 78 bytes
+    B, its last beat a fill: kick, snare, kick, snare. (+13 ghost notes to fill memory)
+
+08  B Ghost Pocket · chorus
+    32 steps · 84 bytes
+    B for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+14 ghost notes to fill memory)
+
+09  B Ghost Pocket · breakdown
+    32 steps · 56 bytes
+    B as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+10  C Open Hat Funk
+    32 steps · 72 bytes
+    Open hat on the "and" of 2 and 4, kick 1, the "a" of 1 and the "and" of 3, snare 2/4 with a ghost before 4. (+4 ghost notes to fill memory)
+
+11  C Open Hat Funk · ghosts
+    32 steps · 84 bytes
+    C with more ghost snares and soft kicks. (+10 ghost notes to fill memory)
+
+12  C Open Hat Funk · fill
+    32 steps · 92 bytes
+    C, its last beat a fill: a 32nd snare drag. (+15 ghost notes to fill memory)
+
+13  C Open Hat Funk · chorus
+    32 steps · 102 bytes
+    C for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+15 ghost notes to fill memory)
+
+14  C Open Hat Funk · breakdown
+    32 steps · 72 bytes
+    C as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+15  D Syncopated Kick
+    32 steps · 72 bytes
+    A busy syncopated kick (1, the "e" of 2, the "and" of 3, the "e" and "a" of 4), snare 2/4 with ghosts on the "a"s, 16th hats. (+4 ghost notes to fill memory)
+
+16  D Syncopated Kick · ghosts
+    32 steps · 84 bytes
+    D with more ghost snares and soft kicks. (+9 ghost notes to fill memory)
+
+17  D Syncopated Kick · fill
+    32 steps · 85 bytes
+    D, its last beat a fill: claps on the "and" and "a". (+13 ghost notes to fill memory)
+
+18  D Syncopated Kick · chorus
+    32 steps · 98 bytes
+    D for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+13 ghost notes to fill memory)
+
+19  D Syncopated Kick · breakdown
+    32 steps · 72 bytes
+    D as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+20  E Linear Funk
+    32 steps · 52 bytes
+    Linear: kick, snare and hat never on the same 16th — kick on 1 and the "a" of 2, snare on 2, 4 and ghosts, hats filling every other 16th. (+4 ghost notes to fill memory)
+
+21  E Linear Funk · ghosts
+    32 steps · 70 bytes
+    E with more ghost snares and soft kicks. (+11 ghost notes to fill memory)
+
+22  E Linear Funk · fill
+    32 steps · 78 bytes
+    E, its last beat a fill: toms high, high, low, low. (+17 ghost notes to fill memory)
+
+23  E Linear Funk · chorus
+    32 steps · 86 bytes
+    E for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+15 ghost notes to fill memory)
+
+24  E Linear Funk · breakdown
+    32 steps · 50 bytes
+    E as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+25  F Cowbell Funk
+    32 steps · 56 bytes
+    Cowbell on the 8ths over a kick on 1, the "and" of 2 and the "a" of 3, snare 2/4 with a ghost on the "e" of 4. (+4 ghost notes to fill memory)
+
+26  F Cowbell Funk · ghosts
+    32 steps · 82 bytes
+    F with more ghost snares and soft kicks. (+11 ghost notes to fill memory)
+
+27  F Cowbell Funk · fill
+    32 steps · 85 bytes
+    F, its last beat a fill: a stop: just the hats. (+18 ghost notes to fill memory)
+
+28  F Cowbell Funk · chorus
+    32 steps · 84 bytes
+    F for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+18 ghost notes to fill memory)
+
+29  F Cowbell Funk · breakdown
+    32 steps · 28 bytes
+    F as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+30  G Second-Line Funk
+    32 steps · 72 bytes
+    A New Orleans tilt: snare ghosts in a street-beat line, kick 1 and the "a" of 2 and 3, hats 8ths, tambourine on the beats. (+4 ghost notes to fill memory)
+
+31  G Second-Line Funk · ghosts
+    32 steps · 82 bytes
+    G with more ghost snares and soft kicks. (+9 ghost notes to fill memory)
+
+32  G Second-Line Funk · fill
+    32 steps · 83 bytes
+    G, its last beat a fill: congas high, low, high, low. (+11 ghost notes to fill memory)
+
+33  G Second-Line Funk · chorus
+    32 steps · 90 bytes
+    G for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+9 ghost notes to fill memory)
+
+34  G Second-Line Funk · breakdown
+    32 steps · 64 bytes
+    G as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+35  H Clap Funk
+    32 steps · 72 bytes
+    Clap doubling the snare on 2 and 4, ghost snares between, kick 1 and the "and" of 1 and 3, 16th hats. (+4 ghost notes to fill memory)
+
+36  H Clap Funk · ghosts
+    32 steps · 82 bytes
+    H with more ghost snares and soft kicks. (+9 ghost notes to fill memory)
+
+37  H Clap Funk · fill
+    32 steps · 82 bytes
+    H, its last beat a fill: snare on every 16th, loud on the "and". (+9 ghost notes to fill memory)
+
+38  H Clap Funk · chorus
+    32 steps · 94 bytes
+    H for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+11 ghost notes to fill memory)
+
+39  H Clap Funk · breakdown
+    32 steps · 72 bytes
+    H as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+40  I Drop Kick
+    32 steps · 72 bytes
+    The kick drops on the "a"s (the "a" of 1 and 3) after a 1 and 3, snare 2/4 with ghosts, hats 16ths with an open one on the last "and". (+4 ghost notes to fill memory)
+
+41  I Drop Kick · ghosts
+    32 steps · 82 bytes
+    I with more ghost snares and soft kicks. (+9 ghost notes to fill memory)
+
+42  I Drop Kick · fill
+    32 steps · 86 bytes
+    I, its last beat a fill: an open hat on the "and". (+14 ghost notes to fill memory)
+
+43  I Drop Kick · chorus
+    32 steps · 98 bytes
+    I for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+13 ghost notes to fill memory)
+
+44  I Drop Kick · breakdown
+    32 steps · 72 bytes
+    I as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+45  J Conga Funk
+    32 steps · 68 bytes
+    Congas in 16ths (high on the "e"s, low on the "a"s), kick 1 and the "and" of 3, snare 2/4, hats 8ths. (+4 ghost notes to fill memory)
+
+46  J Conga Funk · ghosts
+    32 steps · 90 bytes
+    J with more ghost snares and soft kicks. (+16 ghost notes to fill memory)
+
+47  J Conga Funk · fill
+    32 steps · 86 bytes
+    J, its last beat a fill: cowbell on the "e" and "a". (+22 ghost notes to fill memory)
+
+48  J Conga Funk · chorus
+    32 steps · 98 bytes
+    J for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+22 ghost notes to fill memory)
+
+49  J Conga Funk · breakdown
+    32 steps · 40 bytes
+    J as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+50  K Half-Time Funk
+    32 steps · 68 bytes
+    Half-time: snare on 3 only with ghosts all around, kick 1, the "and" of 1 and the "a" of 3, 16th hats. (+2 ghost notes to fill memory)
+
+51  K Half-Time Funk · ghosts
+    32 steps · 70 bytes
+    K with more ghost snares and soft kicks. (+3 ghost notes to fill memory)
+
+52  K Half-Time Funk · fill
+    32 steps · 72 bytes
+    K, its last beat a fill: ghost snares into a loud one on the "a". (+4 ghost notes to fill memory)
+
+53  K Half-Time Funk · chorus
+    32 steps · 82 bytes
+    K for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+3 ghost notes to fill memory)
+
+54  K Half-Time Funk · breakdown
+    32 steps · 68 bytes
+    K as a breakdown: only the hats and the ghost snares. (+2 ghost notes to fill memory)
+
+55  L Stutter Funk
+    32 steps · 76 bytes
+    Ghost snares stuttering in 32nds on the "a" of 2, kick 1, the "and" of 2 and 3, snare 2/4, hats 16ths. (+4 ghost notes to fill memory)
+
+56  L Stutter Funk · ghosts
+    32 steps · 86 bytes
+    L with more ghost snares and soft kicks. (+9 ghost notes to fill memory)
+
+57  L Stutter Funk · fill
+    32 steps · 98 bytes
+    L, its last beat a fill: kick, snare, kick, snare. (+15 ghost notes to fill memory)
+
+58  L Stutter Funk · chorus
+    32 steps · 106 bytes
+    L for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+15 ghost notes to fill memory)
+
+59  L Stutter Funk · breakdown
+    32 steps · 76 bytes
+    L as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+60  M Rim Funk
+    32 steps · 56 bytes
+    Rim clicks on the "e"s answering the hats, kick 1, the "a" of 1 and the "and" of 3, snare on 4 only with a ghost on 2. (+2 ghost notes to fill memory)
+
+61  M Rim Funk · ghosts
+    32 steps · 76 bytes
+    M with more ghost snares and soft kicks. (+9 ghost notes to fill memory)
+
+62  M Rim Funk · fill
+    32 steps · 78 bytes
+    M, its last beat a fill: a 32nd snare drag. (+13 ghost notes to fill memory)
+
+63  M Rim Funk · chorus
+    32 steps · 88 bytes
+    M for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+13 ghost notes to fill memory)
+
+64  M Rim Funk · breakdown
+    32 steps · 52 bytes
+    M as a breakdown: only the hats and the ghost snares. (+2 ghost notes to fill memory)
+
+65  N Tom Funk
+    32 steps · 52 bytes
+    Toms answer on the "a" of 2 (high) and the "and"–"a" of 4 (low), kick 1 and the "and" of 3, snare 2/4 with ghosts. (+4 ghost notes to fill memory)
+
+66  N Tom Funk · ghosts
+    32 steps · 78 bytes
+    N with more ghost snares and soft kicks. (+14 ghost notes to fill memory)
+
+67  N Tom Funk · fill
+    32 steps · 74 bytes
+    N, its last beat a fill: claps on the "and" and "a". (+18 ghost notes to fill memory)
+
+68  N Tom Funk · chorus
+    32 steps · 86 bytes
+    N for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+20 ghost notes to fill memory)
+
+69  N Tom Funk · breakdown
+    32 steps · 40 bytes
+    N as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+70  O Full Funk
+    32 steps · 80 bytes
+    Everything: syncopated kick, snare 2/4 with ghosts, 16th hats with open accents, cowbell on the "and"s, clap on 4. (+4 ghost notes to fill memory)
+
+71  O Full Funk · ghosts
+    32 steps · 90 bytes
+    O with more ghost snares and soft kicks. (+9 ghost notes to fill memory)
+
+72  O Full Funk · fill
+    32 steps · 91 bytes
+    O, its last beat a fill: toms high, high, low, low. (+11 ghost notes to fill memory)
+
+73  O Full Funk · chorus
+    32 steps · 90 bytes
+    O for the chorus: a tambourine on the off-beats, a clap on 2 and 4 and a cowbell on the last "and". (+9 ghost notes to fill memory)
+
+74  O Full Funk · breakdown
+    32 steps · 72 bytes
+    O as a breakdown: only the hats and the ghost snares. (+4 ghost notes to fill memory)
+
+75  Fill · A snare 16ths
+    16 steps · 44 bytes
+    One bar of A (Funk Machine) turning into snare on every 16th, loud on the "and". (+6 ghost notes to fill memory)
+
+76  Fill · B open hat
+    16 steps · 34 bytes
+    One bar of B (Ghost Pocket) turning into an open hat on the "and". (+6 ghost notes to fill memory)
+
+77  Fill · C cowbell
+    16 steps · 42 bytes
+    One bar of C (Open Hat Funk) turning into cowbell on the "e" and "a". (+8 ghost notes to fill memory)
+
+78  Fill · D ghost run
+    16 steps · 44 bytes
+    One bar of D (Syncopated Kick) turning into ghost snares into a loud one on the "a". (+6 ghost notes to fill memory)
+
+79  Fill · E kick + snare
+    16 steps · 40 bytes
+    One bar of E (Linear Funk) turning into kick, snare, kick, snare. (+8 ghost notes to fill memory)
+
+80  Fill · F snare drag
+    16 steps · 43 bytes
+    One bar of F (Cowbell Funk) turning into a 32nd snare drag. (+10 ghost notes to fill memory)
+
+81  Fill · G clap pair
+    16 steps · 40 bytes
+    One bar of G (Second-Line Funk) turning into claps on the "and" and "a". (+7 ghost notes to fill memory)
+
+82  Fill · H tom run
+    16 steps · 40 bytes
+    One bar of H (Clap Funk) turning into toms high, high, low, low. (+5 ghost notes to fill memory)
+
+83  Fill · I stop
+    16 steps · 48 bytes
+    One bar of I (Drop Kick) turning into a stop: just the hats. (+8 ghost notes to fill memory)
+
+84  Fill · J conga run
+    16 steps · 43 bytes
+    One bar of J (Conga Funk) turning into congas high, low, high, low. (+10 ghost notes to fill memory)
+
+85  Fill · K snare 16ths
+    16 steps · 38 bytes
+    One bar of K (Half-Time Funk) turning into snare on every 16th, loud on the "and". (+3 ghost notes to fill memory)
+
+86  Fill · L open hat
+    16 steps · 44 bytes
+    One bar of L (Stutter Funk) turning into an open hat on the "and". (+8 ghost notes to fill memory)
+
+87  Fill · M cowbell
+    16 steps · 38 bytes
+    One bar of M (Rim Funk) turning into cowbell on the "e" and "a". (+8 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 64 bytes
+    16th hats alone.
+
+89  Intro · ghosts
+    32 steps · 36 bytes
+    Ghost snares and a kick on 1.
+
+90  Intro · break
+    32 steps · 44 bytes
+    A one-bar break, then the groove.
+
+91  Outro · funk
+    32 steps · 38 bytes
+    One bar of Funk Machine, then a hit on 1.
+
+92  Outro · hats out
+    32 steps · 50 bytes
+    Hats and ghosts, thinning out.
+
+93  Ending · hits
+    32 steps · 14 bytes
+    Band hits on 1, the "and" of 2 and the "a" of 3, then 1.
+
+94  Breakdown · kick + hat
+    32 steps · 64 bytes
+    Kick and hats only.
+
+95  Breakdown · congas
+    32 steps · 60 bytes
+    Congas and cowbell.
+
+96  Drum break
+    32 steps · 76 bytes
+    A breakbeat-style funk break: kick 1, the "and" of 1 and the "and" of 3; snare 2 and the "e" of 4; ghosts. (+14 ghost notes to fill memory)
+
+97  Hat solo
+    32 steps · 98 bytes
+    Hats with open accents in 3s over the bar, kick on 1. (+17 ghost notes to fill memory)
+
+98  Machine funk
+    32 steps · 98 bytes
+    Pure drum machine: everything at one level — kick, snare 2/4, 16th hats, clap on 4. (+17 ghost notes to fill memory)
+
+99  Shuffle funk
+    32 steps · 122 bytes · shuffle HH 16:58%, SN 16:58%, BD 16:58%
+    Swung (58%) 16ths: hats, ghosts and kick shuffled. (+29 ghost notes to fill memory)

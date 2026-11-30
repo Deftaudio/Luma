@@ -1,0 +1,419 @@
+Detroit Techno — 100 patterns for the Luma-1
+============================================
+
+Cold, minimal hits with syncopated rims and claps, after late-80s / early-90s Detroit techno (written fresh): a steady four-on-the-floor kick under rims in 3-3-2 lines, claps on unexpected 16ths, metallic pings and synth zaps — leaving room for strings and pads.
+
+Tempo: 122–135 BPM. Kit: 29_detroit_kit.zip (synthesised, cold and clean: tight kick, thin snare, metallic hi-hat loop, dry clap, shaker, tambourine, synth tom, synth zap (CONGA slot), metallic ping (COWBELL slot), rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL synth tom · CH/CL synth zap (CONGA slot) · CW metallic ping (COWBELL slot) · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Motor City
+    32 steps · 42 bytes
+    The template: kick 4/4, rims in a syncopated 3-3-2 line (1, "a" of 1, "and" of 2 …), a clap on 4 only, off-beat open hats.
+
+01  A Motor City · ghosts
+    32 steps · 92 bytes
+    A with soft rims and claps off the grid, a tick or two late. (+19 ghost notes to fill memory)
+
+02  A Motor City · fill
+    32 steps · 103 bytes
+    A, its last beat a fill: a 32nd rim roll. (+25 ghost notes to fill memory)
+
+03  A Motor City · chorus
+    32 steps · 107 bytes
+    A for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+04  A Motor City · breakdown
+    32 steps · 36 bytes
+    A as a breakdown: the rims, claps and hats only.
+
+05  B Cold Clap
+    32 steps · 68 bytes
+    Claps syncopated on the "e" of 2 and the "a" of 3, kick 4/4, closed 16th hats with soft "e"s and "a"s.
+
+06  B Cold Clap · ghosts
+    32 steps · 103 bytes
+    B with soft rims and claps off the grid, a tick or two late. (+13 ghost notes to fill memory)
+
+07  B Cold Clap · fill
+    32 steps · 102 bytes
+    B, its last beat a fill: zaps high, low, high, low. (+19 ghost notes to fill memory)
+
+08  B Cold Clap · chorus
+    32 steps · 108 bytes
+    B for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+09  B Cold Clap · breakdown
+    32 steps · 68 bytes
+    B as a breakdown: the rims, claps and hats only.
+
+10  C Machine Soul
+    32 steps · 44 bytes
+    Kick 4/4, clap on 2 and 4, rims on the "e" of 1 and the "and" of 3, metallic ping (COWBELL slot) on the "a" of 4, off-beat hats.
+
+11  C Machine Soul · ghosts
+    32 steps · 91 bytes
+    C with soft rims and claps off the grid, a tick or two late. (+19 ghost notes to fill memory)
+
+12  C Machine Soul · fill
+    32 steps · 85 bytes
+    C, its last beat a fill: an open hat on the beat. (+25 ghost notes to fill memory)
+
+13  C Machine Soul · chorus
+    32 steps · 106 bytes
+    C for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+14  C Machine Soul · breakdown
+    32 steps · 34 bytes
+    C as a breakdown: the rims, claps and hats only.
+
+15  D Strings Beat
+    32 steps · 38 bytes
+    Sparse for strings and pads: kick 4/4, rim on the "a" of 2, clap on 4, 8th hats closed.
+
+16  D Strings Beat · ghosts
+    32 steps · 72 bytes
+    D with soft rims and claps off the grid, a tick or two late. (+13 ghost notes to fill memory)
+
+17  D Strings Beat · fill
+    32 steps · 79 bytes
+    D, its last beat a fill: kicks on the beat and the "a". (+21 ghost notes to fill memory)
+
+18  D Strings Beat · chorus
+    32 steps · 105 bytes
+    D for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+19  D Strings Beat · breakdown
+    32 steps · 38 bytes
+    D as a breakdown: the rims, claps and hats only.
+
+20  E Syncopator
+    32 steps · 56 bytes
+    Rims and claps interlock in 16ths (rims on the "e"s, claps on the "a" of 2 and 4), kick 4/4, open hat on the "and"s.
+
+21  E Syncopator · ghosts
+    32 steps · 99 bytes
+    E with soft rims and claps off the grid, a tick or two late. (+19 ghost notes to fill memory)
+
+22  E Syncopator · fill
+    32 steps · 97 bytes
+    E, its last beat a fill: toms high, low, low. (+25 ghost notes to fill memory)
+
+23  E Syncopator · chorus
+    32 steps · 105 bytes
+    E for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+24  E Syncopator · breakdown
+    32 steps · 42 bytes
+    E as a breakdown: the rims, claps and hats only.
+
+25  F Hi-Tech
+    32 steps · 70 bytes
+    Kick 4/4 with an extra on the "a" of 4, clap 2/4, 16th hats accented on the off-beats, synth zap (CONGA slot) high on the "e" of 3.
+
+26  F Hi-Tech · ghosts
+    32 steps · 106 bytes
+    F with soft rims and claps off the grid, a tick or two late. (+13 ghost notes to fill memory)
+
+27  F Hi-Tech · fill
+    32 steps · 100 bytes
+    F, its last beat a fill: metallic pings on the "e" and "a". (+19 ghost notes to fill memory)
+
+28  F Hi-Tech · chorus
+    32 steps · 106 bytes
+    F for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+29  F Hi-Tech · breakdown
+    32 steps · 68 bytes
+    F as a breakdown: the rims, claps and hats only.
+
+30  G Robot Rims
+    32 steps · 50 bytes
+    Rims in 16th triplets on the "and" of 2 and 4, kick 4/4, clap on 2, closed 8th hats.
+
+31  G Robot Rims · ghosts
+    32 steps · 85 bytes
+    G with soft rims and claps off the grid, a tick or two late. (+13 ghost notes to fill memory)
+
+32  G Robot Rims · fill
+    32 steps · 88 bytes
+    G, its last beat a fill: a 32nd clap ratchet on the "a". (+22 ghost notes to fill memory)
+
+33  G Robot Rims · chorus
+    32 steps · 119 bytes
+    G for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+34  G Robot Rims · breakdown
+    32 steps · 50 bytes
+    G as a breakdown: the rims, claps and hats only.
+
+35  H Night Drive
+    32 steps · 68 bytes
+    Long and steady: kick 4/4, clap on 2 and 4, shaker 16ths, a rim on the "e" of 4, off-beat hats.
+
+36  H Night Drive · ghosts
+    32 steps · 105 bytes
+    H with soft rims and claps off the grid, a tick or two late. (+14 ghost notes to fill memory)
+
+37  H Night Drive · fill
+    32 steps · 102 bytes
+    H, its last beat a fill: claps on the "and" and "a". (+21 ghost notes to fill memory)
+
+38  H Night Drive · chorus
+    32 steps · 104 bytes
+    H for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+39  H Night Drive · breakdown
+    32 steps · 30 bytes
+    H as a breakdown: the rims, claps and hats only.
+
+40  I Bell Pulse
+    32 steps · 50 bytes
+    Metallic pings (COWBELL slot) on a 3-3-2 pulse, kick 4/4, clap on 4, closed hats on the off-beats.
+
+41  I Bell Pulse · ghosts
+    32 steps · 92 bytes
+    I with soft rims and claps off the grid, a tick or two late. (+15 ghost notes to fill memory)
+
+42  I Bell Pulse · fill
+    32 steps · 89 bytes
+    I, its last beat a fill: a stop: just the kick. (+22 ghost notes to fill memory)
+
+43  I Bell Pulse · chorus
+    32 steps · 111 bytes
+    I for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+15 ghost notes to fill memory)
+
+44  I Bell Pulse · breakdown
+    32 steps · 40 bytes
+    I as a breakdown: the rims, claps and hats only.
+
+45  J Clap Shift
+    32 steps · 66 bytes
+    The clap shifts each bar (on 2 in bar 1, on the "a" of 2 in bar 2), kick 4/4, rims on the "and" of 3, 16th hats.
+
+46  J Clap Shift · ghosts
+    32 steps · 102 bytes
+    J with soft rims and claps off the grid, a tick or two late. (+13 ghost notes to fill memory)
+
+47  J Clap Shift · fill
+    32 steps · 101 bytes
+    J, its last beat a fill: rims in 16th triplets on the beat. (+19 ghost notes to fill memory)
+
+48  J Clap Shift · chorus
+    32 steps · 106 bytes
+    J for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+49  J Clap Shift · breakdown
+    32 steps · 66 bytes
+    J as a breakdown: the rims, claps and hats only.
+
+50  K Tom Signal
+    32 steps · 44 bytes
+    Toms signal on the "a" of 1 (high) and the "e" of 4 (low), kick 4/4, clap 2/4, off-beat hats.
+
+51  K Tom Signal · ghosts
+    32 steps · 89 bytes
+    K with soft rims and claps off the grid, a tick or two late. (+19 ghost notes to fill memory)
+
+52  K Tom Signal · fill
+    32 steps · 98 bytes
+    K, its last beat a fill: a 32nd rim roll. (+25 ghost notes to fill memory)
+
+53  K Tom Signal · chorus
+    32 steps · 109 bytes
+    K for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+54  K Tom Signal · breakdown
+    32 steps · 26 bytes
+    K as a breakdown: the rims, claps and hats only.
+
+55  L Minimal Detroit
+    32 steps · 24 bytes
+    Just the kick 4/4, a rim on the "a" of 3 and a clap on the "e" of 4 — the coldest version.
+
+56  L Minimal Detroit · ghosts
+    32 steps · 70 bytes
+    L with soft rims and claps off the grid, a tick or two late. (+19 ghost notes to fill memory)
+
+57  L Minimal Detroit · fill
+    32 steps · 74 bytes
+    L, its last beat a fill: zaps high, low, high, low. (+25 ghost notes to fill memory)
+
+58  L Minimal Detroit · chorus
+    32 steps · 107 bytes
+    L for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+59  L Minimal Detroit · breakdown
+    32 steps · 18 bytes
+    L as a breakdown: the rims, claps and hats only.
+
+60  M Electric Rims
+    32 steps · 44 bytes
+    Rims ratcheted in 32nds on the "a" of 2, kick 4/4, claps on 2 and 4, open hats.
+
+61  M Electric Rims · ghosts
+    32 steps · 92 bytes
+    M with soft rims and claps off the grid, a tick or two late. (+19 ghost notes to fill memory)
+
+62  M Electric Rims · fill
+    32 steps · 89 bytes
+    M, its last beat a fill: an open hat on the beat. (+25 ghost notes to fill memory)
+
+63  M Electric Rims · chorus
+    32 steps · 109 bytes
+    M for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+64  M Electric Rims · breakdown
+    32 steps · 34 bytes
+    M as a breakdown: the rims, claps and hats only.
+
+65  N Broken Detroit
+    32 steps · 68 bytes
+    Broken kick (1, "and" of 2, "e" of 3, 4), clap on 2 and 4, rims on the "a"s, 16th hats.
+
+66  N Broken Detroit · ghosts
+    32 steps · 106 bytes
+    N with soft rims and claps off the grid, a tick or two late. (+13 ghost notes to fill memory)
+
+67  N Broken Detroit · fill
+    32 steps · 100 bytes
+    N, its last beat a fill: kicks on the beat and the "a". (+19 ghost notes to fill memory)
+
+68  N Broken Detroit · chorus
+    32 steps · 107 bytes
+    N for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+69  N Broken Detroit · breakdown
+    32 steps · 68 bytes
+    N as a breakdown: the rims, claps and hats only.
+
+70  O Zap Line
+    32 steps · 58 bytes
+    Synth zaps (CONGA slot) play a line on the "e"s and "a"s, high and low, kick 4/4, clap on 4, off-beat hats.
+
+71  O Zap Line · ghosts
+    32 steps · 102 bytes
+    O with soft rims and claps off the grid, a tick or two late. (+19 ghost notes to fill memory)
+
+72  O Zap Line · fill
+    32 steps · 101 bytes
+    O, its last beat a fill: toms high, low, low. (+25 ghost notes to fill memory)
+
+73  O Zap Line · chorus
+    32 steps · 116 bytes
+    O for the chorus: shaker 16ths, a clap on 2 and 4 and a ping on the last "a". (+19 ghost notes to fill memory)
+
+74  O Zap Line · breakdown
+    32 steps · 22 bytes
+    O as a breakdown: the rims, claps and hats only.
+
+75  Fill · A clap pair
+    16 steps · 55 bytes
+    One bar of A (Motor City) turning into claps on the "and" and "a". (+18 ghost notes to fill memory)
+
+76  Fill · B kick stop
+    16 steps · 62 bytes
+    One bar of B (Cold Clap) turning into a stop: just the kick. (+19 ghost notes to fill memory)
+
+77  Fill · C rim triplets
+    16 steps · 60 bytes
+    One bar of C (Machine Soul) turning into rims in 16th triplets on the beat. (+21 ghost notes to fill memory)
+
+78  Fill · D rim roll
+    16 steps · 59 bytes
+    One bar of D (Strings Beat) turning into a 32nd rim roll. (+15 ghost notes to fill memory)
+
+79  Fill · E zap run
+    16 steps · 61 bytes
+    One bar of E (Syncopator) turning into zaps high, low, high, low. (+20 ghost notes to fill memory)
+
+80  Fill · F open hat
+    16 steps · 60 bytes
+    One bar of F (Hi-Tech) turning into an open hat on the beat. (+18 ghost notes to fill memory)
+
+81  Fill · G kick double
+    16 steps · 55 bytes
+    One bar of G (Robot Rims) turning into kicks on the beat and the "a". (+19 ghost notes to fill memory)
+
+82  Fill · H tom drop
+    16 steps · 66 bytes
+    One bar of H (Night Drive) turning into toms high, low, low. (+20 ghost notes to fill memory)
+
+83  Fill · I ping
+    16 steps · 57 bytes
+    One bar of I (Bell Pulse) turning into metallic pings on the "e" and "a". (+19 ghost notes to fill memory)
+
+84  Fill · J clap 32nds
+    16 steps · 61 bytes
+    One bar of J (Clap Shift) turning into a 32nd clap ratchet on the "a". (+18 ghost notes to fill memory)
+
+85  Fill · K clap pair
+    16 steps · 57 bytes
+    One bar of K (Tom Signal) turning into claps on the "and" and "a". (+22 ghost notes to fill memory)
+
+86  Fill · L kick stop
+    16 steps · 55 bytes
+    One bar of L (Minimal Detroit) turning into a stop: just the kick. (+24 ghost notes to fill memory)
+
+87  Fill · M rim triplets
+    16 steps · 63 bytes
+    One bar of M (Electric Rims) turning into rims in 16th triplets on the beat. (+21 ghost notes to fill memory)
+
+88  Intro · kick
+    32 steps · 24 bytes
+    Kick 4/4 alone, rims arriving in bar 2.
+
+89  Intro · rims
+    32 steps · 24 bytes
+    The 3-3-2 rim line alone.
+
+90  Intro · hats
+    32 steps · 22 bytes
+    Off-beat open hats and a clap on 4.
+
+91  Outro · kick
+    32 steps · 24 bytes
+    Kick 4/4 and open hats, the hats leaving in bar 2.
+
+92  Outro · rims out
+    32 steps · 24 bytes
+    Rims and a soft kick fading.
+
+93  Ending · stop
+    32 steps · 18 bytes
+    Kick + clap on 1 and a ping, then silence.
+
+94  Breakdown · pings
+    32 steps · 36 bytes
+    Metallic pings and hats.
+
+95  Breakdown · zaps
+    32 steps · 34 bytes
+    Zaps and rims.
+
+96  Interlock
+    32 steps · 48 bytes
+    Rims, claps and pings interlocking in 16ths over kick 4/4.
+
+97  Shuffle techno
+    32 steps · 68 bytes · shuffle HH 16:62%, RM 16:62%
+    Kick 4/4, shuffled 16th hats (16:62), claps 2/4, rims on the "a"s.
+
+98  Drum machine
+    32 steps · 68 bytes
+    Everything: kick 4/4, snare + clap 2/4, 16th hats, rims 3-3-2, shaker.
+
+99  Tom techno
+    32 steps · 34 bytes
+    Toms in 3-3-2 (high, high, low) over kick 4/4 and claps on 4.

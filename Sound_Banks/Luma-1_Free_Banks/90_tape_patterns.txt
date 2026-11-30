@@ -1,0 +1,419 @@
+Tape-Saturated / Cassette Kit — 100 patterns for the Luma-1
+===========================================================
+
+A drum kit run through a tired cassette deck (written fresh): saturated, hissy, wobbling hits; grooves that drop out, drift with wow and flutter, loop badly off the pause button, slow to a tape stop, smear like a copy of a copy, get chewed in the heads and run out at the end of the side — home demos, headphone beats, cassette dub, mixtape breaks.
+
+Tempo: 70–100 BPM (written at 86). Kit: 90_tape_kit.zip (synthesised kick, snare, hi-hat loop, clap, shaker, tambourine, tom, conga, cowbell and rim, each run through tape saturation, wow and flutter, hiss and dropouts).
+
+Voices: BD kick · SN snare · HH hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom high/low · CH/CL conga high/low · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Four-Track Demo
+    32 steps · 32 bytes
+    A home demo beat: kick on 1, 3 and the "and" of 3, snare on 2 and 4, hats in 8ths loud on the beat.
+
+01  A Four-Track Demo · ghosts
+    32 steps · 88 bytes
+    A with soft snares, hats and shaker. (+22 ghost notes to fill memory)
+
+02  A Four-Track Demo · fill
+    32 steps · 76 bytes
+    A, its last beat a fill: a dropout: one beat of silence. (+23 ghost notes to fill memory)
+
+03  A Four-Track Demo · chorus
+    32 steps · 96 bytes
+    A for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+12 ghost notes to fill memory)
+
+04  A Four-Track Demo · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+05  B Walkman Beat
+    32 steps · 64 bytes · shuffle HH 16:58%, BD 16:58%
+    Headphone hip-hop, swung 58%: kick on 1 and the "a" of 2 and around 3, snare on 2 and 4, hats in 16ths.
+
+06  B Walkman Beat · ghosts
+    32 steps · 136 bytes · shuffle HH 16:58%, BD 16:58%
+    B with soft snares, hats and shaker. (+31 ghost notes to fill memory)
+
+07  B Walkman Beat · fill
+    32 steps · 130 bytes · shuffle HH 16:58%, BD 16:58%
+    B, its last beat a fill: high tom, high, low, low. (+34 ghost notes to fill memory)
+
+08  B Walkman Beat · chorus
+    32 steps · 144 bytes · shuffle HH 16:58%, BD 16:58%
+    B for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+20 ghost notes to fill memory)
+
+09  B Walkman Beat · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%, BD 16:58%
+    B as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+10  C Cassette Dub
+    32 steps · 42 bytes
+    Half-time dub off a tape: kick and rim together on 3, the rim echoing after it (later and later), hats in 8ths, a soft snare on the "a" of 4.
+
+11  C Cassette Dub · ghosts
+    32 steps · 102 bytes
+    C with soft snares, hats and shaker. (+25 ghost notes to fill memory)
+
+12  C Cassette Dub · fill
+    32 steps · 96 bytes
+    C, its last beat a fill: a clap on the "and". (+29 ghost notes to fill memory)
+
+13  C Cassette Dub · chorus
+    32 steps · 110 bytes
+    C for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+16 ghost notes to fill memory)
+
+14  C Cassette Dub · breakdown
+    32 steps · 38 bytes
+    C as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+15  D Dropout
+    32 steps · 28 bytes
+    A worn tape: the groove drops out for a few 16ths (the "and" of 2 in bar 1, beat 4 of bar 2), then comes back.
+
+16  D Dropout · ghosts
+    32 steps · 88 bytes
+    D with soft snares, hats and shaker. (+25 ghost notes to fill memory)
+
+17  D Dropout · fill
+    32 steps · 100 bytes
+    D, its last beat a fill: the shaker in 32nds. (+29 ghost notes to fill memory)
+
+18  D Dropout · chorus
+    32 steps · 97 bytes
+    D for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+15 ghost notes to fill memory)
+
+19  D Dropout · breakdown
+    32 steps · 28 bytes
+    D as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+20  E Wow & Flutter
+    32 steps · 46 bytes
+    The tape speed wobbling: hats in 8ths drifting a few ticks late and early in a slow wave, kick and snare pulled with them.
+
+21  E Wow & Flutter · ghosts
+    32 steps · 107 bytes
+    E with soft snares, hats and shaker. (+25 ghost notes to fill memory)
+
+22  E Wow & Flutter · fill
+    32 steps · 133 bytes
+    E, its last beat a fill: the hats accelerating like a rewind: 32nds, triplets, 64ths, 6 strokes. (+31 ghost notes to fill memory)
+
+23  E Wow & Flutter · chorus
+    32 steps · 122 bytes
+    E for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+12 ghost notes to fill memory)
+
+24  E Wow & Flutter · breakdown
+    32 steps · 32 bytes
+    E as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+25  F Mixtape Break
+    32 steps · 44 bytes
+    A breakbeat dubbed off a mixtape: kick on 1 and the "and" of 1 and 3, snares on 2 and 4 with ghosts around them, hats in 8ths.
+
+26  F Mixtape Break · ghosts
+    32 steps · 104 bytes
+    F with soft snares, hats and shaker. (+25 ghost notes to fill memory)
+
+27  F Mixtape Break · fill
+    32 steps · 100 bytes
+    F, its last beat a fill: conga high, low, high, low. (+27 ghost notes to fill memory)
+
+28  F Mixtape Break · chorus
+    32 steps · 112 bytes
+    F for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+20 ghost notes to fill memory)
+
+29  F Mixtape Break · breakdown
+    32 steps · 32 bytes
+    F as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+30  G Pause-Button Loop
+    32 steps · 34 bytes
+    A loop made with the pause button: bar 2 is cut three 16ths short and the loop starts again too early (kick and hat on the "a" of 4).
+
+31  G Pause-Button Loop · ghosts
+    32 steps · 104 bytes
+    G with soft snares, hats and shaker. (+29 ghost notes to fill memory)
+
+32  G Pause-Button Loop · fill
+    32 steps · 101 bytes
+    G, its last beat a fill: two snares, one early, one late. (+35 ghost notes to fill memory)
+
+33  G Pause-Button Loop · chorus
+    32 steps · 113 bytes
+    G for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+21 ghost notes to fill memory)
+
+34  G Pause-Button Loop · breakdown
+    32 steps · 34 bytes
+    G as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+35  H Tape Stop
+    32 steps · 28 bytes
+    Bar 1 normal; in bar 2 the tape stops: each hit later than the last (1 to 5 ticks) and the last beat silent.
+
+36  H Tape Stop · ghosts
+    32 steps · 87 bytes
+    H with soft snares, hats and shaker. (+25 ghost notes to fill memory)
+
+37  H Tape Stop · fill
+    32 steps · 99 bytes
+    H, its last beat a fill: kick and snare, each later than the last (2, 4 ticks). (+33 ghost notes to fill memory)
+
+38  H Tape Stop · chorus
+    32 steps · 100 bytes
+    H for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+14 ghost notes to fill memory)
+
+39  H Tape Stop · breakdown
+    32 steps · 28 bytes
+    H as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+40  I Dubbed Twice
+    32 steps · 72 bytes
+    A copy of a copy: the clap smearing two ticks after every snare, the shaker a tick after the hats, kick on 1 and 3.
+
+41  I Dubbed Twice · ghosts
+    32 steps · 88 bytes
+    I with soft snares, hats and shaker. (+4 ghost notes to fill memory)
+
+42  I Dubbed Twice · fill
+    32 steps · 92 bytes
+    I, its last beat a fill: snare on every 16th. (+11 ghost notes to fill memory)
+
+43  I Dubbed Twice · chorus
+    32 steps · 112 bytes
+    I for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+4 ghost notes to fill memory)
+
+44  I Dubbed Twice · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+45  J C90 Side B
+    32 steps · 72 bytes · shuffle HH 16:62%
+    Laid back: swung 62%, the snare a couple of ticks late on 2 and 4, kick on 1 and the "and" of 2 and 4, hats in 16ths.
+
+46  J C90 Side B · ghosts
+    32 steps · 140 bytes · shuffle HH 16:62%
+    J with soft snares, hats and shaker. (+30 ghost notes to fill memory)
+
+47  J C90 Side B · fill
+    32 steps · 131 bytes · shuffle HH 16:62%
+    J, its last beat a fill: two cowbell beeps. (+34 ghost notes to fill memory)
+
+48  J C90 Side B · chorus
+    32 steps · 148 bytes · shuffle HH 16:62%
+    J for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+16 ghost notes to fill memory)
+
+49  J C90 Side B · breakdown
+    32 steps · 64 bytes · shuffle HH 16:62%
+    J as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+50  K Hiss Groove
+    32 steps · 64 bytes · shuffle CB 16:54%
+    The shaker in 16ths like tape hiss (swung 54%), a kick on 1 and the "and" of 3, the rim on 2 and 4.
+
+51  K Hiss Groove · ghosts
+    32 steps · 96 bytes · shuffle CB 16:54%
+    K with soft snares, hats and shaker. (+11 ghost notes to fill memory)
+
+52  K Hiss Groove · fill
+    32 steps · 88 bytes · shuffle CB 16:54%
+    K, its last beat a fill: a dropout: one beat of silence. (+16 ghost notes to fill memory)
+
+53  K Hiss Groove · chorus
+    32 steps · 104 bytes · shuffle CB 16:54%
+    K for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+16 ghost notes to fill memory)
+
+54  K Hiss Groove · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    K as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+55  L Car Stereo
+    32 steps · 42 bytes
+    Turned up in the car: a busy kick with the low tom booming under it on 1, snare on 2 and 4, hats in 8ths.
+
+56  L Car Stereo · ghosts
+    32 steps · 106 bytes
+    L with soft snares, hats and shaker. (+27 ghost notes to fill memory)
+
+57  L Car Stereo · fill
+    32 steps · 102 bytes
+    L, its last beat a fill: high tom, high, low, low. (+30 ghost notes to fill memory)
+
+58  L Car Stereo · chorus
+    32 steps · 114 bytes
+    L for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+20 ghost notes to fill memory)
+
+59  L Car Stereo · breakdown
+    32 steps · 34 bytes
+    L as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+60  M Chewed Tape
+    32 steps · 48 bytes
+    The tape caught in the heads: snares and kicks stuttering in 32nds and triplets, hats breaking up.
+
+61  M Chewed Tape · ghosts
+    32 steps · 114 bytes
+    M with soft snares, hats and shaker. (+27 ghost notes to fill memory)
+
+62  M Chewed Tape · fill
+    32 steps · 104 bytes
+    M, its last beat a fill: a clap on the "and". (+32 ghost notes to fill memory)
+
+63  M Chewed Tape · chorus
+    32 steps · 122 bytes
+    M for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+17 ghost notes to fill memory)
+
+64  M Chewed Tape · breakdown
+    32 steps · 26 bytes
+    M as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+65  N Bedroom Ballad
+    24 steps · 26 bytes
+    Two bars of 6/8 recorded quietly: kick on 1 (and the 5th 8th of bar 2), snare on the second dotted beat, hats in 8ths, a low conga on the 6th 8th.
+
+66  N Bedroom Ballad · ghosts
+    24 steps · 62 bytes
+    N with soft snares, hats and shaker. (+13 ghost notes to fill memory)
+
+67  N Bedroom Ballad · fill
+    24 steps · 69 bytes
+    N, its last beat a fill: the shaker in 32nds. (+16 ghost notes to fill memory)
+
+68  N Bedroom Ballad · chorus
+    24 steps · 66 bytes
+    N for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths. (+6 ghost notes to fill memory)
+
+69  N Bedroom Ballad · breakdown
+    24 steps · 26 bytes
+    N as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+70  O Answering Machine
+    32 steps · 25 bytes
+    Sparse: a kick on 1 and the "and" of 3, the rim on 4, clicks of the tape on the off-beats, a cowbell "beep" at the end.
+
+71  O Answering Machine · ghosts
+    32 steps · 57 bytes
+    O with soft snares, hats and shaker. (+11 ghost notes to fill memory)
+
+72  O Answering Machine · fill
+    32 steps · 86 bytes
+    O, its last beat a fill: the hats accelerating like a rewind: 32nds, triplets, 64ths, 6 strokes. (+18 ghost notes to fill memory)
+
+73  O Answering Machine · chorus
+    32 steps · 64 bytes
+    O for the chorus: the clap doubling the loud snares, the tambourine on the off-beat 8ths, the shaker soft in 16ths.
+
+74  O Answering Machine · breakdown
+    32 steps · 23 bytes
+    O as a breakdown: kick and snare out; hats, shaker, tambourine, toms, congas, cowbell and rim stay.
+
+75  Fill · A tape stop
+    16 steps · 48 bytes
+    One bar of A (Four-Track Demo) turning into kick and snare, each later than the last (2, 4 ticks). (+14 ghost notes to fill memory)
+
+76  Fill · B snare 16ths
+    16 steps · 67 bytes · shuffle HH 16:58%, BD 16:58%
+    One bar of B (Walkman Beat) turning into snare on every 16th. (+18 ghost notes to fill memory)
+
+77  Fill · C cowbell
+    16 steps · 46 bytes
+    One bar of C (Cassette Dub) turning into two cowbell beeps. (+14 ghost notes to fill memory)
+
+78  Fill · D dropout
+    16 steps · 32 bytes
+    One bar of D (Dropout) turning into a dropout: one beat of silence. (+10 ghost notes to fill memory)
+
+79  Fill · E tom run
+    16 steps · 45 bytes
+    One bar of E (Wow & Flutter) turning into high tom, high, low, low. (+12 ghost notes to fill memory)
+
+80  Fill · F clap
+    16 steps · 44 bytes
+    One bar of F (Mixtape Break) turning into a clap on the "and". (+13 ghost notes to fill memory)
+
+81  Fill · G shaker 32nds
+    16 steps · 54 bytes
+    One bar of G (Pause-Button Loop) turning into the shaker in 32nds. (+13 ghost notes to fill memory)
+
+82  Fill · H rewind
+    16 steps · 76 bytes
+    One bar of H (Tape Stop) turning into the hats accelerating like a rewind: 32nds, triplets, 64ths, 6 strokes. (+17 ghost notes to fill memory)
+
+83  Fill · I congas
+    16 steps · 42 bytes
+    One bar of I (Dubbed Twice) turning into conga high, low, high, low. (+5 ghost notes to fill memory)
+
+84  Fill · J wobble
+    16 steps · 64 bytes · shuffle HH 16:62%
+    One bar of J (C90 Side B) turning into two snares, one early, one late. (+18 ghost notes to fill memory)
+
+85  Fill · K tape stop
+    16 steps · 52 bytes · shuffle CB 16:54%
+    One bar of K (Hiss Groove) turning into kick and snare, each later than the last (2, 4 ticks). (+10 ghost notes to fill memory)
+
+86  Fill · L snare 16ths
+    16 steps · 55 bytes
+    One bar of L (Car Stereo) turning into snare on every 16th. (+16 ghost notes to fill memory)
+
+87  Fill · M cowbell
+    16 steps · 38 bytes
+    One bar of M (Chewed Tape) turning into two cowbell beeps. (+11 ghost notes to fill memory)
+
+88  Intro · press play
+    32 steps · 30 bytes
+    The tape starting up: hats arriving late and catching up to time, then the kick.
+
+89  Intro · hiss
+    32 steps · 64 bytes
+    The shaker alone like tape hiss.
+
+90  Intro · demo count
+    32 steps · 24 bytes
+    A count-in on the rim and hats.
+
+91  Outro · fade
+    32 steps · 26 bytes
+    Hats and kick fading out.
+
+92  Outro · tape runs out
+    32 steps · 26 bytes
+    The groove, then the end of the tape: silence after beat 2 of bar 2.
+
+93  Ending · stop button
+    16 steps · 7 bytes
+    Kick and snare together, cut.
+
+94  Breakdown · hats & rim
+    32 steps · 40 bytes
+    Hats and the rim alone, wobbling.
+
+95  Breakdown · congas
+    32 steps · 46 bytes
+    Congas and shaker.
+
+96  Eaten Bar
+    32 steps · 58 bytes
+    A bar the tape machine ate: the groove breaking into 12-stroke and 6-stroke smears, then gone.
+
+97  Speed Change
+    32 steps · 76 bytes
+    Bar 1 at speed; bar 2 the deck switched to high speed: the same beat twice as fast. (+14 ghost notes to fill memory)
+
+98  Five Cassette
+    20 steps · 46 bytes
+    One bar of 5/4 off a cassette: kick on 1 and 4, snare on 2 and 5, hats in 8ths, one wobbling late. (+12 ghost notes to fill memory)
+
+99  Overdub
+    32 steps · 92 bytes
+    A second take recorded over the first: two kicks and two snares a few ticks apart, hats doubled by the shaker. (+8 ghost notes to fill memory)

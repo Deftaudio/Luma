@@ -1,0 +1,419 @@
+Dancehall (digital, mid-80s) — 100 patterns for the Luma-1
+==========================================================
+
+Digital dancehall in the style of the mid-80s home-keyboard riddims (written fresh): sparse, robotic patterns — straight 8th or 16th hats at one level, kick and snare in simple shapes, keyboard toms going "pew", cowbell and conga presets — the kind of programmed drums the Luma-1 suits well.
+
+Tempo: 95–110 BPM. Kit: 51_dancehall_kit.zip (synthesised home-keyboard style, thin and crushed: kick, snare, hi-hat loop, clap, shaker, tambourine, keyboard tom (TOM slot), keyboard conga, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL keyboard tom (TOM slot) · CH/CL keyboard conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Digital Riddim
+    32 steps · 44 bytes
+    The template: robotic and sparse — kick on 1 and 3, snare on 2 and 4, closed hats on the 8ths, a keyboard tom (TOM slot) on the "a" of 4 of bar 2. (+5 ghost notes to fill memory)
+
+01  A Digital Riddim · ghosts
+    32 steps · 107 bytes
+    A with soft rims and keyboard congas. (+39 ghost notes to fill memory)
+
+02  A Digital Riddim · fill
+    32 steps · 104 bytes
+    A, its last beat a fill: keyboard toms high, high, low, low. (+43 ghost notes to fill memory)
+
+03  A Digital Riddim · chorus
+    32 steps · 107 bytes
+    A for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+29 ghost notes to fill memory)
+
+04  A Digital Riddim · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+05  B Keyboard Rhythm
+    32 steps · 46 bytes
+    Like a home keyboard preset: kick on 1, the "a" of 2 and 3, snare 2/4, hats 8ths, cowbell on the "and" of 4. (+4 ghost notes to fill memory)
+
+06  B Keyboard Rhythm · ghosts
+    32 steps · 109 bytes
+    B with soft rims and keyboard congas. (+38 ghost notes to fill memory)
+
+07  B Keyboard Rhythm · fill
+    32 steps · 100 bytes
+    B, its last beat a fill: cowbell on the "e" and "a". (+41 ghost notes to fill memory)
+
+08  B Keyboard Rhythm · chorus
+    32 steps · 107 bytes
+    B for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+30 ghost notes to fill memory)
+
+09  B Keyboard Rhythm · breakdown
+    32 steps · 36 bytes
+    B as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+10  C Bam Bam
+    32 steps · 28 bytes
+    Kick 1, the "and" of 2 and the "and" of 3, rim on 2 and 4, hats on the off-beats.
+
+11  C Bam Bam · ghosts
+    32 steps · 96 bytes
+    C with soft rims and keyboard congas. (+36 ghost notes to fill memory)
+
+12  C Bam Bam · fill
+    32 steps · 93 bytes
+    C, its last beat a fill: a clap on the "and". (+42 ghost notes to fill memory)
+
+13  C Bam Bam · chorus
+    32 steps · 100 bytes
+    C for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+26 ghost notes to fill memory)
+
+14  C Bam Bam · breakdown
+    32 steps · 20 bytes
+    C as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+15  D Robot
+    32 steps · 72 bytes
+    Machine-straight: kick on every beat, snare on 2 and 4, hats on every 16th at the same level. (+4 ghost notes to fill memory)
+
+16  D Robot · ghosts
+    32 steps · 107 bytes
+    D with soft rims and keyboard congas. (+24 ghost notes to fill memory)
+
+17  D Robot · fill
+    32 steps · 104 bytes
+    D, its last beat a fill: a tom high on the beat, low on the "and". (+31 ghost notes to fill memory)
+
+18  D Robot · chorus
+    32 steps · 108 bytes
+    D for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+30 ghost notes to fill memory)
+
+19  D Robot · breakdown
+    32 steps · 64 bytes
+    D as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+20  E Pew Pew
+    32 steps · 32 bytes
+    Keyboard toms "pew" on the "e" of 2 (high) and the "a" of 3 (low), kick 1 and 3, snare 2/4. (+4 ghost notes to fill memory)
+
+21  E Pew Pew · ghosts
+    32 steps · 92 bytes
+    E with soft rims and keyboard congas. (+36 ghost notes to fill memory)
+
+22  E Pew Pew · fill
+    32 steps · 86 bytes
+    E, its last beat a fill: a stop: silence. (+41 ghost notes to fill memory)
+
+23  E Pew Pew · chorus
+    32 steps · 92 bytes
+    E for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+26 ghost notes to fill memory)
+
+24  E Pew Pew · breakdown
+    32 steps · 16 bytes
+    E as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+25  F Ska-Style
+    32 steps · 28 bytes
+    An off-beat feel: hats and rim on every "and", kick on 1 and 3, snare on 3 only. (+2 ghost notes to fill memory)
+
+26  F Ska-Style · ghosts
+    32 steps · 94 bytes
+    F with soft rims and keyboard congas. (+38 ghost notes to fill memory)
+
+27  F Ska-Style · fill
+    32 steps · 93 bytes
+    F, its last beat a fill: kicks on the "and" and "a". (+43 ghost notes to fill memory)
+
+28  F Ska-Style · chorus
+    32 steps · 104 bytes
+    F for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+28 ghost notes to fill memory)
+
+29  F Ska-Style · breakdown
+    32 steps · 24 bytes
+    F as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+30  G Conga Riddim
+    32 steps · 60 bytes
+    Keyboard congas (high on the "e"s, low on the "a" of 4), kick 1 and 3, snare 2/4, hats 8ths. (+4 ghost notes to fill memory)
+
+31  G Conga Riddim · ghosts
+    32 steps · 100 bytes
+    G with soft rims and keyboard congas. (+26 ghost notes to fill memory)
+
+32  G Conga Riddim · fill
+    32 steps · 99 bytes
+    G, its last beat a fill: a 32nd snare burst on the "a". (+34 ghost notes to fill memory)
+
+33  G Conga Riddim · chorus
+    32 steps · 101 bytes
+    G for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+16 ghost notes to fill memory)
+
+34  G Conga Riddim · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+35  H Stalag-Style
+    32 steps · 40 bytes
+    A sparse stepping riddim: kick 1, the "and" of 2 and 3, snare on 3, rim on the "a" of 4. (+2 ghost notes to fill memory)
+
+36  H Stalag-Style · ghosts
+    32 steps · 104 bytes
+    H with soft rims and keyboard congas. (+36 ghost notes to fill memory)
+
+37  H Stalag-Style · fill
+    32 steps · 110 bytes
+    H, its last beat a fill: snare on every 16th. (+45 ghost notes to fill memory)
+
+38  H Stalag-Style · chorus
+    32 steps · 107 bytes
+    H for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+28 ghost notes to fill memory)
+
+39  H Stalag-Style · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+40  I Clap Riddim
+    32 steps · 70 bytes
+    Claps on 2 and 4 instead of snare, kick 1 and the "a" of 2, hats 16ths, cowbell on 1.
+
+41  I Clap Riddim · ghosts
+    32 steps · 104 bytes
+    I with soft rims and keyboard congas. (+20 ghost notes to fill memory)
+
+42  I Clap Riddim · fill
+    32 steps · 104 bytes
+    I, its last beat a fill: congas high, low, high, low. (+26 ghost notes to fill memory)
+
+43  I Clap Riddim · chorus
+    32 steps · 106 bytes
+    I for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+26 ghost notes to fill memory)
+
+44  I Clap Riddim · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+45  J Bogle
+    32 steps · 46 bytes
+    Bouncy: kick 1, the "a" of 1 and 3, snare 2/4, hats on the off-beats, tom low on the "and" of 4. (+4 ghost notes to fill memory)
+
+46  J Bogle · ghosts
+    32 steps · 108 bytes
+    J with soft rims and keyboard congas. (+38 ghost notes to fill memory)
+
+47  J Bogle · fill
+    32 steps · 104 bytes
+    J, its last beat a fill: rims on the "e", "and" and "a". (+41 ghost notes to fill memory)
+
+48  J Bogle · chorus
+    32 steps · 109 bytes
+    J for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+30 ghost notes to fill memory)
+
+49  J Bogle · breakdown
+    32 steps · 28 bytes
+    J as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+50  K Answer Riddim
+    32 steps · 32 bytes
+    Toms answer the snare: high on the "and" of 2, low on the "and" of 4; kick 1 and 3; snare 2/4. (+4 ghost notes to fill memory)
+
+51  K Answer Riddim · ghosts
+    32 steps · 98 bytes
+    K with soft rims and keyboard congas. (+40 ghost notes to fill memory)
+
+52  K Answer Riddim · fill
+    32 steps · 96 bytes
+    K, its last beat a fill: keyboard toms high, high, low, low. (+43 ghost notes to fill memory)
+
+53  K Answer Riddim · chorus
+    32 steps · 99 bytes
+    K for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+30 ghost notes to fill memory)
+
+54  K Answer Riddim · breakdown
+    32 steps · 16 bytes
+    K as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+55  L Minimal Digital
+    32 steps · 24 bytes
+    Almost nothing: kick on 1, snare on 3, a cowbell on the "and" of 4. (+2 ghost notes to fill memory)
+
+56  L Minimal Digital · ghosts
+    32 steps · 80 bytes
+    L with soft rims and keyboard congas. (+34 ghost notes to fill memory)
+
+57  L Minimal Digital · fill
+    32 steps · 63 bytes
+    L, its last beat a fill: cowbell on the "e" and "a". (+27 ghost notes to fill memory)
+
+58  L Minimal Digital · chorus
+    32 steps · 92 bytes
+    L for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+28 ghost notes to fill memory)
+
+59  L Minimal Digital · breakdown
+    32 steps · 12 bytes
+    L as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+60  M Shaker Riddim
+    32 steps · 66 bytes
+    Shaker 16ths, kick 1 and 3, rim on 2 and 4, a conga low on the "a" of 2.
+
+61  M Shaker Riddim · ghosts
+    32 steps · 100 bytes
+    M with soft rims and keyboard congas. (+19 ghost notes to fill memory)
+
+62  M Shaker Riddim · fill
+    32 steps · 97 bytes
+    M, its last beat a fill: a clap on the "and". (+26 ghost notes to fill memory)
+
+63  M Shaker Riddim · chorus
+    32 steps · 103 bytes
+    M for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+24 ghost notes to fill memory)
+
+64  M Shaker Riddim · breakdown
+    32 steps · 16 bytes
+    M as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+65  N Fast Riddim
+    32 steps · 72 bytes
+    Faster feel: kick on 1, the "and" of 1, 3 and the "and" of 3, snare 2/4, hats 16ths. (+4 ghost notes to fill memory)
+
+66  N Fast Riddim · ghosts
+    32 steps · 106 bytes
+    N with soft rims and keyboard congas. (+24 ghost notes to fill memory)
+
+67  N Fast Riddim · fill
+    32 steps · 105 bytes
+    N, its last beat a fill: a tom high on the beat, low on the "and". (+31 ghost notes to fill memory)
+
+68  N Fast Riddim · chorus
+    32 steps · 107 bytes
+    N for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+30 ghost notes to fill memory)
+
+69  N Fast Riddim · breakdown
+    32 steps · 64 bytes
+    N as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+70  O Sound System
+    32 steps · 48 bytes
+    For the sound system: kick on every beat, snare + clap on 2 and 4, hats 8ths, toms on the "a"s of bar 2. (+4 ghost notes to fill memory)
+
+71  O Sound System · ghosts
+    32 steps · 105 bytes
+    O with soft rims and keyboard congas. (+36 ghost notes to fill memory)
+
+72  O Sound System · fill
+    32 steps · 101 bytes
+    O, its last beat a fill: a stop: silence. (+42 ghost notes to fill memory)
+
+73  O Sound System · chorus
+    32 steps · 108 bytes
+    O for the chorus: a clap under the snare, a shaker on the off-beats and a cowbell on the last "and". (+26 ghost notes to fill memory)
+
+74  O Sound System · breakdown
+    32 steps · 32 bytes
+    O as a breakdown: kick and hats only — the riddim stripped for the DJ.
+
+75  Fill · A snare 16ths
+    16 steps · 67 bytes
+    One bar of A (Digital Riddim) turning into snare on every 16th. (+29 ghost notes to fill memory)
+
+76  Fill · B conga run
+    16 steps · 58 bytes
+    One bar of B (Keyboard Rhythm) turning into congas high, low, high, low. (+23 ghost notes to fill memory)
+
+77  Fill · C rim run
+    16 steps · 51 bytes
+    One bar of C (Bam Bam) turning into rims on the "e", "and" and "a". (+23 ghost notes to fill memory)
+
+78  Fill · D tom pew
+    16 steps · 58 bytes
+    One bar of D (Robot) turning into keyboard toms high, high, low, low. (+18 ghost notes to fill memory)
+
+79  Fill · E cowbell
+    16 steps · 48 bytes
+    One bar of E (Pew Pew) turning into cowbell on the "e" and "a". (+22 ghost notes to fill memory)
+
+80  Fill · F clap
+    16 steps · 53 bytes
+    One bar of F (Ska-Style) turning into a clap on the "and". (+26 ghost notes to fill memory)
+
+81  Fill · G tom drop
+    16 steps · 55 bytes
+    One bar of G (Conga Riddim) turning into a tom high on the beat, low on the "and". (+21 ghost notes to fill memory)
+
+82  Fill · H stop
+    16 steps · 42 bytes
+    One bar of H (Stalag-Style) turning into a stop: silence. (+18 ghost notes to fill memory)
+
+83  Fill · I kick pickup
+    16 steps · 57 bytes
+    One bar of I (Clap Riddim) turning into kicks on the "and" and "a". (+19 ghost notes to fill memory)
+
+84  Fill · J snare 32nds
+    16 steps · 59 bytes
+    One bar of J (Bogle) turning into a 32nd snare burst on the "a". (+26 ghost notes to fill memory)
+
+85  Fill · K snare 16ths
+    16 steps · 62 bytes
+    One bar of K (Answer Riddim) turning into snare on every 16th. (+29 ghost notes to fill memory)
+
+86  Fill · L conga run
+    16 steps · 42 bytes
+    One bar of L (Minimal Digital) turning into congas high, low, high, low. (+18 ghost notes to fill memory)
+
+87  Fill · M rim run
+    16 steps · 54 bytes
+    One bar of M (Shaker Riddim) turning into rims on the "e", "and" and "a". (+16 ghost notes to fill memory)
+
+88  Intro · keyboard
+    32 steps · 32 bytes
+    Kick and hats like a keyboard preset count-in.
+
+89  Intro · toms
+    32 steps · 20 bytes
+    Keyboard toms call in.
+
+90  Intro · snare
+    32 steps · 16 bytes
+    Snare on 2 and 4 alone.
+
+91  Outro · riddim
+    32 steps · 22 bytes
+    One bar of Digital Riddim, then a kick + snare on 1.
+
+92  Outro · hats
+    32 steps · 26 bytes
+    Hats alone, stopping halfway through bar 2.
+
+93  Ending · stop
+    32 steps · 16 bytes
+    Kick + snare on 1 and a tom, silence.
+
+94  Breakdown · congas
+    32 steps · 78 bytes
+    Keyboard congas and shaker.
+
+95  Breakdown · rims
+    32 steps · 20 bytes
+    Rims and cowbell.
+
+96  Rewind
+    32 steps · 105 bytes
+    A rewind: snare 16ths over bar 2, a kick on 1. (+40 ghost notes to fill memory)
+
+97  Riddim switch
+    32 steps · 106 bytes
+    Bar 1 one riddim (kick 1 and 3), bar 2 another (kick on every beat). (+46 ghost notes to fill memory)
+
+98  Dub plate
+    32 steps · 92 bytes
+    Kick 1 and 3, snare 2/4, rims echoing softer and later after each snare. (+40 ghost notes to fill memory)
+
+99  Full riddim
+    32 steps · 110 bytes
+    Everything: kick, snare + clap, hats, toms, congas, cowbell. (+38 ghost notes to fill memory)

@@ -1,0 +1,419 @@
+Neo-Soul — 100 patterns for the Luma-1
+======================================
+
+Neo-soul in the style of the late-90s / 2000s live-band sound (written fresh): humanized swing — a light 58% shuffle plus a different offset on nearly every hit, snares and rimshots behind the beat, hats rushed or dragged — with rimshots, soft brush-like hats and snare, snaps, soft congas and toms.
+
+Tempo: 78–94 BPM. Kit: 61_neosoul_kit.zip (synthesised, warm: round kick, snare (soft = brush), brush-like hi-hat loop, snap-clap, shaker, tambourine, soft toms, congas, bell (COWBELL slot), rimshot).
+
+Voices: BD kick · SN snare / brush · HH hi-hat (brush-like) · CP clap / snap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW bell (COWBELL slot) · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Neo-Soul
+    32 steps · 76 bytes · shuffle HH 16:58%
+    The template: a rimshot on 2 and 4 a couple of ticks late, the kick on 1 and the "a" of 2 (late) and the "and" of 3, brush-like soft 16th hats with every hit at its own offset, light swing (58%).
+
+01  A Neo-Soul · ghosts
+    32 steps · 104 bytes · shuffle HH 16:58%
+    A with soft late snares, rims and soft kicks off the grid. (+9 ghost notes to fill memory)
+
+02  A Neo-Soul · fill
+    32 steps · 88 bytes · shuffle HH 16:58%
+    A, its last beat a fill: a snare drag, the loud snare late. (+9 ghost notes to fill memory)
+
+03  A Neo-Soul · chorus
+    32 steps · 128 bytes · shuffle HH 16:58%, TB 16:58%
+    A for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+04  A Neo-Soul · breakdown
+    32 steps · 72 bytes · shuffle HH 16:58%
+    A as a breakdown: only the hats and rims.
+
+05  B Lazy Pocket
+    32 steps · 64 bytes
+    Snare 3 ticks behind on 2 and 4, ghost snares between, kick 1 and the "e" of 3, hats rushed a tick.
+
+06  B Lazy Pocket · ghosts
+    32 steps · 86 bytes
+    B with soft late snares, rims and soft kicks off the grid. (+6 ghost notes to fill memory)
+
+07  B Lazy Pocket · fill
+    32 steps · 82 bytes
+    B, its last beat a fill: a stop: just the hats. (+9 ghost notes to fill memory)
+
+08  B Lazy Pocket · chorus
+    32 steps · 116 bytes · shuffle TB 16:58%
+    B for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+09  B Lazy Pocket · breakdown
+    32 steps · 34 bytes
+    B as a breakdown: only the hats and rims.
+
+10  C Brush Groove
+    32 steps · 68 bytes · shuffle SN 16:58%
+    The snare played soft like brushes in 16ths with accents on 2 and 4, kick on 1 and the "and" of 3, rim on the "a" of 4.
+
+11  C Brush Groove · ghosts
+    32 steps · 90 bytes · shuffle SN 16:58%
+    C with soft late snares, rims and soft kicks off the grid. (+6 ghost notes to fill memory)
+
+12  C Brush Groove · fill
+    32 steps · 83 bytes · shuffle SN 16:58%
+    C, its last beat a fill: soft congas high, low, high, low. (+9 ghost notes to fill memory)
+
+13  C Brush Groove · chorus
+    32 steps · 110 bytes · shuffle SN 16:58%, TB 16:58%
+    C for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+14  C Brush Groove · breakdown
+    32 steps · 14 bytes · shuffle SN 16:58%
+    C as a breakdown: only the hats and rims.
+
+15  D Rim Soul
+    32 steps · 76 bytes · shuffle HH 16:58%
+    Rimshots on 2, the "a" of 2 and 4, kick 1, the "a" of 1 and the "and" of 3, soft hats swung.
+
+16  D Rim Soul · ghosts
+    32 steps · 98 bytes · shuffle HH 16:58%
+    D with soft late snares, rims and soft kicks off the grid. (+9 ghost notes to fill memory)
+
+17  D Rim Soul · fill
+    32 steps · 108 bytes · shuffle HH 16:58%
+    D, its last beat a fill: a tambourine shake. (+9 ghost notes to fill memory)
+
+18  D Rim Soul · chorus
+    32 steps · 118 bytes · shuffle HH 16:58%, TB 16:58%
+    D for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+19  D Rim Soul · breakdown
+    32 steps · 72 bytes · shuffle HH 16:58%
+    D as a breakdown: only the hats and rims.
+
+20  E Dragging Kick
+    32 steps · 72 bytes · shuffle CB 16:58%
+    The kick drags late on the "and" of 2 and the "a" of 3, snare on 2 and 4, soft shaker 16ths humanized.
+
+21  E Dragging Kick · ghosts
+    32 steps · 88 bytes · shuffle CB 16:58%
+    E with soft late snares, rims and soft kicks off the grid. (+4 ghost notes to fill memory)
+
+22  E Dragging Kick · fill
+    32 steps · 88 bytes · shuffle CB 16:58%
+    E, its last beat a fill: rims on the "e", "and" and "a", humanized. (+9 ghost notes to fill memory)
+
+23  E Dragging Kick · chorus
+    32 steps · 124 bytes · shuffle CB 16:58%, TB 16:58%
+    E for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+24  E Dragging Kick · breakdown
+    32 steps · 64 bytes · shuffle CB 16:58%
+    E as a breakdown: only the hats and rims.
+
+25  F Jazz Soul
+    32 steps · 52 bytes · shuffle HH 16:58%
+    A ride-like hat pattern ("x.ox.o") swung, rimshot on 4, soft snare on 2, kick feathered on 1 and the "a" of 2.
+
+26  F Jazz Soul · ghosts
+    32 steps · 72 bytes · shuffle HH 16:58%
+    F with soft late snares, rims and soft kicks off the grid. (+6 ghost notes to fill memory)
+
+27  F Jazz Soul · fill
+    32 steps · 66 bytes · shuffle HH 16:58%
+    F, its last beat a fill: an open hat on the "and". (+9 ghost notes to fill memory)
+
+28  F Jazz Soul · chorus
+    32 steps · 100 bytes · shuffle HH 16:58%, TB 16:58%
+    F for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+29  F Jazz Soul · breakdown
+    32 steps · 44 bytes · shuffle HH 16:58%
+    F as a breakdown: only the hats and rims.
+
+30  G Clap Soul
+    32 steps · 44 bytes
+    A soft clap layered 4 ticks after the snare on 2 and 4 (a wide backbeat), kick 1 and the "and" of 3, hats humanized.
+
+31  G Clap Soul · ghosts
+    32 steps · 74 bytes
+    G with soft late snares, rims and soft kicks off the grid. (+9 ghost notes to fill memory)
+
+32  G Clap Soul · fill
+    32 steps · 58 bytes
+    G, its last beat a fill: a snap on the "and". (+9 ghost notes to fill memory)
+
+33  G Clap Soul · chorus
+    32 steps · 90 bytes · shuffle TB 16:58%
+    G for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+34  G Clap Soul · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: only the hats and rims.
+
+35  H Conga Soul
+    32 steps · 64 bytes · shuffle CB 16:58%
+    Soft congas wandering a tick or two off the grid, kick on 1, rimshot on 2 and 4, shaker.
+
+36  H Conga Soul · ghosts
+    32 steps · 76 bytes · shuffle CB 16:58%
+    H with soft late snares, rims and soft kicks off the grid. (+4 ghost notes to fill memory)
+
+37  H Conga Soul · fill
+    32 steps · 73 bytes · shuffle CB 16:58%
+    H, its last beat a fill: soft toms high then low, late. (+8 ghost notes to fill memory)
+
+38  H Conga Soul · chorus
+    32 steps · 96 bytes · shuffle CB 16:58%, TB 16:58%
+    H for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+39  H Conga Soul · breakdown
+    32 steps · 42 bytes · shuffle CB 16:58%
+    H as a breakdown: only the hats and rims.
+
+40  I Late Snare Soul
+    32 steps · 72 bytes
+    Everything on the grid except the snare, which sits 4 ticks late on 2 and 4; kick 1, the "a" of 1 and 3; 16th hats soft.
+
+41  I Late Snare Soul · ghosts
+    32 steps · 92 bytes
+    I with soft late snares, rims and soft kicks off the grid. (+5 ghost notes to fill memory)
+
+42  I Late Snare Soul · fill
+    32 steps · 104 bytes
+    I, its last beat a fill: a long soft swish (12 strokes) on the beat. (+9 ghost notes to fill memory)
+
+43  I Late Snare Soul · chorus
+    32 steps · 126 bytes · shuffle TB 16:58%
+    I for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+44  I Late Snare Soul · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: only the hats and rims.
+
+45  J Half-Time Soul
+    32 steps · 72 bytes · shuffle HH 16:58%
+    Half-time: kick on 1 and the "a" of 2, rimshot + snare on 3 late, brush-like hats humanized.
+
+46  J Half-Time Soul · ghosts
+    32 steps · 100 bytes · shuffle HH 16:58%
+    J with soft late snares, rims and soft kicks off the grid. (+9 ghost notes to fill memory)
+
+47  J Half-Time Soul · fill
+    32 steps · 86 bytes · shuffle HH 16:58%
+    J, its last beat a fill: a soft kick on the "and", loud on the "a" (late). (+9 ghost notes to fill memory)
+
+48  J Half-Time Soul · chorus
+    32 steps · 126 bytes · shuffle HH 16:58%, TB 16:58%
+    J for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+49  J Half-Time Soul · breakdown
+    32 steps · 68 bytes · shuffle HH 16:58%
+    J as a breakdown: only the hats and rims.
+
+50  K Gospel Soul
+    32 steps · 46 bytes · shuffle TB 16:58%, SN 16:58%
+    Gospel-tinged: kick 1, the "and" of 2 and 3, snare + clap on 2 and 4, tambourine 8ths, a ghost snare on the "a" of 4.
+
+51  K Gospel Soul · ghosts
+    32 steps · 74 bytes · shuffle TB 16:58%, SN 16:58%
+    K with soft late snares, rims and soft kicks off the grid. (+8 ghost notes to fill memory)
+
+52  K Gospel Soul · fill
+    32 steps · 61 bytes · shuffle TB 16:58%, SN 16:58%
+    K, its last beat a fill: a snare drag, the loud snare late. (+9 ghost notes to fill memory)
+
+53  K Gospel Soul · chorus
+    32 steps · 103 bytes · shuffle TB 16:58%, SN 16:58%
+    K for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+54  K Gospel Soul · breakdown
+    32 steps · 12 bytes · shuffle TB 16:58%, SN 16:58%
+    K as a breakdown: only the hats and rims.
+
+55  L Tom Soul
+    32 steps · 70 bytes · shuffle HH 16:58%
+    Soft toms on the "a" of 2 (high) and the "and" of 4 (low), late; kick 1; rimshot on 2 and 4; hats swung.
+
+56  L Tom Soul · ghosts
+    32 steps · 92 bytes · shuffle HH 16:58%
+    L with soft late snares, rims and soft kicks off the grid. (+9 ghost notes to fill memory)
+
+57  L Tom Soul · fill
+    32 steps · 86 bytes · shuffle HH 16:58%
+    L, its last beat a fill: a stop: just the hats. (+9 ghost notes to fill memory)
+
+58  L Tom Soul · chorus
+    32 steps · 110 bytes · shuffle HH 16:58%, TB 16:58%
+    L for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+59  L Tom Soul · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%
+    L as a breakdown: only the hats and rims.
+
+60  M Broken Soul
+    32 steps · 44 bytes
+    Broken: kick 1, the "and" of 2, the "e" of 3; snare on 2 and the "a" of 3; rim on 4; hats humanized.
+
+61  M Broken Soul · ghosts
+    32 steps · 72 bytes
+    M with soft late snares, rims and soft kicks off the grid. (+9 ghost notes to fill memory)
+
+62  M Broken Soul · fill
+    32 steps · 66 bytes
+    M, its last beat a fill: soft congas high, low, high, low. (+9 ghost notes to fill memory)
+
+63  M Broken Soul · chorus
+    32 steps · 98 bytes · shuffle TB 16:58%
+    M for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+64  M Broken Soul · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: only the hats and rims.
+
+65  N Snap Soul
+    32 steps · 24 bytes
+    Finger snaps on 2 and 4 late, soft kick on 1 and the "a" of 3, triangle-like bell on the "and" of 4.
+
+66  N Snap Soul · ghosts
+    32 steps · 48 bytes
+    N with soft late snares, rims and soft kicks off the grid. (+8 ghost notes to fill memory)
+
+67  N Snap Soul · fill
+    32 steps · 62 bytes
+    N, its last beat a fill: a tambourine shake. (+9 ghost notes to fill memory)
+
+68  N Snap Soul · chorus
+    32 steps · 67 bytes · shuffle TB 16:58%
+    N for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+69  N Snap Soul · breakdown
+    32 steps · 12 bytes
+    N as a breakdown: only the hats and rims.
+
+70  O Live Band
+    32 steps · 120 bytes · shuffle HH 16:58%, CB 16:58%
+    Everything played: kick 1, the "a" of 2 and the "and" of 3, snare 2/4 late with ghosts, humanized hats, rim, shaker.
+
+71  O Live Band · ghosts
+    32 steps · 130 bytes · shuffle HH 16:58%, CB 16:58%
+    O with soft late snares, rims and soft kicks off the grid.
+
+72  O Live Band · fill
+    32 steps · 120 bytes · shuffle HH 16:58%, CB 16:58%
+    O, its last beat a fill: rims on the "e", "and" and "a", humanized. (+6 ghost notes to fill memory)
+
+73  O Live Band · chorus
+    32 steps · 156 bytes · shuffle HH 16:58%, CB 16:58%, TB 16:58%
+    O for the chorus: a late clap on 2 and 4, a swung tambourine and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+74  O Live Band · breakdown
+    32 steps · 100 bytes · shuffle HH 16:58%, CB 16:58%
+    O as a breakdown: only the hats and rims.
+
+75  Fill · A soft toms
+    16 steps · 49 bytes · shuffle HH 16:58%
+    One bar of A (Neo-Soul) turning into soft toms high then low, late. (+9 ghost notes to fill memory)
+
+76  Fill · B brush swish
+    16 steps · 66 bytes
+    One bar of B (Lazy Pocket) turning into a long soft swish (12 strokes) on the beat. (+9 ghost notes to fill memory)
+
+77  Fill · C kick pickup
+    16 steps · 46 bytes · shuffle SN 16:58%
+    One bar of C (Brush Groove) turning into a soft kick on the "and", loud on the "a" (late). (+9 ghost notes to fill memory)
+
+78  Fill · D late drag
+    16 steps · 50 bytes · shuffle HH 16:58%
+    One bar of D (Rim Soul) turning into a snare drag, the loud snare late. (+9 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 54 bytes · shuffle CB 16:58%
+    One bar of E (Dragging Kick) turning into a stop: just the hats. (+9 ghost notes to fill memory)
+
+80  Fill · F conga run
+    16 steps · 45 bytes · shuffle HH 16:58%
+    One bar of F (Jazz Soul) turning into soft congas high, low, high, low. (+9 ghost notes to fill memory)
+
+81  Fill · G tamb shake
+    16 steps · 58 bytes
+    One bar of G (Clap Soul) turning into a tambourine shake. (+9 ghost notes to fill memory)
+
+82  Fill · H rim run
+    16 steps · 42 bytes · shuffle CB 16:58%
+    One bar of H (Conga Soul) turning into rims on the "e", "and" and "a", humanized. (+7 ghost notes to fill memory)
+
+83  Fill · I open hat
+    16 steps · 46 bytes
+    One bar of I (Late Snare Soul) turning into an open hat on the "and". (+9 ghost notes to fill memory)
+
+84  Fill · J snap
+    16 steps · 48 bytes · shuffle HH 16:58%
+    One bar of J (Half-Time Soul) turning into a snap on the "and". (+9 ghost notes to fill memory)
+
+85  Fill · K soft toms
+    16 steps · 38 bytes · shuffle TB 16:58%, SN 16:58%
+    One bar of K (Gospel Soul) turning into soft toms high then low, late. (+9 ghost notes to fill memory)
+
+86  Fill · L brush swish
+    16 steps · 67 bytes · shuffle HH 16:58%
+    One bar of L (Tom Soul) turning into a long soft swish (12 strokes) on the beat. (+9 ghost notes to fill memory)
+
+87  Fill · M kick pickup
+    16 steps · 40 bytes
+    One bar of M (Broken Soul) turning into a soft kick on the "and", loud on the "a" (late). (+9 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 64 bytes · shuffle HH 16:58%
+    Humanized hats alone.
+
+89  Intro · rimshot
+    32 steps · 16 bytes
+    Rimshots on 2 and 4 late and a soft kick.
+
+90  Intro · brushes
+    32 steps · 64 bytes · shuffle SN 16:58%
+    Brush-like snare 16ths alone.
+
+91  Outro · neo-soul
+    32 steps · 46 bytes · shuffle HH 16:58%
+    One bar of Neo-Soul, then a soft kick and a rim.
+
+92  Outro · fade
+    32 steps · 50 bytes · shuffle HH 16:58%
+    Hats and rims fading.
+
+93  Ending · stop
+    32 steps · 12 bytes
+    Kick + rim on 1 and an open hat, silence.
+
+94  Breakdown · congas
+    32 steps · 26 bytes
+    Soft congas off the grid.
+
+95  Breakdown · bass room
+    32 steps · 20 bytes
+    Kick and rim only — room for the bass.
+
+96  Grid vs feel
+    32 steps · 44 bytes
+    Bar 1 on the grid, bar 2 the same notes humanized (snare late, hats rushed and dragged).
+
+97  Sunday morning
+    32 steps · 36 bytes
+    Soft gospel feel: kick 1 and 3, snap on 2 and 4, tambourine 8ths soft.
+
+98  Triplet soul
+    32 steps · 56 bytes
+    Hats in lazy triplets on the beats, snare late on 2 and 4, kick 1.
+
+99  Full band soul
+    32 steps · 96 bytes · shuffle HH 16:58%, TB 16:58%
+    Everything: kick, late snare + clap, rims, humanized hats, congas, tambourine.

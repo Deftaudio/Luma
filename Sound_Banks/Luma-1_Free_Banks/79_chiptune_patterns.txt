@@ -1,0 +1,419 @@
+Chiptune / 8-bit Game Music — 100 patterns for the Luma-1
+=========================================================
+
+8-bit game music (written fresh): fast tempos, very short decays and noise-channel drums — noise kick, snare and hats, 32nd and triplet hat rolls — with four square/triangle blips (two in TOM, two in CONGA) playing arpeggio fills, coin blips and game cues: title screen, overworld, castle, boss battle, speed run, game over.
+
+Tempo: 140–180 BPM. Kit: 79_chiptune_kit.zip (synthesised and crushed to 4–6 bits, every sound 20–150 ms: noise kick, noise snare, noise hi-hat loop, noise clap, noise shaker, noise tambourine, square blip (TOM slot), triangle blip (CONGA slot), coin blip (COWBELL slot), tick).
+
+Voices: BD noise kick · SN noise snare · HH noise hat · CP noise clap · CB noise shaker (CABASA slot) · TB noise tambourine · TH/TL square blip high/low (TOM slot) · CH/CL triangle blip high/low (CONGA slot) · CW coin blip (COWBELL slot) · RM tick
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Level 1
+    32 steps · 34 bytes
+    The template at 160: a noise kick on 1 and 3 (with the "and" of 3), a noise snare on 2 and 4, noise hats on every 8th, a coin blip (COWBELL slot) on the "a" of 4 in bar 2.
+
+01  A Level 1 · ghosts
+    32 steps · 89 bytes
+    A with soft noise hats and snare taps. (+23 ghost notes to fill memory)
+
+02  A Level 1 · fill
+    32 steps · 89 bytes
+    A, its last beat a fill: square high, square low, triangle high, triangle low. (+28 ghost notes to fill memory)
+
+03  A Level 1 · chorus
+    32 steps · 93 bytes
+    A for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+12 ghost notes to fill memory)
+
+04  A Level 1 · breakdown
+    32 steps · 34 bytes
+    A as a breakdown: only the noise hats and the blips.
+
+05  B Overworld
+    32 steps · 68 bytes
+    Bouncy: kick 1, the "and" of 2, 3; snare 2/4; hats in 16ths; a 32nd hat roll on the "a" of 4.
+
+06  B Overworld · ghosts
+    32 steps · 92 bytes
+    B with soft noise hats and snare taps. (+12 ghost notes to fill memory)
+
+07  B Overworld · fill
+    32 steps · 94 bytes
+    B, its last beat a fill: a 64th snare burst on the "and". (+14 ghost notes to fill memory)
+
+08  B Overworld · chorus
+    32 steps · 97 bytes
+    B for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+12 ghost notes to fill memory)
+
+09  B Overworld · breakdown
+    32 steps · 68 bytes
+    B as a breakdown: only the noise hats and the blips.
+
+10  C Arpeggio Run
+    32 steps · 40 bytes
+    A four-pitch arpeggio fill (square high, square low, triangle high, triangle low) in 16ths on beats 3–4 of bar 2, the beat before.
+
+11  C Arpeggio Run · ghosts
+    32 steps · 91 bytes
+    C with soft noise hats and snare taps. (+23 ghost notes to fill memory)
+
+12  C Arpeggio Run · fill
+    32 steps · 90 bytes
+    C, its last beat a fill: kicks on every 16th. (+26 ghost notes to fill memory)
+
+13  C Arpeggio Run · chorus
+    32 steps · 99 bytes
+    C for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+12 ghost notes to fill memory)
+
+14  C Arpeggio Run · breakdown
+    32 steps · 40 bytes
+    C as a breakdown: only the noise hats and the blips.
+
+15  D Boss Battle
+    32 steps · 72 bytes
+    Fast and tense: kick on every 8th, snare on 2 and 4, noise hats in 16ths, the triangle blip low on every beat.
+
+16  D Boss Battle · ghosts
+    32 steps · 96 bytes
+    D with soft noise hats and snare taps. (+12 ghost notes to fill memory)
+
+17  D Boss Battle · fill
+    32 steps · 95 bytes
+    D, its last beat a fill: kick and snare alternating. (+12 ghost notes to fill memory)
+
+18  D Boss Battle · chorus
+    32 steps · 97 bytes
+    D for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+12 ghost notes to fill memory)
+
+19  D Boss Battle · breakdown
+    32 steps · 72 bytes
+    D as a breakdown: only the noise hats and the blips.
+
+20  E Castle
+    32 steps · 54 bytes
+    A march in the castle: snare 16ths with accents on 2 and 4, kick on every beat, a square blip on the "and" of 4.
+
+21  E Castle · ghosts
+    32 steps · 90 bytes
+    E with soft noise hats and snare taps. (+14 ghost notes to fill memory)
+
+22  E Castle · fill
+    32 steps · 97 bytes
+    E, its last beat a fill: noise hats in 32nds. (+17 ghost notes to fill memory)
+
+23  E Castle · chorus
+    32 steps · 95 bytes
+    E for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+12 ghost notes to fill memory)
+
+24  E Castle · breakdown
+    32 steps · 14 bytes
+    E as a breakdown: only the noise hats and the blips.
+
+25  F Underwater
+    32 steps · 28 bytes
+    Slow and floaty (half-time): kick on 1, snare on 3, noise hats on the off-beats, triangle blips on the "and" of 2 and 4.
+
+26  F Underwater · ghosts
+    32 steps · 84 bytes
+    F with soft noise hats and snare taps. (+22 ghost notes to fill memory)
+
+27  F Underwater · fill
+    32 steps · 77 bytes
+    F, its last beat a fill: a pause: silence. (+25 ghost notes to fill memory)
+
+28  F Underwater · chorus
+    32 steps · 97 bytes
+    F for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+12 ghost notes to fill memory)
+
+29  F Underwater · breakdown
+    32 steps · 22 bytes
+    F as a breakdown: only the noise hats and the blips.
+
+30  G Speed Run
+    32 steps · 56 bytes
+    Speed run: kick in 16ths on beat 1, snare 2/4, hats in 32nds (ratchets) on every "and".
+
+31  G Speed Run · ghosts
+    32 steps · 104 bytes
+    G with soft noise hats and snare taps. (+19 ghost notes to fill memory)
+
+32  G Speed Run · fill
+    32 steps · 122 bytes
+    G, its last beat a fill: a 12-stroke coin burst on the beat. (+24 ghost notes to fill memory)
+
+33  G Speed Run · chorus
+    32 steps · 109 bytes
+    G for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+12 ghost notes to fill memory)
+
+34  G Speed Run · breakdown
+    32 steps · 34 bytes
+    G as a breakdown: only the noise hats and the blips.
+
+35  H Coin Collect
+    32 steps · 48 bytes
+    Coin blips in 3-3-2, kick 1 and 3, snare 2/4, hats 8ths.
+
+36  H Coin Collect · ghosts
+    32 steps · 100 bytes
+    H with soft noise hats and snare taps. (+22 ghost notes to fill memory)
+
+37  H Coin Collect · fill
+    32 steps · 99 bytes
+    H, its last beat a fill: triangle low, triangle high, square low, square high. (+27 ghost notes to fill memory)
+
+38  H Coin Collect · chorus
+    32 steps · 103 bytes
+    H for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+11 ghost notes to fill memory)
+
+39  H Coin Collect · breakdown
+    32 steps · 48 bytes
+    H as a breakdown: only the noise hats and the blips.
+
+40  I Noise Drum Solo
+    32 steps · 64 bytes
+    The noise channel alone does the drums: shaker-noise (CABASA slot) 16ths with accents, the kick on 1 and 3.
+
+41  I Noise Drum Solo · ghosts
+    32 steps · 86 bytes
+    I with soft noise hats and snare taps. (+11 ghost notes to fill memory)
+
+42  I Noise Drum Solo · fill
+    32 steps · 88 bytes
+    I, its last beat a fill: coin blips on every 16th. (+13 ghost notes to fill memory)
+
+43  I Noise Drum Solo · chorus
+    32 steps · 91 bytes
+    I for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+11 ghost notes to fill memory)
+
+44  I Noise Drum Solo · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: only the noise hats and the blips.
+
+45  J Triplet Quest
+    32 steps · 60 bytes
+    Triplets: hats in 16th triplets on every beat, kick 1 and 3, snare 2/4, square blips in triplets on the "and" of 4.
+
+46  J Triplet Quest · ghosts
+    32 steps · 114 bytes
+    J with soft noise hats and snare taps. (+22 ghost notes to fill memory)
+
+47  J Triplet Quest · fill
+    32 steps · 114 bytes
+    J, its last beat a fill: square blips in triplets. (+27 ghost notes to fill memory)
+
+48  J Triplet Quest · chorus
+    32 steps · 133 bytes
+    J for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+11 ghost notes to fill memory)
+
+49  J Triplet Quest · breakdown
+    32 steps · 60 bytes
+    J as a breakdown: only the noise hats and the blips.
+
+50  K Title Screen
+    32 steps · 42 bytes
+    Majestic and slow: kick on 1 and the "a" of 2, snare on 3, the arpeggio rising on beat 4 of bar 2.
+
+51  K Title Screen · ghosts
+    32 steps · 90 bytes
+    K with soft noise hats and snare taps. (+21 ghost notes to fill memory)
+
+52  K Title Screen · fill
+    32 steps · 88 bytes
+    K, its last beat a fill: square high, square low, triangle high, triangle low. (+25 ghost notes to fill memory)
+
+53  K Title Screen · chorus
+    32 steps · 93 bytes
+    K for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+11 ghost notes to fill memory)
+
+54  K Title Screen · breakdown
+    32 steps · 38 bytes
+    K as a breakdown: only the noise hats and the blips.
+
+55  L Platformer
+    32 steps · 40 bytes
+    A hopping kick (1, the "a" of 1, the "and" of 2), snare on 2 and 4, coin blip on the "e" of 3, hats 8ths.
+
+56  L Platformer · ghosts
+    32 steps · 88 bytes
+    L with soft noise hats and snare taps. (+21 ghost notes to fill memory)
+
+57  L Platformer · fill
+    32 steps · 92 bytes
+    L, its last beat a fill: a 64th snare burst on the "and". (+25 ghost notes to fill memory)
+
+58  L Platformer · chorus
+    32 steps · 93 bytes
+    L for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+11 ghost notes to fill memory)
+
+59  L Platformer · breakdown
+    32 steps · 36 bytes
+    L as a breakdown: only the noise hats and the blips.
+
+60  M Bit Roll
+    32 steps · 52 bytes
+    The snare rolls in 32nds and 64ths on beat 4 of bar 2, kick on every beat, hats 8ths.
+
+61  M Bit Roll · ghosts
+    32 steps · 102 bytes
+    M with soft noise hats and snare taps. (+21 ghost notes to fill memory)
+
+62  M Bit Roll · fill
+    32 steps · 86 bytes
+    M, its last beat a fill: kicks on every 16th. (+25 ghost notes to fill memory)
+
+63  M Bit Roll · chorus
+    32 steps · 107 bytes
+    M for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+11 ghost notes to fill memory)
+
+64  M Bit Roll · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: only the noise hats and the blips.
+
+65  N Game Over
+    32 steps · 17 bytes
+    Slow and sad: a kick on 1, a snare on 3, a falling arpeggio (square high, square low, triangle high, triangle low) on the beats of bar 2.
+
+66  N Game Over · ghosts
+    32 steps · 66 bytes
+    N with soft noise hats and snare taps. (+21 ghost notes to fill memory)
+
+67  N Game Over · fill
+    32 steps · 65 bytes
+    N, its last beat a fill: kick and snare alternating. (+21 ghost notes to fill memory)
+
+68  N Game Over · chorus
+    32 steps · 93 bytes
+    N for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+11 ghost notes to fill memory)
+
+69  N Game Over · breakdown
+    32 steps · 14 bytes
+    N as a breakdown: only the noise hats and the blips.
+
+70  O Final Level
+    32 steps · 73 bytes
+    Everything: kick on every 8th, snare + noise clap 2/4, hats in 16ths, coin blips, an arpeggio fill at the end.
+
+71  O Final Level · ghosts
+    32 steps · 97 bytes
+    O with soft noise hats and snare taps. (+13 ghost notes to fill memory)
+
+72  O Final Level · fill
+    32 steps · 101 bytes
+    O, its last beat a fill: noise hats in 32nds. (+11 ghost notes to fill memory)
+
+73  O Final Level · chorus
+    32 steps · 97 bytes
+    O for the chorus: a noise clap on 2 and 4, noise shaker 16ths and a coin blip on the last "a". (+11 ghost notes to fill memory)
+
+74  O Final Level · breakdown
+    32 steps · 68 bytes
+    O as a breakdown: only the noise hats and the blips.
+
+75  Fill · A arpeggio up
+    16 steps · 55 bytes
+    One bar of A (Level 1) turning into triangle low, triangle high, square low, square high. (+19 ghost notes to fill memory)
+
+76  Fill · B coin
+    16 steps · 55 bytes
+    One bar of B (Overworld) turning into coin blips on every 16th. (+13 ghost notes to fill memory)
+
+77  Fill · C blip triplets
+    16 steps · 61 bytes
+    One bar of C (Arpeggio Run) turning into square blips in triplets. (+19 ghost notes to fill memory)
+
+78  Fill · D arpeggio down
+    16 steps · 57 bytes
+    One bar of D (Boss Battle) turning into square high, square low, triangle high, triangle low. (+13 ghost notes to fill memory)
+
+79  Fill · E snare 64ths
+    16 steps · 58 bytes
+    One bar of E (Castle) turning into a 64th snare burst on the "and". (+15 ghost notes to fill memory)
+
+80  Fill · F kick 16ths
+    16 steps · 53 bytes
+    One bar of F (Underwater) turning into kicks on every 16th. (+17 ghost notes to fill memory)
+
+81  Fill · G kick + snare
+    16 steps · 60 bytes
+    One bar of G (Speed Run) turning into kick and snare alternating. (+15 ghost notes to fill memory)
+
+82  Fill · H noise roll
+    16 steps · 67 bytes
+    One bar of H (Coin Collect) turning into noise hats in 32nds. (+17 ghost notes to fill memory)
+
+83  Fill · I stop
+    16 steps · 50 bytes
+    One bar of I (Noise Drum Solo) turning into a pause: silence. (+13 ghost notes to fill memory)
+
+84  Fill · J power-up
+    16 steps · 80 bytes
+    One bar of J (Triplet Quest) turning into a 12-stroke coin burst on the beat. (+19 ghost notes to fill memory)
+
+85  Fill · K arpeggio up
+    16 steps · 55 bytes
+    One bar of K (Title Screen) turning into triangle low, triangle high, square low, square high. (+18 ghost notes to fill memory)
+
+86  Fill · L coin
+    16 steps · 56 bytes
+    One bar of L (Platformer) turning into coin blips on every 16th. (+18 ghost notes to fill memory)
+
+87  Fill · M blip triplets
+    16 steps · 62 bytes
+    One bar of M (Bit Roll) turning into square blips in triplets. (+19 ghost notes to fill memory)
+
+88  Intro · start
+    32 steps · 27 bytes
+    A "press start" fanfare: coin blips and a rising arpeggio, then the kick.
+
+89  Intro · noise
+    32 steps · 32 bytes
+    Noise hats alone.
+
+90  Intro · countdown
+    32 steps · 16 bytes
+    Three blips and a coin: 3, 2, 1, go.
+
+91  Outro · level clear
+    32 steps · 45 bytes
+    One bar of Level 1, then a coin burst.
+
+92  Outro · fade
+    32 steps · 25 bytes
+    Hats and blips thinning out.
+
+93  Ending · game over
+    32 steps · 24 bytes
+    Kick + snare on 1, a falling arpeggio, silence.
+
+94  Breakdown · arpeggio
+    32 steps · 64 bytes
+    The four-pitch arpeggio in 16ths alone.
+
+95  Breakdown · noise
+    32 steps · 64 bytes
+    Noise shaker and hats.
+
+96  Warp zone
+    32 steps · 126 bytes
+    Everything speeding up: hats 8ths, 16ths, triplets, 32nds. (+15 ghost notes to fill memory)
+
+97  Bonus stage
+    32 steps · 85 bytes
+    Cheerful: kick on every beat, snare on 2 and 4, coin blips on the "and"s. (+27 ghost notes to fill memory)
+
+98  Pause menu
+    32 steps · 53 bytes
+    Just a triangle blip on 1 and a noise tick on 3. (+19 ghost notes to fill memory)
+
+99  Victory
+    32 steps · 59 bytes
+    A victory jingle rhythm: hits on 1, the "and" of 1, 2, the "a" of 2, 3 — then hold. (+19 ghost notes to fill memory)

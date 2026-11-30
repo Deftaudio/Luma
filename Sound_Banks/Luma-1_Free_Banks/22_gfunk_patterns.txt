@@ -1,0 +1,419 @@
+West Coast G-Funk — 100 patterns for the Luma-1
+===============================================
+
+Laid-back swing (58–62%) with a clap on 2 and 4 and a swung 16th shaker on almost everything, after early-90s West Coast G-funk (written fresh). Kicks roll with the bass line, claps and snares sit behind the beat, and congas, rims and tambourine add the bounce.
+
+Tempo: 88–98 BPM. Kit: 22_gfunk_kit.zip (synthesised: round kick, soft snare, smooth hi-hat loop, wide clap, shaker, tambourine, tom, conga, high tick (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW high tick (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A G-Funk Roll
+    32 steps · 68 bytes · shuffle CB 16:62%, BD 16:62%, HH 16:62%
+    The template: a rolling kick (1, "a" of 1, "and" of 3), clap + snare on 2 and 4, swung 16th shaker, closed hats on the 8ths.
+
+01  A G-Funk Roll · ghosts
+    32 steps · 92 bytes · shuffle CB 16:62%, BD 16:62%, HH 16:62%
+    A with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+02  A G-Funk Roll · fill
+    32 steps · 85 bytes · shuffle CB 16:62%, BD 16:62%, HH 16:62%
+    A, its last beat a fill: a 32nd snare drag into a loud snare + clap. (+10 ghost notes to fill memory)
+
+03  A G-Funk Roll · chorus
+    32 steps · 91 bytes · shuffle CB 16:62%, BD 16:62%, HH 16:62%
+    A for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+04  A G-Funk Roll · breakdown
+    32 steps · 68 bytes · shuffle CB 16:62%, BD 16:62%, HH 16:62%
+    A as a breakdown: the shaker and the claps only.
+
+05  B Cruise
+    32 steps · 72 bytes · shuffle CB 16:62%, HH 16:62%
+    Low-rider cruise: kick on 1 and the "and" of 2, a lazy clap on 2 and 4 a few ticks late, shaker 16ths, open hat on the "and" of 4.
+
+06  B Cruise · ghosts
+    32 steps · 103 bytes · shuffle CB 16:62%, HH 16:62%
+    B with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+07  B Cruise · fill
+    32 steps · 82 bytes · shuffle CB 16:62%, HH 16:62%
+    B, its last beat a fill: an open hat on the "and". (+10 ghost notes to fill memory)
+
+08  B Cruise · chorus
+    32 steps · 99 bytes · shuffle CB 16:62%, HH 16:62%
+    B for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+09  B Cruise · breakdown
+    32 steps · 72 bytes · shuffle CB 16:62%, HH 16:62%
+    B as a breakdown: the shaker and the claps only.
+
+10  C Bounce
+    32 steps · 67 bytes · shuffle BD 16:62%, CB 16:62%
+    A bouncing kick in swung 16th pairs ("e"–"and" of 2, "a" of 3), clap 2/4, tambourine on the "and"s.
+
+11  C Bounce · ghosts
+    32 steps · 89 bytes · shuffle BD 16:62%, CB 16:62%
+    C with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+12  C Bounce · fill
+    32 steps · 83 bytes · shuffle BD 16:62%, CB 16:62%
+    C, its last beat a fill: a stop: just the shaker. (+10 ghost notes to fill memory)
+
+13  C Bounce · chorus
+    32 steps · 93 bytes · shuffle BD 16:62%, CB 16:62%
+    C for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+14  C Bounce · breakdown
+    32 steps · 58 bytes · shuffle BD 16:62%, CB 16:62%
+    C as a breakdown: the shaker and the claps only.
+
+15  D Rim Ride
+    32 steps · 68 bytes · shuffle CB 16:62%, RM 16:62%
+    Rim clicks ride on the "e" and "a" of 4, kick 1 and the "and" of 3, clap 2/4, shaker 16ths.
+
+16  D Rim Ride · ghosts
+    32 steps · 97 bytes · shuffle CB 16:62%, RM 16:62%
+    D with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+17  D Rim Ride · fill
+    32 steps · 81 bytes · shuffle CB 16:62%, RM 16:62%
+    D, its last beat a fill: kick on the "e", clap on the "a". (+10 ghost notes to fill memory)
+
+18  D Rim Ride · chorus
+    32 steps · 91 bytes · shuffle CB 16:62%, RM 16:62%
+    D for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+19  D Rim Ride · breakdown
+    32 steps · 68 bytes · shuffle CB 16:62%, RM 16:62%
+    D as a breakdown: the shaker and the claps only.
+
+20  E Sunset
+    32 steps · 66 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    Slow and spacious: kick on 1 and the "a" of 2, snare + clap on 3 (half-time), 16th hats swung, shaker on the off-beats.
+
+21  E Sunset · ghosts
+    32 steps · 90 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    E with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+22  E Sunset · fill
+    32 steps · 83 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    E, its last beat a fill: toms high on the "e", low on the "and" and "a". (+10 ghost notes to fill memory)
+
+23  E Sunset · chorus
+    32 steps · 91 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    E for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+24  E Sunset · breakdown
+    32 steps · 22 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    E as a breakdown: the shaker and the claps only.
+
+25  F Snap Funk
+    32 steps · 72 bytes · shuffle HH 16:62%, CP 16:62%, BD 16:62%
+    Clap on 2 and 4 with a soft clap a 16th before each, kick 1, "e" of 2, "and" of 3, swung hats.
+
+26  F Snap Funk · ghosts
+    32 steps · 94 bytes · shuffle HH 16:62%, CP 16:62%, BD 16:62%
+    F with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+27  F Snap Funk · fill
+    32 steps · 90 bytes · shuffle HH 16:62%, CP 16:62%, BD 16:62%
+    F, its last beat a fill: congas high, low, high, low. (+10 ghost notes to fill memory)
+
+28  F Snap Funk · chorus
+    32 steps · 95 bytes · shuffle HH 16:62%, CP 16:62%, BD 16:62%
+    F for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+29  F Snap Funk · breakdown
+    32 steps · 24 bytes · shuffle HH 16:62%, CP 16:62%, BD 16:62%
+    F as a breakdown: the shaker and the claps only.
+
+30  G Tamb Glide
+    32 steps · 73 bytes · shuffle TB 16:62%, BD 16:62%
+    Swung 16th tambourine glides over kick 1 and the "and" of 3 with a pickup on the "a" of 4, snare + clap 2/4.
+
+31  G Tamb Glide · ghosts
+    32 steps · 100 bytes · shuffle TB 16:62%, BD 16:62%
+    G with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+32  G Tamb Glide · fill
+    32 steps · 104 bytes · shuffle TB 16:62%, BD 16:62%
+    G, its last beat a fill: a tambourine shake (12-stroke) on the beat. (+10 ghost notes to fill memory)
+
+33  G Tamb Glide · chorus
+    32 steps · 90 bytes · shuffle TB 16:62%, BD 16:62%
+    G for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+34  G Tamb Glide · breakdown
+    32 steps · 64 bytes · shuffle TB 16:62%, BD 16:62%
+    G as a breakdown: the shaker and the claps only.
+
+35  H Bass Kick
+    32 steps · 68 bytes · shuffle BD 16:62%, CB 16:62%
+    The kick plays with the bass line (1, "and" of 1, "a" of 2, "and" of 3, "e" of 4), clap 2/4, shaker 16ths.
+
+36  H Bass Kick · ghosts
+    32 steps · 91 bytes · shuffle BD 16:62%, CB 16:62%
+    H with soft swung kicks, ghost claps before the backbeat and rim clicks. (+9 ghost notes to fill memory)
+
+37  H Bass Kick · fill
+    32 steps · 80 bytes · shuffle BD 16:62%, CB 16:62%
+    H, its last beat a fill: swung kicks on the "and" and "a". (+9 ghost notes to fill memory)
+
+38  H Bass Kick · chorus
+    32 steps · 90 bytes · shuffle BD 16:62%, CB 16:62%
+    H for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+39  H Bass Kick · breakdown
+    32 steps · 68 bytes · shuffle BD 16:62%, CB 16:62%
+    H as a breakdown: the shaker and the claps only.
+
+40  I Conga Cruise
+    32 steps · 80 bytes · shuffle CH 16:62%, CL 16:62%, CB 16:62%
+    Congas swing between the claps (high on the "e"s, low on the "a"s), kick 1 and the "and" of 3, clap 2/4, shaker 16ths.
+
+41  I Conga Cruise · ghosts
+    32 steps · 109 bytes · shuffle CH 16:62%, CL 16:62%, CB 16:62%
+    I with soft swung kicks, ghost claps before the backbeat and rim clicks. (+9 ghost notes to fill memory)
+
+42  I Conga Cruise · fill
+    32 steps · 93 bytes · shuffle CH 16:62%, CL 16:62%, CB 16:62%
+    I, its last beat a fill: claps in 16th triplets on the beat. (+9 ghost notes to fill memory)
+
+43  I Conga Cruise · chorus
+    32 steps · 102 bytes · shuffle CH 16:62%, CL 16:62%, CB 16:62%
+    I for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+44  I Conga Cruise · breakdown
+    32 steps · 68 bytes · shuffle CH 16:62%, CL 16:62%, CB 16:62%
+    I as a breakdown: the shaker and the claps only.
+
+45  J Open Hat Glide
+    32 steps · 40 bytes · shuffle HH 16:62%, BD 16:62%
+    Open hats on every "and" closing on the beats, kick 1 and the "a" of 2, snare + clap 2/4.
+
+46  J Open Hat Glide · ghosts
+    32 steps · 69 bytes · shuffle HH 16:62%, BD 16:62%
+    J with soft swung kicks, ghost claps before the backbeat and rim clicks. (+9 ghost notes to fill memory)
+
+47  J Open Hat Glide · fill
+    32 steps · 58 bytes · shuffle HH 16:62%, BD 16:62%
+    J, its last beat a fill: rims on the "e", "and" and "a". (+9 ghost notes to fill memory)
+
+48  J Open Hat Glide · chorus
+    32 steps · 62 bytes · shuffle HH 16:62%, BD 16:62%
+    J for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+49  J Open Hat Glide · breakdown
+    32 steps · 16 bytes · shuffle HH 16:62%, BD 16:62%
+    J as a breakdown: the shaker and the claps only.
+
+50  K Lean Back
+    32 steps · 76 bytes · shuffle CB 16:62%, RM 16:62%
+    Everything leans back: kick on 1 and the "and" of 3, snare + clap late on 2 and 4, shaker 16ths, rim on the "a" of 2.
+
+51  K Lean Back · ghosts
+    32 steps · 102 bytes · shuffle CB 16:62%, RM 16:62%
+    K with soft swung kicks, ghost claps before the backbeat and rim clicks. (+9 ghost notes to fill memory)
+
+52  K Lean Back · fill
+    32 steps · 87 bytes · shuffle CB 16:62%, RM 16:62%
+    K, its last beat a fill: a 32nd snare drag into a loud snare + clap. (+9 ghost notes to fill memory)
+
+53  K Lean Back · chorus
+    32 steps · 96 bytes · shuffle CB 16:62%, RM 16:62%
+    K for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+54  K Lean Back · breakdown
+    32 steps · 72 bytes · shuffle CB 16:62%, RM 16:62%
+    K as a breakdown: the shaker and the claps only.
+
+55  L Tom Glide
+    32 steps · 70 bytes · shuffle HH 16:62%, BD 16:62%
+    Tom answers on the "and" of 4 (high in bar 1, low in bar 2), kick 1, "a" of 1, "and" of 3, clap 2/4, swung hats.
+
+56  L Tom Glide · ghosts
+    32 steps · 95 bytes · shuffle HH 16:62%, BD 16:62%
+    L with soft swung kicks, ghost claps before the backbeat and rim clicks. (+9 ghost notes to fill memory)
+
+57  L Tom Glide · fill
+    32 steps · 80 bytes · shuffle HH 16:62%, BD 16:62%
+    L, its last beat a fill: an open hat on the "and". (+9 ghost notes to fill memory)
+
+58  L Tom Glide · chorus
+    32 steps · 90 bytes · shuffle HH 16:62%, BD 16:62%
+    L for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+9 ghost notes to fill memory)
+
+59  L Tom Glide · breakdown
+    32 steps · 16 bytes · shuffle HH 16:62%, BD 16:62%
+    L as a breakdown: the shaker and the claps only.
+
+60  M Party Glide
+    32 steps · 72 bytes · shuffle CB 16:62%, BD 16:62%
+    For the party: kick on 1, 2 "and", 3 and the "a" of 4, snare + clap 2/4, tambourine and shaker 16ths together.
+
+61  M Party Glide · ghosts
+    32 steps · 94 bytes · shuffle CB 16:62%, BD 16:62%
+    M with soft swung kicks, ghost claps before the backbeat and rim clicks. (+9 ghost notes to fill memory)
+
+62  M Party Glide · fill
+    32 steps · 88 bytes · shuffle CB 16:62%, BD 16:62%
+    M, its last beat a fill: a stop: just the shaker. (+9 ghost notes to fill memory)
+
+63  M Party Glide · chorus
+    32 steps · 91 bytes · shuffle CB 16:62%, BD 16:62%
+    M for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+64  M Party Glide · breakdown
+    32 steps · 72 bytes · shuffle CB 16:62%, BD 16:62%
+    M as a breakdown: the shaker and the claps only.
+
+65  N Whistle Beat
+    32 steps · 32 bytes · shuffle BD 16:62%
+    Sparse, for a high synth lead: kick 1 and the "and" of 3, clap on 2 and 4, hats on the off-beat 8ths, triangle-like cowbell taps on the "a" of 4.
+
+66  N Whistle Beat · ghosts
+    32 steps · 60 bytes · shuffle BD 16:62%
+    N with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+67  N Whistle Beat · fill
+    32 steps · 49 bytes · shuffle BD 16:62%
+    N, its last beat a fill: kick on the "e", clap on the "a". (+10 ghost notes to fill memory)
+
+68  N Whistle Beat · chorus
+    32 steps · 61 bytes · shuffle BD 16:62%
+    N for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+69  N Whistle Beat · breakdown
+    32 steps · 16 bytes · shuffle BD 16:62%
+    N as a breakdown: the shaker and the claps only.
+
+70  O Strut
+    32 steps · 72 bytes · shuffle CB 16:62%, BD 16:62%
+    A strut: kick on 1, the "e" of 2 and 3, clap 2/4 with a snare roll (32nds) into bar 2, shaker 16ths.
+
+71  O Strut · ghosts
+    32 steps · 95 bytes · shuffle CB 16:62%, BD 16:62%
+    O with soft swung kicks, ghost claps before the backbeat and rim clicks. (+10 ghost notes to fill memory)
+
+72  O Strut · fill
+    32 steps · 89 bytes · shuffle CB 16:62%, BD 16:62%
+    O, its last beat a fill: toms high on the "e", low on the "and" and "a". (+10 ghost notes to fill memory)
+
+73  O Strut · chorus
+    32 steps · 95 bytes · shuffle CB 16:62%, BD 16:62%
+    O for the chorus: the tambourine doubling the beats, a snare under every clap and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+74  O Strut · breakdown
+    32 steps · 68 bytes · shuffle CB 16:62%, BD 16:62%
+    O as a breakdown: the shaker and the claps only.
+
+75  Fill · A kick pickup
+    16 steps · 48 bytes · shuffle CB 16:62%, BD 16:62%, HH 16:62%
+    One bar of A (G-Funk Roll) turning into swung kicks on the "and" and "a". (+10 ghost notes to fill memory)
+
+76  Fill · B clap triplet
+    16 steps · 50 bytes · shuffle CB 16:62%, HH 16:62%
+    One bar of B (Cruise) turning into claps in 16th triplets on the beat. (+10 ghost notes to fill memory)
+
+77  Fill · C rim run
+    16 steps · 47 bytes · shuffle BD 16:62%, CB 16:62%
+    One bar of C (Bounce) turning into rims on the "e", "and" and "a". (+10 ghost notes to fill memory)
+
+78  Fill · D snare drag
+    16 steps · 48 bytes · shuffle CB 16:62%, RM 16:62%
+    One bar of D (Rim Ride) turning into a 32nd snare drag into a loud snare + clap. (+10 ghost notes to fill memory)
+
+79  Fill · E open hat
+    16 steps · 45 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    One bar of E (Sunset) turning into an open hat on the "and". (+10 ghost notes to fill memory)
+
+80  Fill · F stop
+    16 steps · 52 bytes · shuffle HH 16:62%, CP 16:62%, BD 16:62%
+    One bar of F (Snap Funk) turning into a stop: just the shaker. (+10 ghost notes to fill memory)
+
+81  Fill · G clap + kick
+    16 steps · 47 bytes · shuffle TB 16:62%, BD 16:62%
+    One bar of G (Tamb Glide) turning into kick on the "e", clap on the "a". (+10 ghost notes to fill memory)
+
+82  Fill · H tom glide
+    16 steps · 50 bytes · shuffle BD 16:62%, CB 16:62%
+    One bar of H (Bass Kick) turning into toms high on the "e", low on the "and" and "a". (+10 ghost notes to fill memory)
+
+83  Fill · I conga roll
+    16 steps · 54 bytes · shuffle CH 16:62%, CL 16:62%, CB 16:62%
+    One bar of I (Conga Cruise) turning into congas high, low, high, low. (+10 ghost notes to fill memory)
+
+84  Fill · J tamb shake
+    16 steps · 59 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of J (Open Hat Glide) turning into a tambourine shake (12-stroke) on the beat. (+10 ghost notes to fill memory)
+
+85  Fill · K kick pickup
+    16 steps · 48 bytes · shuffle CB 16:62%, RM 16:62%
+    One bar of K (Lean Back) turning into swung kicks on the "and" and "a". (+10 ghost notes to fill memory)
+
+86  Fill · L clap triplet
+    16 steps · 50 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of L (Tom Glide) turning into claps in 16th triplets on the beat. (+10 ghost notes to fill memory)
+
+87  Fill · M rim run
+    16 steps · 51 bytes · shuffle CB 16:62%, BD 16:62%
+    One bar of M (Party Glide) turning into rims on the "e", "and" and "a". (+10 ghost notes to fill memory)
+
+88  Intro · shaker
+    32 steps · 65 bytes · shuffle CB 16:62%
+    Swung shaker 16ths alone, a clap on the last 4.
+
+89  Intro · kick + shaker
+    32 steps · 66 bytes · shuffle CB 16:62%, BD 16:62%
+    The rolling kick with the shaker; claps arrive on bar 2.
+
+90  Intro · rims
+    32 steps · 40 bytes · shuffle RM 16:62%
+    Rims on the "e"s and "a"s with a soft kick.
+
+91  Outro · stop
+    32 steps · 41 bytes · shuffle CB 16:62%, BD 16:62%, HH 16:62%
+    One bar of G-Funk Roll, then a kick + clap on 1.
+
+92  Outro · shaker out
+    32 steps · 66 bytes · shuffle CB 16:62%
+    Shaker and claps, the claps leaving after bar 1.
+
+93  Ending · glide
+    32 steps · 26 bytes
+    Kick + clap on 1, toms gliding down over the bar, silence.
+
+94  Breakdown · congas
+    32 steps · 76 bytes · shuffle CH 16:62%, CL 16:62%, CB 16:62%
+    Congas and shaker only.
+
+95  Breakdown · bass kick
+    32 steps · 28 bytes · shuffle BD 16:62%
+    The kick plays the bass line alone with soft claps.
+
+96  Talk-box groove
+    32 steps · 66 bytes · shuffle CB 16:62%
+    Half-time and smooth: kick 1, snare + clap on 3, shaker 16ths, open hat on the "and" of 4.
+
+97  Hydraulics
+    32 steps · 68 bytes · shuffle BD 16:62%, CB 16:62%
+    Kick bouncing on every "and" against claps on 2 and 4: the car hops.
+
+98  Smoke break
+    32 steps · 72 bytes · shuffle RM 16:62%
+    Very slow feel: kick on 1, clap on 3, rims on the "and"s, a tambourine shake on 4.
+
+99  Block party
+    32 steps · 84 bytes · shuffle TB 16:62%, CB 16:62%, CH 16:62%, CL 16:62%
+    Four kicks, snare + clap 2/4, swung tambourine and shaker, congas on the "a"s.

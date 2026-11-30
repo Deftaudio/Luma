@@ -1,0 +1,419 @@
+Minimal / Microhouse — 100 patterns for the Luma-1
+==================================================
+
+Clicky percussion with the shortest sample tails possible, after 2000s minimal and microhouse (written fresh): a steady kick, clicks, rims and wood blocks placed a tick or two off the grid, light 54% swing, lots of space. Every kit sound is a few milliseconds of attack and almost no tail.
+
+Tempo: 120–128 BPM. Kit: 36_minimal_kit.zip (synthesised, ultra short: tight kick, short snare, tick hi-hat loop, short clap, short shaker, short tambourine, blip (TOM slot), wood block (CONGA slot), click (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL blip (TOM slot) · CH/CL wood block (CONGA slot) · CW click (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Click
+    32 steps · 62 bytes · shuffle HH 16:54%, RM 16:54%
+    The template: kick 4/4, clicks (COWBELL slot) on the off-beats, a rim on the "e" of 2, a soft clap on 4, closed hats on the "a"s — all very short. (+4 ghost notes to fill memory)
+
+01  A Click · ghosts
+    32 steps · 102 bytes · shuffle HH 16:54%, RM 16:54%
+    A with soft rims and clicks off the grid. (+18 ghost notes to fill memory)
+
+02  A Click · fill
+    32 steps · 111 bytes · shuffle HH 16:54%, RM 16:54%
+    A, its last beat a fill: rims in 32nds. (+24 ghost notes to fill memory)
+
+03  A Click · chorus
+    32 steps · 125 bytes · shuffle HH 16:54%, RM 16:54%
+    A for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+04  A Click · breakdown
+    32 steps · 38 bytes · shuffle HH 16:54%, RM 16:54%
+    A as a breakdown: only the clicks, rims and wood blocks.
+
+05  B Micro
+    32 steps · 60 bytes
+    Micro-timing: rims a tick or two off the grid on the "e"s and "a"s, kick 4/4, clap on 2 and 4. (+8 ghost notes to fill memory)
+
+06  B Micro · ghosts
+    32 steps · 108 bytes
+    B with soft rims and clicks off the grid. (+26 ghost notes to fill memory)
+
+07  B Micro · fill
+    32 steps · 104 bytes
+    B, its last beat a fill: wood blocks high, low, high, low. (+30 ghost notes to fill memory)
+
+08  B Micro · chorus
+    32 steps · 119 bytes
+    B for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+22 ghost notes to fill memory)
+
+09  B Micro · breakdown
+    32 steps · 26 bytes
+    B as a breakdown: only the clicks, rims and wood blocks.
+
+10  C Wood Block
+    32 steps · 58 bytes
+    Wood blocks (CONGA slot) high and low in a syncopated line, kick 4/4, clicky hats on the off-beats. (+4 ghost notes to fill memory)
+
+11  C Wood Block · ghosts
+    32 steps · 101 bytes
+    C with soft rims and clicks off the grid. (+22 ghost notes to fill memory)
+
+12  C Wood Block · fill
+    32 steps · 102 bytes
+    C, its last beat a fill: a 64th rim burst on the "a". (+27 ghost notes to fill memory)
+
+13  C Wood Block · chorus
+    32 steps · 125 bytes
+    C for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+22 ghost notes to fill memory)
+
+14  C Wood Block · breakdown
+    32 steps · 36 bytes
+    C as a breakdown: only the clicks, rims and wood blocks.
+
+15  D Blip
+    32 steps · 76 bytes
+    Blips (TOM slot) on the "a" of 1 (high) and the "e" of 3 (low), kick 4/4, rim on 4, 16th shaker very soft. (+4 ghost notes to fill memory)
+
+16  D Blip · ghosts
+    32 steps · 104 bytes
+    D with soft rims and clicks off the grid. (+12 ghost notes to fill memory)
+
+17  D Blip · fill
+    32 steps · 102 bytes
+    D, its last beat a fill: shaker on every 16th. (+17 ghost notes to fill memory)
+
+18  D Blip · chorus
+    32 steps · 117 bytes
+    D for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+22 ghost notes to fill memory)
+
+19  D Blip · breakdown
+    32 steps · 14 bytes
+    D as a breakdown: only the clicks, rims and wood blocks.
+
+20  E Tick Tock
+    32 steps · 52 bytes
+    Clicks and rims alternate on the 16ths of beat 2 and 4, kick 4/4, clap on the "and" of 4. (+6 ghost notes to fill memory)
+
+21  E Tick Tock · ghosts
+    32 steps · 96 bytes
+    E with soft rims and clicks off the grid. (+22 ghost notes to fill memory)
+
+22  E Tick Tock · fill
+    32 steps · 88 bytes
+    E, its last beat a fill: blips high then low. (+27 ghost notes to fill memory)
+
+23  E Tick Tock · chorus
+    32 steps · 109 bytes
+    E for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+24 ghost notes to fill memory)
+
+24  E Tick Tock · breakdown
+    32 steps · 34 bytes
+    E as a breakdown: only the clicks, rims and wood blocks.
+
+25  F Swing Click
+    32 steps · 80 bytes · shuffle CW 16:54%, HH 16:54%
+    Light swing (54%) on clicks and hats, kick 4/4, clap on 4 a tick late. (+6 ghost notes to fill memory)
+
+26  F Swing Click · ghosts
+    32 steps · 114 bytes · shuffle CW 16:54%, HH 16:54%
+    F with soft rims and clicks off the grid. (+18 ghost notes to fill memory)
+
+27  F Swing Click · fill
+    32 steps · 109 bytes · shuffle CW 16:54%, HH 16:54%
+    F, its last beat a fill: a clap 3 ticks late on the "and". (+25 ghost notes to fill memory)
+
+28  F Swing Click · chorus
+    32 steps · 129 bytes · shuffle CW 16:54%, HH 16:54%
+    F for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+14 ghost notes to fill memory)
+
+29  F Swing Click · breakdown
+    32 steps · 50 bytes · shuffle CW 16:54%, HH 16:54%
+    F as a breakdown: only the clicks, rims and wood blocks.
+
+30  G Skeleton
+    32 steps · 24 bytes
+    Almost nothing: kick 4/4 and a single rim on the "a" of 3, a click on the "e" of 1.
+
+31  G Skeleton · ghosts
+    32 steps · 71 bytes
+    G with soft rims and clicks off the grid. (+18 ghost notes to fill memory)
+
+32  G Skeleton · fill
+    32 steps · 73 bytes
+    G, its last beat a fill: kicks on the beat and the "a". (+24 ghost notes to fill memory)
+
+33  G Skeleton · chorus
+    32 steps · 91 bytes
+    G for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+34  G Skeleton · breakdown
+    32 steps · 16 bytes
+    G as a breakdown: only the clicks, rims and wood blocks.
+
+35  H Glitch Click
+    32 steps · 56 bytes
+    Rims in 32nds and 64ths (ratchets) on the "a" of 2 and 4, kick 4/4, clicks on the off-beats.
+
+36  H Glitch Click · ghosts
+    32 steps · 104 bytes
+    H with soft rims and clicks off the grid. (+18 ghost notes to fill memory)
+
+37  H Glitch Click · fill
+    32 steps · 100 bytes
+    H, its last beat a fill: clicks on every 16th. (+24 ghost notes to fill memory)
+
+38  H Glitch Click · chorus
+    32 steps · 121 bytes
+    H for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+39  H Glitch Click · breakdown
+    32 steps · 42 bytes
+    H as a breakdown: only the clicks, rims and wood blocks.
+
+40  I Off-Kick
+    32 steps · 36 bytes
+    Kick on 1, the "a" of 2 and 3 only (broken), rim on 2 and 4, hats on the off-beats.
+
+41  I Off-Kick · ghosts
+    32 steps · 84 bytes
+    I with soft rims and clicks off the grid. (+18 ghost notes to fill memory)
+
+42  I Off-Kick · fill
+    32 steps · 80 bytes
+    I, its last beat a fill: a stop: nothing at all. (+23 ghost notes to fill memory)
+
+43  I Off-Kick · chorus
+    32 steps · 101 bytes
+    I for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+44  I Off-Kick · breakdown
+    32 steps · 26 bytes
+    I as a breakdown: only the clicks, rims and wood blocks.
+
+45  J Shaker Micro
+    32 steps · 70 bytes
+    A 16th shaker with accents moving every bar, kick 4/4, clap on 4. (+2 ghost notes to fill memory)
+
+46  J Shaker Micro · ghosts
+    32 steps · 98 bytes
+    J with soft rims and clicks off the grid. (+10 ghost notes to fill memory)
+
+47  J Shaker Micro · fill
+    32 steps · 91 bytes
+    J, its last beat a fill: hats on the "and" and "a". (+15 ghost notes to fill memory)
+
+48  J Shaker Micro · chorus
+    32 steps · 105 bytes
+    J for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+49  J Shaker Micro · breakdown
+    32 steps · 12 bytes
+    J as a breakdown: only the clicks, rims and wood blocks.
+
+50  K Tom Click
+    32 steps · 40 bytes
+    Blip toms in 16ths (high, low, high) on the "e"–"a" of 3, kick 4/4, clicks on the off-beats.
+
+51  K Tom Click · ghosts
+    32 steps · 86 bytes
+    K with soft rims and clicks off the grid. (+18 ghost notes to fill memory)
+
+52  K Tom Click · fill
+    32 steps · 97 bytes
+    K, its last beat a fill: rims in 32nds. (+24 ghost notes to fill memory)
+
+53  K Tom Click · chorus
+    32 steps · 109 bytes
+    K for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+54  K Tom Click · breakdown
+    32 steps · 18 bytes
+    K as a breakdown: only the clicks, rims and wood blocks.
+
+55  L Late Clap
+    32 steps · 48 bytes
+    Clap on 2 and 4 three ticks late, rims early on the "a"s, kick 4/4. (+4 ghost notes to fill memory)
+
+56  L Late Clap · ghosts
+    32 steps · 93 bytes
+    L with soft rims and clicks off the grid. (+22 ghost notes to fill memory)
+
+57  L Late Clap · fill
+    32 steps · 92 bytes
+    L, its last beat a fill: wood blocks high, low, high, low. (+27 ghost notes to fill memory)
+
+58  L Late Clap · chorus
+    32 steps · 103 bytes
+    L for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+59  L Late Clap · breakdown
+    32 steps · 18 bytes
+    L as a breakdown: only the clicks, rims and wood blocks.
+
+60  M Dub Click
+    32 steps · 32 bytes
+    A rim echo: rim on 2 and 4 then repeating softer on the "and" and the "a", kick 4/4, hats on the off-beats.
+
+61  M Dub Click · ghosts
+    32 steps · 72 bytes
+    M with soft rims and clicks off the grid. (+14 ghost notes to fill memory)
+
+62  M Dub Click · fill
+    32 steps · 76 bytes
+    M, its last beat a fill: a 64th rim burst on the "a". (+20 ghost notes to fill memory)
+
+63  M Dub Click · chorus
+    32 steps · 97 bytes
+    M for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+14 ghost notes to fill memory)
+
+64  M Dub Click · breakdown
+    32 steps · 30 bytes
+    M as a breakdown: only the clicks, rims and wood blocks.
+
+65  N Wood Groove
+    32 steps · 54 bytes
+    Wood blocks on the "e"s, clicks on the "a"s, kick 4/4, clap on 4. (+2 ghost notes to fill memory)
+
+66  N Wood Groove · ghosts
+    32 steps · 92 bytes
+    N with soft rims and clicks off the grid. (+20 ghost notes to fill memory)
+
+67  N Wood Groove · fill
+    32 steps · 89 bytes
+    N, its last beat a fill: shaker on every 16th. (+23 ghost notes to fill memory)
+
+68  N Wood Groove · chorus
+    32 steps · 104 bytes
+    N for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+69  N Wood Groove · breakdown
+    32 steps · 34 bytes
+    N as a breakdown: only the clicks, rims and wood blocks.
+
+70  O Microhouse
+    32 steps · 56 bytes
+    The full micro groove: kick 4/4, clap on 2 and 4, rims off-grid, clicks on the off-beats, a blip on the "a" of 4. (+4 ghost notes to fill memory)
+
+71  O Microhouse · ghosts
+    32 steps · 102 bytes
+    O with soft rims and clicks off the grid. (+22 ghost notes to fill memory)
+
+72  O Microhouse · fill
+    32 steps · 97 bytes
+    O, its last beat a fill: blips high then low. (+27 ghost notes to fill memory)
+
+73  O Microhouse · chorus
+    32 steps · 114 bytes
+    O for the chorus: a clap on 2 and 4, a soft 16th shaker and a blip on the last "a". (+18 ghost notes to fill memory)
+
+74  O Microhouse · breakdown
+    32 steps · 26 bytes
+    O as a breakdown: only the clicks, rims and wood blocks.
+
+75  Fill · A click run
+    16 steps · 58 bytes · shuffle HH 16:54%, RM 16:54%
+    One bar of A (Click) turning into clicks on every 16th. (+16 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 60 bytes
+    One bar of B (Micro) turning into a stop: nothing at all. (+22 ghost notes to fill memory)
+
+77  Fill · C hat pair
+    16 steps · 61 bytes
+    One bar of C (Wood Block) turning into hats on the "and" and "a". (+20 ghost notes to fill memory)
+
+78  Fill · D rim 32nds
+    16 steps · 68 bytes
+    One bar of D (Blip) turning into rims in 32nds. (+13 ghost notes to fill memory)
+
+79  Fill · E wood run
+    16 steps · 60 bytes
+    One bar of E (Tick Tock) turning into wood blocks high, low, high, low. (+21 ghost notes to fill memory)
+
+80  Fill · F rim 64ths
+    16 steps · 60 bytes · shuffle CW 16:54%, HH 16:54%
+    One bar of F (Swing Click) turning into a 64th rim burst on the "a". (+15 ghost notes to fill memory)
+
+81  Fill · G shaker
+    16 steps · 55 bytes
+    One bar of G (Skeleton) turning into shaker on every 16th. (+19 ghost notes to fill memory)
+
+82  Fill · H blip drop
+    16 steps · 58 bytes
+    One bar of H (Glitch Click) turning into blips high then low. (+20 ghost notes to fill memory)
+
+83  Fill · I clap late
+    16 steps · 60 bytes
+    One bar of I (Off-Kick) turning into a clap 3 ticks late on the "and". (+22 ghost notes to fill memory)
+
+84  Fill · J kick double
+    16 steps · 58 bytes
+    One bar of J (Shaker Micro) turning into kicks on the beat and the "a". (+15 ghost notes to fill memory)
+
+85  Fill · K click run
+    16 steps · 58 bytes
+    One bar of K (Tom Click) turning into clicks on every 16th. (+19 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 58 bytes
+    One bar of L (Late Clap) turning into a stop: nothing at all. (+23 ghost notes to fill memory)
+
+87  Fill · M hat pair
+    16 steps · 52 bytes
+    One bar of M (Dub Click) turning into hats on the "and" and "a". (+18 ghost notes to fill memory)
+
+88  Intro · kick
+    32 steps · 16 bytes
+    Kick 4/4 alone.
+
+89  Intro · clicks
+    32 steps · 22 bytes
+    Off-beat clicks and a rim.
+
+90  Intro · micro rims
+    32 steps · 26 bytes
+    Off-grid rims alone.
+
+91  Outro · kick
+    32 steps · 24 bytes
+    Kick 4/4 and clicks, the clicks leaving in bar 2.
+
+92  Outro · rims out
+    32 steps · 16 bytes
+    Rims fading to one.
+
+93  Ending · click
+    32 steps · 16 bytes
+    Kick on 1 and a click on the "and", silence.
+
+94  Breakdown · wood
+    32 steps · 26 bytes
+    Wood blocks alone.
+
+95  Breakdown · shaker
+    32 steps · 64 bytes
+    The moving-accent shaker alone.
+
+96  Clockwork
+    32 steps · 102 bytes
+    Kick 4/4, clicks on every 16th with accents in 3-3-2, clap on 4. (+20 ghost notes to fill memory)
+
+97  Rim polyrhythm
+    32 steps · 80 bytes
+    Rims every 3 16ths against kick 4/4. (+24 ghost notes to fill memory)
+
+98  Ultra minimal
+    32 steps · 60 bytes
+    Kick on 1 and 3 and one rim on the "a" of 4. (+20 ghost notes to fill memory)
+
+99  Busy micro
+    32 steps · 115 bytes
+    Everything at once, off the grid: kick 4/4, late claps, early rims, clicks, wood blocks. (+28 ghost notes to fill memory)

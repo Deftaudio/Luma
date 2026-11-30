@@ -1,0 +1,419 @@
+Afrobeat — 100 patterns for the Luma-1
+======================================
+
+Afrobeat in the style of 70s Lagos drumming (written fresh): hi-hats in polyrhythmic groups of three against the beat, a kick that avoids the obvious beats, constant ghost snares, and congas, shaker and a 12/8-style bell talking to each other, lightly swung (54%).
+
+Tempo: 100–120 BPM. Kit: 47_afrobeat_kit.zip (synthesised: dry kick, tight snare, hi-hat loop (open with the decay pot), clap, shaker, tambourine, toms, congas, bell (COWBELL slot), clave/rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW bell (COWBELL slot) · RM clave / rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Afrobeat
+    32 steps · 82 bytes · shuffle HH 16:54%, CB 16:54%
+    The template: hats in 16ths with accents and open hats grouped in threes against the beat, kick on 1, the "a" of 2 and the "and" of 3, ghost snares, a snare on 4, congas answering the shaker.
+
+01  A Afrobeat · ghosts
+    32 steps · 92 bytes · shuffle HH 16:54%, CB 16:54%
+    A with ghost snares at their own offsets, soft congas and soft kicks.
+
+02  A Afrobeat · fill
+    32 steps · 82 bytes · shuffle HH 16:54%, CB 16:54%
+    A, its last beat a fill: toms high, high, low, low. (+1 ghost note to fill memory)
+
+03  A Afrobeat · chorus
+    32 steps · 107 bytes · shuffle HH 16:54%, CB 16:54%
+    A for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+1 ghost note to fill memory)
+
+04  A Afrobeat · breakdown
+    32 steps · 80 bytes · shuffle HH 16:54%, CB 16:54%
+    A as a breakdown: only the hats, congas and shaker interplay.
+
+05  B Lagos Shuffle
+    32 steps · 102 bytes · shuffle HH 16:54%
+    Kick placed on off-beats (the "e" of 1, the "and" of 2, the "a" of 3), snare on 2 and 4 with ghosts, open hats on every "a", bell line in 3s.
+
+06  B Lagos Shuffle · ghosts
+    32 steps · 106 bytes · shuffle HH 16:54%
+    B with ghost snares at their own offsets, soft congas and soft kicks. (+1 ghost note to fill memory)
+
+07  B Lagos Shuffle · fill
+    32 steps · 97 bytes · shuffle HH 16:54%
+    B, its last beat a fill: open hats on the "e" and "a". (+2 ghost notes to fill memory)
+
+08  B Lagos Shuffle · chorus
+    32 steps · 110 bytes · shuffle HH 16:54%
+    B for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+2 ghost notes to fill memory)
+
+09  B Lagos Shuffle · breakdown
+    32 steps · 92 bytes · shuffle HH 16:54%
+    B as a breakdown: only the hats, congas and shaker interplay.
+
+10  C Conga Talk
+    32 steps · 82 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    Congas in conversation (high on the "e"s, low on the "and"s and "a"s), kick 1 and the "and" of 3, snare 4, shaker 16ths.
+
+11  C Conga Talk · ghosts
+    32 steps · 86 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    C with ghost snares at their own offsets, soft congas and soft kicks. (+2 ghost notes to fill memory)
+
+12  C Conga Talk · fill
+    32 steps · 79 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    C, its last beat a fill: kicks on the "and" and "a". (+2 ghost notes to fill memory)
+
+13  C Conga Talk · chorus
+    32 steps · 109 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    C for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+2 ghost notes to fill memory)
+
+14  C Conga Talk · breakdown
+    32 steps · 82 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    C as a breakdown: only the hats, congas and shaker interplay.
+
+15  D Hat Polyrhythm
+    32 steps · 64 bytes
+    The hats play 3 against 4 (an open hat every three 16ths over closed 16ths), kick 1, the "a" of 1 and 3, snare on 2 and 4 soft-loud.
+
+16  D Hat Polyrhythm · ghosts
+    32 steps · 75 bytes
+    D with ghost snares at their own offsets, soft congas and soft kicks. (+2 ghost notes to fill memory)
+
+17  D Hat Polyrhythm · fill
+    32 steps · 84 bytes
+    D, its last beat a fill: a tambourine shake. (+2 ghost notes to fill memory)
+
+18  D Hat Polyrhythm · chorus
+    32 steps · 90 bytes
+    D for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+2 ghost notes to fill memory)
+
+19  D Hat Polyrhythm · breakdown
+    32 steps · 64 bytes
+    D as a breakdown: only the hats, congas and shaker interplay.
+
+20  E Bell Groove
+    32 steps · 82 bytes · shuffle CB 16:54%
+    The bell (COWBELL slot) leads in a 12/8-style line, kick 1 and the "and" of 2, snare on 4, shaker on the off-beats, a low conga on the "a" of 4.
+
+21  E Bell Groove · ghosts
+    32 steps · 85 bytes · shuffle CB 16:54%
+    E with ghost snares at their own offsets, soft congas and soft kicks. (+2 ghost notes to fill memory)
+
+22  E Bell Groove · fill
+    32 steps · 82 bytes · shuffle CB 16:54%
+    E, its last beat a fill: ghost snares into a loud one on the "a". (+2 ghost notes to fill memory)
+
+23  E Bell Groove · chorus
+    32 steps · 93 bytes · shuffle CB 16:54%
+    E for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+2 ghost notes to fill memory)
+
+24  E Bell Groove · breakdown
+    32 steps · 72 bytes · shuffle CB 16:54%
+    E as a breakdown: only the hats, congas and shaker interplay.
+
+25  F Ghost Drummer
+    32 steps · 88 bytes
+    Snare ghosts everywhere at their own offsets, loud snare on 4, kick 1 and the "and" of 3, 16th hats with an open one on the "and" of 2.
+
+26  F Ghost Drummer · ghosts
+    32 steps · 94 bytes
+    F with ghost snares at their own offsets, soft congas and soft kicks. (+2 ghost notes to fill memory)
+
+27  F Ghost Drummer · fill
+    32 steps · 88 bytes
+    F, its last beat a fill: a stop: just the shaker. (+2 ghost notes to fill memory)
+
+28  F Ghost Drummer · chorus
+    32 steps · 108 bytes
+    F for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+2 ghost notes to fill memory)
+
+29  F Ghost Drummer · breakdown
+    32 steps · 64 bytes
+    F as a breakdown: only the hats, congas and shaker interplay.
+
+30  G Clave Afro
+    32 steps · 80 bytes · shuffle CB 16:54%
+    Rim clave (3-2 son clave across the two bars), kick 1 and the "a" of 2, snare 4, congas and shaker.
+
+31  G Clave Afro · ghosts
+    32 steps · 83 bytes · shuffle CB 16:54%
+    G with ghost snares at their own offsets, soft congas and soft kicks. (+2 ghost notes to fill memory)
+
+32  G Clave Afro · fill
+    32 steps · 79 bytes · shuffle CB 16:54%
+    G, its last beat a fill: a 32nd snare drag. (+2 ghost notes to fill memory)
+
+33  G Clave Afro · chorus
+    32 steps · 102 bytes · shuffle CB 16:54%
+    G for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+2 ghost notes to fill memory)
+
+34  G Clave Afro · breakdown
+    32 steps · 76 bytes · shuffle CB 16:54%
+    G as a breakdown: only the hats, congas and shaker interplay.
+
+35  H Long Groove
+    32 steps · 68 bytes · shuffle TB 16:54%
+    For a long jam: kick 1, the "e" of 2, 3 and the "a" of 4, snare on 4, hats 8ths with opens on the "a"s, tambourine 16ths.
+
+36  H Long Groove · ghosts
+    32 steps · 76 bytes · shuffle TB 16:54%
+    H with ghost snares at their own offsets, soft congas and soft kicks. (+2 ghost notes to fill memory)
+
+37  H Long Groove · fill
+    32 steps · 70 bytes · shuffle TB 16:54%
+    H, its last beat a fill: congas high, low, high, low. (+2 ghost notes to fill memory)
+
+38  H Long Groove · chorus
+    32 steps · 104 bytes · shuffle TB 16:54%
+    H for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+2 ghost notes to fill memory)
+
+39  H Long Groove · breakdown
+    32 steps · 32 bytes · shuffle TB 16:54%
+    H as a breakdown: only the hats, congas and shaker interplay.
+
+40  I Tom Roll Afro
+    32 steps · 64 bytes · shuffle HH 16:54%
+    Toms roll on beat 4 (high, high, low, low), kick 1 and the "and" of 2, snare on 2 soft, hats 16ths with open accents in threes.
+
+41  I Tom Roll Afro · ghosts
+    32 steps · 74 bytes · shuffle HH 16:54%
+    I with ghost snares at their own offsets, soft congas and soft kicks. (+2 ghost notes to fill memory)
+
+42  I Tom Roll Afro · fill
+    32 steps · 68 bytes · shuffle HH 16:54%
+    I, its last beat a fill: the bell on every 16th. (+2 ghost notes to fill memory)
+
+43  I Tom Roll Afro · chorus
+    32 steps · 94 bytes · shuffle HH 16:54%
+    I for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+2 ghost notes to fill memory)
+
+44  I Tom Roll Afro · breakdown
+    32 steps · 48 bytes · shuffle HH 16:54%
+    I as a breakdown: only the hats, congas and shaker interplay.
+
+45  J Highlife Afro
+    32 steps · 48 bytes
+    Highlife-flavoured: bell on the "and"s, kick 1 and 3, snare on the "a" of 2 and 4, congas high on the "e"s.
+
+46  J Highlife Afro · ghosts
+    32 steps · 62 bytes
+    J with ghost snares at their own offsets, soft congas and soft kicks. (+2 ghost notes to fill memory)
+
+47  J Highlife Afro · fill
+    32 steps · 50 bytes
+    J, its last beat a fill: rims in triplets on the beat. (+1 ghost note to fill memory)
+
+48  J Highlife Afro · chorus
+    32 steps · 64 bytes
+    J for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+1 ghost note to fill memory)
+
+49  J Highlife Afro · breakdown
+    32 steps · 34 bytes
+    J as a breakdown: only the hats, congas and shaker interplay.
+
+50  K Open Hat Afro
+    32 steps · 72 bytes · shuffle HH 16:54%, CB 16:54%
+    Open hats on every off-beat 8th, closed on the "e"s, kick 1 and the "a" of 2 and the "e" of 4, snare 4, shaker.
+
+51  K Open Hat Afro · ghosts
+    32 steps · 74 bytes · shuffle HH 16:54%, CB 16:54%
+    K with ghost snares at their own offsets, soft congas and soft kicks. (+1 ghost note to fill memory)
+
+52  K Open Hat Afro · fill
+    32 steps · 72 bytes · shuffle HH 16:54%, CB 16:54%
+    K, its last beat a fill: toms high, high, low, low. (+1 ghost note to fill memory)
+
+53  K Open Hat Afro · chorus
+    32 steps · 101 bytes · shuffle HH 16:54%, CB 16:54%
+    K for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+1 ghost note to fill memory)
+
+54  K Open Hat Afro · breakdown
+    32 steps · 64 bytes · shuffle HH 16:54%, CB 16:54%
+    K as a breakdown: only the hats, congas and shaker interplay.
+
+55  L Sparse Afro
+    32 steps · 46 bytes
+    Sparse: kick on 1, a snare on 4, the bell line and a low conga on the "and" of 2.
+
+56  L Sparse Afro · ghosts
+    32 steps · 60 bytes
+    L with ghost snares at their own offsets, soft congas and soft kicks. (+1 ghost note to fill memory)
+
+57  L Sparse Afro · fill
+    32 steps · 46 bytes
+    L, its last beat a fill: open hats on the "e" and "a". (+1 ghost note to fill memory)
+
+58  L Sparse Afro · chorus
+    32 steps · 54 bytes
+    L for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+1 ghost note to fill memory)
+
+59  L Sparse Afro · breakdown
+    32 steps · 40 bytes
+    L as a breakdown: only the hats, congas and shaker interplay.
+
+60  M Afro Funk
+    32 steps · 84 bytes · shuffle HH 16:54%
+    Funkier: kick 1, the "and" of 1, the "a" of 2 and the "and" of 3, snare on 2 and 4 with ghosts, 16th hats, congas.
+
+61  M Afro Funk · ghosts
+    32 steps · 90 bytes · shuffle HH 16:54%
+    M with ghost snares at their own offsets, soft congas and soft kicks. (+1 ghost note to fill memory)
+
+62  M Afro Funk · fill
+    32 steps · 80 bytes · shuffle HH 16:54%
+    M, its last beat a fill: kicks on the "and" and "a". (+1 ghost note to fill memory)
+
+63  M Afro Funk · chorus
+    32 steps · 109 bytes · shuffle HH 16:54%
+    M for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+1 ghost note to fill memory)
+
+64  M Afro Funk · breakdown
+    32 steps · 76 bytes · shuffle HH 16:54%
+    M as a breakdown: only the hats, congas and shaker interplay.
+
+65  N Shaker Talk
+    32 steps · 80 bytes · shuffle CB 16:54%
+    Shaker accents moving across the bar, kick 1 and the "and" of 3, rim on 2, snare on 4, congas on the "a"s.
+
+66  N Shaker Talk · ghosts
+    32 steps · 81 bytes · shuffle CB 16:54%
+    N with ghost snares at their own offsets, soft congas and soft kicks. (+1 ghost note to fill memory)
+
+67  N Shaker Talk · fill
+    32 steps · 96 bytes · shuffle CB 16:54%
+    N, its last beat a fill: a tambourine shake. (+1 ghost note to fill memory)
+
+68  N Shaker Talk · chorus
+    32 steps · 105 bytes · shuffle CB 16:54%
+    N for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+1 ghost note to fill memory)
+
+69  N Shaker Talk · breakdown
+    32 steps · 80 bytes · shuffle CB 16:54%
+    N as a breakdown: only the hats, congas and shaker interplay.
+
+70  O Full Band
+    32 steps · 98 bytes · shuffle HH 16:54%, CB 16:54%
+    Everything: hats in threes, kick 1, "a" of 2, "and" of 3, snare 2/4 with ghosts, bell line, congas, shaker.
+
+71  O Full Band · ghosts
+    32 steps · 102 bytes · shuffle HH 16:54%, CB 16:54%
+    O with ghost snares at their own offsets, soft congas and soft kicks. (+1 ghost note to fill memory)
+
+72  O Full Band · fill
+    32 steps · 96 bytes · shuffle HH 16:54%, CB 16:54%
+    O, its last beat a fill: ghost snares into a loud one on the "a". (+1 ghost note to fill memory)
+
+73  O Full Band · chorus
+    32 steps · 104 bytes · shuffle HH 16:54%, CB 16:54%
+    O for the chorus: the bell line, a tambourine on the off-beats and a snare on 2. (+1 ghost note to fill memory)
+
+74  O Full Band · breakdown
+    32 steps · 96 bytes · shuffle HH 16:54%, CB 16:54%
+    O as a breakdown: only the hats, congas and shaker interplay.
+
+75  Fill · A conga run
+    16 steps · 41 bytes · shuffle HH 16:54%, CB 16:54%
+    One bar of A (Afrobeat) turning into congas high, low, high, low. (+1 ghost note to fill memory)
+
+76  Fill · B bell
+    16 steps · 50 bytes · shuffle HH 16:54%
+    One bar of B (Lagos Shuffle) turning into the bell on every 16th. (+1 ghost note to fill memory)
+
+77  Fill · C rim triplets
+    16 steps · 38 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    One bar of C (Conga Talk) turning into rims in triplets on the beat. (+1 ghost note to fill memory)
+
+78  Fill · D tom roll
+    16 steps · 34 bytes
+    One bar of D (Hat Polyrhythm) turning into toms high, high, low, low. (+1 ghost note to fill memory)
+
+79  Fill · E open hats
+    16 steps · 35 bytes · shuffle CB 16:54%
+    One bar of E (Bell Groove) turning into open hats on the "e" and "a". (+1 ghost note to fill memory)
+
+80  Fill · F kick pickup
+    16 steps · 40 bytes
+    One bar of F (Ghost Drummer) turning into kicks on the "and" and "a". (+1 ghost note to fill memory)
+
+81  Fill · G tamb shake
+    16 steps · 56 bytes · shuffle CB 16:54%
+    One bar of G (Clave Afro) turning into a tambourine shake. (+1 ghost note to fill memory)
+
+82  Fill · H snare ghosts
+    16 steps · 35 bytes · shuffle TB 16:54%
+    One bar of H (Long Groove) turning into ghost snares into a loud one on the "a". (+1 ghost note to fill memory)
+
+83  Fill · I stop
+    16 steps · 34 bytes · shuffle HH 16:54%
+    One bar of I (Tom Roll Afro) turning into a stop: just the shaker. (+1 ghost note to fill memory)
+
+84  Fill · J snare drag
+    16 steps · 26 bytes
+    One bar of J (Highlife Afro) turning into a 32nd snare drag. (+1 ghost note to fill memory)
+
+85  Fill · K conga run
+    16 steps · 36 bytes · shuffle HH 16:54%, CB 16:54%
+    One bar of K (Open Hat Afro) turning into congas high, low, high, low. (+1 ghost note to fill memory)
+
+86  Fill · L bell
+    16 steps · 27 bytes
+    One bar of L (Sparse Afro) turning into the bell on every 16th. (+1 ghost note to fill memory)
+
+87  Fill · M rim triplets
+    16 steps · 40 bytes · shuffle HH 16:54%
+    One bar of M (Afro Funk) turning into rims in triplets on the beat. (+1 ghost note to fill memory)
+
+88  Intro · hats
+    32 steps · 64 bytes · shuffle HH 16:54%
+    Hats in threes alone.
+
+89  Intro · bell
+    32 steps · 36 bytes
+    The bell line alone.
+
+90  Intro · congas
+    32 steps · 80 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    Congas and shaker.
+
+91  Outro · afrobeat
+    32 steps · 47 bytes · shuffle HH 16:54%, CB 16:54%
+    One bar of Afrobeat, then a kick + snare on 1.
+
+92  Outro · bell out
+    32 steps · 59 bytes
+    The bell and shaker thinning out.
+
+93  Ending · stop
+    32 steps · 12 bytes
+    Kick + snare + open hat on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 38 bytes · shuffle CH 16:54%, CL 16:54%
+    Conga conversation alone.
+
+95  Breakdown · bell + shaker
+    32 steps · 58 bytes
+    Bell line and shaker.
+
+96  Drum solo
+    32 steps · 47 bytes
+    A drum solo: snare ghosts, tom rolls and kick off-beats.
+
+97  Polyrhythm
+    32 steps · 44 bytes
+    Bell in 3s, hats in 4s, congas in 5s over the kick.
+
+98  Horn break
+    32 steps · 16 bytes
+    Stabs for the horns: kick + snare + open hat on 1, the "and" of 2 and the "a" of 3.
+
+99  Half-time Afro
+    32 steps · 68 bytes · shuffle HH 16:54%
+    Half-time: kick 1, snare on 3, hats in threes, congas.

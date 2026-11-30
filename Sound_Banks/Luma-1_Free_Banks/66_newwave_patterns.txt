@@ -1,0 +1,419 @@
+New Wave — 100 patterns for the Luma-1
+======================================
+
+Late-70s / early-80s new wave (written fresh): quirky, upbeat patterns — straight 8th hats, kicks off the expected beats, jerky snares, ska off-beats — with the cowbell as the accent and sometimes the hook, plus handclaps, congas and robotic synth-pop grooves.
+
+Tempo: 130–160 BPM. Kit: 66_newwave_kit.zip (synthesised: bright kick, snappy snare, tight hi-hat loop, clap, shaker, tambourine, toms, congas, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A New Wave
+    32 steps · 38 bytes
+    The template: upbeat 8th hats, kick on 1 and 3, snare on 2 and 4, a cowbell accent on the "a" of 2 and the "and" of 4.
+
+01  A New Wave · ghosts
+    32 steps · 98 bytes
+    A with soft cowbell taps, soft snares and rims. (+28 ghost notes to fill memory)
+
+02  A New Wave · fill
+    32 steps · 99 bytes
+    A, its last beat a fill: cowbell on every 16th. (+32 ghost notes to fill memory)
+
+03  A New Wave · chorus
+    32 steps · 109 bytes
+    A for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+34 ghost notes to fill memory)
+
+04  A New Wave · breakdown
+    32 steps · 38 bytes
+    A as a breakdown: the hats and the cowbell only.
+
+05  B Skinny Tie
+    32 steps · 66 bytes
+    Quirky: the kick on the "and" of 1 and the "a" of 3 instead of the beats, snare 2/4, 16th hats, cowbell on 1.
+
+06  B Skinny Tie · ghosts
+    32 steps · 105 bytes
+    B with soft cowbell taps, soft snares and rims. (+20 ghost notes to fill memory)
+
+07  B Skinny Tie · fill
+    32 steps · 101 bytes
+    B, its last beat a fill: a stop: one cowbell on the beat. (+27 ghost notes to fill memory)
+
+08  B Skinny Tie · chorus
+    32 steps · 116 bytes
+    B for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+26 ghost notes to fill memory)
+
+09  B Skinny Tie · breakdown
+    32 steps · 66 bytes
+    B as a breakdown: the hats and the cowbell only.
+
+10  C Cowbell Hook
+    32 steps · 36 bytes
+    The cowbell plays the hook in 8ths (accented 3-3-2), kick 1 and 3, snare 2/4, hats off.
+
+11  C Cowbell Hook · ghosts
+    32 steps · 92 bytes
+    C with soft cowbell taps, soft snares and rims. (+24 ghost notes to fill memory)
+
+12  C Cowbell Hook · fill
+    32 steps · 93 bytes
+    C, its last beat a fill: kick and snare alternating. (+29 ghost notes to fill memory)
+
+13  C Cowbell Hook · chorus
+    32 steps · 104 bytes
+    C for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+30 ghost notes to fill memory)
+
+14  C Cowbell Hook · breakdown
+    32 steps · 24 bytes
+    C as a breakdown: the hats and the cowbell only.
+
+15  D Herky-Jerky
+    32 steps · 32 bytes
+    Jerky: kick on 1, the "e" of 2 and the "and" of 3; snare on 2 and the "a" of 3; open hats on the "and"s.
+
+16  D Herky-Jerky · ghosts
+    32 steps · 89 bytes
+    D with soft cowbell taps, soft snares and rims. (+27 ghost notes to fill memory)
+
+17  D Herky-Jerky · fill
+    32 steps · 90 bytes
+    D, its last beat a fill: rims on the "e", "and" and "a". (+32 ghost notes to fill memory)
+
+18  D Herky-Jerky · chorus
+    32 steps · 102 bytes
+    D for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+33 ghost notes to fill memory)
+
+19  D Herky-Jerky · breakdown
+    32 steps · 18 bytes
+    D as a breakdown: the hats and the cowbell only.
+
+20  E Synth Wave
+    32 steps · 72 bytes
+    Synth-driven: kick on every beat, clap on 2 and 4, 16th hats, cowbell on the "a"s of bar 2.
+
+21  E Synth Wave · ghosts
+    32 steps · 110 bytes
+    E with soft cowbell taps, soft snares and rims. (+21 ghost notes to fill memory)
+
+22  E Synth Wave · fill
+    32 steps · 109 bytes
+    E, its last beat a fill: snare on every 16th. (+26 ghost notes to fill memory)
+
+23  E Synth Wave · chorus
+    32 steps · 117 bytes
+    E for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+24 ghost notes to fill memory)
+
+24  E Synth Wave · breakdown
+    32 steps · 68 bytes
+    E as a breakdown: the hats and the cowbell only.
+
+25  F Ska Wave
+    32 steps · 32 bytes
+    Ska-tinged: hats and rims on the off-beats, kick 1 and 3, snare on 2 and 4.
+
+26  F Ska Wave · ghosts
+    32 steps · 86 bytes
+    F with soft cowbell taps, soft snares and rims. (+25 ghost notes to fill memory)
+
+27  F Ska Wave · fill
+    32 steps · 87 bytes
+    F, its last beat a fill: an open hat on the "and". (+32 ghost notes to fill memory)
+
+28  F Ska Wave · chorus
+    32 steps · 98 bytes
+    F for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+31 ghost notes to fill memory)
+
+29  F Ska Wave · breakdown
+    32 steps · 18 bytes
+    F as a breakdown: the hats and the cowbell only.
+
+30  G Tom Wave
+    32 steps · 38 bytes
+    Toms answer the snare on the "and" of 2 (high) and the "a" of 4 (low), 8th hats, kick 1 and 3, snare 2/4.
+
+31  G Tom Wave · ghosts
+    32 steps · 100 bytes
+    G with soft cowbell taps, soft snares and rims. (+29 ghost notes to fill memory)
+
+32  G Tom Wave · fill
+    32 steps · 96 bytes
+    G, its last beat a fill: a 32nd snare burst on the "a". (+34 ghost notes to fill memory)
+
+33  G Tom Wave · chorus
+    32 steps · 110 bytes
+    G for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+35 ghost notes to fill memory)
+
+34  G Tom Wave · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: the hats and the cowbell only.
+
+35  H Robot Pop
+    32 steps · 34 bytes
+    Robotic: everything on 8ths at one level — kick on 1 and the "and" of 2, snare 2/4, hats 8ths, cowbell on the "and" of 4.
+
+36  H Robot Pop · ghosts
+    32 steps · 96 bytes
+    H with soft cowbell taps, soft snares and rims. (+29 ghost notes to fill memory)
+
+37  H Robot Pop · fill
+    32 steps · 99 bytes
+    H, its last beat a fill: toms high, high, low, low. (+35 ghost notes to fill memory)
+
+38  H Robot Pop · chorus
+    32 steps · 108 bytes
+    H for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+35 ghost notes to fill memory)
+
+39  H Robot Pop · breakdown
+    32 steps · 34 bytes
+    H as a breakdown: the hats and the cowbell only.
+
+40  I Handclap Wave
+    32 steps · 40 bytes
+    Handclaps on 2, 4 and the "and" of 4, kick on every beat, tambourine 8ths.
+
+41  I Handclap Wave · ghosts
+    32 steps · 103 bytes
+    I with soft cowbell taps, soft snares and rims. (+29 ghost notes to fill memory)
+
+42  I Handclap Wave · fill
+    32 steps · 101 bytes
+    I, its last beat a fill: claps on the "and" and "a". (+35 ghost notes to fill memory)
+
+43  I Handclap Wave · chorus
+    32 steps · 102 bytes
+    I for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+35 ghost notes to fill memory)
+
+44  I Handclap Wave · breakdown
+    32 steps · 32 bytes
+    I as a breakdown: the hats and the cowbell only.
+
+45  J Bouncy
+    32 steps · 66 bytes
+    A bouncing kick (1, the "a" of 1, the "and" of 2, 3), snare on 2 and 4, 16th hats with an open one on the "and" of 4, cowbell on the "e" of 2.
+
+46  J Bouncy · ghosts
+    32 steps · 106 bytes
+    J with soft cowbell taps, soft snares and rims. (+21 ghost notes to fill memory)
+
+47  J Bouncy · fill
+    32 steps · 107 bytes
+    J, its last beat a fill: congas high, low, high, low. (+27 ghost notes to fill memory)
+
+48  J Bouncy · chorus
+    32 steps · 120 bytes
+    J for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+27 ghost notes to fill memory)
+
+49  J Bouncy · breakdown
+    32 steps · 66 bytes
+    J as a breakdown: the hats and the cowbell only.
+
+50  K Conga Wave
+    32 steps · 46 bytes
+    Congas in 16ths (high on the "e"s, low on the "a"s), kick 1 and 3, snare 2/4, cowbell on 1.
+
+51  K Conga Wave · ghosts
+    32 steps · 88 bytes
+    K with soft cowbell taps, soft snares and rims. (+22 ghost notes to fill memory)
+
+52  K Conga Wave · fill
+    32 steps · 90 bytes
+    K, its last beat a fill: cowbell on every 16th. (+25 ghost notes to fill memory)
+
+53  K Conga Wave · chorus
+    32 steps · 106 bytes
+    K for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+24 ghost notes to fill memory)
+
+54  K Conga Wave · breakdown
+    32 steps · 12 bytes
+    K as a breakdown: the hats and the cowbell only.
+
+55  L Stop-Go
+    32 steps · 30 bytes
+    Stop-go: one bar of 8th hats and snare, one bar where only the kick and cowbell play.
+
+56  L Stop-Go · ghosts
+    32 steps · 85 bytes
+    L with soft cowbell taps, soft snares and rims. (+25 ghost notes to fill memory)
+
+57  L Stop-Go · fill
+    32 steps · 88 bytes
+    L, its last beat a fill: a stop: one cowbell on the beat. (+32 ghost notes to fill memory)
+
+58  L Stop-Go · chorus
+    32 steps · 102 bytes
+    L for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+32 ghost notes to fill memory)
+
+59  L Stop-Go · breakdown
+    32 steps · 28 bytes
+    L as a breakdown: the hats and the cowbell only.
+
+60  M Snare Wave
+    32 steps · 32 bytes
+    The snare on every beat with accents on 2 and 4, kick 1 and 3, open hats on the "and"s.
+
+61  M Snare Wave · ghosts
+    32 steps · 88 bytes
+    M with soft cowbell taps, soft snares and rims. (+24 ghost notes to fill memory)
+
+62  M Snare Wave · fill
+    32 steps · 90 bytes
+    M, its last beat a fill: kick and snare alternating. (+30 ghost notes to fill memory)
+
+63  M Snare Wave · chorus
+    32 steps · 101 bytes
+    M for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+30 ghost notes to fill memory)
+
+64  M Snare Wave · breakdown
+    32 steps · 18 bytes
+    M as a breakdown: the hats and the cowbell only.
+
+65  N Off-Kilter
+    32 steps · 40 bytes
+    Off-kilter: a snare on the "e" of 2 (early) and 4, kick on 1 and the "and" of 3, 8th hats, cowbell on the "a" of 3.
+
+66  N Off-Kilter · ghosts
+    32 steps · 98 bytes
+    N with soft cowbell taps, soft snares and rims. (+28 ghost notes to fill memory)
+
+67  N Off-Kilter · fill
+    32 steps · 97 bytes
+    N, its last beat a fill: rims on the "e", "and" and "a". (+33 ghost notes to fill memory)
+
+68  N Off-Kilter · chorus
+    32 steps · 111 bytes
+    N for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+34 ghost notes to fill memory)
+
+69  N Off-Kilter · breakdown
+    32 steps · 36 bytes
+    N as a breakdown: the hats and the cowbell only.
+
+70  O Party Wave
+    32 steps · 84 bytes
+    Everything: kick on every beat, snare + clap 2/4, 16th hats, cowbell hook, tambourine on the off-beats.
+
+71  O Party Wave · ghosts
+    32 steps · 120 bytes
+    O with soft cowbell taps, soft snares and rims. (+17 ghost notes to fill memory)
+
+72  O Party Wave · fill
+    32 steps · 118 bytes
+    O, its last beat a fill: snare on every 16th. (+22 ghost notes to fill memory)
+
+73  O Party Wave · chorus
+    32 steps · 120 bytes
+    O for the chorus: a clap on 2 and 4, tambourine on the off-beats and a cowbell on the last "and". (+22 ghost notes to fill memory)
+
+74  O Party Wave · breakdown
+    32 steps · 80 bytes
+    O as a breakdown: the hats and the cowbell only.
+
+75  Fill · A tom run
+    16 steps · 52 bytes
+    One bar of A (New Wave) turning into toms high, high, low, low. (+17 ghost notes to fill memory)
+
+76  Fill · B clap pair
+    16 steps · 54 bytes
+    One bar of B (Skinny Tie) turning into claps on the "and" and "a". (+16 ghost notes to fill memory)
+
+77  Fill · C conga run
+    16 steps · 49 bytes
+    One bar of C (Cowbell Hook) turning into congas high, low, high, low. (+15 ghost notes to fill memory)
+
+78  Fill · D cowbell run
+    16 steps · 50 bytes
+    One bar of D (Herky-Jerky) turning into cowbell on every 16th. (+16 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 52 bytes
+    One bar of E (Synth Wave) turning into a stop: one cowbell on the beat. (+16 ghost notes to fill memory)
+
+80  Fill · F kick + snare
+    16 steps · 47 bytes
+    One bar of F (Ska Wave) turning into kick and snare alternating. (+16 ghost notes to fill memory)
+
+81  Fill · G rim run
+    16 steps · 48 bytes
+    One bar of G (Tom Wave) turning into rims on the "e", "and" and "a". (+17 ghost notes to fill memory)
+
+82  Fill · H snare 16ths
+    16 steps · 52 bytes
+    One bar of H (Robot Pop) turning into snare on every 16th. (+18 ghost notes to fill memory)
+
+83  Fill · I open hat
+    16 steps · 53 bytes
+    One bar of I (Handclap Wave) turning into an open hat on the "and". (+20 ghost notes to fill memory)
+
+84  Fill · J snare 32nds
+    16 steps · 53 bytes
+    One bar of J (Bouncy) turning into a 32nd snare burst on the "a". (+15 ghost notes to fill memory)
+
+85  Fill · K tom run
+    16 steps · 47 bytes
+    One bar of K (Conga Wave) turning into toms high, high, low, low. (+13 ghost notes to fill memory)
+
+86  Fill · L clap pair
+    16 steps · 50 bytes
+    One bar of L (Stop-Go) turning into claps on the "and" and "a". (+19 ghost notes to fill memory)
+
+87  Fill · M conga run
+    16 steps · 50 bytes
+    One bar of M (Snare Wave) turning into congas high, low, high, low. (+16 ghost notes to fill memory)
+
+88  Intro · cowbell
+    32 steps · 24 bytes
+    The cowbell hook alone.
+
+89  Intro · hats
+    32 steps · 32 bytes
+    8th hats and a snare on the last 4.
+
+90  Intro · drums
+    32 steps · 16 bytes
+    Kick and snare only.
+
+91  Outro · new wave
+    32 steps · 26 bytes
+    One bar of New Wave, then a kick + snare + cowbell on 1.
+
+92  Outro · hats out
+    32 steps · 26 bytes
+    Hats alone, stopping halfway.
+
+93  Ending · stop
+    32 steps · 12 bytes
+    Kick + snare + open hat on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 32 bytes
+    Congas and cowbell.
+
+95  Breakdown · claps
+    32 steps · 32 bytes
+    Claps and tambourine.
+
+96  Build
+    32 steps · 94 bytes
+    Snare 8ths then 16ths over the kick, a cowbell on the last "a". (+26 ghost notes to fill memory)
+
+97  Twitchy
+    32 steps · 102 bytes
+    Twitchy: 16th hats with accents in 3s, kick and snare alternating on the 8ths. (+26 ghost notes to fill memory)
+
+98  Cowbell solo
+    32 steps · 104 bytes
+    Cowbell 16ths with accents, the kick on 1 and 3. (+22 ghost notes to fill memory)
+
+99  Half-time wave
+    32 steps · 96 bytes
+    Half-time: kick 1, snare 3, 8th hats, cowbell on the "and" of 4. (+34 ghost notes to fill memory)

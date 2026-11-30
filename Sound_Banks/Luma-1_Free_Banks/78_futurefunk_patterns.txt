@@ -1,0 +1,419 @@
+Future Funk — 100 patterns for the Luma-1
+=========================================
+
+Future funk (written fresh): filtered disco and boogie drums over a four-on-the-floor kick, with sidechain-style patterns — nothing but the kick on the beats, hats, shakers and claps ducking (soft right after the beat, loud on the "and") — plus chopped, stuttering and skipping sample-loop moves.
+
+Tempo: 112–124 BPM. Kit: 78_futurefunk_kit.zip (synthesised and low-pass filtered like a disco sample: warm kick, snare, filtered hi-hat loop, clap, shaker, tambourine, toms, congas, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Future Funk
+    32 steps · 60 bytes
+    The template: kick 4/4, hats pumping like a sidechained loop (nothing on the beats, soft on the "e", loud open on the "and"), clap + snare on 2 and 4, filtered-disco tambourine.
+
+01  A Future Funk · ghosts
+    32 steps · 94 bytes
+    A with soft ducking hats, claps and congas. (+15 ghost notes to fill memory)
+
+02  A Future Funk · fill
+    32 steps · 97 bytes
+    A, its last beat a fill: kick and clap repeating in 16ths. (+20 ghost notes to fill memory)
+
+03  A Future Funk · chorus
+    32 steps · 109 bytes
+    A for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+21 ghost notes to fill memory)
+
+04  A Future Funk · breakdown
+    32 steps · 50 bytes
+    A as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+05  B Pump
+    32 steps · 68 bytes
+    Pumping shaker: silent on the beats, swelling soft to loud through each beat (o, o, x), kick 4/4, clap on 2 and 4.
+
+06  B Pump · ghosts
+    32 steps · 96 bytes
+    B with soft ducking hats, claps and congas. (+15 ghost notes to fill memory)
+
+07  B Pump · fill
+    32 steps · 96 bytes
+    B, its last beat a fill: a stop: only the shaker. (+22 ghost notes to fill memory)
+
+08  B Pump · chorus
+    32 steps · 103 bytes
+    B for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+22 ghost notes to fill memory)
+
+09  B Pump · breakdown
+    32 steps · 58 bytes
+    B as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+10  C Disco Chop
+    32 steps · 42 bytes
+    A chopped disco loop: the clap stuttering in 32nds on the "a" of 4, kick 4/4, open hats on the "and"s, snare 2/4.
+
+11  C Disco Chop · ghosts
+    32 steps · 86 bytes
+    C with soft ducking hats, claps and congas. (+16 ghost notes to fill memory)
+
+12  C Disco Chop · fill
+    32 steps · 83 bytes
+    C, its last beat a fill: congas high, low, high, low. (+21 ghost notes to fill memory)
+
+13  C Disco Chop · chorus
+    32 steps · 108 bytes
+    C for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+22 ghost notes to fill memory)
+
+14  C Disco Chop · breakdown
+    32 steps · 30 bytes
+    C as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+15  D Anime Funk
+    32 steps · 70 bytes
+    Bright and bouncy: kick 4/4 with a skip on the "a" of 2, clap 2/4, 16th hats ducking on the beats, cowbell on the "a" of 4.
+
+16  D Anime Funk · ghosts
+    32 steps · 100 bytes
+    D with soft ducking hats, claps and congas. (+16 ghost notes to fill memory)
+
+17  D Anime Funk · fill
+    32 steps · 94 bytes
+    D, its last beat a fill: kicks on the beat and the "a". (+22 ghost notes to fill memory)
+
+18  D Anime Funk · chorus
+    32 steps · 104 bytes
+    D for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+22 ghost notes to fill memory)
+
+19  D Anime Funk · breakdown
+    32 steps · 58 bytes
+    D as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+20  E Filtered Loop
+    32 steps · 56 bytes
+    Like a filtered sample loop: kick 4/4, snare 2/4, tambourine 8ths, congas on the "e"s and "a"s.
+
+21  E Filtered Loop · ghosts
+    32 steps · 88 bytes
+    E with soft ducking hats, claps and congas. (+11 ghost notes to fill memory)
+
+22  E Filtered Loop · fill
+    32 steps · 87 bytes
+    E, its last beat a fill: toms high, high, low, low. (+14 ghost notes to fill memory)
+
+23  E Filtered Loop · chorus
+    32 steps · 112 bytes
+    E for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+15 ghost notes to fill memory)
+
+24  E Filtered Loop · breakdown
+    32 steps · 48 bytes
+    E as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+25  F Stutter Loop
+    32 steps · 43 bytes
+    The loop stutters: beat 4 of bar 2 repeats in 16ths (kick and clap), the rest straight disco.
+
+26  F Stutter Loop · ghosts
+    32 steps · 85 bytes
+    F with soft ducking hats, claps and congas. (+16 ghost notes to fill memory)
+
+27  F Stutter Loop · fill
+    32 steps · 87 bytes
+    F, its last beat a fill: a snare roll in 32nds. (+21 ghost notes to fill memory)
+
+28  F Stutter Loop · chorus
+    32 steps · 103 bytes
+    F for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+21 ghost notes to fill memory)
+
+29  F Stutter Loop · breakdown
+    32 steps · 30 bytes
+    F as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+30  G Ducking Claps
+    32 steps · 76 bytes
+    Claps ducking too: soft on the "e" of 2 and 4, loud on 2 and 4 and their "and"s, kick 4/4, shaker pumping.
+
+31  G Ducking Claps · ghosts
+    32 steps · 101 bytes
+    G with soft ducking hats, claps and congas. (+13 ghost notes to fill memory)
+
+32  G Ducking Claps · fill
+    32 steps · 117 bytes
+    G, its last beat a fill: a tambourine shake. (+19 ghost notes to fill memory)
+
+33  G Ducking Claps · chorus
+    32 steps · 106 bytes
+    G for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+18 ghost notes to fill memory)
+
+34  G Ducking Claps · breakdown
+    32 steps · 66 bytes
+    G as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+35  H Boogie Future
+    32 steps · 68 bytes · shuffle HH 16:58%
+    Boogie-flavoured: kick 1, the "a" of 1, 3, snare 2/4, 16th hats swung (58%), open hat on the "and" of 4.
+
+36  H Boogie Future · ghosts
+    32 steps · 110 bytes · shuffle HH 16:58%
+    H with soft ducking hats, claps and congas. (+16 ghost notes to fill memory)
+
+37  H Boogie Future · fill
+    32 steps · 108 bytes · shuffle HH 16:58%
+    H, its last beat a fill: claps in 32nds. (+21 ghost notes to fill memory)
+
+38  H Boogie Future · chorus
+    32 steps · 133 bytes · shuffle HH 16:58%
+    H for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+21 ghost notes to fill memory)
+
+39  H Boogie Future · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%
+    H as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+40  I Hall Disco
+    32 steps · 48 bytes
+    Kick 4/4, snare on every beat with accents on 2 and 4, open hats on the "and"s, cowbell 8ths soft.
+
+41  I Hall Disco · ghosts
+    32 steps · 82 bytes
+    I with soft ducking hats, claps and congas. (+11 ghost notes to fill memory)
+
+42  I Hall Disco · fill
+    32 steps · 82 bytes
+    I, its last beat a fill: open hats on every 16th. (+17 ghost notes to fill memory)
+
+43  I Hall Disco · chorus
+    32 steps · 101 bytes
+    I for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+17 ghost notes to fill memory)
+
+44  I Hall Disco · breakdown
+    32 steps · 18 bytes
+    I as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+45  J French Touch
+    32 steps · 68 bytes
+    Filter-house feel: kick 4/4, clap 2/4, hats only on the "and"s, a shaker pumping.
+
+46  J French Touch · ghosts
+    32 steps · 95 bytes
+    J with soft ducking hats, claps and congas. (+16 ghost notes to fill memory)
+
+47  J French Touch · fill
+    32 steps · 90 bytes
+    J, its last beat a fill: cowbells on the "e" and "a". (+20 ghost notes to fill memory)
+
+48  J French Touch · chorus
+    32 steps · 100 bytes
+    J for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+21 ghost notes to fill memory)
+
+49  J French Touch · breakdown
+    32 steps · 58 bytes
+    J as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+50  K Tom Funk
+    32 steps · 60 bytes
+    Toms on the "a" of 2 (high) and the "and"–"a" of 4 (low), kick 4/4, clap 2/4, pumping hats.
+
+51  K Tom Funk · ghosts
+    32 steps · 90 bytes
+    K with soft ducking hats, claps and congas. (+14 ghost notes to fill memory)
+
+52  K Tom Funk · fill
+    32 steps · 92 bytes
+    K, its last beat a fill: kick and clap repeating in 16ths. (+18 ghost notes to fill memory)
+
+53  K Tom Funk · chorus
+    32 steps · 104 bytes
+    K for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+19 ghost notes to fill memory)
+
+54  K Tom Funk · breakdown
+    32 steps · 38 bytes
+    K as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+55  L Sample Skip
+    32 steps · 36 bytes
+    A skipping sample: the snare jumps a 16th early in bar 2 (on the "a" of 1 and 3), kick 4/4, open hats.
+
+56  L Sample Skip · ghosts
+    32 steps · 75 bytes
+    L with soft ducking hats, claps and congas. (+15 ghost notes to fill memory)
+
+57  L Sample Skip · fill
+    32 steps · 75 bytes
+    L, its last beat a fill: a stop: only the shaker. (+20 ghost notes to fill memory)
+
+58  L Sample Skip · chorus
+    32 steps · 98 bytes
+    L for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+20 ghost notes to fill memory)
+
+59  L Sample Skip · breakdown
+    32 steps · 18 bytes
+    L as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+60  M Slap Funk
+    32 steps · 42 bytes
+    A funk break under the disco: kick 1, the "and" of 1, 3, the "a" of 3, ghost snares, snare 2/4, clap on 4.
+
+61  M Slap Funk · ghosts
+    32 steps · 73 bytes
+    M with soft ducking hats, claps and congas. (+11 ghost notes to fill memory)
+
+62  M Slap Funk · fill
+    32 steps · 73 bytes
+    M, its last beat a fill: congas high, low, high, low. (+16 ghost notes to fill memory)
+
+63  M Slap Funk · chorus
+    32 steps · 92 bytes
+    M for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+17 ghost notes to fill memory)
+
+64  M Slap Funk · breakdown
+    32 steps · 34 bytes
+    M as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+65  N Drop Out
+    32 steps · 46 bytes
+    Kick drops out for bar 2, only the pumping hats and claps carry on.
+
+66  N Drop Out · ghosts
+    32 steps · 80 bytes
+    N with soft ducking hats, claps and congas. (+15 ghost notes to fill memory)
+
+67  N Drop Out · fill
+    32 steps · 78 bytes
+    N, its last beat a fill: kicks on the beat and the "a". (+21 ghost notes to fill memory)
+
+68  N Drop Out · chorus
+    32 steps · 97 bytes
+    N for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+21 ghost notes to fill memory)
+
+69  N Drop Out · breakdown
+    32 steps · 42 bytes
+    N as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+70  O Future Disco
+    32 steps · 78 bytes
+    Everything: kick 4/4, snare + clap 2/4, pumping hats and shaker, tambourine, congas, cowbell.
+
+71  O Future Disco · ghosts
+    32 steps · 102 bytes
+    O with soft ducking hats, claps and congas. (+12 ghost notes to fill memory)
+
+72  O Future Disco · fill
+    32 steps · 99 bytes
+    O, its last beat a fill: toms high, high, low, low. (+16 ghost notes to fill memory)
+
+73  O Future Disco · chorus
+    32 steps · 102 bytes
+    O for the chorus: a pumping shaker, tambourine on the beats and a cowbell on the last "a". (+17 ghost notes to fill memory)
+
+74  O Future Disco · breakdown
+    32 steps · 68 bytes
+    O as a breakdown: the kick drops out: only the pumping hats and percussion.
+
+75  Fill · A clap 32nds
+    16 steps · 51 bytes
+    One bar of A (Future Funk) turning into claps in 32nds. (+12 ghost notes to fill memory)
+
+76  Fill · B open hats
+    16 steps · 49 bytes
+    One bar of B (Pump) turning into open hats on every 16th. (+12 ghost notes to fill memory)
+
+77  Fill · C cowbell
+    16 steps · 36 bytes
+    One bar of C (Disco Chop) turning into cowbells on the "e" and "a". (+10 ghost notes to fill memory)
+
+78  Fill · D loop stutter
+    16 steps · 51 bytes
+    One bar of D (Anime Funk) turning into kick and clap repeating in 16ths. (+10 ghost notes to fill memory)
+
+79  Fill · E filter stop
+    16 steps · 44 bytes
+    One bar of E (Filtered Loop) turning into a stop: only the shaker. (+8 ghost notes to fill memory)
+
+80  Fill · F conga run
+    16 steps · 41 bytes
+    One bar of F (Stutter Loop) turning into congas high, low, high, low. (+10 ghost notes to fill memory)
+
+81  Fill · G kick skip
+    16 steps · 47 bytes
+    One bar of G (Ducking Claps) turning into kicks on the beat and the "a". (+11 ghost notes to fill memory)
+
+82  Fill · H tom run
+    16 steps · 53 bytes · shuffle HH 16:58%
+    One bar of H (Boogie Future) turning into toms high, high, low, low. (+10 ghost notes to fill memory)
+
+83  Fill · I snare roll
+    16 steps · 50 bytes
+    One bar of I (Hall Disco) turning into a snare roll in 32nds. (+9 ghost notes to fill memory)
+
+84  Fill · J tamb shake
+    16 steps · 67 bytes
+    One bar of J (French Touch) turning into a tambourine shake. (+12 ghost notes to fill memory)
+
+85  Fill · K clap 32nds
+    16 steps · 48 bytes
+    One bar of K (Tom Funk) turning into claps in 32nds. (+11 ghost notes to fill memory)
+
+86  Fill · L open hats
+    16 steps · 42 bytes
+    One bar of L (Sample Skip) turning into open hats on every 16th. (+12 ghost notes to fill memory)
+
+87  Fill · M cowbell
+    16 steps · 34 bytes
+    One bar of M (Slap Funk) turning into cowbells on the "e" and "a". (+8 ghost notes to fill memory)
+
+88  Intro · filtered
+    32 steps · 50 bytes
+    Pumping hats and shaker, no kick.
+
+89  Intro · kick
+    32 steps · 17 bytes
+    Kick 4/4 alone, a clap on the last 4.
+
+90  Intro · loop
+    32 steps · 36 bytes
+    The loop stuttering in 16ths, then starting.
+
+91  Outro · future funk
+    32 steps · 37 bytes
+    One bar of Future Funk, then a kick + clap on 1.
+
+92  Outro · filter out
+    32 steps · 40 bytes
+    The kick and the pumping hats, the hats leaving in bar 2.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + clap + open hat on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 48 bytes
+    Congas and tambourine.
+
+95  Breakdown · pump
+    32 steps · 50 bytes
+    Only the pumping shaker.
+
+96  Build
+    32 steps · 82 bytes
+    Claps building in 8ths then 16ths over kick 4/4. (+13 ghost notes to fill memory)
+
+97  Drop
+    32 steps · 47 bytes
+    A beat of silence, then the full future-funk loop.
+
+98  Reverse
+    32 steps · 94 bytes
+    A "reversed" loop: soft-to-loud swells on every voice into each beat. (+19 ghost notes to fill memory)
+
+99  Slow jam funk
+    32 steps · 108 bytes · shuffle HH 16:62%
+    Slower (about 100): kick on 1 and the "a" of 2, snare 2/4, swung hats. (+21 ghost notes to fill memory)

@@ -1,0 +1,419 @@
+Industrial (early) — 100 patterns for the Luma-1
+================================================
+
+Early, late-80s industrial (written fresh): harsh, distorted hits and martial rhythms — military snare marches and rolls, war-tom batteries, stomping kicks on every 8th, anvils, metal hits at two pitches and noise bursts, bridging into body-music dance grooves.
+
+Tempo: 100–130 BPM. Kit: 68_industrial_kit.zip (synthesised and distorted: distorted kick, harsh gated snare, crushed hi-hat loop, clap, noise burst (CABASA slot), tambourine, war tom (TOM slot), metal hit (CONGA slot), anvil (COWBELL slot), metal rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB noise burst (CABASA slot) · TB tambourine · TH/TL war tom (TOM slot) · CH/CL metal hit (CONGA slot) · CW anvil (COWBELL slot) · RM metal rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Martial
+    32 steps · 70 bytes
+    The template: a martial snare — 16ths with accents on 2 and 4 and a 32nd roll into beat 1 — over a distorted kick on every beat, an anvil (COWBELL slot) on the "and" of 4.
+
+01  A Martial · ghosts
+    32 steps · 96 bytes
+    A with soft snare taps, soft metal and noise. (+11 ghost notes to fill memory)
+
+02  A Martial · fill
+    32 steps · 101 bytes
+    A, its last beat a fill: a 32nd snare roll. (+13 ghost notes to fill memory)
+
+03  A Martial · chorus
+    32 steps · 101 bytes
+    A for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+14 ghost notes to fill memory)
+
+04  A Martial · breakdown
+    32 steps · 70 bytes
+    A as a breakdown: the metal and the march only — no kick.
+
+05  B War Drums
+    32 steps · 36 bytes
+    War toms (TOM slot) in a march (high on the beats, low on the "and"s), kick on 1 and 3, snare on 4.
+
+06  B War Drums · ghosts
+    32 steps · 94 bytes
+    B with soft snare taps, soft metal and noise. (+23 ghost notes to fill memory)
+
+07  B War Drums · fill
+    32 steps · 116 bytes
+    B, its last beat a fill: a 12-stroke noise burst on the beat. (+30 ghost notes to fill memory)
+
+08  B War Drums · chorus
+    32 steps · 106 bytes
+    B for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+30 ghost notes to fill memory)
+
+09  B War Drums · breakdown
+    32 steps · 32 bytes
+    B as a breakdown: the metal and the march only — no kick.
+
+10  C Body Stomp
+    32 steps · 52 bytes
+    Stomping: kick on every 8th, snare + clap on 2 and 4, metal hits (CONGA slot) on the "a"s.
+
+11  C Body Stomp · ghosts
+    32 steps · 104 bytes
+    C with soft snare taps, soft metal and noise. (+24 ghost notes to fill memory)
+
+12  C Body Stomp · fill
+    32 steps · 102 bytes
+    C, its last beat a fill: kicks on every 16th. (+28 ghost notes to fill memory)
+
+13  C Body Stomp · chorus
+    32 steps · 105 bytes
+    C for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+30 ghost notes to fill memory)
+
+14  C Body Stomp · breakdown
+    32 steps · 26 bytes
+    C as a breakdown: the metal and the march only — no kick.
+
+15  D Factory Floor
+    32 steps · 48 bytes
+    Metal hits high and low in 3-3-2, noise bursts on the "and"s, kick on 1 and 3, snare on 2 and 4.
+
+16  D Factory Floor · ghosts
+    32 steps · 104 bytes
+    D with soft snare taps, soft metal and noise. (+24 ghost notes to fill memory)
+
+17  D Factory Floor · fill
+    32 steps · 101 bytes
+    D, its last beat a fill: rims on the "e", "and" and "a". (+28 ghost notes to fill memory)
+
+18  D Factory Floor · chorus
+    32 steps · 108 bytes
+    D for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+30 ghost notes to fill memory)
+
+19  D Factory Floor · breakdown
+    32 steps · 44 bytes
+    D as a breakdown: the metal and the march only — no kick.
+
+20  E Drill Sergeant
+    32 steps · 42 bytes
+    A drill march: snare in 8ths with flams (32nds) on 2 and 4, kick on 1 and 3, anvil on 1.
+
+21  E Drill Sergeant · ghosts
+    32 steps · 94 bytes
+    E with soft snare taps, soft metal and noise. (+20 ghost notes to fill memory)
+
+22  E Drill Sergeant · fill
+    32 steps · 98 bytes
+    E, its last beat a fill: anvils on every 16th. (+28 ghost notes to fill memory)
+
+23  E Drill Sergeant · chorus
+    32 steps · 91 bytes
+    E for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+22 ghost notes to fill memory)
+
+24  E Drill Sergeant · breakdown
+    32 steps · 42 bytes
+    E as a breakdown: the metal and the march only — no kick.
+
+25  F Harsh
+    32 steps · 64 bytes
+    Harsh and simple: a distorted kick on 1, the "and" of 2 and 3, a gated snare on 2 and 4, distorted hats in 16ths.
+
+26  F Harsh · ghosts
+    32 steps · 92 bytes
+    F with soft snare taps, soft metal and noise. (+14 ghost notes to fill memory)
+
+27  F Harsh · fill
+    32 steps · 94 bytes
+    F, its last beat a fill: metal hits high, low, high, low. (+16 ghost notes to fill memory)
+
+28  F Harsh · chorus
+    32 steps · 97 bytes
+    F for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+14 ghost notes to fill memory)
+
+29  F Harsh · breakdown
+    32 steps · 16 bytes
+    F as a breakdown: the metal and the march only — no kick.
+
+30  G Anvil Chorus
+    32 steps · 28 bytes
+    Anvils on every beat with a double on the "a" of 4, kick on 1 and 3, snare on 2 and 4.
+
+31  G Anvil Chorus · ghosts
+    32 steps · 86 bytes
+    G with soft snare taps, soft metal and noise. (+24 ghost notes to fill memory)
+
+32  G Anvil Chorus · fill
+    32 steps · 88 bytes
+    G, its last beat a fill: claps in triplets on the beat. (+30 ghost notes to fill memory)
+
+33  G Anvil Chorus · chorus
+    32 steps · 101 bytes
+    G for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+29 ghost notes to fill memory)
+
+34  G Anvil Chorus · breakdown
+    32 steps · 24 bytes
+    G as a breakdown: the metal and the march only — no kick.
+
+35  H Noise March
+    32 steps · 64 bytes
+    Noise bursts marching in 16ths with accents on the beats, kick on every beat, snare on 4.
+
+36  H Noise March · ghosts
+    32 steps · 92 bytes
+    H with soft snare taps, soft metal and noise. (+14 ghost notes to fill memory)
+
+37  H Noise March · fill
+    32 steps · 94 bytes
+    H, its last beat a fill: war toms high, high, low, low. (+16 ghost notes to fill memory)
+
+38  H Noise March · chorus
+    32 steps · 95 bytes
+    H for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+13 ghost notes to fill memory)
+
+39  H Noise March · breakdown
+    32 steps · 64 bytes
+    H as a breakdown: the metal and the march only — no kick.
+
+40  I Tom Battery
+    32 steps · 40 bytes
+    A battery of war toms in 16ths on beats 3–4 (high, high, low, low), kick and snare on 1–2.
+
+41  I Tom Battery · ghosts
+    32 steps · 90 bytes
+    I with soft snare taps, soft metal and noise. (+23 ghost notes to fill memory)
+
+42  I Tom Battery · fill
+    32 steps · 84 bytes
+    I, its last beat a fill: a dead stop. (+29 ghost notes to fill memory)
+
+43  I Tom Battery · chorus
+    32 steps · 102 bytes
+    I for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+28 ghost notes to fill memory)
+
+44  I Tom Battery · breakdown
+    32 steps · 38 bytes
+    I as a breakdown: the metal and the march only — no kick.
+
+45  J Machine Shop
+    32 steps · 50 bytes
+    Metal hits on every off-beat 8th, kick on the beats, a clap on 4, a 64th snare burst on the "a" of 4.
+
+46  J Machine Shop · ghosts
+    32 steps · 104 bytes
+    J with soft snare taps, soft metal and noise. (+21 ghost notes to fill memory)
+
+47  J Machine Shop · fill
+    32 steps · 101 bytes
+    J, its last beat a fill: a 64th snare burst on the "and". (+28 ghost notes to fill memory)
+
+48  J Machine Shop · chorus
+    32 steps · 114 bytes
+    J for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+27 ghost notes to fill memory)
+
+49  J Machine Shop · breakdown
+    32 steps · 34 bytes
+    J as a breakdown: the metal and the march only — no kick.
+
+50  K Slow Grind
+    32 steps · 24 bytes
+    Slow and heavy: kick on 1 and the "and" of 2, snare on 3, metal low on the "a" of 3, noise on the "and" of 4.
+
+51  K Slow Grind · ghosts
+    32 steps · 76 bytes
+    K with soft snare taps, soft metal and noise. (+23 ghost notes to fill memory)
+
+52  K Slow Grind · fill
+    32 steps · 72 bytes
+    K, its last beat a fill: a 32nd snare roll. (+18 ghost notes to fill memory)
+
+53  K Slow Grind · chorus
+    32 steps · 93 bytes
+    K for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+29 ghost notes to fill memory)
+
+54  K Slow Grind · breakdown
+    32 steps · 18 bytes
+    K as a breakdown: the metal and the march only — no kick.
+
+55  L Parade
+    32 steps · 50 bytes
+    A parade: snare rolls (32nds) on the "a" of every beat into accents, kick on every beat, anvil on 1.
+
+56  L Parade · ghosts
+    32 steps · 92 bytes
+    L with soft snare taps, soft metal and noise. (+16 ghost notes to fill memory)
+
+57  L Parade · fill
+    32 steps · 112 bytes
+    L, its last beat a fill: a 12-stroke noise burst on the beat. (+22 ghost notes to fill memory)
+
+58  L Parade · chorus
+    32 steps · 113 bytes
+    L for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+21 ghost notes to fill memory)
+
+59  L Parade · breakdown
+    32 steps · 36 bytes
+    L as a breakdown: the metal and the march only — no kick.
+
+60  M Clang Rhythm
+    32 steps · 48 bytes
+    High metal on the "e"s, anvil on the "and"s, kick 1 and 3, snare 2/4: a clanging 16th line.
+
+61  M Clang Rhythm · ghosts
+    32 steps · 98 bytes
+    M with soft snare taps, soft metal and noise. (+23 ghost notes to fill memory)
+
+62  M Clang Rhythm · fill
+    32 steps · 97 bytes
+    M, its last beat a fill: kicks on every 16th. (+27 ghost notes to fill memory)
+
+63  M Clang Rhythm · chorus
+    32 steps · 110 bytes
+    M for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+29 ghost notes to fill memory)
+
+64  M Clang Rhythm · breakdown
+    32 steps · 42 bytes
+    M as a breakdown: the metal and the march only — no kick.
+
+65  N Distorted Dance
+    32 steps · 68 bytes
+    For the dancefloor: kick on every beat, snare + clap on 2 and 4, 16th hats, noise bursts on the "a"s.
+
+66  N Distorted Dance · ghosts
+    32 steps · 94 bytes
+    N with soft snare taps, soft metal and noise. (+13 ghost notes to fill memory)
+
+67  N Distorted Dance · fill
+    32 steps · 91 bytes
+    N, its last beat a fill: rims on the "e", "and" and "a". (+13 ghost notes to fill memory)
+
+68  N Distorted Dance · chorus
+    32 steps · 95 bytes
+    N for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+13 ghost notes to fill memory)
+
+69  N Distorted Dance · breakdown
+    32 steps · 26 bytes
+    N as a breakdown: the metal and the march only — no kick.
+
+70  O Total War
+    32 steps · 76 bytes
+    Everything: martial snare 16ths, kick on every 8th, war toms on the "a"s, anvil and metal on the "and"s.
+
+71  O Total War · ghosts
+    32 steps · 102 bytes
+    O with soft snare taps, soft metal and noise. (+11 ghost notes to fill memory)
+
+72  O Total War · fill
+    32 steps · 103 bytes
+    O, its last beat a fill: anvils on every 16th. (+15 ghost notes to fill memory)
+
+73  O Total War · chorus
+    32 steps · 106 bytes
+    O for the chorus: a clap on 2 and 4, noise bursts on the off-beats and an anvil on the last "and". (+13 ghost notes to fill memory)
+
+74  O Total War · breakdown
+    32 steps · 76 bytes
+    O as a breakdown: the metal and the march only — no kick.
+
+75  Fill · A war toms
+    16 steps · 50 bytes
+    One bar of A (Martial) turning into war toms high, high, low, low. (+10 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 36 bytes
+    One bar of B (War Drums) turning into a dead stop. (+10 ghost notes to fill memory)
+
+77  Fill · C snare 64ths
+    16 steps · 56 bytes
+    One bar of C (Body Stomp) turning into a 64th snare burst on the "and". (+16 ghost notes to fill memory)
+
+78  Fill · D snare roll
+    16 steps · 61 bytes
+    One bar of D (Factory Floor) turning into a 32nd snare roll. (+14 ghost notes to fill memory)
+
+79  Fill · E noise burst
+    16 steps · 71 bytes
+    One bar of E (Drill Sergeant) turning into a 12-stroke noise burst on the beat. (+16 ghost notes to fill memory)
+
+80  Fill · F kick 16ths
+    16 steps · 48 bytes
+    One bar of F (Harsh) turning into kicks on every 16th. (+8 ghost notes to fill memory)
+
+81  Fill · G rim ticks
+    16 steps · 39 bytes
+    One bar of G (Anvil Chorus) turning into rims on the "e", "and" and "a". (+12 ghost notes to fill memory)
+
+82  Fill · H anvil run
+    16 steps · 50 bytes
+    One bar of H (Noise March) turning into anvils on every 16th. (+10 ghost notes to fill memory)
+
+83  Fill · I metal run
+    16 steps · 48 bytes
+    One bar of I (Tom Battery) turning into metal hits high, low, high, low. (+16 ghost notes to fill memory)
+
+84  Fill · J clap triplets
+    16 steps · 50 bytes
+    One bar of J (Machine Shop) turning into claps in triplets on the beat. (+16 ghost notes to fill memory)
+
+85  Fill · K war toms
+    16 steps · 35 bytes
+    One bar of K (Slow Grind) turning into war toms high, high, low, low. (+10 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 45 bytes
+    One bar of L (Parade) turning into a dead stop. (+13 ghost notes to fill memory)
+
+87  Fill · M snare 64ths
+    16 steps · 55 bytes
+    One bar of M (Clang Rhythm) turning into a 64th snare burst on the "and". (+16 ghost notes to fill memory)
+
+88  Intro · march
+    32 steps · 68 bytes
+    The martial snare alone.
+
+89  Intro · war toms
+    32 steps · 28 bytes
+    War toms alone.
+
+90  Intro · anvil
+    32 steps · 16 bytes
+    Anvils on the beats alone.
+
+91  Outro · martial
+    32 steps · 42 bytes
+    One bar of Martial, then kick + snare + anvil on 1.
+
+92  Outro · grind out
+    32 steps · 16 bytes
+    The kick on every beat, slowing to silence.
+
+93  Ending · crash
+    32 steps · 62 bytes
+    Everything on 1, then a noise burst into silence.
+
+94  Breakdown · metal
+    32 steps · 36 bytes
+    Metal hits and noise in 3-3-2.
+
+95  Breakdown · kick
+    32 steps · 32 bytes
+    Only the distorted kick on every 8th.
+
+96  Riot build
+    32 steps · 103 bytes
+    Snare from 8ths to 16ths to 32nds over the kick, anvil on the last "a". (+19 ghost notes to fill memory)
+
+97  Tape loop
+    32 steps · 88 bytes
+    A looped-tape feel: the same metal hit every three 16ths over the kick. (+29 ghost notes to fill memory)
+
+98  Half-time march
+    32 steps · 82 bytes
+    Half-time: kick 1, snare on 3 with a 32nd roll before it, toms on the "and"s. (+27 ghost notes to fill memory)
+
+99  Assembly line
+    32 steps · 90 bytes
+    Every voice on its own 16th: kick, metal, snare, anvil, noise — a moving line. (+21 ghost notes to fill memory)

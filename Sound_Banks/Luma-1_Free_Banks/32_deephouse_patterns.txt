@@ -1,0 +1,419 @@
+Deep House — 100 patterns for the Luma-1
+========================================
+
+Soft kick, rim-and-shaker grooves and gentle swing (54–58%), after late-80s / 90s deep house (written fresh): rims replace the snare, a swung shaker carries the time, congas and bongos walk between the beats, claps arrive softly and late.
+
+Tempo: 116–124 BPM. Kit: 32_deephouse_kit.zip (synthesised, soft and warm: round kick, soft snare, soft hi-hat loop, soft clap, shaker, tambourine, soft toms, congas, bell (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW bell (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Deep
+    32 steps · 64 bytes · shuffle CB 16:54%
+    The template: soft kick 4/4, rim on 2 and 4, swung 16th shaker, open hat on the off-beats — gentle 54% swing.
+
+01  A Deep · ghosts
+    32 steps · 90 bytes · shuffle CB 16:54%
+    A with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+02  A Deep · fill
+    32 steps · 87 bytes · shuffle CB 16:54%
+    A, its last beat a fill: rims on the "e", "and" and "a". (+13 ghost notes to fill memory)
+
+03  A Deep · chorus
+    32 steps · 104 bytes · shuffle CB 16:54%
+    A for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+13 ghost notes to fill memory)
+
+04  A Deep · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    A as a breakdown: only the shaker, rims and percussion.
+
+05  B Rim Groove
+    32 steps · 66 bytes · shuffle CB 16:54%, RM 16:54%
+    Rims syncopated on the "a" of 1, 2 and the "and" of 3, kick 4/4, clap on 4, shaker swung.
+
+06  B Rim Groove · ghosts
+    32 steps · 103 bytes · shuffle CB 16:54%, RM 16:54%
+    B with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+07  B Rim Groove · fill
+    32 steps · 98 bytes · shuffle CB 16:54%, RM 16:54%
+    B, its last beat a fill: an open hat on the "and". (+20 ghost notes to fill memory)
+
+08  B Rim Groove · chorus
+    32 steps · 116 bytes · shuffle CB 16:54%, RM 16:54%
+    B for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+20 ghost notes to fill memory)
+
+09  B Rim Groove · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%, RM 16:54%
+    B as a breakdown: only the shaker, rims and percussion.
+
+10  C Conga Deep
+    32 steps · 66 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    Congas walking (high on the "and"s, low on the "a"s), kick 4/4, rim 2/4, shaker.
+
+11  C Conga Deep · ghosts
+    32 steps · 83 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    C with soft rims, soft congas and late ghost claps. (+12 ghost notes to fill memory)
+
+12  C Conga Deep · fill
+    32 steps · 83 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    C, its last beat a fill: soft claps on the "and" and "a". (+14 ghost notes to fill memory)
+
+13  C Conga Deep · chorus
+    32 steps · 93 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    C for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+12 ghost notes to fill memory)
+
+14  C Conga Deep · breakdown
+    32 steps · 60 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    C as a breakdown: only the shaker, rims and percussion.
+
+15  D Late Night
+    32 steps · 72 bytes · shuffle HH 16:54%
+    Kick 4/4, a soft clap on 2 and 4, closed hats in swung 16ths mostly soft, a triangle-like bell on the "a" of 4.
+
+16  D Late Night · ghosts
+    32 steps · 92 bytes · shuffle HH 16:54%
+    D with soft rims, soft congas and late ghost claps. (+10 ghost notes to fill memory)
+
+17  D Late Night · fill
+    32 steps · 90 bytes · shuffle HH 16:54%
+    D, its last beat a fill: soft kicks on the beat and the "a". (+13 ghost notes to fill memory)
+
+18  D Late Night · chorus
+    32 steps · 106 bytes · shuffle HH 16:54%
+    D for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+13 ghost notes to fill memory)
+
+19  D Late Night · breakdown
+    32 steps · 14 bytes · shuffle HH 16:54%
+    D as a breakdown: only the shaker, rims and percussion.
+
+20  E Shaker Soul
+    32 steps · 74 bytes · shuffle CB 16:58%, TB 16:58%
+    Shaker 16ths swung (58%) with a tambourine on the off-beats, kick 4/4, snare soft on 2 and clap on 4.
+
+21  E Shaker Soul · ghosts
+    32 steps · 108 bytes · shuffle CB 16:58%, TB 16:58%
+    E with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+22  E Shaker Soul · fill
+    32 steps · 102 bytes · shuffle CB 16:58%, TB 16:58%
+    E, its last beat a fill: soft toms high then low. (+19 ghost notes to fill memory)
+
+23  E Shaker Soul · chorus
+    32 steps · 112 bytes · shuffle CB 16:58%, TB 16:58%
+    E for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+19 ghost notes to fill memory)
+
+24  E Shaker Soul · breakdown
+    32 steps · 72 bytes · shuffle CB 16:58%, TB 16:58%
+    E as a breakdown: only the shaker, rims and percussion.
+
+25  F Garage Deep
+    32 steps · 60 bytes · shuffle HH 16:54%, BD 16:54%
+    A skipping kick (4/4 plus the "a" of 2), rim 2/4, swung hats, open on the last "and".
+
+26  F Garage Deep · ghosts
+    32 steps · 88 bytes · shuffle HH 16:54%, BD 16:54%
+    F with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+27  F Garage Deep · fill
+    32 steps · 90 bytes · shuffle HH 16:54%, BD 16:54%
+    F, its last beat a fill: bells on the "e" and the "a". (+16 ghost notes to fill memory)
+
+28  F Garage Deep · chorus
+    32 steps · 104 bytes · shuffle HH 16:54%, BD 16:54%
+    F for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+15 ghost notes to fill memory)
+
+29  F Garage Deep · breakdown
+    32 steps · 16 bytes · shuffle HH 16:54%, BD 16:54%
+    F as a breakdown: only the shaker, rims and percussion.
+
+30  G Bongo Deep
+    32 steps · 72 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    Bongo-like congas in swung 16th pairs on the "e"–"and" of 2 and 4, kick 4/4, rim on 4.
+
+31  G Bongo Deep · ghosts
+    32 steps · 89 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    G with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+32  G Bongo Deep · fill
+    32 steps · 107 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    G, its last beat a fill: a tambourine shake on the beat. (+15 ghost notes to fill memory)
+
+33  G Bongo Deep · chorus
+    32 steps · 100 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    G for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+13 ghost notes to fill memory)
+
+34  G Bongo Deep · breakdown
+    32 steps · 72 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    G as a breakdown: only the shaker, rims and percussion.
+
+35  H Soft Clap
+    32 steps · 44 bytes
+    Kick 4/4, clap on 2 and 4 a few ticks late, rim on the "e" of 3, open hats.
+
+36  H Soft Clap · ghosts
+    32 steps · 82 bytes
+    H with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+37  H Soft Clap · fill
+    32 steps · 83 bytes
+    H, its last beat a fill: congas high, low, high, low. (+19 ghost notes to fill memory)
+
+38  H Soft Clap · chorus
+    32 steps · 86 bytes
+    H for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+19 ghost notes to fill memory)
+
+39  H Soft Clap · breakdown
+    32 steps · 14 bytes
+    H as a breakdown: only the shaker, rims and percussion.
+
+40  I Jazz Deep
+    32 steps · 52 bytes · shuffle HH 16:54%
+    Jazzy: ride-like hats ("x.ox.o"), kick 4/4 soft, rim on 4, a soft snare on the "a" of 2.
+
+41  I Jazz Deep · ghosts
+    32 steps · 85 bytes · shuffle HH 16:54%
+    I with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+42  I Jazz Deep · fill
+    32 steps · 90 bytes · shuffle HH 16:54%
+    I, its last beat a fill: a stop: just the shaker. (+19 ghost notes to fill memory)
+
+43  I Jazz Deep · chorus
+    32 steps · 102 bytes · shuffle HH 16:54%
+    I for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+19 ghost notes to fill memory)
+
+44  I Jazz Deep · breakdown
+    32 steps · 14 bytes · shuffle HH 16:54%
+    I as a breakdown: only the shaker, rims and percussion.
+
+45  J Warm Pulse
+    32 steps · 34 bytes · shuffle RM 16:54%
+    Warm and steady: kick 4/4, shaker 8ths, rims on every "and", clap on 4.
+
+46  J Warm Pulse · ghosts
+    32 steps · 69 bytes · shuffle RM 16:54%
+    J with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+47  J Warm Pulse · fill
+    32 steps · 70 bytes · shuffle RM 16:54%
+    J, its last beat a fill: rims in 16th triplets on the beat. (+19 ghost notes to fill memory)
+
+48  J Warm Pulse · chorus
+    32 steps · 80 bytes · shuffle RM 16:54%
+    J for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+19 ghost notes to fill memory)
+
+49  J Warm Pulse · breakdown
+    32 steps · 32 bytes · shuffle RM 16:54%
+    J as a breakdown: only the shaker, rims and percussion.
+
+50  K Tom Deep
+    32 steps · 70 bytes · shuffle CB 16:54%
+    Soft toms answer on the "a" of 2 (high) and the "and" of 4 (low), kick 4/4, rim 2/4, shaker.
+
+51  K Tom Deep · ghosts
+    32 steps · 96 bytes · shuffle CB 16:54%
+    K with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+52  K Tom Deep · fill
+    32 steps · 91 bytes · shuffle CB 16:54%
+    K, its last beat a fill: rims on the "e", "and" and "a". (+13 ghost notes to fill memory)
+
+53  K Tom Deep · chorus
+    32 steps · 108 bytes · shuffle CB 16:54%
+    K for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+13 ghost notes to fill memory)
+
+54  K Tom Deep · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    K as a breakdown: only the shaker, rims and percussion.
+
+55  L Sunday
+    32 steps · 52 bytes · shuffle CB 16:54%
+    Very sparse: kick 4/4, a rim on 4, a bell on the "and" of 2, shaker on the off-beats.
+
+56  L Sunday · ghosts
+    32 steps · 78 bytes · shuffle CB 16:54%
+    L with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+57  L Sunday · fill
+    32 steps · 78 bytes · shuffle CB 16:54%
+    L, its last beat a fill: an open hat on the "and". (+15 ghost notes to fill memory)
+
+58  L Sunday · chorus
+    32 steps · 96 bytes · shuffle CB 16:54%
+    L for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+13 ghost notes to fill memory)
+
+59  L Sunday · breakdown
+    32 steps · 42 bytes · shuffle CB 16:54%
+    L as a breakdown: only the shaker, rims and percussion.
+
+60  M Deep Tamb
+    32 steps · 74 bytes · shuffle TB 16:54%
+    Tambourine swung 16ths, kick 4/4, clap on 2 and 4, open hat on the "and" of 4.
+
+61  M Deep Tamb · ghosts
+    32 steps · 105 bytes · shuffle TB 16:54%
+    M with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+62  M Deep Tamb · fill
+    32 steps · 98 bytes · shuffle TB 16:54%
+    M, its last beat a fill: soft claps on the "and" and "a". (+18 ghost notes to fill memory)
+
+63  M Deep Tamb · chorus
+    32 steps · 107 bytes · shuffle TB 16:54%
+    M for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+19 ghost notes to fill memory)
+
+64  M Deep Tamb · breakdown
+    32 steps · 64 bytes · shuffle TB 16:54%
+    M as a breakdown: only the shaker, rims and percussion.
+
+65  N Broken Deep
+    32 steps · 72 bytes · shuffle CB 16:54%
+    Broken kick (1, "and" of 2, "e" of 3), rims 2/4, swung 16th shaker, soft clap on the "a" of 4.
+
+66  N Broken Deep · ghosts
+    32 steps · 93 bytes · shuffle CB 16:54%
+    N with soft rims, soft congas and late ghost claps. (+11 ghost notes to fill memory)
+
+67  N Broken Deep · fill
+    32 steps · 91 bytes · shuffle CB 16:54%
+    N, its last beat a fill: soft kicks on the beat and the "a". (+14 ghost notes to fill memory)
+
+68  N Broken Deep · chorus
+    32 steps · 106 bytes · shuffle CB 16:54%
+    N for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+11 ghost notes to fill memory)
+
+69  N Broken Deep · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    N as a breakdown: only the shaker, rims and percussion.
+
+70  O Dub Deep
+    32 steps · 44 bytes
+    Dubby: kick 4/4, rim on 2, clap on the "e" of 4, open hats, a rim echo in 16th triplets on the "and" of 2.
+
+71  O Dub Deep · ghosts
+    32 steps · 82 bytes
+    O with soft rims, soft congas and late ghost claps. (+13 ghost notes to fill memory)
+
+72  O Dub Deep · fill
+    32 steps · 80 bytes
+    O, its last beat a fill: soft toms high then low. (+19 ghost notes to fill memory)
+
+73  O Dub Deep · chorus
+    32 steps · 96 bytes
+    O for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a bell on the last "a". (+19 ghost notes to fill memory)
+
+74  O Dub Deep · breakdown
+    32 steps · 24 bytes
+    O as a breakdown: only the shaker, rims and percussion.
+
+75  Fill · A conga roll
+    16 steps · 56 bytes · shuffle CB 16:54%
+    One bar of A (Deep) turning into congas high, low, high, low. (+12 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 64 bytes · shuffle CB 16:54%, RM 16:54%
+    One bar of B (Rim Groove) turning into a stop: just the shaker. (+17 ghost notes to fill memory)
+
+77  Fill · C rim triplets
+    16 steps · 50 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    One bar of C (Conga Deep) turning into rims in 16th triplets on the beat. (+12 ghost notes to fill memory)
+
+78  Fill · D rim run
+    16 steps · 51 bytes · shuffle HH 16:54%
+    One bar of D (Late Night) turning into rims on the "e", "and" and "a". (+11 ghost notes to fill memory)
+
+79  Fill · E open hat
+    16 steps · 64 bytes · shuffle CB 16:58%, TB 16:58%
+    One bar of E (Shaker Soul) turning into an open hat on the "and". (+19 ghost notes to fill memory)
+
+80  Fill · F clap pair
+    16 steps · 52 bytes · shuffle HH 16:54%, BD 16:54%
+    One bar of F (Garage Deep) turning into soft claps on the "and" and "a". (+12 ghost notes to fill memory)
+
+81  Fill · G kick double
+    16 steps · 49 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    One bar of G (Bongo Deep) turning into soft kicks on the beat and the "a". (+13 ghost notes to fill memory)
+
+82  Fill · H tom drop
+    16 steps · 53 bytes
+    One bar of H (Soft Clap) turning into soft toms high then low. (+17 ghost notes to fill memory)
+
+83  Fill · I bell
+    16 steps · 53 bytes · shuffle HH 16:54%
+    One bar of I (Jazz Deep) turning into bells on the "e" and the "a". (+15 ghost notes to fill memory)
+
+84  Fill · J tamb shake
+    16 steps · 67 bytes · shuffle RM 16:54%
+    One bar of J (Warm Pulse) turning into a tambourine shake on the beat. (+17 ghost notes to fill memory)
+
+85  Fill · K conga roll
+    16 steps · 56 bytes · shuffle CB 16:54%
+    One bar of K (Tom Deep) turning into congas high, low, high, low. (+11 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 52 bytes · shuffle CB 16:54%
+    One bar of L (Sunday) turning into a stop: just the shaker. (+12 ghost notes to fill memory)
+
+87  Fill · M rim triplets
+    16 steps · 66 bytes · shuffle TB 16:54%
+    One bar of M (Deep Tamb) turning into rims in 16th triplets on the beat. (+19 ghost notes to fill memory)
+
+88  Intro · shaker
+    32 steps · 64 bytes · shuffle CB 16:54%
+    Swung shaker alone.
+
+89  Intro · kick + rim
+    32 steps · 16 bytes
+    Soft kick 4/4 and rims on 2/4.
+
+90  Intro · congas
+    32 steps · 26 bytes · shuffle CH 16:54%, CL 16:54%
+    Congas walking alone.
+
+91  Outro · kick
+    32 steps · 40 bytes · shuffle CB 16:54%
+    Kick and shaker, the shaker leaving in bar 2.
+
+92  Outro · rims
+    32 steps · 16 bytes
+    Rims and a bell fading.
+
+93  Ending · bell
+    32 steps · 16 bytes
+    Kick + rim on 1 and a bell on the "and" of 1, silence.
+
+94  Breakdown · bongos
+    32 steps · 72 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    Congas in swung pairs and shaker.
+
+95  Breakdown · hats
+    32 steps · 40 bytes · shuffle HH 16:54%
+    Ride-like hats alone.
+
+96  Groove · full
+    32 steps · 72 bytes · shuffle CB 16:54%, CH 16:54%, CL 16:54%
+    Everything: kick 4/4, rim 2/4, clap on 4, shaker, congas, open hats.
+
+97  Lazy groove
+    32 steps · 72 bytes · shuffle CB 16:54%
+    Kick 4/4, rims and clap late, swung shaker.
+
+98  Tribal deep
+    32 steps · 44 bytes
+    Toms and congas trading over kick 4/4.
+
+99  Soul clap
+    32 steps · 60 bytes · shuffle CB 16:54%, CP 16:54%
+    Claps on 2 and 4 with a soft clap on every "a", kick 4/4, shaker.

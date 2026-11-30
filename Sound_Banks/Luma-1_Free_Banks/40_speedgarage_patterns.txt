@@ -1,0 +1,419 @@
+Speed Garage — 100 patterns for the Luma-1
+==========================================
+
+Late-90s speed garage (written fresh): four-on-the-floor with heavy swing (66–70%) and rolling open hats — open on every off-beat and often on every "a" too — snare + clap on 2 and 4, tambourine and zaps, leaving the low end for a big bass line.
+
+Tempo: 130–135 BPM. Kit: 40_speedgarage_kit.zip (synthesised: hard kick, snare, open hi-hat loop, clap, shaker, tambourine, toms, congas, zap (COWBELL slot), rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat (decay pot long: rolling open hats) · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW zap (COWBELL slot) · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Speed
+    32 steps · 68 bytes · shuffle HH 16:66%
+    The template: kick 4/4, snare + clap on 2 and 4, rolling hats — open on every off-beat, soft closed on the "e"s and "a"s — swung hard (66%).
+
+01  A Speed · ghosts
+    32 steps · 92 bytes · shuffle HH 16:66%
+    A with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+02  A Speed · fill
+    32 steps · 77 bytes · shuffle HH 16:66%
+    A, its last beat a fill: a swung snare drag. (+6 ghost notes to fill memory)
+
+03  A Speed · chorus
+    32 steps · 98 bytes · shuffle HH 16:66%, TB 16:66%
+    A for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+04  A Speed · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%
+    A as a breakdown: the rolling hats and claps only.
+
+05  B Rolling Hats
+    32 steps · 64 bytes · shuffle HH 16:70%, SN 16:70%
+    Open hats on every "and" and every "a" (rolling), kick 4/4, snare on 2 and 4 with a ghost on the "a" of 4, at 70% swing.
+
+06  B Rolling Hats · ghosts
+    32 steps · 88 bytes · shuffle HH 16:70%, SN 16:70%
+    B with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+07  B Rolling Hats · fill
+    32 steps · 72 bytes · shuffle HH 16:70%, SN 16:70%
+    B, its last beat a fill: zaps on the "e" and "a". (+6 ghost notes to fill memory)
+
+08  B Rolling Hats · chorus
+    32 steps · 114 bytes · shuffle HH 16:70%, SN 16:70%, TB 16:66%
+    B for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+09  B Rolling Hats · breakdown
+    32 steps · 64 bytes · shuffle HH 16:70%, SN 16:70%
+    B as a breakdown: the rolling hats and claps only.
+
+10  C Bass Stab
+    32 steps · 72 bytes · shuffle HH 16:66%, BD 16:66%
+    Kick 4/4 plus stabs on the "a" of 2 and the "and" of 4, clap 2/4, rolling hats, a zap (COWBELL slot) on the "a" of 4.
+
+11  C Bass Stab · ghosts
+    32 steps · 94 bytes · shuffle HH 16:66%, BD 16:66%
+    C with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+12  C Bass Stab · fill
+    32 steps · 79 bytes · shuffle HH 16:66%, BD 16:66%
+    C, its last beat a fill: claps on the "e", "and" and "a". (+6 ghost notes to fill memory)
+
+13  C Bass Stab · chorus
+    32 steps · 100 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    C for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+14  C Bass Stab · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%, BD 16:66%
+    C as a breakdown: the rolling hats and claps only.
+
+15  D Shuffle Snare
+    32 steps · 40 bytes · shuffle SN 16:66%
+    Snare ghosts swung on the "e"s and "a"s around 2 and 4, kick 4/4, open hats on the off-beats.
+
+16  D Shuffle Snare · ghosts
+    32 steps · 64 bytes · shuffle SN 16:66%
+    D with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+17  D Shuffle Snare · fill
+    32 steps · 72 bytes · shuffle SN 16:66%
+    D, its last beat a fill: a tambourine shake on the beat. (+6 ghost notes to fill memory)
+
+18  D Shuffle Snare · chorus
+    32 steps · 86 bytes · shuffle SN 16:66%, TB 16:66%
+    D for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+19  D Shuffle Snare · breakdown
+    32 steps · 18 bytes · shuffle SN 16:66%
+    D as a breakdown: the rolling hats and claps only.
+
+20  E Tamb Speed
+    32 steps · 80 bytes · shuffle TB 16:66%
+    Swung 16th tambourine over kick 4/4, snare + clap 2/4, open hats on the off-beats.
+
+21  E Tamb Speed · ghosts
+    32 steps · 102 bytes · shuffle TB 16:66%
+    E with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+22  E Tamb Speed · fill
+    32 steps · 90 bytes · shuffle TB 16:66%
+    E, its last beat a fill: toms high, high, low, low. (+6 ghost notes to fill memory)
+
+23  E Tamb Speed · chorus
+    32 steps · 94 bytes · shuffle TB 16:66%
+    E for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+24  E Tamb Speed · breakdown
+    32 steps · 72 bytes · shuffle TB 16:66%
+    E as a breakdown: the rolling hats and claps only.
+
+25  F Rim Speed
+    32 steps · 68 bytes · shuffle RM 16:66%, HH 16:66%
+    Rims swung on every "e", kick 4/4, clap on 2 and 4, rolling hats.
+
+26  F Rim Speed · ghosts
+    32 steps · 92 bytes · shuffle RM 16:66%, HH 16:66%
+    F with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+27  F Rim Speed · fill
+    32 steps · 75 bytes · shuffle RM 16:66%, HH 16:66%
+    F, its last beat a fill: kicks on the beat and the "a". (+6 ghost notes to fill memory)
+
+28  F Rim Speed · chorus
+    32 steps · 98 bytes · shuffle RM 16:66%, HH 16:66%, TB 16:66%
+    F for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+29  F Rim Speed · breakdown
+    32 steps · 68 bytes · shuffle RM 16:66%, HH 16:66%
+    F as a breakdown: the rolling hats and claps only.
+
+30  G Dub Speed
+    32 steps · 70 bytes · shuffle HH 16:66%
+    Dubby: kick 4/4, snare on 4 only, rim on 2, open hats rolling, a zap echo on the "and" and "a" of 4.
+
+31  G Dub Speed · ghosts
+    32 steps · 93 bytes · shuffle HH 16:66%
+    G with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+32  G Dub Speed · fill
+    32 steps · 79 bytes · shuffle HH 16:66%
+    G, its last beat a fill: a 32nd snare roll on the "and". (+6 ghost notes to fill memory)
+
+33  G Dub Speed · chorus
+    32 steps · 102 bytes · shuffle HH 16:66%, TB 16:66%
+    G for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+34  G Dub Speed · breakdown
+    32 steps · 64 bytes · shuffle HH 16:66%
+    G as a breakdown: the rolling hats and claps only.
+
+35  H Conga Speed
+    32 steps · 64 bytes · shuffle CH 16:66%, CL 16:66%
+    Congas swung between the beats (high on the "e"s, low on the "a"s), kick 4/4, clap 2/4, open hats.
+
+36  H Conga Speed · ghosts
+    32 steps · 86 bytes · shuffle CH 16:66%, CL 16:66%
+    H with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+37  H Conga Speed · fill
+    32 steps · 75 bytes · shuffle CH 16:66%, CL 16:66%
+    H, its last beat a fill: open hats on every 16th. (+6 ghost notes to fill memory)
+
+38  H Conga Speed · chorus
+    32 steps · 82 bytes · shuffle CH 16:66%, CL 16:66%, TB 16:66%
+    H for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+39  H Conga Speed · breakdown
+    32 steps · 26 bytes · shuffle CH 16:66%, CL 16:66%
+    H as a breakdown: the rolling hats and claps only.
+
+40  I Big Room Speed
+    32 steps · 80 bytes · shuffle HH 16:66%
+    Kick 4/4, snare + clap 2/4 with a 32nd snare drag before 4, rolling hats, tambourine on the beats.
+
+41  I Big Room Speed · ghosts
+    32 steps · 104 bytes · shuffle HH 16:66%
+    I with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+42  I Big Room Speed · fill
+    32 steps · 87 bytes · shuffle HH 16:66%
+    I, its last beat a fill: a stop: just the kick. (+7 ghost notes to fill memory)
+
+43  I Big Room Speed · chorus
+    32 steps · 112 bytes · shuffle HH 16:66%, TB 16:66%
+    I for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+7 ghost notes to fill memory)
+
+44  I Big Room Speed · breakdown
+    32 steps · 72 bytes · shuffle HH 16:66%
+    I as a breakdown: the rolling hats and claps only.
+
+45  J Skip Speed
+    32 steps · 68 bytes · shuffle HH 16:70%, BD 16:70%
+    A skipping kick (4/4 plus the "a" of 1 and 3), clap 2/4, rolling hats at 70%.
+
+46  J Skip Speed · ghosts
+    32 steps · 90 bytes · shuffle HH 16:70%, BD 16:70%
+    J with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+47  J Skip Speed · fill
+    32 steps · 79 bytes · shuffle HH 16:70%, BD 16:70%
+    J, its last beat a fill: congas high, low, high, low. (+6 ghost notes to fill memory)
+
+48  J Skip Speed · chorus
+    32 steps · 114 bytes · shuffle HH 16:70%, BD 16:70%, TB 16:66%
+    J for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+49  J Skip Speed · breakdown
+    32 steps · 68 bytes · shuffle HH 16:70%, BD 16:70%
+    J as a breakdown: the rolling hats and claps only.
+
+50  K Tom Speed
+    32 steps · 76 bytes · shuffle HH 16:66%, TL 16:66%
+    Toms on the "a" of 2 (high) and the "and"–"a" of 4 (low), kick 4/4, clap 2/4, rolling hats.
+
+51  K Tom Speed · ghosts
+    32 steps · 98 bytes · shuffle HH 16:66%, TL 16:66%
+    K with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+52  K Tom Speed · fill
+    32 steps · 83 bytes · shuffle HH 16:66%, TL 16:66%
+    K, its last beat a fill: a swung snare drag. (+6 ghost notes to fill memory)
+
+53  K Tom Speed · chorus
+    32 steps · 104 bytes · shuffle HH 16:66%, TL 16:66%, TB 16:66%
+    K for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+54  K Tom Speed · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%, TL 16:66%
+    K as a breakdown: the rolling hats and claps only.
+
+55  L Vocal Speed
+    32 steps · 68 bytes · shuffle CB 16:66%
+    Lighter for a vocal: kick 4/4, clap on 2 and 4, open hats on the off-beats only, shaker swung.
+
+56  L Vocal Speed · ghosts
+    32 steps · 90 bytes · shuffle CB 16:66%
+    L with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+57  L Vocal Speed · fill
+    32 steps · 75 bytes · shuffle CB 16:66%
+    L, its last beat a fill: zaps on the "e" and "a". (+6 ghost notes to fill memory)
+
+58  L Vocal Speed · chorus
+    32 steps · 98 bytes · shuffle CB 16:66%, TB 16:66%
+    L for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+59  L Vocal Speed · breakdown
+    32 steps · 58 bytes · shuffle CB 16:66%
+    L as a breakdown: the rolling hats and claps only.
+
+60  M Snare Roll Speed
+    32 steps · 68 bytes · shuffle HH 16:66%, SN 16:66%
+    A 16th snare roll swung through beat 4 of bar 2, kick 4/4, clap 2/4, rolling hats.
+
+61  M Snare Roll Speed · ghosts
+    32 steps · 92 bytes · shuffle HH 16:66%, SN 16:66%
+    M with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+62  M Snare Roll Speed · fill
+    32 steps · 77 bytes · shuffle HH 16:66%, SN 16:66%
+    M, its last beat a fill: claps on the "e", "and" and "a". (+6 ghost notes to fill memory)
+
+63  M Snare Roll Speed · chorus
+    32 steps · 98 bytes · shuffle HH 16:66%, SN 16:66%, TB 16:66%
+    M for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+64  M Snare Roll Speed · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%, SN 16:66%
+    M as a breakdown: the rolling hats and claps only.
+
+65  N Zap Speed
+    32 steps · 42 bytes · shuffle HH 16:66%
+    Zaps (COWBELL slot) on the "and" of 1 and the "e" of 3, kick 4/4, snare + clap 2/4, open hats.
+
+66  N Zap Speed · ghosts
+    32 steps · 65 bytes · shuffle HH 16:66%
+    N with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+67  N Zap Speed · fill
+    32 steps · 73 bytes · shuffle HH 16:66%
+    N, its last beat a fill: a tambourine shake on the beat. (+6 ghost notes to fill memory)
+
+68  N Zap Speed · chorus
+    32 steps · 88 bytes · shuffle HH 16:66%, TB 16:66%
+    N for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+69  N Zap Speed · breakdown
+    32 steps · 26 bytes · shuffle HH 16:66%
+    N as a breakdown: the rolling hats and claps only.
+
+70  O Club Speed
+    32 steps · 84 bytes · shuffle HH 16:66%, TB 16:66%, RM 16:66%
+    Everything driving: kick 4/4, snare + clap 2/4, rolling hats, tambourine 16ths, rims on the "a"s.
+
+71  O Club Speed · ghosts
+    32 steps · 108 bytes · shuffle HH 16:66%, TB 16:66%, RM 16:66%
+    O with swung ghost snares, soft claps and rims. (+6 ghost notes to fill memory)
+
+72  O Club Speed · fill
+    32 steps · 93 bytes · shuffle HH 16:66%, TB 16:66%, RM 16:66%
+    O, its last beat a fill: toms high, high, low, low. (+6 ghost notes to fill memory)
+
+73  O Club Speed · chorus
+    32 steps · 98 bytes · shuffle HH 16:66%, TB 16:66%, RM 16:66%
+    O for the chorus: a swung tambourine, a zap on the last "a" and claps on every backbeat. (+6 ghost notes to fill memory)
+
+74  O Club Speed · breakdown
+    32 steps · 84 bytes · shuffle HH 16:66%, TB 16:66%, RM 16:66%
+    O as a breakdown: the rolling hats and claps only.
+
+75  Fill · A open hats
+    16 steps · 45 bytes · shuffle HH 16:66%
+    One bar of A (Speed) turning into open hats on every 16th. (+6 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 38 bytes · shuffle HH 16:70%, SN 16:70%
+    One bar of B (Rolling Hats) turning into a stop: just the kick. (+6 ghost notes to fill memory)
+
+77  Fill · C conga roll
+    16 steps · 45 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of C (Bass Stab) turning into congas high, low, high, low. (+6 ghost notes to fill memory)
+
+78  Fill · D snare drag
+    16 steps · 34 bytes · shuffle SN 16:66%
+    One bar of D (Shuffle Snare) turning into a swung snare drag. (+6 ghost notes to fill memory)
+
+79  Fill · E zap
+    16 steps · 46 bytes · shuffle TB 16:66%
+    One bar of E (Tamb Speed) turning into zaps on the "e" and "a". (+6 ghost notes to fill memory)
+
+80  Fill · F clap run
+    16 steps · 43 bytes · shuffle RM 16:66%, HH 16:66%
+    One bar of F (Rim Speed) turning into claps on the "e", "and" and "a". (+6 ghost notes to fill memory)
+
+81  Fill · G tamb shake
+    16 steps · 60 bytes · shuffle HH 16:66%
+    One bar of G (Dub Speed) turning into a tambourine shake on the beat. (+6 ghost notes to fill memory)
+
+82  Fill · H tom run
+    16 steps · 43 bytes · shuffle CH 16:66%, CL 16:66%
+    One bar of H (Conga Speed) turning into toms high, high, low, low. (+6 ghost notes to fill memory)
+
+83  Fill · I kick skip
+    16 steps · 47 bytes · shuffle HH 16:66%
+    One bar of I (Big Room Speed) turning into kicks on the beat and the "a". (+6 ghost notes to fill memory)
+
+84  Fill · J snare 32nds
+    16 steps · 45 bytes · shuffle HH 16:70%, BD 16:70%
+    One bar of J (Skip Speed) turning into a 32nd snare roll on the "and". (+6 ghost notes to fill memory)
+
+85  Fill · K open hats
+    16 steps · 47 bytes · shuffle HH 16:66%, TL 16:66%
+    One bar of K (Tom Speed) turning into open hats on every 16th. (+6 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 39 bytes · shuffle CB 16:66%
+    One bar of L (Vocal Speed) turning into a stop: just the kick. (+6 ghost notes to fill memory)
+
+87  Fill · M conga roll
+    16 steps · 45 bytes · shuffle HH 16:66%, SN 16:66%
+    One bar of M (Snare Roll Speed) turning into congas high, low, high, low. (+6 ghost notes to fill memory)
+
+88  Intro · rolling hats
+    32 steps · 64 bytes · shuffle HH 16:66%
+    Rolling hats alone.
+
+89  Intro · kick
+    32 steps · 17 bytes
+    Kick 4/4 and a clap on the last 4.
+
+90  Intro · kick + hats
+    32 steps · 32 bytes · shuffle HH 16:66%
+    Kick 4/4 and off-beat open hats.
+
+91  Outro · kick
+    32 steps · 40 bytes · shuffle HH 16:66%
+    Kick and rolling hats, the hats leaving in bar 2.
+
+92  Outro · hats out
+    32 steps · 38 bytes · shuffle HH 16:66%
+    Rolling hats thinning to one.
+
+93  Ending · stop
+    32 steps · 18 bytes
+    Kick + snare + clap on 1 and a zap, silence.
+
+94  Breakdown · congas
+    32 steps · 78 bytes · shuffle CH 16:66%, CL 16:66%, CB 16:66%
+    Swung congas and shaker.
+
+95  Breakdown · claps
+    32 steps · 26 bytes
+    Claps and open hats.
+
+96  Build · snare
+    32 steps · 72 bytes · shuffle SN 16:66%
+    Snare in swung 8ths then 16ths then 32nds over kick 4/4.
+
+97  Drop
+    32 steps · 70 bytes · shuffle HH 16:66%
+    Back in: crash-like zap on 1, kick 4/4, snare + clap, rolling hats.
+
+98  Bassline groove
+    32 steps · 34 bytes
+    Sparse for the bass: kick 4/4, clap on 4 only, open hats.
+
+99  Half-speed
+    32 steps · 64 bytes · shuffle HH 16:66%
+    Half-time: kick on 1 and 3, snare on 3, rolling hats.

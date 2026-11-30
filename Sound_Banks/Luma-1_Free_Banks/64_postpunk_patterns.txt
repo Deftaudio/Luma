@@ -1,0 +1,419 @@
+Post-Punk / Darkwave — 100 patterns for the Luma-1
+==================================================
+
+Post-punk and darkwave (written fresh): driving 8ths on hats, kick or floor tom, a heavy snare on 2 and 4 (or every beat), galloping kicks, tribal floor-tom pulses and darkwave machine grooves — dry, cold hits that leave room for a long reverb.
+
+Tempo: 120–150 BPM. Kit: 64_postpunk_kit.zip (synthesised, cold and dry: tight kick, bright cracking snare, thin hi-hat loop, clap, shaker, tambourine, rack tom (TOM slot), floor tom (CONGA slot), metal ping (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL rack tom (TOM slot) · CH/CL floor tom (CONGA slot) · CW metal ping (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Post-Punk
+    32 steps · 48 bytes
+    The template: driving 8th hats, kick on 1 and 3 with a push on the "and" of 3, a loud snare on 2 and 4 — dry and cold, made to sit in a long reverb. (+8 ghost notes to fill memory)
+
+01  A Post-Punk · ghosts
+    32 steps · 96 bytes
+    A with soft snares, soft floor-tom notes and hats between the 8ths. (+34 ghost notes to fill memory)
+
+02  A Post-Punk · fill
+    32 steps · 93 bytes
+    A, its last beat a fill: rack high, rack low, floor high, floor low. (+37 ghost notes to fill memory)
+
+03  A Post-Punk · chorus
+    32 steps · 104 bytes
+    A for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+39 ghost notes to fill memory)
+
+04  A Post-Punk · breakdown
+    32 steps · 48 bytes
+    A as a breakdown: the hats and the snare only — for the bass and the guitar. (+8 ghost notes to fill memory)
+
+05  B Snare Drive
+    32 steps · 48 bytes
+    Snare-heavy: the snare on every beat with accents on 2 and 4, kick on 1 and 3, 8th hats. (+8 ghost notes to fill memory)
+
+06  B Snare Drive · ghosts
+    32 steps · 96 bytes
+    B with soft snares, soft floor-tom notes and hats between the 8ths. (+38 ghost notes to fill memory)
+
+07  B Snare Drive · fill
+    32 steps · 94 bytes
+    B, its last beat a fill: a stop: one snare on the beat. (+40 ghost notes to fill memory)
+
+08  B Snare Drive · chorus
+    32 steps · 104 bytes
+    B for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+39 ghost notes to fill memory)
+
+09  B Snare Drive · breakdown
+    32 steps · 48 bytes
+    B as a breakdown: the hats and the snare only — for the bass and the guitar. (+8 ghost notes to fill memory)
+
+10  C Floor Tom Pulse
+    32 steps · 56 bytes
+    The floor tom (CONGA slot) on every 8th instead of hats, kick on 1 and 3, snare 2/4 — a tribal post-punk pulse. (+8 ghost notes to fill memory)
+
+11  C Floor Tom Pulse · ghosts
+    32 steps · 104 bytes
+    C with soft snares, soft floor-tom notes and hats between the 8ths. (+35 ghost notes to fill memory)
+
+12  C Floor Tom Pulse · fill
+    32 steps · 107 bytes
+    C, its last beat a fill: kick and snare alternating. (+40 ghost notes to fill memory)
+
+13  C Floor Tom Pulse · chorus
+    32 steps · 104 bytes
+    C for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+39 ghost notes to fill memory)
+
+14  C Floor Tom Pulse · breakdown
+    32 steps · 32 bytes
+    C as a breakdown: the hats and the snare only — for the bass and the guitar. (+8 ghost notes to fill memory)
+
+15  D Darkwave
+    32 steps · 82 bytes
+    Darkwave machine: kick on every beat, snare on 2 and 4, 16th hats closed, a metal ping (COWBELL slot) on the "and" of 4. (+8 ghost notes to fill memory)
+
+16  D Darkwave · ghosts
+    32 steps · 98 bytes
+    D with soft snares, soft floor-tom notes and hats between the 8ths. (+22 ghost notes to fill memory)
+
+17  D Darkwave · fill
+    32 steps · 91 bytes
+    D, its last beat a fill: claps on the "and" and "a". (+23 ghost notes to fill memory)
+
+18  D Darkwave · chorus
+    32 steps · 104 bytes
+    D for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+23 ghost notes to fill memory)
+
+19  D Darkwave · breakdown
+    32 steps · 80 bytes
+    D as a breakdown: the hats and the snare only — for the bass and the guitar. (+8 ghost notes to fill memory)
+
+20  E Cold Eighths
+    32 steps · 48 bytes
+    Kick on every 8th, snare on 2 and 4, open hat on the "and" of 4 — relentless. (+8 ghost notes to fill memory)
+
+21  E Cold Eighths · ghosts
+    32 steps · 96 bytes
+    E with soft snares, soft floor-tom notes and hats between the 8ths. (+34 ghost notes to fill memory)
+
+22  E Cold Eighths · fill
+    32 steps · 92 bytes
+    E, its last beat a fill: floor toms on every 16th. (+36 ghost notes to fill memory)
+
+23  E Cold Eighths · chorus
+    32 steps · 104 bytes
+    E for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+39 ghost notes to fill memory)
+
+24  E Cold Eighths · breakdown
+    32 steps · 36 bytes
+    E as a breakdown: the hats and the snare only — for the bass and the guitar. (+8 ghost notes to fill memory)
+
+25  F Tom Groove
+    32 steps · 50 bytes
+    Rack and floor toms in 8ths (rack on the "and"s, floor on the beats), snare on 2 and 4 over the floor tom, kick on 1. (+8 ghost notes to fill memory)
+
+26  F Tom Groove · ghosts
+    32 steps · 98 bytes
+    F with soft snares, soft floor-tom notes and hats between the 8ths. (+34 ghost notes to fill memory)
+
+27  F Tom Groove · fill
+    32 steps · 92 bytes
+    F, its last beat a fill: an open hat on the "and". (+38 ghost notes to fill memory)
+
+28  F Tom Groove · chorus
+    32 steps · 98 bytes
+    F for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+39 ghost notes to fill memory)
+
+29  F Tom Groove · breakdown
+    32 steps · 32 bytes
+    F as a breakdown: the hats and the snare only — for the bass and the guitar. (+8 ghost notes to fill memory)
+
+30  G Bass-Led
+    32 steps · 52 bytes
+    Leaving the low end to the bass: kick on 1 only, snare on 2 and 4, 8th hats, a rim on the "a" of 4. (+8 ghost notes to fill memory)
+
+31  G Bass-Led · ghosts
+    32 steps · 96 bytes
+    G with soft snares, soft floor-tom notes and hats between the 8ths. (+32 ghost notes to fill memory)
+
+32  G Bass-Led · fill
+    32 steps · 92 bytes
+    G, its last beat a fill: rack toms high, high, low, low. (+35 ghost notes to fill memory)
+
+33  G Bass-Led · chorus
+    32 steps · 104 bytes
+    G for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+37 ghost notes to fill memory)
+
+34  G Bass-Led · breakdown
+    32 steps · 48 bytes
+    G as a breakdown: the hats and the snare only — for the bass and the guitar. (+8 ghost notes to fill memory)
+
+35  H Gallop
+    32 steps · 56 bytes
+    A galloping kick (1, the "and" of 1 and its "a", 3 …), snare 2/4, 8th hats. (+8 ghost notes to fill memory)
+
+36  H Gallop · ghosts
+    32 steps · 96 bytes
+    H with soft snares, soft floor-tom notes and hats between the 8ths. (+32 ghost notes to fill memory)
+
+37  H Gallop · fill
+    32 steps · 108 bytes
+    H, its last beat a fill: snare on every 16th. (+40 ghost notes to fill memory)
+
+38  H Gallop · chorus
+    32 steps · 104 bytes
+    H for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+35 ghost notes to fill memory)
+
+39  H Gallop · breakdown
+    32 steps · 48 bytes
+    H as a breakdown: the hats and the snare only — for the bass and the guitar. (+8 ghost notes to fill memory)
+
+40  I Snare Flam
+    32 steps · 54 bytes
+    A snare flam (32nd) on 2 and a loud snare on 4, kick 1 and 3, hats 8ths with an open one on the "and" of 2. (+7 ghost notes to fill memory)
+
+41  I Snare Flam · ghosts
+    32 steps · 96 bytes
+    I with soft snares, soft floor-tom notes and hats between the 8ths. (+30 ghost notes to fill memory)
+
+42  I Snare Flam · fill
+    32 steps · 94 bytes
+    I, its last beat a fill: a 32nd snare flam on the "a". (+35 ghost notes to fill memory)
+
+43  I Snare Flam · chorus
+    32 steps · 104 bytes
+    I for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+35 ghost notes to fill memory)
+
+44  I Snare Flam · breakdown
+    32 steps · 52 bytes
+    I as a breakdown: the hats and the snare only — for the bass and the guitar. (+6 ghost notes to fill memory)
+
+45  J Clap Wave
+    32 steps · 72 bytes
+    Claps doubling the snare on 2 and 4, kick 1, the "and" of 2 and 3, 16th hats. (+4 ghost notes to fill memory)
+
+46  J Clap Wave · ghosts
+    32 steps · 88 bytes
+    J with soft snares, soft floor-tom notes and hats between the 8ths. (+18 ghost notes to fill memory)
+
+47  J Clap Wave · fill
+    32 steps · 82 bytes
+    J, its last beat a fill: pings on the "e" and "a". (+19 ghost notes to fill memory)
+
+48  J Clap Wave · chorus
+    32 steps · 96 bytes
+    J for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+19 ghost notes to fill memory)
+
+49  J Clap Wave · breakdown
+    32 steps · 72 bytes
+    J as a breakdown: the hats and the snare only — for the bass and the guitar. (+4 ghost notes to fill memory)
+
+50  K Half-Time Dark
+    32 steps · 44 bytes
+    Half-time: kick 1, snare on 3, floor tom on every beat, 8th hats. (+2 ghost notes to fill memory)
+
+51  K Half-Time Dark · ghosts
+    32 steps · 92 bytes
+    K with soft snares, soft floor-tom notes and hats between the 8ths. (+28 ghost notes to fill memory)
+
+52  K Half-Time Dark · fill
+    32 steps · 91 bytes
+    K, its last beat a fill: rack high, rack low, floor high, floor low. (+32 ghost notes to fill memory)
+
+53  K Half-Time Dark · chorus
+    32 steps · 100 bytes
+    K for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+33 ghost notes to fill memory)
+
+54  K Half-Time Dark · breakdown
+    32 steps · 36 bytes
+    K as a breakdown: the hats and the snare only — for the bass and the guitar. (+2 ghost notes to fill memory)
+
+55  L Tambourine Punk
+    32 steps · 56 bytes
+    Tambourine on every 8th with the hats, kick on 1 and the "and" of 3, snare on 2 and 4. (+4 ghost notes to fill memory)
+
+56  L Tambourine Punk · ghosts
+    32 steps · 104 bytes
+    L with soft snares, soft floor-tom notes and hats between the 8ths. (+30 ghost notes to fill memory)
+
+57  L Tambourine Punk · fill
+    32 steps · 100 bytes
+    L, its last beat a fill: a stop: one snare on the beat. (+36 ghost notes to fill memory)
+
+58  L Tambourine Punk · chorus
+    32 steps · 104 bytes
+    L for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+35 ghost notes to fill memory)
+
+59  L Tambourine Punk · breakdown
+    32 steps · 56 bytes
+    L as a breakdown: the hats and the snare only — for the bass and the guitar. (+4 ghost notes to fill memory)
+
+60  M Ping Pulse
+    32 steps · 56 bytes
+    The metal ping in 3-3-2, kick 1 and 3, snare 2/4, closed hats on the off-beats. (+4 ghost notes to fill memory)
+
+61  M Ping Pulse · ghosts
+    32 steps · 96 bytes
+    M with soft snares, soft floor-tom notes and hats between the 8ths. (+27 ghost notes to fill memory)
+
+62  M Ping Pulse · fill
+    32 steps · 97 bytes
+    M, its last beat a fill: kick and snare alternating. (+31 ghost notes to fill memory)
+
+63  M Ping Pulse · chorus
+    32 steps · 100 bytes
+    M for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+31 ghost notes to fill memory)
+
+64  M Ping Pulse · breakdown
+    32 steps · 34 bytes
+    M as a breakdown: the hats and the snare only — for the bass and the guitar. (+4 ghost notes to fill memory)
+
+65  N Tom Fill Groove
+    32 steps · 42 bytes
+    The groove with a tom run on beat 4 of bar 2 (rack high, rack low, floor high, floor low). (+3 ghost notes to fill memory)
+
+66  N Tom Fill Groove · ghosts
+    32 steps · 86 bytes
+    N with soft snares, soft floor-tom notes and hats between the 8ths. (+28 ghost notes to fill memory)
+
+67  N Tom Fill Groove · fill
+    32 steps · 84 bytes
+    N, its last beat a fill: claps on the "and" and "a". (+34 ghost notes to fill memory)
+
+68  N Tom Fill Groove · chorus
+    32 steps · 93 bytes
+    N for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+33 ghost notes to fill memory)
+
+69  N Tom Fill Groove · breakdown
+    32 steps · 36 bytes
+    N as a breakdown: the hats and the snare only — for the bass and the guitar. (+3 ghost notes to fill memory)
+
+70  O Wall of Drums
+    32 steps · 56 bytes
+    Everything at once: kick on every 8th, snare + clap 2/4, floor tom on the beats, 8th hats, tambourine. (+4 ghost notes to fill memory)
+
+71  O Wall of Drums · ghosts
+    32 steps · 104 bytes
+    O with soft snares, soft floor-tom notes and hats between the 8ths. (+30 ghost notes to fill memory)
+
+72  O Wall of Drums · fill
+    32 steps · 100 bytes
+    O, its last beat a fill: floor toms on every 16th. (+33 ghost notes to fill memory)
+
+73  O Wall of Drums · chorus
+    32 steps · 104 bytes
+    O for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a floor tom on the last "a". (+35 ghost notes to fill memory)
+
+74  O Wall of Drums · breakdown
+    32 steps · 48 bytes
+    O as a breakdown: the hats and the snare only — for the bass and the guitar. (+4 ghost notes to fill memory)
+
+75  Fill · A snare 16ths
+    16 steps · 50 bytes
+    One bar of A (Post-Punk) turning into snare on every 16th. (+19 ghost notes to fill memory)
+
+76  Fill · B snare flam
+    16 steps · 42 bytes
+    One bar of B (Snare Drive) turning into a 32nd snare flam on the "a". (+17 ghost notes to fill memory)
+
+77  Fill · C ping
+    16 steps · 41 bytes
+    One bar of C (Floor Tom Pulse) turning into pings on the "e" and "a". (+15 ghost notes to fill memory)
+
+78  Fill · D tom run
+    16 steps · 42 bytes
+    One bar of D (Darkwave) turning into rack high, rack low, floor high, floor low. (+9 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 42 bytes
+    One bar of E (Cold Eighths) turning into a stop: one snare on the beat. (+18 ghost notes to fill memory)
+
+80  Fill · F kick + snare
+    16 steps · 47 bytes
+    One bar of F (Tom Groove) turning into kick and snare alternating. (+17 ghost notes to fill memory)
+
+81  Fill · G clap pair
+    16 steps · 40 bytes
+    One bar of G (Bass-Led) turning into claps on the "and" and "a". (+16 ghost notes to fill memory)
+
+82  Fill · H floor toms
+    16 steps · 42 bytes
+    One bar of H (Gallop) turning into floor toms on every 16th. (+13 ghost notes to fill memory)
+
+83  Fill · I open hat
+    16 steps · 44 bytes
+    One bar of I (Snare Flam) turning into an open hat on the "and". (+17 ghost notes to fill memory)
+
+84  Fill · J rack toms
+    16 steps · 42 bytes
+    One bar of J (Clap Wave) turning into rack toms high, high, low, low. (+9 ghost notes to fill memory)
+
+85  Fill · K snare 16ths
+    16 steps · 53 bytes
+    One bar of K (Half-Time Dark) turning into snare on every 16th. (+19 ghost notes to fill memory)
+
+86  Fill · L snare flam
+    16 steps · 48 bytes
+    One bar of L (Tambourine Punk) turning into a 32nd snare flam on the "a". (+17 ghost notes to fill memory)
+
+87  Fill · M ping
+    16 steps · 41 bytes
+    One bar of M (Ping Pulse) turning into pings on the "e" and "a". (+13 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 32 bytes
+    Driving 8th hats alone.
+
+89  Intro · floor tom
+    32 steps · 32 bytes
+    The floor tom on every 8th alone.
+
+90  Intro · snare
+    32 steps · 16 bytes
+    The snare on 2 and 4 and a kick on 1.
+
+91  Outro · post-punk
+    32 steps · 22 bytes
+    One bar of Post-Punk, then a kick + snare on 1.
+
+92  Outro · hats out
+    32 steps · 26 bytes
+    Hats alone, stopping halfway through bar 2.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + floor tom on 1, silence.
+
+94  Breakdown · toms
+    32 steps · 32 bytes
+    Rack and floor toms in 8ths.
+
+95  Breakdown · bass drum
+    32 steps · 32 bytes
+    Only the kick on every 8th.
+
+96  Build
+    32 steps · 128 bytes
+    Snare building from 8ths to 16ths over the kick. (+48 ghost notes to fill memory)
+
+97  Tribal
+    32 steps · 76 bytes
+    Floor tom and kick in a tribal 3-3-2, snare on 4. (+30 ghost notes to fill memory)
+
+98  Machine
+    32 steps · 88 bytes
+    Pure machine: kick, snare and 16th hats at one level. (+20 ghost notes to fill memory)
+
+99  Slow dirge
+    32 steps · 76 bytes
+    Slow and heavy: kick on 1, snare on 3, floor tom on the "and"s. (+34 ghost notes to fill memory)

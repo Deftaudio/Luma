@@ -1,0 +1,419 @@
+UK Funky — 100 patterns for the Luma-1
+======================================
+
+Late-2000s UK funky (written fresh): tribal percussion — congas, cowbell, toms, rims and shaker — over syncopated kicks that avoid the straight four-on-the-floor (1, the "a" of 1, the "and" of 2 …), claps on 2 and 4, a light 58% swing, with soca, afro and garage influences.
+
+Tempo: 128–132 BPM. Kit: 43_ukfunky_kit.zip (synthesised: punchy kick, snare, hi-hat loop, clap, shaker, tambourine, toms, congas, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Funky
+    32 steps · 88 bytes · shuffle CB 16:58%, CH 16:58%, CL 16:58%
+    The template: a syncopated kick (1, the "a" of 1, the "and" of 2, 4 — no straight 4/4), clap on 2 and 4, congas high and low between, cowbell on the off-beats, shaker 16ths swung lightly.
+
+01  A Funky · ghosts
+    32 steps · 112 bytes · shuffle CB 16:58%, CH 16:58%, CL 16:58%
+    A with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+02  A Funky · fill
+    32 steps · 98 bytes · shuffle CB 16:58%, CH 16:58%, CL 16:58%
+    A, its last beat a fill: congas high, low, high, low. (+10 ghost notes to fill memory)
+
+03  A Funky · chorus
+    32 steps · 111 bytes · shuffle CB 16:58%, CH 16:58%, CL 16:58%, TB 16:58%
+    A for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+8 ghost notes to fill memory)
+
+04  A Funky · breakdown
+    32 steps · 80 bytes · shuffle CB 16:58%, CH 16:58%, CL 16:58%
+    A as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+05  B Tribal
+    32 steps · 64 bytes · shuffle CH 16:58%, CB 16:58%
+    Tribal toms and congas: toms high on the "a" of 1, low on the "and" of 3; congas on the "e"s; kick 1 and the "and" of 2; clap 2/4.
+
+06  B Tribal · ghosts
+    32 steps · 88 bytes · shuffle CH 16:58%, CB 16:58%
+    B with soft congas, rims and cowbell taps. (+6 ghost notes to fill memory)
+
+07  B Tribal · fill
+    32 steps · 81 bytes · shuffle CH 16:58%, CB 16:58%
+    B, its last beat a fill: claps on the "and" and "a". (+10 ghost notes to fill memory)
+
+08  B Tribal · chorus
+    32 steps · 102 bytes · shuffle CH 16:58%, CB 16:58%, TB 16:58%
+    B for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+09  B Tribal · breakdown
+    32 steps · 42 bytes · shuffle CH 16:58%, CB 16:58%
+    B as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+10  C Soca Funky
+    32 steps · 46 bytes
+    Soca-tinged: kick 1, the "a" of 2, 3, the "a" of 4; snare on 2 and 4 with a rim on the "and" of 2; cowbell 3-3-2.
+
+11  C Soca Funky · ghosts
+    32 steps · 73 bytes
+    C with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+12  C Soca Funky · fill
+    32 steps · 63 bytes
+    C, its last beat a fill: rims in triplets on the beat. (+10 ghost notes to fill memory)
+
+13  C Soca Funky · chorus
+    32 steps · 102 bytes · shuffle TB 16:58%
+    C for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+14  C Soca Funky · breakdown
+    32 steps · 26 bytes
+    C as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+15  D Bongo Funky
+    32 steps · 60 bytes · shuffle CH 16:58%, CL 16:58%
+    Congas in a swung 16th line (high on 1, its "e", 2, 3, its "e", 4; low on every "and"), kick 1 and the "and" of 3, clap 2/4, rims on the "a"s.
+
+16  D Bongo Funky · ghosts
+    32 steps · 91 bytes · shuffle CH 16:58%, CL 16:58%
+    D with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+17  D Bongo Funky · fill
+    32 steps · 75 bytes · shuffle CH 16:58%, CL 16:58%
+    D, its last beat a fill: an open hat on the "and". (+10 ghost notes to fill memory)
+
+18  D Bongo Funky · chorus
+    32 steps · 98 bytes · shuffle CH 16:58%, CL 16:58%, TB 16:58%
+    D for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+8 ghost notes to fill memory)
+
+19  D Bongo Funky · breakdown
+    32 steps · 56 bytes · shuffle CH 16:58%, CL 16:58%
+    D as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+20  E Afro Funky
+    32 steps · 96 bytes · shuffle CB 16:58%
+    Afro-house flavour: kick 1 and 3 with a skip on the "a" of 3, clap 2/4, cowbell on the "e"s, congas on the "and"s, shaker 16ths.
+
+21  E Afro Funky · ghosts
+    32 steps · 118 bytes · shuffle CB 16:58%
+    E with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+22  E Afro Funky · fill
+    32 steps · 111 bytes · shuffle CB 16:58%
+    E, its last beat a fill: cowbell on every 16th. (+10 ghost notes to fill memory)
+
+23  E Afro Funky · chorus
+    32 steps · 126 bytes · shuffle CB 16:58%, TB 16:58%
+    E for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+8 ghost notes to fill memory)
+
+24  E Afro Funky · breakdown
+    32 steps · 88 bytes · shuffle CB 16:58%
+    E as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+25  F Kick Shuffle
+    32 steps · 64 bytes · shuffle BD 16:58%, TB 16:58%
+    A shuffling syncopated kick (1, the "e" of 2, the "and" of 3, the "a" of 4), clap on 2 and 4, open hat on the off-beats, tambourine 16ths.
+
+26  F Kick Shuffle · ghosts
+    32 steps · 96 bytes · shuffle BD 16:58%, TB 16:58%
+    F with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+27  F Kick Shuffle · fill
+    32 steps · 79 bytes · shuffle BD 16:58%, TB 16:58%
+    F, its last beat a fill: kicks on the "e" and "a". (+10 ghost notes to fill memory)
+
+28  F Kick Shuffle · chorus
+    32 steps · 92 bytes · shuffle BD 16:58%, TB 16:58%
+    F for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+29  F Kick Shuffle · breakdown
+    32 steps · 34 bytes · shuffle BD 16:58%, TB 16:58%
+    F as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+30  G Percussion Bed
+    32 steps · 60 bytes · shuffle CH 16:58%, CL 16:58%, RM 16:58%
+    Everything percussive: congas, cowbell and rims interlocking in 16ths, kick on 1 and the "a" of 2, clap on 4 only.
+
+31  G Percussion Bed · ghosts
+    32 steps · 79 bytes · shuffle CH 16:58%, CL 16:58%, RM 16:58%
+    G with soft congas, rims and cowbell taps. (+6 ghost notes to fill memory)
+
+32  G Percussion Bed · fill
+    32 steps · 74 bytes · shuffle CH 16:58%, CL 16:58%, RM 16:58%
+    G, its last beat a fill: a 32nd snare drag. (+10 ghost notes to fill memory)
+
+33  G Percussion Bed · chorus
+    32 steps · 84 bytes · shuffle CH 16:58%, CL 16:58%, RM 16:58%, TB 16:58%
+    G for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+8 ghost notes to fill memory)
+
+34  G Percussion Bed · breakdown
+    32 steps · 50 bytes · shuffle CH 16:58%, CL 16:58%, RM 16:58%
+    G as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+35  H Garage Funky
+    32 steps · 76 bytes · shuffle HH 16:62%, BD 16:62%
+    From UK garage: shuffled hats, a 2-step kick (1, the "a" of 2), snare + clap on 2 and 4, congas on the "e" of 3 and the "a" of 4.
+
+36  H Garage Funky · ghosts
+    32 steps · 108 bytes · shuffle HH 16:62%, BD 16:62%
+    H with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+37  H Garage Funky · fill
+    32 steps · 93 bytes · shuffle HH 16:62%, BD 16:62%
+    H, its last beat a fill: toms high, high, low, low. (+10 ghost notes to fill memory)
+
+38  H Garage Funky · chorus
+    32 steps · 136 bytes · shuffle HH 16:62%, BD 16:62%, TB 16:58%
+    H for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+39  H Garage Funky · breakdown
+    32 steps · 18 bytes · shuffle HH 16:62%, BD 16:62%
+    H as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+40  I Tom Funky
+    32 steps · 42 bytes
+    Toms rolling on beat 4 (high, high, low, low), syncopated kick (1, the "a" of 1, the "and" of 2), clap 2/4, cowbell off-beats.
+
+41  I Tom Funky · ghosts
+    32 steps · 70 bytes
+    I with soft congas, rims and cowbell taps. (+9 ghost notes to fill memory)
+
+42  I Tom Funky · fill
+    32 steps · 60 bytes
+    I, its last beat a fill: a stop: just the shaker. (+10 ghost notes to fill memory)
+
+43  I Tom Funky · chorus
+    32 steps · 93 bytes · shuffle TB 16:58%
+    I for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+44  I Tom Funky · breakdown
+    32 steps · 18 bytes
+    I as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+45  J Bashment Funky
+    32 steps · 36 bytes
+    Bashment-style: kick 1, the "a" of 1, 3 (3-3-2), snare on the "a" of 2 and 4, rim on the "and"s.
+
+46  J Bashment Funky · ghosts
+    32 steps · 64 bytes
+    J with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+47  J Bashment Funky · fill
+    32 steps · 73 bytes
+    J, its last beat a fill: a tambourine shake on the beat. (+10 ghost notes to fill memory)
+
+48  J Bashment Funky · chorus
+    32 steps · 93 bytes · shuffle TB 16:58%
+    J for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+49  J Bashment Funky · breakdown
+    32 steps · 18 bytes
+    J as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+50  K Cowbell Funky
+    32 steps · 100 bytes · shuffle CB 16:58%
+    Cowbell 16ths with accents on the 3-3-2, kick 1 and the "and" of 3, clap 2/4, shaker.
+
+51  K Cowbell Funky · ghosts
+    32 steps · 108 bytes · shuffle CB 16:58%
+    K with soft congas, rims and cowbell taps. (+4 ghost notes to fill memory)
+
+52  K Cowbell Funky · fill
+    32 steps · 104 bytes · shuffle CB 16:58%
+    K, its last beat a fill: congas high, low, high, low. (+4 ghost notes to fill memory)
+
+53  K Cowbell Funky · chorus
+    32 steps · 124 bytes · shuffle CB 16:58%, TB 16:58%
+    K for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+54  K Cowbell Funky · breakdown
+    32 steps · 96 bytes · shuffle CB 16:58%
+    K as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+55  L Deep Funky
+    32 steps · 72 bytes · shuffle CB 16:58%, CL 16:58%
+    Deeper: kick 1 and the "and" of 2, rim on 2 and 4, congas soft on the "a"s, shaker swung.
+
+56  L Deep Funky · ghosts
+    32 steps · 94 bytes · shuffle CB 16:58%, CL 16:58%
+    L with soft congas, rims and cowbell taps. (+6 ghost notes to fill memory)
+
+57  L Deep Funky · fill
+    32 steps · 87 bytes · shuffle CB 16:58%, CL 16:58%
+    L, its last beat a fill: claps on the "and" and "a". (+10 ghost notes to fill memory)
+
+58  L Deep Funky · chorus
+    32 steps · 108 bytes · shuffle CB 16:58%, CL 16:58%, TB 16:58%
+    L for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+59  L Deep Funky · breakdown
+    32 steps · 72 bytes · shuffle CB 16:58%, CL 16:58%
+    L as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+60  M Rave Funky
+    32 steps · 70 bytes
+    Harder: syncopated kick (1, the "and" of 1, the "a" of 2, 3, the "a" of 4), snare + clap 2/4, 16th hats, cowbell on the "and" of 4.
+
+61  M Rave Funky · ghosts
+    32 steps · 90 bytes
+    M with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+62  M Rave Funky · fill
+    32 steps · 78 bytes
+    M, its last beat a fill: rims in triplets on the beat. (+10 ghost notes to fill memory)
+
+63  M Rave Funky · chorus
+    32 steps · 119 bytes · shuffle TB 16:58%
+    M for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+64  M Rave Funky · breakdown
+    32 steps · 14 bytes
+    M as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+65  N Conga Lead
+    32 steps · 34 bytes
+    Congas lead the groove (high on 1, the "a" of 1, the "and" of 2; low on 3 and the "a" of 3), kick 1 and the "and" of 3, clap 2/4.
+
+66  N Conga Lead · ghosts
+    32 steps · 66 bytes
+    N with soft congas, rims and cowbell taps. (+10 ghost notes to fill memory)
+
+67  N Conga Lead · fill
+    32 steps · 54 bytes
+    N, its last beat a fill: an open hat on the "and". (+10 ghost notes to fill memory)
+
+68  N Conga Lead · chorus
+    32 steps · 96 bytes · shuffle TB 16:58%
+    N for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+10 ghost notes to fill memory)
+
+69  N Conga Lead · breakdown
+    32 steps · 20 bytes
+    N as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+70  O Carnival
+    32 steps · 84 bytes · shuffle TB 16:58%
+    Carnival: kick 4/4 with a skip, snare on 2 and 4, cowbell 8ths, tambourine 16ths, congas on the "e"s.
+
+71  O Carnival · ghosts
+    32 steps · 106 bytes · shuffle TB 16:58%
+    O with soft congas, rims and cowbell taps. (+6 ghost notes to fill memory)
+
+72  O Carnival · fill
+    32 steps · 104 bytes · shuffle TB 16:58%
+    O, its last beat a fill: cowbell on every 16th. (+11 ghost notes to fill memory)
+
+73  O Carnival · chorus
+    32 steps · 104 bytes · shuffle TB 16:58%
+    O for the chorus: a swung tambourine, the cowbell doubling on the off-beats and a low conga on the "and" of 2 in bar 2. (+11 ghost notes to fill memory)
+
+74  O Carnival · breakdown
+    32 steps · 72 bytes · shuffle TB 16:58%
+    O as a breakdown: only the hand percussion: congas, cowbell, rims and shaker.
+
+75  Fill · A tom roll
+    16 steps · 58 bytes · shuffle CB 16:58%, CH 16:58%, CL 16:58%
+    One bar of A (Funky) turning into toms high, high, low, low. (+10 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 52 bytes · shuffle CH 16:58%, CB 16:58%
+    One bar of B (Tribal) turning into a stop: just the shaker. (+10 ghost notes to fill memory)
+
+77  Fill · C tamb shake
+    16 steps · 60 bytes
+    One bar of C (Soca Funky) turning into a tambourine shake on the beat. (+10 ghost notes to fill memory)
+
+78  Fill · D conga roll
+    16 steps · 52 bytes · shuffle CH 16:58%, CL 16:58%
+    One bar of D (Bongo Funky) turning into congas high, low, high, low. (+11 ghost notes to fill memory)
+
+79  Fill · E clap pair
+    16 steps · 55 bytes · shuffle CB 16:58%
+    One bar of E (Afro Funky) turning into claps on the "and" and "a". (+8 ghost notes to fill memory)
+
+80  Fill · F rim triplets
+    16 steps · 49 bytes · shuffle BD 16:58%, TB 16:58%
+    One bar of F (Kick Shuffle) turning into rims in triplets on the beat. (+10 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 41 bytes · shuffle CH 16:58%, CL 16:58%, RM 16:58%
+    One bar of G (Percussion Bed) turning into an open hat on the "and". (+10 ghost notes to fill memory)
+
+82  Fill · H cowbell run
+    16 steps · 53 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of H (Garage Funky) turning into cowbell on every 16th. (+9 ghost notes to fill memory)
+
+83  Fill · I kick skip
+    16 steps · 34 bytes
+    One bar of I (Tom Funky) turning into kicks on the "e" and "a". (+10 ghost notes to fill memory)
+
+84  Fill · J snare drag
+    16 steps · 36 bytes
+    One bar of J (Bashment Funky) turning into a 32nd snare drag. (+10 ghost notes to fill memory)
+
+85  Fill · K tom roll
+    16 steps · 54 bytes · shuffle CB 16:58%
+    One bar of K (Cowbell Funky) turning into toms high, high, low, low. (+4 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 54 bytes · shuffle CB 16:58%, CL 16:58%
+    One bar of L (Deep Funky) turning into a stop: just the shaker. (+10 ghost notes to fill memory)
+
+87  Fill · M tamb shake
+    16 steps · 63 bytes
+    One bar of M (Rave Funky) turning into a tambourine shake on the beat. (+10 ghost notes to fill memory)
+
+88  Intro · congas
+    32 steps · 26 bytes · shuffle CH 16:58%, CL 16:58%
+    Congas alone.
+
+89  Intro · cowbell
+    32 steps · 80 bytes · shuffle CB 16:58%
+    Cowbell 3-3-2 and shaker.
+
+90  Intro · kick + clap
+    32 steps · 26 bytes
+    The syncopated kick and claps.
+
+91  Outro · funky
+    32 steps · 51 bytes · shuffle CB 16:58%, CH 16:58%, CL 16:58%
+    One bar of Funky, then a kick + clap on 1.
+
+92  Outro · percussion
+    32 steps · 22 bytes
+    Percussion only, thinning out.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + clap + cowbell on 1, silence.
+
+94  Breakdown · toms
+    32 steps · 26 bytes
+    Toms and congas trading.
+
+95  Breakdown · shaker
+    32 steps · 80 bytes · shuffle CB 16:58%
+    Shaker and rims.
+
+96  Drum circle
+    32 steps · 44 bytes
+    Congas, toms, cowbell and rims all at once, no kick.
+
+97  Funky build
+    32 steps · 57 bytes
+    Claps building in 8ths then 16ths over the syncopated kick.
+
+98  Hip-house funky
+    32 steps · 52 bytes
+    Kick 4/4, clap 2/4, cowbell on the "a"s, congas on the "e"s.
+
+99  Polyrhythm
+    32 steps · 44 bytes
+    Cowbell in 3s against congas in 4s and the syncopated kick.

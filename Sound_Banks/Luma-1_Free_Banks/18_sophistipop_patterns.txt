@@ -1,0 +1,419 @@
+Sophisti-Pop / Yacht Rock — 100 patterns for the Luma-1
+=======================================================
+
+Smooth mid-tempo grooves played softly: rim clicks, 16th shaker, brushed-sounding snare swirls, finger snaps, bongos and a triangle, with a light 54% swing. Written fresh in the style of mid-80s sophisti-pop and late-70s/80s yacht rock.
+
+Tempo: 84–104 BPM (Brush Ballad about 80). Kit: 18_sophistipop_kit.zip (synthesised: soft round kick, brushed snare, soft hi-hat loop, finger snap, shaker, tambourine, soft toms, bongos, triangle, rim click).
+
+Voices: BD kick · SN brushed snare · HH hi-hat · CP finger snap (CLAPS slot) · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL bongo (CONGA slot) · CW triangle (COWBELL slot) · RM rim click (cross-stick)
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Cross-Stick
+    32 steps · 64 bytes · shuffle CB 16:54%, HH 16:54%
+    The sophisti-pop staple: rim click (cross-stick) on 2 and 4, soft kick on 1 and the "and" of 2, 16th shaker leaning on the beats, closed hats on the 8ths — everything gentle and lightly swung.
+
+01  A Cross-Stick · ghosts
+    32 steps · 92 bytes · shuffle CB 16:54%, HH 16:54%
+    A with soft brush ghosts, rim taps and shaker grace notes. (+10 ghost notes to fill memory)
+
+02  A Cross-Stick · fill
+    32 steps · 86 bytes · shuffle CB 16:54%, HH 16:54%
+    A, its last beat a fill: a soft brush swirl in 16ths ending on a stroke. (+13 ghost notes to fill memory)
+
+03  A Cross-Stick · chorus
+    32 steps · 97 bytes · shuffle CB 16:54%, HH 16:54%, TB 16:54%
+    A for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+12 ghost notes to fill memory)
+
+04  A Cross-Stick · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%, HH 16:54%
+    A as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+05  B Brush Swirl
+    32 steps · 64 bytes · shuffle SN 16:54%, CB 16:54%
+    Brushed-sounding snare: soft 16th snare "swishes" on the off-beats with a firm stroke on 2 and 4, soft kick on 1 and 3, shaker on the 8ths.
+
+06  B Brush Swirl · ghosts
+    32 steps · 88 bytes · shuffle SN 16:54%, CB 16:54%
+    B with soft brush ghosts, rim taps and shaker grace notes. (+8 ghost notes to fill memory)
+
+07  B Brush Swirl · fill
+    32 steps · 83 bytes · shuffle SN 16:54%, CB 16:54%
+    B, its last beat a fill: a triangle ting on the "and" and silence. (+14 ghost notes to fill memory)
+
+08  B Brush Swirl · chorus
+    32 steps · 93 bytes · shuffle SN 16:54%, CB 16:54%, TB 16:54%
+    B for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+10 ghost notes to fill memory)
+
+09  B Brush Swirl · breakdown
+    32 steps · 32 bytes · shuffle SN 16:54%, CB 16:54%
+    B as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+10  C Smooth Ride
+    32 steps · 78 bytes · shuffle HH 16:54%
+    Kick on 1 and the "a" of 2, snare on 2 and 4 sitting a tick late, a triangle (COWBELL slot) on 1 of every bar, 16th hats soft with accents on the 8ths.
+
+11  C Smooth Ride · ghosts
+    32 steps · 110 bytes · shuffle HH 16:54%
+    C with soft brush ghosts, rim taps and shaker grace notes. (+14 ghost notes to fill memory)
+
+12  C Smooth Ride · fill
+    32 steps · 96 bytes · shuffle HH 16:54%
+    C, its last beat a fill: kick and low tom together on the "and", high tom on the "a". (+13 ghost notes to fill memory)
+
+13  C Smooth Ride · chorus
+    32 steps · 110 bytes · shuffle HH 16:54%, TB 16:54%, CB 16:54%
+    C for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+12 ghost notes to fill memory)
+
+14  C Smooth Ride · breakdown
+    32 steps · 18 bytes · shuffle HH 16:54%
+    C as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+15  D Bongo Lounge
+    32 steps · 84 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    Bongos (CONGA slot) play a soft martillo pattern, rim click on 4, kick on 1 and the "and" of 3, shaker 16ths.
+
+16  D Bongo Lounge · ghosts
+    32 steps · 116 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    D with soft brush ghosts, rim taps and shaker grace notes. (+10 ghost notes to fill memory)
+
+17  D Bongo Lounge · fill
+    32 steps · 103 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    D, its last beat a fill: an open hat on the "and" with a soft kick. (+13 ghost notes to fill memory)
+
+18  D Bongo Lounge · chorus
+    32 steps · 110 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%, TB 16:54%
+    D for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+13 ghost notes to fill memory)
+
+19  D Bongo Lounge · breakdown
+    32 steps · 64 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    D as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+20  E Snap Groove
+    32 steps · 74 bytes · shuffle CB 16:54%
+    Finger snaps (CLAPS slot) on 2 and 4, soft kick on 1 and the "a" of 2, shaker 16ths, a tambourine on the "and" of 4.
+
+21  E Snap Groove · ghosts
+    32 steps · 106 bytes · shuffle CB 16:54%
+    E with soft brush ghosts, rim taps and shaker grace notes. (+12 ghost notes to fill memory)
+
+22  E Snap Groove · fill
+    32 steps · 94 bytes · shuffle CB 16:54%
+    E, its last beat a fill: rim click, bongo, bongo. (+13 ghost notes to fill memory)
+
+23  E Snap Groove · chorus
+    32 steps · 107 bytes · shuffle CB 16:54%, TB 16:54%
+    E for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+13 ghost notes to fill memory)
+
+24  E Snap Groove · breakdown
+    32 steps · 72 bytes · shuffle CB 16:54%
+    E as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+25  F Yacht Shuffle
+    32 steps · 68 bytes · shuffle HH 16:54%, SN 16:54%
+    A yacht-rock half-time shuffle: kick on 1, snare on 3 with soft ghosts around it, 16th hats with a 54% swing, rim on the "a" of 4.
+
+26  F Yacht Shuffle · ghosts
+    32 steps · 96 bytes · shuffle HH 16:54%, SN 16:54%
+    F with soft brush ghosts, rim taps and shaker grace notes. (+13 ghost notes to fill memory)
+
+27  F Yacht Shuffle · fill
+    32 steps · 96 bytes · shuffle HH 16:54%, SN 16:54%
+    F, its last beat a fill: a shaker roll in 32nds. (+13 ghost notes to fill memory)
+
+28  F Yacht Shuffle · chorus
+    32 steps · 85 bytes · shuffle HH 16:54%, SN 16:54%, TB 16:54%, CB 16:54%
+    F for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+4 ghost notes to fill memory)
+
+29  F Yacht Shuffle · breakdown
+    32 steps · 18 bytes · shuffle HH 16:54%, SN 16:54%
+    F as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+30  G Soft Rock
+    32 steps · 64 bytes
+    A gentle rock pulse: kick on 1 and 3 plus the "and" of 3, soft snare on 2 and loud on 4, 8th hats, shaker 16ths.
+
+31  G Soft Rock · ghosts
+    32 steps · 68 bytes
+    G with soft brush ghosts, rim taps and shaker grace notes. (+4 ghost notes to fill memory)
+
+32  G Soft Rock · fill
+    32 steps · 72 bytes
+    G, its last beat a fill: a bongo roll in ratcheted 16ths. (+6 ghost notes to fill memory)
+
+33  G Soft Rock · chorus
+    32 steps · 93 bytes · shuffle TB 16:54%, CB 16:54%
+    G for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+10 ghost notes to fill memory)
+
+34  G Soft Rock · breakdown
+    32 steps · 64 bytes
+    G as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+35  H Rim Bossa
+    32 steps · 46 bytes · shuffle CB 16:54%
+    Bossa-flavoured: rim clicks on a bossa clave over two bars, kick on 1 and the "a" of 2, shaker 8ths.
+
+36  H Rim Bossa · ghosts
+    32 steps · 68 bytes · shuffle CB 16:54%
+    H with soft brush ghosts, rim taps and shaker grace notes. (+10 ghost notes to fill memory)
+
+37  H Rim Bossa · fill
+    32 steps · 68 bytes · shuffle CB 16:54%
+    H, its last beat a fill: soft toms high, high, low. (+13 ghost notes to fill memory)
+
+38  H Rim Bossa · chorus
+    32 steps · 105 bytes · shuffle CB 16:54%, TB 16:54%
+    H for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+9 ghost notes to fill memory)
+
+39  H Rim Bossa · breakdown
+    32 steps · 46 bytes · shuffle CB 16:54%
+    H as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+40  I Brush Ballad
+    32 steps · 65 bytes · shuffle SN 16:54%
+    Slow brush ballad (80 BPM): soft snare swirl in 16ths, a firm stroke on 3, kick on 1, triangle on 1 of bar 1.
+
+41  I Brush Ballad · ghosts
+    32 steps · 99 bytes · shuffle SN 16:54%
+    I with soft brush ghosts, rim taps and shaker grace notes. (+13 ghost notes to fill memory)
+
+42  I Brush Ballad · fill
+    32 steps · 88 bytes · shuffle SN 16:54%
+    I, its last beat a fill: a soft drag (triplet) into the snare. (+13 ghost notes to fill memory)
+
+43  I Brush Ballad · chorus
+    32 steps · 93 bytes · shuffle SN 16:54%, TB 16:54%, CB 16:54%
+    I for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+10 ghost notes to fill memory)
+
+44  I Brush Ballad · breakdown
+    32 steps · 14 bytes · shuffle SN 16:54%
+    I as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+45  J Bongo Pop
+    32 steps · 48 bytes
+    Pop groove with bongos answering on the "a"s, snare 2/4, soft kick, 8th hats with an open hat on the "and" of 4.
+
+46  J Bongo Pop · ghosts
+    32 steps · 75 bytes
+    J with soft brush ghosts, rim taps and shaker grace notes. (+13 ghost notes to fill memory)
+
+47  J Bongo Pop · fill
+    32 steps · 63 bytes
+    J, its last beat a fill: finger snaps on the "e" and "a". (+13 ghost notes to fill memory)
+
+48  J Bongo Pop · chorus
+    32 steps · 107 bytes · shuffle TB 16:54%, CB 16:54%
+    J for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+12 ghost notes to fill memory)
+
+49  J Bongo Pop · breakdown
+    32 steps · 18 bytes
+    J as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+50  K Velvet
+    32 steps · 66 bytes · shuffle CB 16:54%
+    Very soft: rim click on 2 and 4, kick on 1 only, shaker 16ths and a single tambourine on the "and" of 2 — the drums almost whispering.
+
+51  K Velvet · ghosts
+    32 steps · 100 bytes · shuffle CB 16:54%
+    K with soft brush ghosts, rim taps and shaker grace notes. (+12 ghost notes to fill memory)
+
+52  K Velvet · fill
+    32 steps · 91 bytes · shuffle CB 16:54%
+    K, its last beat a fill: a soft brush swirl in 16ths ending on a stroke. (+13 ghost notes to fill memory)
+
+53  K Velvet · chorus
+    32 steps · 99 bytes · shuffle CB 16:54%, TB 16:54%
+    K for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+13 ghost notes to fill memory)
+
+54  K Velvet · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    K as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+55  L City Groove
+    32 steps · 76 bytes · shuffle HH 16:54%
+    A busier mid-tempo groove: kick 1, "a" of 1, "and" of 3; snare 2/4 with a flam on the second; 16th hats; rim on the "e" of 3.
+
+56  L City Groove · ghosts
+    32 steps · 104 bytes · shuffle HH 16:54%
+    L with soft brush ghosts, rim taps and shaker grace notes. (+11 ghost notes to fill memory)
+
+57  L City Groove · fill
+    32 steps · 92 bytes · shuffle HH 16:54%
+    L, its last beat a fill: a triangle ting on the "and" and silence. (+13 ghost notes to fill memory)
+
+58  L City Groove · chorus
+    32 steps · 109 bytes · shuffle HH 16:54%, TB 16:54%, CB 16:54%
+    L for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+12 ghost notes to fill memory)
+
+59  L City Groove · breakdown
+    32 steps · 24 bytes · shuffle HH 16:54%
+    L as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+60  M Snap and Shaker
+    32 steps · 68 bytes · shuffle CB 16:54%
+    Only finger snaps on 2 and 4, a 16th shaker and a soft kick on 1 and 3: the drums as texture under a sax.
+
+61  M Snap and Shaker · ghosts
+    32 steps · 102 bytes · shuffle CB 16:54%
+    M with soft brush ghosts, rim taps and shaker grace notes. (+13 ghost notes to fill memory)
+
+62  M Snap and Shaker · fill
+    32 steps · 87 bytes · shuffle CB 16:54%
+    M, its last beat a fill: kick and low tom together on the "and", high tom on the "a". (+13 ghost notes to fill memory)
+
+63  M Snap and Shaker · chorus
+    32 steps · 103 bytes · shuffle CB 16:54%, TB 16:54%
+    M for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+13 ghost notes to fill memory)
+
+64  M Snap and Shaker · breakdown
+    32 steps · 68 bytes · shuffle CB 16:54%
+    M as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+65  N Tom Swell
+    32 steps · 70 bytes · shuffle CB 16:54%
+    Soft toms swell on the "and" of 4 of each bar (high then low), cross-stick on 2 and 4, kick on 1 and the "and" of 2, shaker.
+
+66  N Tom Swell · ghosts
+    32 steps · 103 bytes · shuffle CB 16:54%
+    N with soft brush ghosts, rim taps and shaker grace notes. (+13 ghost notes to fill memory)
+
+67  N Tom Swell · fill
+    32 steps · 86 bytes · shuffle CB 16:54%
+    N, its last beat a fill: an open hat on the "and" with a soft kick. (+13 ghost notes to fill memory)
+
+68  N Tom Swell · chorus
+    32 steps · 101 bytes · shuffle CB 16:54%, TB 16:54%
+    N for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+13 ghost notes to fill memory)
+
+69  N Tom Swell · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    N as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+70  O Chorus Lift
+    32 steps · 73 bytes · shuffle HH 16:54%, TB 16:54%
+    The chorus groove: kick on 1, the "and" of 2 and 3; full snare on 2 and 4; 16th hats; tambourine on the off-beats; triangle on 1.
+
+71  O Chorus Lift · ghosts
+    32 steps · 105 bytes · shuffle HH 16:54%, TB 16:54%
+    O with soft brush ghosts, rim taps and shaker grace notes. (+10 ghost notes to fill memory)
+
+72  O Chorus Lift · fill
+    32 steps · 95 bytes · shuffle HH 16:54%, TB 16:54%
+    O, its last beat a fill: rim click, bongo, bongo. (+13 ghost notes to fill memory)
+
+73  O Chorus Lift · chorus
+    32 steps · 97 bytes · shuffle HH 16:54%, TB 16:54%, CB 16:54%
+    O for the chorus: a tambourine on the off-beats, a triangle on 1 and a soft 16th shaker. (+12 ghost notes to fill memory)
+
+74  O Chorus Lift · breakdown
+    32 steps · 20 bytes · shuffle HH 16:54%, TB 16:54%
+    O as a breakdown: the kick, the rim/snaps and the shaker only: snare, hats and toms rest.
+
+75  Fill · A soft toms
+    16 steps · 52 bytes · shuffle CB 16:54%, HH 16:54%
+    One bar of A (Cross-Stick) turning into soft toms high, high, low. (+13 ghost notes to fill memory)
+
+76  Fill · B snare drag
+    16 steps · 53 bytes · shuffle SN 16:54%, CB 16:54%
+    One bar of B (Brush Swirl) turning into a soft drag (triplet) into the snare. (+12 ghost notes to fill memory)
+
+77  Fill · C snaps
+    16 steps · 52 bytes · shuffle HH 16:54%
+    One bar of C (Smooth Ride) turning into finger snaps on the "e" and "a". (+12 ghost notes to fill memory)
+
+78  Fill · D brush swirl
+    16 steps · 55 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    One bar of D (Bongo Lounge) turning into a soft brush swirl in 16ths ending on a stroke. (+8 ghost notes to fill memory)
+
+79  Fill · E triangle
+    16 steps · 48 bytes · shuffle CB 16:54%
+    One bar of E (Snap Groove) turning into a triangle ting on the "and" and silence. (+11 ghost notes to fill memory)
+
+80  Fill · F kick + tom
+    16 steps · 51 bytes · shuffle HH 16:54%, SN 16:54%
+    One bar of F (Yacht Shuffle) turning into kick and low tom together on the "and", high tom on the "a". (+13 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 36 bytes
+    One bar of G (Soft Rock) turning into an open hat on the "and" with a soft kick. (+6 ghost notes to fill memory)
+
+82  Fill · H rim + bongo
+    16 steps · 42 bytes · shuffle CB 16:54%
+    One bar of H (Rim Bossa) turning into rim click, bongo, bongo. (+12 ghost notes to fill memory)
+
+83  Fill · I shaker roll
+    16 steps · 59 bytes · shuffle SN 16:54%
+    One bar of I (Brush Ballad) turning into a shaker roll in 32nds. (+11 ghost notes to fill memory)
+
+84  Fill · J bongo roll
+    16 steps · 42 bytes
+    One bar of J (Bongo Pop) turning into a bongo roll in ratcheted 16ths. (+11 ghost notes to fill memory)
+
+85  Fill · K soft toms
+    16 steps · 50 bytes · shuffle CB 16:54%
+    One bar of K (Velvet) turning into soft toms high, high, low. (+11 ghost notes to fill memory)
+
+86  Fill · L snare drag
+    16 steps · 51 bytes · shuffle HH 16:54%
+    One bar of L (City Groove) turning into a soft drag (triplet) into the snare. (+9 ghost notes to fill memory)
+
+87  Fill · M snaps
+    16 steps · 50 bytes · shuffle CB 16:54%
+    One bar of M (Snap and Shaker) turning into finger snaps on the "e" and "a". (+13 ghost notes to fill memory)
+
+88  Intro · shaker
+    32 steps · 64 bytes · shuffle CB 16:54%
+    A 16th shaker alone, the rim click entering on 4 of bar 2.
+
+89  Intro · triangle + rim
+    32 steps · 16 bytes
+    Triangle on 1 and rim clicks on 2 and 4: the softest possible count-in.
+
+90  Intro · bongos
+    32 steps · 56 bytes · shuffle CH 16:54%, CL 16:54%, CB 16:54%
+    Bongos alone with a shaker.
+
+91  Outro · rim out
+    32 steps · 39 bytes · shuffle CB 16:54%, HH 16:54%
+    One bar of Cross-Stick, then a single rim click and triangle on 1.
+
+92  Outro · brush fade
+    32 steps · 24 bytes · shuffle SN 16:54%
+    A brush swirl that thins out to silence.
+
+93  Ending · soft toms
+    32 steps · 19 bytes
+    Soft toms down the kit, a kick and triangle on the last beat.
+
+94  Breakdown · shaker + snaps
+    32 steps · 68 bytes · shuffle CB 16:54%
+    Finger snaps on 2 and 4 with the shaker.
+
+95  Breakdown · bongo + tamb
+    32 steps · 32 bytes · shuffle CH 16:54%, CL 16:54%, TB 16:54%
+    Bongos and tambourine, no kit.
+
+96  Sax solo bed
+    32 steps · 64 bytes · shuffle CB 16:54%, HH 16:54%
+    Under a solo: kick on 1 and 3, rim on 2 and 4, shaker 8ths and a soft hat 16th.
+
+97  Brush jazz
+    32 steps · 48 bytes · shuffle SN 16:54%
+    A jazzy brush figure: swirls, a stroke on 2 and 4 and kick feathering on the beats.
+
+98  Triangle groove
+    32 steps · 30 bytes
+    Triangle on the off-beats, rim on 2 and 4, soft kick: an airy groove.
+
+99  Smooth double-time
+    32 steps · 64 bytes · shuffle CB 16:54%, HH 16:54%
+    A double-time feel for a chorus: shaker 16ths, snare 2/4, kick 1 and the "and" of 2, hats 16ths.

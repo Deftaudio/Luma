@@ -1,0 +1,419 @@
+Memphis Phonk — 100 patterns for the Luma-1
+===========================================
+
+Cowbell melodies, dark detuned 808 kicks and triplet hats, after 90s Memphis rap and modern phonk (written fresh). Half-time at 130–140 BPM: the snare lands on beat 3. The cowbell plays real three-note melodies — the COWBELL slot plus a second cowbell in the CONGA slot at its high and low pitch — and the TOM slot holds a long detuned 808 at two pitches.
+
+Tempo: 130–140 BPM, half-time feel (Phonk House and Drift at 4/4). Kit: 25_phonk_kit.zip (synthesised: distorted kick, dark snare, gritty hi-hat loop, clap, shaker, tambourine, long detuned 808 (TOM slot), cowbell at two pitches (CONGA slot), cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL dark 808 high/low (TOM slot) · CH/CL cowbell high/low (CONGA slot) · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Phonk Bell
+    32 steps · 61 bytes
+    The template: a cowbell melody over three pitches (CONGA high/low + COWBELL) on the off-beats, kick 1 with the dark 808 on the "and" of 2, snare + clap on 3 (half-time), hats with a triplet roll on the "a" of 4.
+
+01  A Phonk Bell · ghosts
+    32 steps · 95 bytes
+    A with soft cowbell answers, ghost snares and soft kicks. (+18 ghost notes to fill memory)
+
+02  A Phonk Bell · fill
+    32 steps · 105 bytes
+    A, its last beat a fill: hats in 16th triplets on every 16th. (+22 ghost notes to fill memory)
+
+03  A Phonk Bell · chorus
+    32 steps · 98 bytes
+    A for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+22 ghost notes to fill memory)
+
+04  A Phonk Bell · breakdown
+    32 steps · 56 bytes
+    A as a breakdown: the cowbell melody and hats only.
+
+05  B Memphis Triplets
+    32 steps · 62 bytes
+    Hats in 16th triplets on every beat (ratchet x3), kick 1 and the "and" of 3, snare on 3, cowbell on the "a"s.
+
+06  B Memphis Triplets · ghosts
+    32 steps · 98 bytes
+    B with soft cowbell answers, ghost snares and soft kicks. (+19 ghost notes to fill memory)
+
+07  B Memphis Triplets · fill
+    32 steps · 97 bytes
+    B, its last beat a fill: snare in 16th triplets on the "and". (+25 ghost notes to fill memory)
+
+08  B Memphis Triplets · chorus
+    32 steps · 103 bytes
+    B for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+24 ghost notes to fill memory)
+
+09  B Memphis Triplets · breakdown
+    32 steps · 58 bytes
+    B as a breakdown: the cowbell melody and hats only.
+
+10  C Dark 808
+    32 steps · 70 bytes
+    The detuned 808 (TOM slot) carries the low end — low on 1, high on the "a" of 2, low on the "and" of 3; snare + clap on 3; cowbell melody high-high-low on the "and"s; triplet hat rolls.
+
+11  C Dark 808 · ghosts
+    32 steps · 101 bytes
+    C with soft cowbell answers, ghost snares and soft kicks. (+16 ghost notes to fill memory)
+
+12  C Dark 808 · fill
+    32 steps · 98 bytes
+    C, its last beat a fill: claps in 32nds into a loud clap. (+22 ghost notes to fill memory)
+
+13  C Dark 808 · chorus
+    32 steps · 107 bytes
+    C for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+20 ghost notes to fill memory)
+
+14  C Dark 808 · breakdown
+    32 steps · 62 bytes
+    C as a breakdown: the cowbell melody and hats only.
+
+15  D Drift Bell
+    32 steps · 52 bytes
+    A drifting cowbell line on all three pitches in 16ths (a melody, not a pulse), kick on 1 and the "e" of 3, snare on 3, hats 8ths.
+
+16  D Drift Bell · ghosts
+    32 steps · 84 bytes
+    D with soft cowbell answers, ghost snares and soft kicks. (+17 ghost notes to fill memory)
+
+17  D Drift Bell · fill
+    32 steps · 83 bytes
+    D, its last beat a fill: an open hat on the "and". (+23 ghost notes to fill memory)
+
+18  D Drift Bell · chorus
+    32 steps · 91 bytes
+    D for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+21 ghost notes to fill memory)
+
+19  D Drift Bell · breakdown
+    32 steps · 50 bytes
+    D as a breakdown: the cowbell melody and hats only.
+
+20  E Cowbell Rush
+    32 steps · 82 bytes
+    Cowbell 16ths with a 32nd roll on the "a" of 4, kick + 808 on 1 and the "and" of 3, snare on 3 with a ghost before it.
+
+21  E Cowbell Rush · ghosts
+    32 steps · 96 bytes
+    E with soft cowbell answers, ghost snares and soft kicks. (+10 ghost notes to fill memory)
+
+22  E Cowbell Rush · fill
+    32 steps · 90 bytes
+    E, its last beat a fill: the 808 high then low on the "and" and "a". (+14 ghost notes to fill memory)
+
+23  E Cowbell Rush · chorus
+    32 steps · 94 bytes
+    E for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+13 ghost notes to fill memory)
+
+24  E Cowbell Rush · breakdown
+    32 steps · 76 bytes
+    E as a breakdown: the cowbell melody and hats only.
+
+25  F Tape Phonk
+    32 steps · 80 bytes
+    Lo-fi tape phonk: kick 1 and the "a" of 2, snare on 3, rim on the "e" of 4, hats in 16ths with triplet rolls on 2 and 4.
+
+26  F Tape Phonk · ghosts
+    32 steps · 89 bytes
+    F with soft cowbell answers, ghost snares and soft kicks. (+7 ghost notes to fill memory)
+
+27  F Tape Phonk · fill
+    32 steps · 82 bytes
+    F, its last beat a fill: a stop: one low cowbell on the "a". (+11 ghost notes to fill memory)
+
+28  F Tape Phonk · chorus
+    32 steps · 95 bytes
+    F for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+9 ghost notes to fill memory)
+
+29  F Tape Phonk · breakdown
+    32 steps · 80 bytes
+    F as a breakdown: the cowbell melody and hats only.
+
+30  G Bell Call
+    32 steps · 39 bytes
+    Cowbell melody calls in bar 1 (high, high, low, bell), the drums answer in bar 2; snare on 3 both bars; 808 low on 1.
+
+31  G Bell Call · ghosts
+    32 steps · 79 bytes
+    G with soft cowbell answers, ghost snares and soft kicks. (+19 ghost notes to fill memory)
+
+32  G Bell Call · fill
+    32 steps · 83 bytes
+    G, its last beat a fill: rims in triplets on the "e" and "a". (+23 ghost notes to fill memory)
+
+33  G Bell Call · chorus
+    32 steps · 84 bytes
+    G for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+24 ghost notes to fill memory)
+
+34  G Bell Call · breakdown
+    32 steps · 37 bytes
+    G as a breakdown: the cowbell melody and hats only.
+
+35  H Clap Chain
+    32 steps · 48 bytes
+    Claps chained in triplets on the "a" of 3, kick + 808 on 1 and the "and" of 2, snare on 3, cowbell on the "and"s.
+
+36  H Clap Chain · ghosts
+    32 steps · 86 bytes
+    H with soft cowbell answers, ghost snares and soft kicks. (+18 ghost notes to fill memory)
+
+37  H Clap Chain · fill
+    32 steps · 87 bytes
+    H, its last beat a fill: cowbell high, high, low, bell. (+23 ghost notes to fill memory)
+
+38  H Clap Chain · chorus
+    32 steps · 90 bytes
+    H for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+21 ghost notes to fill memory)
+
+39  H Clap Chain · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: the cowbell melody and hats only.
+
+40  I Devil Hats
+    32 steps · 74 bytes
+    Hats in 32nd triplets (ratchet x6) on the "a" of 2 and 4, kick on 1 and the "and" of 3, snare on 3, low cowbell on 1.
+
+41  I Devil Hats · ghosts
+    32 steps · 107 bytes
+    I with soft cowbell answers, ghost snares and soft kicks. (+16 ghost notes to fill memory)
+
+42  I Devil Hats · fill
+    32 steps · 107 bytes
+    I, its last beat a fill: a 32nd-triplet hat roll (x6) on the beat. (+22 ghost notes to fill memory)
+
+43  I Devil Hats · chorus
+    32 steps · 113 bytes
+    I for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+20 ghost notes to fill memory)
+
+44  I Devil Hats · breakdown
+    32 steps · 74 bytes
+    I as a breakdown: the cowbell melody and hats only.
+
+45  J Slow Roll
+    32 steps · 60 bytes
+    Half-time slow roll: 808 high on 1 and low on the "and" of 2, snare + clap on 3, cowbell on the "e" of 4, triplet hats on the beats.
+
+46  J Slow Roll · ghosts
+    32 steps · 99 bytes
+    J with soft cowbell answers, ghost snares and soft kicks. (+19 ghost notes to fill memory)
+
+47  J Slow Roll · fill
+    32 steps · 93 bytes
+    J, its last beat a fill: kick on the "e", cowbell on the "a". (+24 ghost notes to fill memory)
+
+48  J Slow Roll · chorus
+    32 steps · 103 bytes
+    J for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+24 ghost notes to fill memory)
+
+49  J Slow Roll · breakdown
+    32 steps · 52 bytes
+    J as a breakdown: the cowbell melody and hats only.
+
+50  K Phonk House
+    32 steps · 52 bytes
+    The faster drift-phonk feel: four kicks, clap on 2 and 4, open hat on the off-beats, cowbell melody on the "a"s.
+
+51  K Phonk House · ghosts
+    32 steps · 82 bytes
+    K with soft cowbell answers, ghost snares and soft kicks. (+18 ghost notes to fill memory)
+
+52  K Phonk House · fill
+    32 steps · 98 bytes
+    K, its last beat a fill: hats in 16th triplets on every 16th. (+22 ghost notes to fill memory)
+
+53  K Phonk House · chorus
+    32 steps · 88 bytes
+    K for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+23 ghost notes to fill memory)
+
+54  K Phonk House · breakdown
+    32 steps · 34 bytes
+    K as a breakdown: the cowbell melody and hats only.
+
+55  L Rim Shadow
+    32 steps · 46 bytes
+    Rims in triplets on the "and" of 4, kick 1, "e" of 2, "and" of 3, snare on 3, hats 8ths, a cowbell on the last "a".
+
+56  L Rim Shadow · ghosts
+    32 steps · 81 bytes
+    L with soft cowbell answers, ghost snares and soft kicks. (+16 ghost notes to fill memory)
+
+57  L Rim Shadow · fill
+    32 steps · 78 bytes
+    L, its last beat a fill: snare in 16th triplets on the "and". (+22 ghost notes to fill memory)
+
+58  L Rim Shadow · chorus
+    32 steps · 86 bytes
+    L for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+21 ghost notes to fill memory)
+
+59  L Rim Shadow · breakdown
+    32 steps · 34 bytes
+    L as a breakdown: the cowbell melody and hats only.
+
+60  M Bell Bounce
+    32 steps · 52 bytes
+    Cowbell bouncing high-low on every "and" and "a", kick 1 and the "and" of 3, snare + clap on 3.
+
+61  M Bell Bounce · ghosts
+    32 steps · 83 bytes
+    M with soft cowbell answers, ghost snares and soft kicks. (+18 ghost notes to fill memory)
+
+62  M Bell Bounce · fill
+    32 steps · 82 bytes
+    M, its last beat a fill: claps in 32nds into a loud clap. (+23 ghost notes to fill memory)
+
+63  M Bell Bounce · chorus
+    32 steps · 86 bytes
+    M for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+23 ghost notes to fill memory)
+
+64  M Bell Bounce · breakdown
+    32 steps · 48 bytes
+    M as a breakdown: the cowbell melody and hats only.
+
+65  N Tom Doom
+    32 steps · 60 bytes
+    Dark 808 rolls (high then low) on the "a" of 2 and the "and"/"a" of 4, kick 1, snare on 3, triplet hats.
+
+66  N Tom Doom · ghosts
+    32 steps · 96 bytes
+    N with soft cowbell answers, ghost snares and soft kicks. (+18 ghost notes to fill memory)
+
+67  N Tom Doom · fill
+    32 steps · 89 bytes
+    N, its last beat a fill: an open hat on the "and". (+24 ghost notes to fill memory)
+
+68  N Tom Doom · chorus
+    32 steps · 100 bytes
+    N for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+23 ghost notes to fill memory)
+
+69  N Tom Doom · breakdown
+    32 steps · 48 bytes
+    N as a breakdown: the cowbell melody and hats only.
+
+70  O Memphis Rap
+    32 steps · 74 bytes
+    For the verse: kick 1 and the "a" of 2, snare on 3, hats in 16ths with a triplet roll on 4, cowbell sparse on the "and" of 4.
+
+71  O Memphis Rap · ghosts
+    32 steps · 82 bytes
+    O with soft cowbell answers, ghost snares and soft kicks. (+4 ghost notes to fill memory)
+
+72  O Memphis Rap · fill
+    32 steps · 76 bytes
+    O, its last beat a fill: the 808 high then low on the "and" and "a". (+10 ghost notes to fill memory)
+
+73  O Memphis Rap · chorus
+    32 steps · 88 bytes
+    O for the chorus: the clap layered on the snare, a cowbell answering on the "a" of 4 and a 32nd hat roll at the end. (+8 ghost notes to fill memory)
+
+74  O Memphis Rap · breakdown
+    32 steps · 74 bytes
+    O as a breakdown: the cowbell melody and hats only.
+
+75  Fill · A cowbell run
+    16 steps · 44 bytes
+    One bar of A (Phonk Bell) turning into cowbell high, high, low, bell. (+13 ghost notes to fill memory)
+
+76  Fill · B devil roll
+    16 steps · 56 bytes
+    One bar of B (Memphis Triplets) turning into a 32nd-triplet hat roll (x6) on the beat. (+14 ghost notes to fill memory)
+
+77  Fill · C kick + bell
+    16 steps · 45 bytes
+    One bar of C (Dark 808) turning into kick on the "e", cowbell on the "a". (+12 ghost notes to fill memory)
+
+78  Fill · D hat triplets
+    16 steps · 59 bytes
+    One bar of D (Drift Bell) turning into hats in 16th triplets on every 16th. (+11 ghost notes to fill memory)
+
+79  Fill · E snare triplets
+    16 steps · 46 bytes
+    One bar of E (Cowbell Rush) turning into snare in 16th triplets on the "and". (+8 ghost notes to fill memory)
+
+80  Fill · F clap roll
+    16 steps · 42 bytes
+    One bar of F (Tape Phonk) turning into claps in 32nds into a loud clap. (+8 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 41 bytes
+    One bar of G (Bell Call) turning into an open hat on the "and". (+14 ghost notes to fill memory)
+
+82  Fill · H 808 drop
+    16 steps · 42 bytes
+    One bar of H (Clap Chain) turning into the 808 high then low on the "and" and "a". (+12 ghost notes to fill memory)
+
+83  Fill · I stop
+    16 steps · 45 bytes
+    One bar of I (Devil Hats) turning into a stop: one low cowbell on the "a". (+14 ghost notes to fill memory)
+
+84  Fill · J rim roll
+    16 steps · 54 bytes
+    One bar of J (Slow Roll) turning into rims in triplets on the "e" and "a". (+14 ghost notes to fill memory)
+
+85  Fill · K cowbell run
+    16 steps · 41 bytes
+    One bar of K (Phonk House) turning into cowbell high, high, low, bell. (+11 ghost notes to fill memory)
+
+86  Fill · L devil roll
+    16 steps · 48 bytes
+    One bar of L (Rim Shadow) turning into a 32nd-triplet hat roll (x6) on the beat. (+15 ghost notes to fill memory)
+
+87  Fill · M kick + bell
+    16 steps · 38 bytes
+    One bar of M (Bell Bounce) turning into kick on the "e", cowbell on the "a". (+11 ghost notes to fill memory)
+
+88  Intro · cowbell
+    32 steps · 22 bytes
+    The three-note cowbell melody alone.
+
+89  Intro · triplet hats
+    32 steps · 48 bytes
+    Triplet hats alone, a snare on 3 of bar 2.
+
+90  Intro · 808
+    32 steps · 24 bytes
+    The dark 808 notes alone with a rim.
+
+91  Outro · stop
+    32 steps · 38 bytes
+    One bar of Phonk Bell, then a kick + 808 on 1.
+
+92  Outro · bell out
+    32 steps · 26 bytes
+    Cowbell and hats, thinning out.
+
+93  Ending · 808 tail
+    32 steps · 18 bytes
+    Snare + clap on 1, then the 808 low on the "and" of 2, silence.
+
+94  Breakdown · bells
+    32 steps · 34 bytes
+    Cowbells bouncing high and low, nothing else.
+
+95  Breakdown · rim + hats
+    32 steps · 48 bytes
+    Rims on 3 and triplet hats.
+
+96  Drift
+    32 steps · 80 bytes
+    Drift-phonk drive: four kicks, clap 2/4, cowbell melody in 8ths on three pitches. (+24 ghost notes to fill memory)
+
+97  Haunted
+    32 steps · 60 bytes
+    Sparse and dark: 808 low on 1, snare on 3, a single cowbell on the "a" of 4, devil hat roll on the "a" of 2. (+12 ghost notes to fill memory)
+
+98  Chopped
+    32 steps · 88 bytes
+    Kick, snare and hats chopped in triplets: kick triplet on 1, snare triplet on 3. (+24 ghost notes to fill memory)
+
+99  Full phonk
+    32 steps · 118 bytes
+    Everything: kick + 808, snare + clap on 3, triplet hats, cowbell melody, rim triplets. (+24 ghost notes to fill memory)

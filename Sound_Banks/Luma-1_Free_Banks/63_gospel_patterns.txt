@@ -1,0 +1,419 @@
+Gospel Chops — 100 patterns for the Luma-1
+==========================================
+
+Gospel drumming and "chops" (written fresh): busy fills and dramatic tom runs down four toms (rack toms in the TOM slot, floor toms in the CONGA slot), 16th-triplet and sextuplet sheds, linear hand-foot patterns, snare buzzes and 64th chops, praise breaks, church shuffles and ballads.
+
+Tempo: 70–130 BPM (ballads 70, shuffles about 90, praise breaks 120+). Kit: 63_gospel_kit.zip (synthesised: punchy kick, cracking snare, crisp hi-hat loop, clap, shaker, tambourine, rack toms (TOM slot), floor toms (CONGA slot), cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL rack tom high/low (TOM slot) · CH/CL floor tom high/low (CONGA slot) · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Gospel Groove
+    32 steps · 64 bytes
+    The template: kick 1 and the "a" of 2, snare on 2 and 4 with ghosts, 16th hats, and a tom run down all four toms on beat 4 of bar 2 (rack high, rack low, floor high, floor low).
+
+01  A Gospel Groove · ghosts
+    32 steps · 78 bytes
+    A with ghost snares and soft kicks between the chops. (+7 ghost notes to fill memory)
+
+02  A Gospel Groove · fill
+    32 steps · 80 bytes
+    A, its last beat a fill: all four toms down: rack high, rack low, floor high, floor low. (+9 ghost notes to fill memory)
+
+03  A Gospel Groove · chorus
+    32 steps · 97 bytes
+    A for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+04  A Gospel Groove · breakdown
+    32 steps · 60 bytes
+    A as a breakdown: the kick, the hats and the floor toms only.
+
+05  B Shed Triplets
+    32 steps · 49 bytes
+    Shed-style 16th triplets: snare and toms in triplets on beats 3 and 4 of bar 2, kick under them, a 2/4 groove before.
+
+06  B Shed Triplets · ghosts
+    32 steps · 83 bytes
+    B with ghost snares and soft kicks between the chops. (+11 ghost notes to fill memory)
+
+07  B Shed Triplets · fill
+    32 steps · 81 bytes
+    B, its last beat a fill: a 32nd-triplet snare burst into a floor tom. (+16 ghost notes to fill memory)
+
+08  B Shed Triplets · chorus
+    32 steps · 95 bytes
+    B for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+09  B Shed Triplets · breakdown
+    32 steps · 34 bytes
+    B as a breakdown: the kick, the hats and the floor toms only.
+
+10  C Church Shuffle
+    32 steps · 80 bytes · shuffle HH 16:62%, BD 16:62%
+    A swung (62%) gospel shuffle: kick 1 and the "a" of 2, snare + clap on 2 and 4, swung hats, tambourine 8ths.
+
+11  C Church Shuffle · ghosts
+    32 steps · 104 bytes · shuffle HH 16:62%, BD 16:62%
+    C with ghost snares and soft kicks between the chops. (+6 ghost notes to fill memory)
+
+12  C Church Shuffle · fill
+    32 steps · 105 bytes · shuffle HH 16:62%, BD 16:62%
+    C, its last beat a fill: floor toms high, high, low, low. (+14 ghost notes to fill memory)
+
+13  C Church Shuffle · chorus
+    32 steps · 104 bytes · shuffle HH 16:62%, BD 16:62%
+    C for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+14  C Church Shuffle · breakdown
+    32 steps · 64 bytes · shuffle HH 16:62%, BD 16:62%
+    C as a breakdown: the kick, the hats and the floor toms only.
+
+15  D Linear Chops
+    32 steps · 48 bytes
+    Linear chops: kick, snare and toms never together — a 16th line around the kit on beats 3–4 of each bar.
+
+16  D Linear Chops · ghosts
+    32 steps · 68 bytes
+    D with ghost snares and soft kicks between the chops. (+6 ghost notes to fill memory)
+
+17  D Linear Chops · fill
+    32 steps · 67 bytes
+    D, its last beat a fill: snare + clap on the "e", "and" and "a". (+10 ghost notes to fill memory)
+
+18  D Linear Chops · chorus
+    32 steps · 84 bytes
+    D for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+13 ghost notes to fill memory)
+
+19  D Linear Chops · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: the kick, the hats and the floor toms only.
+
+20  E Double Kick
+    32 steps · 70 bytes
+    Double kicks in 16ths (1–"e", the "and"–"a" of 2), snare on 2 and 4 with a 32nd drag, hats 16ths, a floor tom low on the "a" of 4.
+
+21  E Double Kick · ghosts
+    32 steps · 78 bytes
+    E with ghost snares and soft kicks between the chops. (+4 ghost notes to fill memory)
+
+22  E Double Kick · fill
+    32 steps · 97 bytes
+    E, its last beat a fill: snare and kick alternating in 32nds. (+10 ghost notes to fill memory)
+
+23  E Double Kick · chorus
+    32 steps · 106 bytes
+    E for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+24  E Double Kick · breakdown
+    32 steps · 66 bytes
+    E as a breakdown: the kick, the hats and the floor toms only.
+
+25  F Tom Cascade
+    32 steps · 68 bytes
+    A cascade over the whole of bar 2: rack high, rack low, floor high, floor low in 16ths, twice, with the kick under the floor toms.
+
+26  F Tom Cascade · ghosts
+    32 steps · 86 bytes
+    F with ghost snares and soft kicks between the chops. (+10 ghost notes to fill memory)
+
+27  F Tom Cascade · fill
+    32 steps · 105 bytes
+    F, its last beat a fill: a 12-stroke snare buzz into the "a". (+13 ghost notes to fill memory)
+
+28  F Tom Cascade · chorus
+    32 steps · 98 bytes
+    F for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+15 ghost notes to fill memory)
+
+29  F Tom Cascade · breakdown
+    32 steps · 52 bytes
+    F as a breakdown: the kick, the hats and the floor toms only.
+
+30  G Praise Break
+    32 steps · 68 bytes
+    Praise break: fast, snare on every 8th with accents on 2 and 4, kick on every beat, 16th hats, claps on 2 and 4.
+
+31  G Praise Break · ghosts
+    32 steps · 68 bytes
+    G with ghost snares and soft kicks between the chops.
+
+32  G Praise Break · fill
+    32 steps · 69 bytes
+    G, its last beat a fill: kicks in 32nds on the "and" and "a". (+1 ghost note to fill memory)
+
+33  G Praise Break · chorus
+    32 steps · 80 bytes
+    G for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and".
+
+34  G Praise Break · breakdown
+    32 steps · 64 bytes
+    G as a breakdown: the kick, the hats and the floor toms only.
+
+35  H Ballad Gospel
+    32 steps · 40 bytes
+    Slow 6/8-feel ballad over 4/4: kick on 1 and the "a" of 2, snare on 3, toms swelling on beat 4 of bar 2 (rack high-low, floor high-low).
+
+36  H Ballad Gospel · ghosts
+    32 steps · 66 bytes
+    H with ghost snares and soft kicks between the chops. (+9 ghost notes to fill memory)
+
+37  H Ballad Gospel · fill
+    32 steps · 81 bytes
+    H, its last beat a fill: rack toms in triplets, then the floor tom. (+16 ghost notes to fill memory)
+
+38  H Ballad Gospel · chorus
+    32 steps · 85 bytes
+    H for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+39  H Ballad Gospel · breakdown
+    32 steps · 36 bytes
+    H as a breakdown: the kick, the hats and the floor toms only.
+
+40  I Chop Groove
+    32 steps · 76 bytes
+    A chop groove: kick 1 and the "and" of 2, snare on 2 and 4 with a 64th buzz on the "a" of 2, ghosts, open hat on the "and" of 4.
+
+41  I Chop Groove · ghosts
+    32 steps · 84 bytes
+    I with ghost snares and soft kicks between the chops. (+4 ghost notes to fill memory)
+
+42  I Chop Groove · fill
+    32 steps · 87 bytes
+    I, its last beat a fill: kick, snare, rack tom, floor tom. (+6 ghost notes to fill memory)
+
+43  I Chop Groove · chorus
+    32 steps · 104 bytes
+    I for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+44  I Chop Groove · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: the kick, the hats and the floor toms only.
+
+45  J Floor Tom Groove
+    32 steps · 36 bytes
+    The floor toms (CONGA slot) carry the groove: low on 1 and 3, high on the "and"s, snare on 2 and 4, kick with the low ones.
+
+46  J Floor Tom Groove · ghosts
+    32 steps · 68 bytes
+    J with ghost snares and soft kicks between the chops. (+10 ghost notes to fill memory)
+
+47  J Floor Tom Groove · fill
+    32 steps · 67 bytes
+    J, its last beat a fill: a stop: a single kick + floor tom on the beat. (+16 ghost notes to fill memory)
+
+48  J Floor Tom Groove · chorus
+    32 steps · 75 bytes
+    J for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+17 ghost notes to fill memory)
+
+49  J Floor Tom Groove · breakdown
+    32 steps · 28 bytes
+    J as a breakdown: the kick, the hats and the floor toms only.
+
+50  K Gospel Shuffle Fill
+    32 steps · 88 bytes · shuffle HH 16:62%
+    A swung groove with a sextuplet tom fill (32nd triplets) on the "a" of 4: rack high and low, then the floor.
+
+51  K Gospel Shuffle Fill · ghosts
+    32 steps · 116 bytes · shuffle HH 16:62%
+    K with ghost snares and soft kicks between the chops. (+10 ghost notes to fill memory)
+
+52  K Gospel Shuffle Fill · fill
+    32 steps · 109 bytes · shuffle HH 16:62%
+    K, its last beat a fill: all four toms down: rack high, rack low, floor high, floor low. (+17 ghost notes to fill memory)
+
+53  K Gospel Shuffle Fill · chorus
+    32 steps · 133 bytes · shuffle HH 16:62%
+    K for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+54  K Gospel Shuffle Fill · breakdown
+    32 steps · 64 bytes · shuffle HH 16:62%
+    K as a breakdown: the kick, the hats and the floor toms only.
+
+55  L Snare Chops
+    32 steps · 60 bytes
+    Snare chops: 32nd and 64th bursts on the "e" of 2, the "a" of 3 and the "and" of 4, kick 1 and 3, hats 8ths.
+
+56  L Snare Chops · ghosts
+    32 steps · 80 bytes
+    L with ghost snares and soft kicks between the chops. (+4 ghost notes to fill memory)
+
+57  L Snare Chops · fill
+    32 steps · 87 bytes
+    L, its last beat a fill: a 32nd-triplet snare burst into a floor tom. (+10 ghost notes to fill memory)
+
+58  L Snare Chops · chorus
+    32 steps · 102 bytes
+    L for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+13 ghost notes to fill memory)
+
+59  L Snare Chops · breakdown
+    32 steps · 32 bytes
+    L as a breakdown: the kick, the hats and the floor toms only.
+
+60  M Organ Groove
+    32 steps · 72 bytes
+    Leaving room for the organ: kick 1 and the "a" of 2, rim on 2, snare on 4, soft 16th hats, tambourine on the "and"s.
+
+61  M Organ Groove · ghosts
+    32 steps · 86 bytes
+    M with ghost snares and soft kicks between the chops. (+7 ghost notes to fill memory)
+
+62  M Organ Groove · fill
+    32 steps · 95 bytes
+    M, its last beat a fill: floor toms high, high, low, low. (+13 ghost notes to fill memory)
+
+63  M Organ Groove · chorus
+    32 steps · 106 bytes
+    M for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+13 ghost notes to fill memory)
+
+64  M Organ Groove · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: the kick, the hats and the floor toms only.
+
+65  N Hand-Foot Chops
+    32 steps · 64 bytes
+    Hands and feet trading: kick, snare, kick, rack tom in 16ths over beat 4 of each bar, groove before.
+
+66  N Hand-Foot Chops · ghosts
+    32 steps · 76 bytes
+    N with ghost snares and soft kicks between the chops. (+6 ghost notes to fill memory)
+
+67  N Hand-Foot Chops · fill
+    32 steps · 86 bytes
+    N, its last beat a fill: snare + clap on the "e", "and" and "a". (+11 ghost notes to fill memory)
+
+68  N Hand-Foot Chops · chorus
+    32 steps · 102 bytes
+    N for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+69  N Hand-Foot Chops · breakdown
+    32 steps · 56 bytes
+    N as a breakdown: the kick, the hats and the floor toms only.
+
+70  O Revival
+    32 steps · 86 bytes
+    Everything: kick on every beat, snare + clap 2/4, 16th hats, tambourine, and a full four-tom run with triplets at the end of bar 2.
+
+71  O Revival · ghosts
+    32 steps · 108 bytes
+    O with ghost snares and soft kicks between the chops. (+9 ghost notes to fill memory)
+
+72  O Revival · fill
+    32 steps · 113 bytes
+    O, its last beat a fill: snare and kick alternating in 32nds. (+12 ghost notes to fill memory)
+
+73  O Revival · chorus
+    32 steps · 113 bytes
+    O for the chorus: a clap on 2 and 4, tambourine 8ths and an open hat on the last "and". (+13 ghost notes to fill memory)
+
+74  O Revival · breakdown
+    32 steps · 63 bytes
+    O as a breakdown: the kick, the hats and the floor toms only.
+
+75  Fill · A tom triplets
+    16 steps · 52 bytes
+    One bar of A (Gospel Groove) turning into rack toms in triplets, then the floor tom. (+5 ghost notes to fill memory)
+
+76  Fill · B linear run
+    16 steps · 31 bytes
+    One bar of B (Shed Triplets) turning into kick, snare, rack tom, floor tom. (+6 ghost notes to fill memory)
+
+77  Fill · C stop
+    16 steps · 49 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of C (Church Shuffle) turning into a stop: a single kick + floor tom on the beat. (+8 ghost notes to fill memory)
+
+78  Fill · D four-tom run
+    16 steps · 36 bytes
+    One bar of D (Linear Chops) turning into all four toms down: rack high, rack low, floor high, floor low. (+7 ghost notes to fill memory)
+
+79  Fill · E sextuplet
+    16 steps · 49 bytes
+    One bar of E (Double Kick) turning into a 32nd-triplet snare burst into a floor tom. (+5 ghost notes to fill memory)
+
+80  Fill · F floor toms
+    16 steps · 44 bytes
+    One bar of F (Tom Cascade) turning into floor toms high, high, low, low. (+7 ghost notes to fill memory)
+
+81  Fill · G clap + snare
+    16 steps · 34 bytes
+    One bar of G (Praise Break) turning into snare + clap on the "e", "and" and "a".
+
+82  Fill · H snare + kick 32nds
+    16 steps · 42 bytes
+    One bar of H (Ballad Gospel) turning into snare and kick alternating in 32nds. (+6 ghost notes to fill memory)
+
+83  Fill · I buzz roll
+    16 steps · 60 bytes
+    One bar of I (Chop Groove) turning into a 12-stroke snare buzz into the "a". (+2 ghost notes to fill memory)
+
+84  Fill · J double kick
+    16 steps · 38 bytes
+    One bar of J (Floor Tom Groove) turning into kicks in 32nds on the "and" and "a". (+8 ghost notes to fill memory)
+
+85  Fill · K tom triplets
+    16 steps · 57 bytes · shuffle HH 16:62%
+    One bar of K (Gospel Shuffle Fill) turning into rack toms in triplets, then the floor tom. (+7 ghost notes to fill memory)
+
+86  Fill · L linear run
+    16 steps · 41 bytes
+    One bar of L (Snare Chops) turning into kick, snare, rack tom, floor tom. (+5 ghost notes to fill memory)
+
+87  Fill · M stop
+    16 steps · 46 bytes
+    One bar of M (Organ Groove) turning into a stop: a single kick + floor tom on the beat. (+8 ghost notes to fill memory)
+
+88  Intro · tom swell
+    32 steps · 26 bytes
+    Floor toms swelling in 16ths, then a crash-like open hat and kick on 1 of bar 2.
+
+89  Intro · hats
+    32 steps · 64 bytes
+    16th hats and a snare on the last 4.
+
+90  Intro · praise call
+    32 steps · 32 bytes
+    Claps on 2 and 4 with the tambourine, for the choir.
+
+91  Outro · gospel
+    32 steps · 38 bytes
+    One bar of Gospel Groove, then a kick + snare + open hat on 1.
+
+92  Outro · tom out
+    32 steps · 22 bytes
+    A last tom run down the kit, then silence.
+
+93  Ending · big finish
+    32 steps · 103 bytes
+    The big finish: a snare buzz over bar 1, then kick + snare + floor tom + open hat on 1.
+
+94  Breakdown · floor toms
+    32 steps · 28 bytes
+    Floor toms and kick only.
+
+95  Breakdown · shuffle
+    32 steps · 68 bytes · shuffle HH 16:62%
+    Swung hats and claps only.
+
+96  Shed solo
+    32 steps · 90 bytes
+    A two-bar chop solo: snare bursts, linear kick-snare-tom lines and a four-tom triplet run. (+11 ghost notes to fill memory)
+
+97  Call and response
+    32 steps · 76 bytes
+    Bar 1 the groove, bar 2 the toms answering the snare in 16ths. (+14 ghost notes to fill memory)
+
+98  Choir hold
+    32 steps · 68 bytes
+    Everything stops but a quiet tambourine and a floor-tom swell into the "a" of 4. (+17 ghost notes to fill memory)
+
+99  Revival shout
+    32 steps · 60 bytes
+    Kick on every 8th, snare + clap on 2 and 4, open hats on the "and"s — the shout. (+12 ghost notes to fill memory)

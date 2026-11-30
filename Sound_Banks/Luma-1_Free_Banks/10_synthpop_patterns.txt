@@ -1,0 +1,419 @@
+80s Synth-Pop — 100 patterns for the Luma-1
+===========================================
+
+Gated snares, tight claps and 16th cabasa over straight 4/4: the drum-machine pop of the early-to-mid 80s, written from scratch. Grooves come in verse, ghosted, fill, chorus and breakdown versions; fills are tom runs into the chorus, gated rolls and syn-drum drops.
+
+Tempo: 116–128 BPM (most patterns sit at 120). Kit: 10_synthpop_kit.zip (synthesised: punchy kick, gated snare, steady hi-hat loop, tight clap, cabasa, tambourine, gated synth toms, syn-drum, gated crash, rimshot).
+
+Voices: BD kick · SN gated snare · HH hi-hat (decay pot: closed/open) · CP clap · CB cabasa · TB tambourine · TH/TL synth tom high/low · CH/CL syn-drum high/low (CONGA slot) · CW gated crash (COWBELL slot) · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Gate Drive
+    32 steps · 68 bytes
+    The core synth-pop beat: kick on 1, the "and" of 3 and a pickup into bar 2; gated snare doubled by a tight clap on 2 and 4; 8th hats opening on the last "and"; 16th cabasa leaning on each beat.
+
+01  A Gate Drive · ghosts
+    32 steps · 84 bytes
+    A with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+6 ghost notes to fill memory)
+
+02  A Gate Drive · fill
+    32 steps · 89 bytes
+    A, its last beat a fill: a 16th synth-tom run from high to low (the classic fill into the chorus). (+14 ghost notes to fill memory)
+
+03  A Gate Drive · chorus
+    32 steps · 93 bytes
+    A for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+04  A Gate Drive · breakdown
+    32 steps · 64 bytes
+    A as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+05  B Motor Pulse
+    32 steps · 72 bytes
+    Four kicks on the beat under a driving 16th hi-hat with soft in-betweens; snare on 2 and 4, a tambourine on the off-beat 8ths, and the cabasa only on the beats.
+
+06  B Motor Pulse · ghosts
+    32 steps · 80 bytes
+    B with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa.
+
+07  B Motor Pulse · fill
+    32 steps · 81 bytes
+    B, its last beat a fill: syn-drum hits falling from high to low with a crash on the last step. (+6 ghost notes to fill memory)
+
+08  B Motor Pulse · chorus
+    32 steps · 101 bytes
+    B for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+09  B Motor Pulse · breakdown
+    32 steps · 72 bytes
+    B as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+10  C Dance Floor
+    32 steps · 71 bytes
+    Four-on-the-floor kick, open hats on every off-beat, claps on 2 and 4 with a ghosted clap flam before the second, and 16th cabasa.
+
+11  C Dance Floor · ghosts
+    32 steps · 87 bytes
+    C with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+6 ghost notes to fill memory)
+
+12  C Dance Floor · fill
+    32 steps · 106 bytes
+    C, its last beat a fill: claps doubling up: 16ths, then 32nds, then a 6-stroke burst. (+14 ghost notes to fill memory)
+
+13  C Dance Floor · chorus
+    32 steps · 95 bytes
+    C for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+14  C Dance Floor · breakdown
+    32 steps · 64 bytes
+    C as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+15  D Half-Time Gate
+    32 steps · 66 bytes
+    Half-time: the big gated snare lands only on beat 3 of each bar; kick on 1 with a lazy push before 3; 8th hats and 16th cabasa keep the motion.
+
+16  D Half-Time Gate · ghosts
+    32 steps · 82 bytes
+    D with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+6 ghost notes to fill memory)
+
+17  D Half-Time Gate · fill
+    32 steps · 84 bytes
+    D, its last beat a fill: rimshot 16ths answered by a low-tom 32nd pair. (+12 ghost notes to fill memory)
+
+18  D Half-Time Gate · chorus
+    32 steps · 95 bytes
+    D for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+19  D Half-Time Gate · breakdown
+    32 steps · 64 bytes
+    D as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+20  E New Romantic
+    32 steps · 64 bytes
+    Syncopated kick (1, "a" of 1, "and" of 2, 3) against a busy 16th hat figure with gaps; snare 2/4 with a rimshot answer, cabasa 16ths.
+
+21  E New Romantic · ghosts
+    32 steps · 80 bytes
+    E with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+6 ghost notes to fill memory)
+
+22  E New Romantic · fill
+    32 steps · 81 bytes
+    E, its last beat a fill: two snare flams and a clap stab on the last 16th. (+14 ghost notes to fill memory)
+
+23  E New Romantic · chorus
+    32 steps · 93 bytes
+    E for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+24  E New Romantic · breakdown
+    32 steps · 64 bytes
+    E as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+25  F Swing Pop
+    32 steps · 76 bytes · shuffle HH 16:58%, CB 16:58%
+    A light 16th shuffle on hats and cabasa (58%); kick on 1, the "a" of 2 and 3; snare 2/4 with a soft drag into beat 4.
+
+26  F Swing Pop · ghosts
+    32 steps · 94 bytes · shuffle HH 16:58%, CB 16:58%
+    F with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+4 ghost notes to fill memory)
+
+27  F Swing Pop · fill
+    32 steps · 99 bytes · shuffle HH 16:58%, CB 16:58%
+    F, its last beat a fill: tom triplets across beat 4 (three toms in each 16th pair). (+10 ghost notes to fill memory)
+
+28  F Swing Pop · chorus
+    32 steps · 113 bytes · shuffle HH 16:58%, CB 16:58%
+    F for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+2 ghost notes to fill memory)
+
+29  F Swing Pop · breakdown
+    32 steps · 68 bytes · shuffle HH 16:58%, CB 16:58%
+    F as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+30  G Tom Groove
+    32 steps · 79 bytes
+    Synth toms carry the groove instead of hats: low tom on the beats, high tom answering on the "a"; gated snare 2/4; cabasa 16ths.
+
+31  G Tom Groove · ghosts
+    32 steps · 93 bytes
+    G with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+6 ghost notes to fill memory)
+
+32  G Tom Groove · fill
+    32 steps · 93 bytes
+    G, its last beat a fill: a dead stop: one gated snare + crash on the "and" and silence. (+14 ghost notes to fill memory)
+
+33  G Tom Groove · chorus
+    32 steps · 96 bytes
+    G for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+34  G Tom Groove · breakdown
+    32 steps · 64 bytes
+    G as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+35  H Clap Line
+    32 steps · 41 bytes
+    No snare at all: claps on 2 and 4 with flams (two hits a tick apart) and a 16th clap pickup into bar 2; kick on 1 and 3; open-hat off-beats.
+
+36  H Clap Line · ghosts
+    32 steps · 75 bytes
+    H with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+14 ghost notes to fill memory)
+
+37  H Clap Line · fill
+    32 steps · 77 bytes
+    H, its last beat a fill: a gated-snare roll speeding up from 16ths to 32nds and triplets. (+14 ghost notes to fill memory)
+
+38  H Clap Line · chorus
+    32 steps · 86 bytes
+    H for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+12 ghost notes to fill memory)
+
+39  H Clap Line · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+40  I Clave Machine
+    32 steps · 64 bytes
+    Rimshot plays a 3-3-2 clave across each bar; kick four-on-the-floor; gated snare 2/4; 16th hats.
+
+41  I Clave Machine · ghosts
+    32 steps · 80 bytes
+    I with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+6 ghost notes to fill memory)
+
+42  I Clave Machine · fill
+    32 steps · 82 bytes
+    I, its last beat a fill: kick and snare together on every 16th, the last one a 32nd pair. (+12 ghost notes to fill memory)
+
+43  I Clave Machine · chorus
+    32 steps · 93 bytes
+    I for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+44  I Clave Machine · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+45  J Pulse Eights
+    32 steps · 65 bytes
+    Kick on every 8th (a sequencer-pumping feel), gated snare 2/4, off-beat 16th hats only, cabasa on the beats.
+
+46  J Pulse Eights · ghosts
+    32 steps · 81 bytes
+    J with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+6 ghost notes to fill memory)
+
+47  J Pulse Eights · fill
+    32 steps · 82 bytes
+    J, its last beat a fill: high tom, low tom and a crash-and-kick on the last 16th. (+13 ghost notes to fill memory)
+
+48  J Pulse Eights · chorus
+    32 steps · 93 bytes
+    J for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+49  J Pulse Eights · breakdown
+    32 steps · 64 bytes
+    J as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+50  K Big Four
+    32 steps · 35 bytes
+    Sparse and huge: kick on 1, gated snare + clap only on 4, a crash every second bar; hats on 8ths; room for the synths.
+
+51  K Big Four · ghosts
+    32 steps · 70 bytes
+    K with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+13 ghost notes to fill memory)
+
+52  K Big Four · fill
+    32 steps · 66 bytes
+    K, its last beat a fill: a 16th synth-tom run from high to low (the classic fill into the chorus). (+13 ghost notes to fill memory)
+
+53  K Big Four · chorus
+    32 steps · 85 bytes
+    K for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+12 ghost notes to fill memory)
+
+54  K Big Four · breakdown
+    32 steps · 32 bytes
+    K as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+55  L Syndrum Groove
+    32 steps · 42 bytes
+    Syn-drum blips (CONGA slot, high and low) bounce between the beats; kick 1 and 3 with a pickup; snare 2/4; tambourine 8ths.
+
+56  L Syndrum Groove · ghosts
+    32 steps · 80 bytes
+    L with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+13 ghost notes to fill memory)
+
+57  L Syndrum Groove · fill
+    32 steps · 68 bytes
+    L, its last beat a fill: syn-drum hits falling from high to low with a crash on the last step. (+13 ghost notes to fill memory)
+
+58  L Syndrum Groove · chorus
+    32 steps · 91 bytes
+    L for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+13 ghost notes to fill memory)
+
+59  L Syndrum Groove · breakdown
+    32 steps · 38 bytes
+    L as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+60  M Mid-Tempo Ballad
+    32 steps · 66 bytes
+    A slower pop groove: kick on 1 and the "and" of 2, gated snare on 3 of each bar with a soft ghost before it, 16th hats with accents on the beats.
+
+61  M Mid-Tempo Ballad · ghosts
+    32 steps · 78 bytes
+    M with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+4 ghost notes to fill memory)
+
+62  M Mid-Tempo Ballad · fill
+    32 steps · 98 bytes
+    M, its last beat a fill: claps doubling up: 16ths, then 32nds, then a 6-stroke burst. (+12 ghost notes to fill memory)
+
+63  M Mid-Tempo Ballad · chorus
+    32 steps · 91 bytes
+    M for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+2 ghost notes to fill memory)
+
+64  M Mid-Tempo Ballad · breakdown
+    32 steps · 66 bytes
+    M as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+65  N Electro Pop
+    32 steps · 68 bytes
+    Busier synth-pop with an electro tilt: syncopated 16th kicks, claps 2/4, snare on the "a" of 4, closed 16th hats with an open hat on the "and" of 4.
+
+66  N Electro Pop · ghosts
+    32 steps · 84 bytes
+    N with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+6 ghost notes to fill memory)
+
+67  N Electro Pop · fill
+    32 steps · 85 bytes
+    N, its last beat a fill: rimshot 16ths answered by a low-tom 32nd pair. (+12 ghost notes to fill memory)
+
+68  N Electro Pop · chorus
+    32 steps · 93 bytes
+    N for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+4 ghost notes to fill memory)
+
+69  N Electro Pop · breakdown
+    32 steps · 64 bytes
+    N as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+70  O Chorus Stomp
+    32 steps · 82 bytes
+    Chorus energy: kick on all four with an extra 16th before 3, gated snare + clap 2/4, crash on 1, open hats on the off-beats and tambourine 16ths.
+
+71  O Chorus Stomp · ghosts
+    32 steps · 103 bytes
+    O with soft gated-snare ghosts on the "a"s and grace notes on the tambourine and cabasa. (+12 ghost notes to fill memory)
+
+72  O Chorus Stomp · fill
+    32 steps · 95 bytes
+    O, its last beat a fill: two snare flams and a clap stab on the last 16th. (+13 ghost notes to fill memory)
+
+73  O Chorus Stomp · chorus
+    32 steps · 99 bytes
+    O for the chorus: crash on 1, claps doubling the snare and tambourine 16ths. (+13 ghost notes to fill memory)
+
+74  O Chorus Stomp · breakdown
+    32 steps · 82 bytes
+    O as a breakdown: the snare, claps and toms drop out; kick, hats and percussion keep going under the synths.
+
+75  Fill · A gated snare roll
+    16 steps · 51 bytes
+    One bar of A (Gate Drive) turning into a gated-snare roll speeding up from 16ths to 32nds and triplets. (+10 ghost notes to fill memory)
+
+76  Fill · B kick + snare unison
+    16 steps · 43 bytes
+    One bar of B (Motor Pulse) turning into kick and snare together on every 16th, the last one a 32nd pair. (+4 ghost notes to fill memory)
+
+77  Fill · C tom + crash
+    16 steps · 49 bytes
+    One bar of C (Dance Floor) turning into high tom, low tom and a crash-and-kick on the last 16th. (+11 ghost notes to fill memory)
+
+78  Fill · D tom run down
+    16 steps · 53 bytes
+    One bar of D (Half-Time Gate) turning into a 16th synth-tom run from high to low (the classic fill into the chorus). (+12 ghost notes to fill memory)
+
+79  Fill · E syndrum drop
+    16 steps · 48 bytes
+    One bar of E (New Romantic) turning into syn-drum hits falling from high to low with a crash on the last step. (+12 ghost notes to fill memory)
+
+80  Fill · F clap build
+    16 steps · 74 bytes · shuffle HH 16:58%, CB 16:58%
+    One bar of F (Swing Pop) turning into claps doubling up: 16ths, then 32nds, then a 6-stroke burst. (+10 ghost notes to fill memory)
+
+81  Fill · G rim + tom
+    16 steps · 51 bytes
+    One bar of G (Tom Groove) turning into rimshot 16ths answered by a low-tom 32nd pair. (+8 ghost notes to fill memory)
+
+82  Fill · H flam + clap
+    16 steps · 44 bytes
+    One bar of H (Clap Line) turning into two snare flams and a clap stab on the last 16th. (+13 ghost notes to fill memory)
+
+83  Fill · I tom triplets
+    16 steps · 55 bytes
+    One bar of I (Clave Machine) turning into tom triplets across beat 4 (three toms in each 16th pair). (+13 ghost notes to fill memory)
+
+84  Fill · J stop
+    16 steps · 46 bytes
+    One bar of J (Pulse Eights) turning into a dead stop: one gated snare + crash on the "and" and silence. (+13 ghost notes to fill memory)
+
+85  Fill · K gated snare roll
+    16 steps · 48 bytes
+    One bar of K (Big Four) turning into a gated-snare roll speeding up from 16ths to 32nds and triplets. (+13 ghost notes to fill memory)
+
+86  Fill · L kick + snare unison
+    16 steps · 43 bytes
+    One bar of L (Syndrum Groove) turning into kick and snare together on every 16th, the last one a 32nd pair. (+10 ghost notes to fill memory)
+
+87  Fill · M tom + crash
+    16 steps · 46 bytes
+    One bar of M (Mid-Tempo Ballad) turning into high tom, low tom and a crash-and-kick on the last 16th. (+9 ghost notes to fill memory)
+
+88  Intro · cabasa + hats
+    32 steps · 67 bytes
+    Count-in texture: 16th cabasa and 8th hats only, a syn-drum pickup at the end of bar 2.
+
+89  Intro · kick + gated hits
+    32 steps · 20 bytes
+    Kick on the beats and a single gated snare on 4 of bar 2, then a tom pickup.
+
+90  Intro · syndrum count
+    32 steps · 28 bytes
+    Four syn-drum hits per bar falling in pitch, hats entering in bar 2.
+
+91  Outro · crash and stop
+    32 steps · 41 bytes
+    One bar of groove, then a crash + kick + gated snare on 1 of bar 2 and silence.
+
+92  Outro · fade on cabasa
+    32 steps · 52 bytes
+    The kit thins out to cabasa and hats over two bars, ending on a single rim click.
+
+93  Ending · tom cascade
+    32 steps · 42 bytes
+    A full two-bar tom cascade (high, low and syn-drum) ending on a crash.
+
+94  Pre-chorus build
+    32 steps · 77 bytes
+    Two bars of build: snare 8ths, then 16ths, then ratcheted 32nds into the chorus; kick on the beats; crash on the last step.
+
+95  Gated snare solo
+    32 steps · 23 bytes
+    Four huge gated snares with claps, a crash on 1 and nothing else: a breath before the last chorus.
+
+96  Chorus lift · 16th claps
+    32 steps · 80 bytes
+    Claps on every 16th with accents shaped by flams, four-on-the-floor kick and open hats: a lift into the hook.
+
+97  Drop · kick + crash
+    32 steps · 21 bytes
+    Everything stops but the kick on 1 and a crash; cabasa returns for the last beat of bar 2.
+
+98  Breakdown · toms only
+    32 steps · 64 bytes
+    The groove played on synth toms alone (high on 2 and 4, low on the beats), with a tambourine on the off-beats.
+
+99  Half-time chorus
+    32 steps · 83 bytes
+    The chorus at half time: kick on 1, gated snare + clap on 3, crash on 1 of bar 1, cabasa and tambourine 16ths.

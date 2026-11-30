@@ -1,0 +1,62 @@
+00  Drill: every sixteenth         32 steps  150 B
+01  Drill: Vordhosbn run           32 steps  142 B
+02  Drill: snare comb              16 steps  122 B
+03  Drill: girl/boy                32 steps  151 B
+04  Drill: stop-start              32 steps  114 B
+05  Drill: double kick spray       16 steps   81 B
+06  Drill: retrig cascade          32 steps  154 B
+07  Drill: tracker retrig          16 steps  178 B
+08  Ball: snare accel              16 steps  136 B
+09  Ball: snare decel              16 steps  102 B
+10  Ball: tick bounce              32 steps  220 B
+11  Ball: droplet fall             32 steps  159 B
+12  Ball: kick bounce              16 steps   88 B
+13  Ball: ping-pong blips          32 steps  138 B
+14  Poly 3:5:7                     32 steps   59 B
+15  Poly 3:4 blips                 24 steps   64 B
+16  Poly 15 steps                  15 steps   43 B
+17  Poly 13 steps                  13 steps   54 B
+18  Poly 21 steps                  21 steps   40 B
+19  Poly 27 steps                  27 steps   62 B
+20  Poly 31 drift                  31 steps   68 B
+21  Poly 7 over 4                  28 steps   73 B
+22  Euclid 5/16 + 7/16             16 steps   34 B
+23  Euclid 9/16 ticks              32 steps   79 B
+24  Euclid rotate                  32 steps   58 B
+25  Euclid 11/24                   24 steps   62 B
+26  Euclid blip melody             32 steps   58 B
+27  Euclid 3 against 8             16 steps   33 B
+28  CD skip: stuck                 32 steps  126 B
+29  CD skip: dropout               32 steps  127 B
+30  CD skip: scratch               16 steps  188 B
+31  CD skip: loop 3                24 steps  114 B
+32  CD skip: digital error         32 steps  242 B
+33  Drunk: three swings            32 steps   98 B
+34  Drunk: flam field              32 steps   66 B
+35  Drunk: lazy blips              32 steps   68 B
+36  Drunk: smeared hats            16 steps   52 B
+37  Drunk: wonky step              24 steps   48 B
+38  Hop: boom click                32 steps   81 B
+39  Hop: stutter snare             32 steps   75 B
+40  Hop: droplets                  32 steps   51 B
+41  Hop: data rain                 32 steps  160 B
+42  Hop: wobble kick               16 steps   40 B
+43  Probability #1 (seed 1971)     32 steps  137 B
+44  Probability #2 (seed 2018)     16 steps   74 B
+45  Probability #3 (seed 303)      32 steps   95 B
+46  Probability #4 (seed 909)      16 steps   25 B
+47  Probability #5 (seed 4012)     32 steps  173 B
+48  Probability #6 (seed 7741)     16 steps   56 B
+49  Probability #7 (seed 1212)     32 steps  129 B
+50  Probability #8 (seed 5150)     16 steps   38 B
+51  Buzz: tick tones               32 steps  364 B
+52  Buzz: data bursts              16 steps  193 B
+53  Buzz: blip arps                32 steps  245 B
+54  Buzz: zipper snare             16 steps  142 B
+55  Buzz: droplet chords           32 steps  227 B
+56  Fill: swell into 1             16 steps   20 B
+57  Fill: tape stop                16 steps  132 B
+58  Fill: glitch roll              16 steps  171 B
+59  Fill: silence + skip           16 steps   86 B
+60  Intro: ticks and swell         32 steps  175 B
+61  Outro: decay to click          32 steps   50 B

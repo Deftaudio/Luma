@@ -1,0 +1,419 @@
+Crunch Breaks — 100 patterns for the Luma-1
+===========================================
+
+A user-contributed drill'n'bass kit and its 16 original patterns with their 4 chains (slots 00–15 and chains 1–4, kept exactly as programmed), expanded to 100: each of the four original grooves (Ride Break, Rolling Break, 7/8 Ride in 14 steps, Blip Break) gets two-bar versions, ghost notes, snare edits and crunch-tom fills, an acid blip line, the jazz ride added or taken out, the reverse snare, glitch stutters, roll-snare triplets, half time, rims, a stop and a swung version. Chains 5–8 run through the expansions. The kit's own playback settings come with it (104 BPM, hi-hat decay 80 ms, tom and blip pitches).
+
+Tempo: 100–110 BPM (saved at 104). Kit: 82_crunchbreaks_kit.zip (user samples: Break Kick Crunch, Break Snare Crunch, Break Hat, Reverse Snare in the CLAPS slot, Glitch Stutter in the CABASA slot, Roll Snare Hi in the TAMB slot, Break Tom Crunch in the TOM slot, Acid Blip in the CONGA slot, Jazz Ride in the COWBELL slot, Rim Crunch).
+
+Voices: BD break kick · SN break snare · HH break hat · CP reverse snare (CLAPS slot) · CB glitch stutter (CABASA slot) · TB roll snare (TAMB slot) · TH/TL crunch tom high/low · CH/CL acid blip high/low (CONGA slot) · CW jazz ride (COWBELL slot) · RM rim crunch
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 00 00 00 01 00 00 01 02 01 01 00 01 01 01 02 02 03 03 03 02 00 01 01 01 00 01 02 02
+Chain 2: 04 04 05 04 04 06 05 07 04 05 04 05 06 06 05 07 03 03 04 04 05 05 06 07 04 05 06 07
+Chain 3: 11 11 08 08 08 09 08 08 09 10 08 09 08 09 10 10 11 11 08 09 10 10 10 07
+Chain 4: 14 14 12 12 12 13 12 12 13 15 12 13 12 13 14 14 13 15 12 13 13 13 12 13 15 15
+Chain 5: 03 23 00 16 18 19 01 21 24 26 27 16 20 29 28 35 17 30 25 33 31
+Chain 6: 06 44 04 37 39 40 05 42 45 47 48 37 41 50 49 56 38 51 46 54 52
+Chain 7: 11 65 08 58 60 61 10 63 66 68 69 58 62 71 70 77 59 72 67 75 73
+Chain 8: 14 86 12 79 81 82 13 84 87 89 90 79 83 92 91 98 80 93 88 96 94
+
+00  Ride Break
+    16 steps · 30 bytes
+    A broken beat under the jazz ride: kick on 1, the "and" of 1, the "and" of 3 and the "e" of 4, ghost snares, 8th hats. Original user pattern. kick 1, the "and" of 1, the "and" of 3 and the "e" of 4; snare 2, the "a" of 2, the "e" of 3, 4 and the "a" of 4; hats 9 hits a bar; jazz ride 1, 2, the "a" of 2, 3, 4 and the "a" of 4.
+
+01  Ride Break · busy
+    16 steps · 81 bytes
+    The ride break taken apart: snare ratchets (triplet, 64ths, 6 strokes), hat rolls, roll-snare bursts, acid blips, glitch stutters. Original user pattern. kick 1, the "a" of 1, the "e" of 2, 3, the "and" of 3 and the "a" of 4; snare 2, the "and" of 2, the "e" of 3, 4, the "e" of 4 and the "a" of 4 (ratchets); hats every 16th (ratchets); glitch stutter the "a" of 1 and the "and" of 3; roll snare the "and" of 1, the "a" of 2, 3, the "e" of 4, the "and" of 4 and the "a" of 4 (ratchets); acid blip high the "and" of 1, the "a" of 2, 4 and the "and" of 4; acid blip low 1, the "e" of 2 and the "and" of 3.
+
+02  Ride Break · fill
+    16 steps · 97 bytes
+    Fill: the snare rolling in triplets and 64ths, then 64ths, 6 and 12 strokes at the end, the roll snare and the crunch toms. Original user pattern. kick 1, the "and" of 2 and 3; snare 8 hits a bar (ratchets); reverse snare the "a" of 3; glitch stutter the "e" of 1 and the "a" of 2; roll snare 3 and the "and" of 3 (ratchets); crunch tom high the "e" of 3; crunch tom low the "a" of 3.
+
+03  Ride Break · breakdown
+    16 steps · 32 bytes
+    Breakdown: the ride, soft snare ghosts, kick on 1 and the "and" of 3, rims on 2 and 4. Original user pattern. kick 1 and the "and" of 3; snare the "and" of 1, the "e" of 2, 3, the "a" of 3, the "e" of 4 and the "a" of 4; acid blip low the "and" of 4; jazz ride 8 hits a bar; rim 2 and 4.
+
+04  Rolling Break
+    16 steps · 50 bytes
+    A rolling break: a syncopated kick, the snare with 32nd, 64th and triplet pickups, 16th hats with rolls, the roll snare. Original user pattern. kick 1, the "and" of 1, the "and" of 2, the "and" of 3 and 4; snare 2, the "a" of 2, the "e" of 3, 4, the "and" of 4 and the "a" of 4 (ratchets); hats 10 hits a bar (ratchets); roll snare the "e" of 1, the "and" of 2, 3 and the "e" of 4.
+
+05  Rolling Break · busy
+    16 steps · 89 bytes
+    The rolling break busier: a 12-stroke snare buzz on 2, the hats accelerating (32nds, triplets, 64ths, 6 strokes) on beat 1. Original user pattern. kick 1, 2, the "and" of 2, the "and" of 3, the "e" of 4 and the "a" of 4; snare 2, the "and" of 3, 4 and the "a" of 4 (ratchets); hats 10 hits a bar (ratchets); glitch stutter the "e" of 1, the "a" of 2 and the "e" of 3; acid blip high the "a" of 1, the "and" of 2 and the "a" of 3; acid blip low 1 and 3.
+
+06  Rolling Break · variation
+    16 steps · 41 bytes
+    The kick moved to the second half of the bar, ghost snares, the ride on 1 and 3, the roll snare. Original user pattern. kick 3, the "and" of 3, the "a" of 3 and the "and" of 4; snare 7 hits a bar (ratchets); hats every 8th; roll snare 1, the "a" of 1, the "e" of 2, the "and" of 3 and the "e" of 4; jazz ride 1 and 3.
+
+07  Snare Rush
+    16 steps · 119 bytes
+    Fill: the snare in 8ths, then accelerating — 32nds, triplets, 64ths, 6 strokes, then 12 — with the reverse snare and crunch toms. Original user pattern. kick 1, 2 and 3; snare 12 hits a bar (ratchets); reverse snare the "a" of 3; crunch tom high the "e" of 1 and the "e" of 2; crunch tom low the "a" of 1 and the "a" of 2.
+
+08  7/8 Ride
+    14 steps · 33 bytes
+    Seven beats of 8ths (14 steps): the ride on every 8th, a broken kick, ghost snares, acid blips. Original user pattern. kick on step 1, step 4, step 7 and step 11; snare on step 3, step 5, step 8, step 10, step 12 and step 14; hats on step 5 and step 13; acid blip high on step 3, step 6 and step 11; acid blip low on step 1 and step 8; jazz ride every 8th.
+
+09  7/8 Ride · variation
+    14 steps · 39 bytes
+    The 7/8 groove with roll-snare hits, a rim and a snare triplet at the end. Original user pattern. kick on step 1, step 6, step 9 and step 12; snare 7 hits (ratchets); roll snare on step 2 and step 9; acid blip high on step 4, step 11 and step 13; acid blip low on step 1 and step 7; jazz ride every 8th; rim on step 8.
+
+10  7/8 Ride · busy
+    14 steps · 70 bytes
+    The 7/8 groove busier: 16th hats with rolls, snare ratchets at the end, glitch stutters. Original user pattern. kick on step 1, step 3, step 6, step 9, step 11 and step 13; snare 7 hits (ratchets); hats every 16th (ratchets); glitch stutter on step 3 and step 12; roll snare on step 2, step 4, step 7 and step 9.
+
+11  7/8 Ride · breakdown
+    14 steps · 22 bytes
+    Breakdown: one kick, the ride in dotted 8ths, soft snares, rims and acid blips. Original user pattern. kick on step 1; snare on step 7 and step 14; acid blip high on step 5 and step 10; acid blip low on step 1 and step 8; jazz ride on step 1, step 4, step 7, step 10 and step 13; rim on step 3 and step 9.
+
+12  Blip Break
+    16 steps · 33 bytes
+    An acid blip line over a broken kick, the snare on 3, 8th hats and the roll snare. Original user pattern. kick 1, the "and" of 2 and the "e" of 4; snare 3; hats every 8th; roll snare the "and" of 1, the "e" of 2, the "and" of 3, 4 and the "and" of 4; acid blip high the "and" of 1, the "e" of 2, the "and" of 2, the "e" of 3 and 4; acid blip low 1, the "a" of 1, 3, the "a" of 3 and the "and" of 4.
+
+13  Blip Break · busy
+    16 steps · 52 bytes
+    The blip break busier: a denser blip line, stutters, the snare ending in a 64th and a 6-stroke roll. Original user pattern. kick 1, the "and" of 2, the "and" of 3 and the "e" of 4; snare 3, the "and" of 4 and the "a" of 4 (ratchets); hats 9 hits a bar (ratchets); glitch stutter the "e" of 1, the "a" of 2 and 4; acid blip high the "a" of 1, 2, the "a" of 2, the "and" of 3, the "a" of 3 and the "a" of 4; acid blip low 1, the "and" of 1, the "and" of 2, 3, 4 and the "and" of 4.
+
+14  Blip Break · solo
+    16 steps · 22 bytes
+    The acid blips alone with a stutter on the "a" of 2 and the reverse snare on 4. Original user pattern. reverse snare 4; glitch stutter the "a" of 2; acid blip high the "and" of 1, 2, the "and" of 3, 4 and the "and" of 4; acid blip low 1, the "a" of 1, the "and" of 2, 3 and the "a" of 3.
+
+15  Blip Break · fill
+    16 steps · 76 bytes
+    Fill: the snare rolling into the next bar (triplet, 64ths, 6 and 12 strokes), crunch toms and blips. Original user pattern. kick 1, the "and" of 2, 3, the "and" of 3, 4 and the "and" of 4; snare 3, the "and" of 3, 4, the "e" of 4, the "and" of 4 and the "a" of 4 (ratchets); crunch tom high the "and" of 1; crunch tom low the "e" of 2; acid blip high the "and" of 1 and the "and" of 2; acid blip low 1 and 2.
+
+16  Ride Break · 2 bars
+    32 steps · 115 bytes
+    Two bars: the original Ride Break (slot 0) then the busy version (slot 1). (+2 ghost notes to fill memory)
+
+17  Ride Break · into the fill
+    32 steps · 178 bytes
+    Two bars: the busy version (slot 1) then the original fill (slot 2).
+
+18  Ride Break · ghosts
+    32 steps · 64 bytes
+    Two bars of Ride Break with ghost notes added in the memory fill (soft snares, kicks, hats, rims). (+2 ghost notes to fill memory)
+
+19  Ride Break · snare edit
+    16 steps · 74 bytes
+    Ride Break with its last beat cut up: the snare in 6 strokes, a triplet, 64ths and 12 strokes. (+2 ghost notes to fill memory)
+
+20  Ride Break · tom fill
+    16 steps · 40 bytes
+    Ride Break with its last beat on the crunch toms in 32nds, high and low. (+2 ghost notes to fill memory)
+
+21  Ride Break · blip line
+    32 steps · 76 bytes
+    Two bars of Ride Break with a new acid blip line in place of the toms and blips: high on the "and" of 1, the "e" of 2, the "and" of 3 and the "e" of 4, low on 1, the "a" of 2 and the "e" of 3. (+2 ghost notes to fill memory)
+
+22  Ride Break · kick drop
+    32 steps · 62 bytes
+    Two bars of Ride Break, the kick out for the second half of bar 2 — a gap before the next phrase. (+2 ghost notes to fill memory)
+
+23  Ride Break · break in
+    32 steps · 65 bytes
+    Two bars: the original breakdown (slot 3), then the groove comes back (slot 0). (+2 ghost notes to fill memory)
+
+24  Ride Break · 32nd hats
+    32 steps · 72 bytes
+    Two bars of Ride Break, the second with soft 8th hats doubled into 32nds on every other one. (+2 ghost notes to fill memory)
+
+25  Ride Break · no ride
+    32 steps · 109 bytes
+    Two bars (the groove, then the busy version) without the jazz ride. (+2 ghost notes to fill memory)
+
+26  Ride Break · reverse snare
+    16 steps · 35 bytes
+    Ride Break with the reverse snare swelling into the next bar from its last beat. (+2 ghost notes to fill memory)
+
+27  Ride Break · stutter
+    16 steps · 50 bytes
+    Ride Break with the glitch stutter on the "a" of every beat, in 64ths on every other one. (+2 ghost notes to fill memory)
+
+28  Ride Break · roll snare
+    16 steps · 44 bytes
+    Ride Break with roll-snare triplets on the "and" of 2 and the "and" of 4. (+2 ghost notes to fill memory)
+
+29  Ride Break · half time
+    32 steps · 91 bytes
+    Two bars of half time over Ride Break's hats, ride and percussion: kick on 1 and late in the bar, one snare in the middle. (+2 ghost notes to fill memory)
+
+30  Ride Break · rims
+    16 steps · 34 bytes
+    Ride Break with the rim on the "and" of every beat. (+2 ghost notes to fill memory)
+
+31  Ride Break · stop
+    32 steps · 56 bytes
+    Two bars of Ride Break, everything stopping for the last beat of bar 2. (+2 ghost notes to fill memory)
+
+32  Ride Break · busy, no kick
+    16 steps · 81 bytes
+    The busy version (slot 1) without the kick: snare, hats and percussion only.
+
+33  Ride Break · busy tom fill
+    16 steps · 58 bytes
+    The busy version (slot 1) with its last beat on the crunch toms in 32nds.
+
+34  Ride Break · fill then groove
+    32 steps · 130 bytes
+    Two bars: the original fill (slot 2), then the groove (slot 0). (+2 ghost notes to fill memory)
+
+35  Ride Break · swung
+    16 steps · 34 bytes · shuffle BD 16:62%, SN 16:62%, HH 16:62%, CW 16:62%
+    Ride Break with every voice swung 62%. (+2 ghost notes to fill memory)
+
+36  Ride Break · breakdown 2 bars
+    32 steps · 67 bytes
+    Two bars of the original breakdown (slot 3), with ghost notes added in the memory fill. (+2 ghost notes to fill memory)
+
+37  Rolling Break · 2 bars
+    32 steps · 142 bytes
+    Two bars: the original Rolling Break (slot 4) then the busy version (slot 5). (+2 ghost notes to fill memory)
+
+38  Rolling Break · into the fill
+    32 steps · 210 bytes
+    Two bars: the busy version (slot 5) then the original fill (slot 7). (+1 ghost note to fill memory)
+
+39  Rolling Break · ghosts
+    32 steps · 103 bytes
+    Two bars of Rolling Break with ghost notes added in the memory fill (soft snares, kicks, hats, rims). (+2 ghost notes to fill memory)
+
+40  Rolling Break · snare edit
+    16 steps · 85 bytes
+    Rolling Break with its last beat cut up: the snare in 6 strokes, a triplet, 64ths and 12 strokes. (+2 ghost notes to fill memory)
+
+41  Rolling Break · tom fill
+    16 steps · 51 bytes
+    Rolling Break with its last beat on the crunch toms in 32nds, high and low. (+2 ghost notes to fill memory)
+
+42  Rolling Break · blip line
+    32 steps · 115 bytes
+    Two bars of Rolling Break with a new acid blip line in place of the toms and blips: high on the "and" of 1, the "e" of 2, the "and" of 3 and the "e" of 4, low on 1, the "a" of 2 and the "e" of 3. (+1 ghost note to fill memory)
+
+43  Rolling Break · kick drop
+    32 steps · 99 bytes
+    Two bars of Rolling Break, the kick out for the second half of bar 2 — a gap before the next phrase. (+1 ghost note to fill memory)
+
+44  Rolling Break · break in
+    32 steps · 92 bytes
+    Two bars: the original variation (slot 6), then the groove comes back (slot 4). (+1 ghost note to fill memory)
+
+45  Rolling Break · 32nd hats
+    32 steps · 108 bytes
+    Two bars of Rolling Break, the second with soft 8th hats doubled into 32nds on every other one. (+1 ghost note to fill memory)
+
+46  Rolling Break · ride
+    32 steps · 150 bytes
+    Two bars (the groove, then the busy version) with the jazz ride over the top. (+1 ghost note to fill memory)
+
+47  Rolling Break · reverse snare
+    16 steps · 51 bytes
+    Rolling Break with the reverse snare swelling into the next bar from its last beat. (+1 ghost note to fill memory)
+
+48  Rolling Break · stutter
+    16 steps · 56 bytes
+    Rolling Break with the glitch stutter on the "a" of every beat, in 64ths on every other one. (+1 ghost note to fill memory)
+
+49  Rolling Break · roll snare
+    16 steps · 58 bytes
+    Rolling Break with roll-snare triplets on the "and" of 2 and the "and" of 4. (+1 ghost note to fill memory)
+
+50  Rolling Break · half time
+    32 steps · 80 bytes
+    Two bars of half time over Rolling Break's hats, ride and percussion: kick on 1 and late in the bar, one snare in the middle. (+1 ghost note to fill memory)
+
+51  Rolling Break · rims
+    16 steps · 51 bytes
+    Rolling Break with the rim on the "and" of every beat. (+1 ghost note to fill memory)
+
+52  Rolling Break · stop
+    32 steps · 83 bytes
+    Two bars of Rolling Break, everything stopping for the last beat of bar 2. (+1 ghost note to fill memory)
+
+53  Rolling Break · busy, no kick
+    16 steps · 88 bytes
+    The busy version (slot 5) without the kick: snare, hats and percussion only. (+1 ghost note to fill memory)
+
+54  Rolling Break · busy tom fill
+    16 steps · 89 bytes
+    The busy version (slot 5) with its last beat on the crunch toms in 32nds. (+1 ghost note to fill memory)
+
+55  Rolling Break · fill then groove
+    32 steps · 170 bytes
+    Two bars: the original fill (slot 7), then the groove (slot 4). (+1 ghost note to fill memory)
+
+56  Rolling Break · swung
+    16 steps · 52 bytes
+    Rolling Break (straight: its rolls can't take the swing). (+1 ghost note to fill memory)
+
+57  Rolling Break · breakdown 2 bars
+    32 steps · 83 bytes
+    Two bars of the original variation (slot 6), with ghost notes added in the memory fill. (+1 ghost note to fill memory)
+
+58  7/8 Ride · 2 bars
+    28 steps · 105 bytes
+    Two bars: the original 7/8 Ride (slot 8) then the busy version (slot 10). (+1 ghost note to fill memory)
+
+59  7/8 Ride · into the variation
+    28 steps · 109 bytes
+    Two bars: the busy version (slot 10) then the original variation (slot 9).
+
+60  7/8 Ride · ghosts
+    28 steps · 68 bytes
+    Two bars of 7/8 Ride with ghost notes added in the memory fill (soft snares, kicks, hats, rims). (+1 ghost note to fill memory)
+
+61  7/8 Ride · snare edit
+    14 steps · 75 bytes
+    7/8 Ride with its last beat cut up: the snare in 6 strokes, a triplet, 64ths and 12 strokes. (+1 ghost note to fill memory)
+
+62  7/8 Ride · tom fill
+    14 steps · 41 bytes
+    7/8 Ride with its last beat on the crunch toms in 32nds, high and low. (+1 ghost note to fill memory)
+
+63  7/8 Ride · blip line
+    28 steps · 72 bytes
+    Two bars of 7/8 Ride with a new acid blip line in place of the toms and blips: high on the "and" of 1, the "e" of 2, the "and" of 3 and the "e" of 4, low on 1, the "a" of 2 and the "e" of 3. (+1 ghost note to fill memory)
+
+64  7/8 Ride · kick drop
+    28 steps · 67 bytes
+    Two bars of 7/8 Ride, the kick out for the second half of bar 2 — a gap before the next phrase. (+1 ghost note to fill memory)
+
+65  7/8 Ride · break in
+    28 steps · 57 bytes
+    Two bars: the original breakdown (slot 11), then the groove comes back (slot 8). (+1 ghost note to fill memory)
+
+66  7/8 Ride · 32nd hats
+    28 steps · 75 bytes
+    Two bars of 7/8 Ride, the second with soft 8th hats doubled into 32nds on every other one. (+1 ghost note to fill memory)
+
+67  7/8 Ride · no ride
+    28 steps · 100 bytes
+    Two bars (the groove, then the busy version) without the jazz ride. (+1 ghost note to fill memory)
+
+68  7/8 Ride · reverse snare
+    14 steps · 36 bytes
+    7/8 Ride with the reverse snare swelling into the next bar from its last beat. (+1 ghost note to fill memory)
+
+69  7/8 Ride · stutter
+    14 steps · 41 bytes
+    7/8 Ride with the glitch stutter on the "a" of every beat, in 64ths on every other one. (+1 ghost note to fill memory)
+
+70  7/8 Ride · roll snare
+    14 steps · 39 bytes
+    7/8 Ride with roll-snare triplets on the "and" of 2 and the "and" of 4. (+1 ghost note to fill memory)
+
+71  7/8 Ride · half time
+    28 steps · 62 bytes
+    Two bars of half time over 7/8 Ride's hats, ride and percussion: kick on 1 and late in the bar, one snare in the middle. (+1 ghost note to fill memory)
+
+72  7/8 Ride · rims
+    14 steps · 35 bytes
+    7/8 Ride with the rim on the "and" of every beat. (+1 ghost note to fill memory)
+
+73  7/8 Ride · stop
+    28 steps · 58 bytes
+    Two bars of 7/8 Ride, everything stopping for the last beat of bar 2. (+1 ghost note to fill memory)
+
+74  7/8 Ride · busy, no kick
+    14 steps · 70 bytes
+    The busy version (slot 10) without the kick: snare, hats and percussion only.
+
+75  7/8 Ride · busy tom fill
+    14 steps · 48 bytes
+    The busy version (slot 10) with its last beat on the crunch toms in 32nds.
+
+76  7/8 Ride · variation then groove
+    28 steps · 73 bytes
+    Two bars: the original variation (slot 9), then the groove (slot 8). (+1 ghost note to fill memory)
+
+77  7/8 Ride · swung
+    14 steps · 35 bytes · shuffle BD 16:62%, SN 16:62%, HH 16:62%, CH 16:62%, CL 16:62%, CW 16:62%
+    7/8 Ride with every voice swung 62%. (+1 ghost note to fill memory)
+
+78  7/8 Ride · breakdown 2 bars
+    28 steps · 46 bytes
+    Two bars of the original breakdown (slot 11), with ghost notes added in the memory fill. (+1 ghost note to fill memory)
+
+79  Blip Break · 2 bars
+    32 steps · 86 bytes
+    Two bars: the original Blip Break (slot 12) then the busy version (slot 13). (+1 ghost note to fill memory)
+
+80  Blip Break · into the fill
+    32 steps · 130 bytes
+    Two bars: the busy version (slot 13) then the original fill (slot 15). (+1 ghost note to fill memory)
+
+81  Blip Break · ghosts
+    32 steps · 67 bytes
+    Two bars of Blip Break with ghost notes added in the memory fill (soft snares, kicks, hats, rims). (+1 ghost note to fill memory)
+
+82  Blip Break · snare edit
+    16 steps · 77 bytes
+    Blip Break with its last beat cut up: the snare in 6 strokes, a triplet, 64ths and 12 strokes. (+1 ghost note to fill memory)
+
+83  Blip Break · tom fill
+    16 steps · 43 bytes
+    Blip Break with its last beat on the crunch toms in 32nds, high and low. (+1 ghost note to fill memory)
+
+84  Blip Break · blip line
+    32 steps · 62 bytes
+    Two bars of Blip Break with a new acid blip line in place of the toms and blips: high on the "and" of 1, the "e" of 2, the "and" of 3 and the "e" of 4, low on 1, the "a" of 2 and the "e" of 3. (+1 ghost note to fill memory)
+
+85  Blip Break · kick drop
+    32 steps · 65 bytes
+    Two bars of Blip Break, the kick out for the second half of bar 2 — a gap before the next phrase. (+1 ghost note to fill memory)
+
+86  Blip Break · break in
+    32 steps · 57 bytes
+    Two bars: the original solo (slot 14), then the groove comes back (slot 12). (+1 ghost note to fill memory)
+
+87  Blip Break · 32nd hats
+    32 steps · 75 bytes
+    Two bars of Blip Break, the second with soft 8th hats doubled into 32nds on every other one. (+1 ghost note to fill memory)
+
+88  Blip Break · ride
+    32 steps · 91 bytes
+    Two bars (the groove, then the busy version) with the jazz ride over the top. (+1 ghost note to fill memory)
+
+89  Blip Break · reverse snare
+    16 steps · 35 bytes
+    Blip Break with the reverse snare swelling into the next bar from its last beat. (+1 ghost note to fill memory)
+
+90  Blip Break · stutter
+    16 steps · 52 bytes
+    Blip Break with the glitch stutter on the "a" of every beat, in 64ths on every other one. (+1 ghost note to fill memory)
+
+91  Blip Break · roll snare
+    16 steps · 42 bytes
+    Blip Break with roll-snare triplets on the "and" of 2 and the "and" of 4. (+1 ghost note to fill memory)
+
+92  Blip Break · half time
+    32 steps · 48 bytes
+    Two bars of half time over Blip Break's hats, ride and percussion: kick on 1 and late in the bar, one snare in the middle. (+1 ghost note to fill memory)
+
+93  Blip Break · rims
+    16 steps · 34 bytes
+    Blip Break with the rim on the "and" of every beat. (+1 ghost note to fill memory)
+
+94  Blip Break · stop
+    32 steps · 60 bytes
+    Two bars of Blip Break, everything stopping for the last beat of bar 2. (+1 ghost note to fill memory)
+
+95  Blip Break · busy, no kick
+    16 steps · 51 bytes
+    The busy version (slot 13) without the kick: snare, hats and percussion only. (+1 ghost note to fill memory)
+
+96  Blip Break · busy tom fill
+    16 steps · 49 bytes
+    The busy version (slot 13) with its last beat on the crunch toms in 32nds. (+1 ghost note to fill memory)
+
+97  Blip Break · fill then groove
+    32 steps · 111 bytes
+    Two bars: the original fill (slot 15), then the groove (slot 12). (+1 ghost note to fill memory)
+
+98  Blip Break · swung
+    16 steps · 34 bytes · shuffle BD 16:62%, SN 16:62%, HH 16:62%, TB 16:62%, CH 16:62%, CL 16:62%
+    Blip Break with every voice swung 62%. (+1 ghost note to fill memory)
+
+99  Blip Break · breakdown 2 bars
+    32 steps · 46 bytes
+    Two bars of the original solo (slot 14), with ghost notes added in the memory fill. (+1 ghost note to fill memory)

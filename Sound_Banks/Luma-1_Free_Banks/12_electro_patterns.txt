@@ -1,0 +1,419 @@
+Early Electro / Electro-Funk — 100 patterns for the Luma-1
+==========================================================
+
+Hard kicks, clap stacks and cowbell: syncopated 16th kick patterns in the style of early-80s electro (all written fresh). Grooves use flammed clap stacks, 32nd ratchets, a 3-3-2 cowbell, zap toms and electronic congas.
+
+Tempo: 110–132 BPM (most around 120). Kit: 12_electro_kit.zip (synthesised: long boomy kick, snappy snare, layered clap, ticking hi-hat loop, maracas, tambourine, zap toms, electronic congas, cowbell, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB maracas (CABASA slot) · TB tambourine · TH/TL zap tom · CH/CL electronic conga · CW cowbell · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Breaker
+    32 steps · 74 bytes
+    Syncopated 16th kick (1, "a" of 1, "and" of 2, "e" of 4), clap stack on 2 and 4 (clap + snare, the clap flammed), 16th closed hats with accents, cowbell on the "and" of 4.
+
+01  A Breaker · ghosts
+    32 steps · 98 bytes
+    A with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+16 ghost notes to fill memory)
+
+02  A Breaker · fill
+    32 steps · 109 bytes
+    A, its last beat a fill: a clap stutter: 16ths, then 32nds, then a 6-stroke burst. (+20 ghost notes to fill memory)
+
+03  A Breaker · chorus
+    32 steps · 98 bytes
+    A for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+04  A Breaker · breakdown
+    32 steps · 28 bytes
+    A as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+05  B Robot Funk
+    32 steps · 44 bytes
+    Kick doubles in 16ths (1-"e", "and" of 2, 3), claps on 2 and 4 with a 32nd clap ratchet before beat 4 of bar 2, open hat on the "and" of 4.
+
+06  B Robot Funk · ghosts
+    32 steps · 88 bytes
+    B with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+21 ghost notes to fill memory)
+
+07  B Robot Funk · fill
+    32 steps · 92 bytes
+    B, its last beat a fill: cowbell on every 16th, the last pair a 32nd ratchet. (+28 ghost notes to fill memory)
+
+08  B Robot Funk · chorus
+    32 steps · 98 bytes
+    B for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+09  B Robot Funk · breakdown
+    32 steps · 30 bytes
+    B as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+10  C Cowbell Line
+    32 steps · 78 bytes
+    The cowbell plays a 3-3-2 figure across each bar against four kicks with a 16th pickup, clap 2/4 and 16th hats.
+
+11  C Cowbell Line · ghosts
+    32 steps · 102 bytes
+    C with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+16 ghost notes to fill memory)
+
+12  C Cowbell Line · fill
+    32 steps · 99 bytes
+    C, its last beat a fill: a freeze: kick + clap on the beat, then silence. (+20 ghost notes to fill memory)
+
+13  C Cowbell Line · chorus
+    32 steps · 103 bytes
+    C for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+17 ghost notes to fill memory)
+
+14  C Cowbell Line · breakdown
+    32 steps · 24 bytes
+    C as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+15  D Pop & Lock
+    32 steps · 46 bytes
+    Stop-start kick (1, "and" of 1, "a" of 2, 4) with gaps for the dancers, snare + clap 2/4, rimshot ticks on the "e"s.
+
+16  D Pop & Lock · ghosts
+    32 steps · 82 bytes
+    D with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+21 ghost notes to fill memory)
+
+17  D Pop & Lock · fill
+    32 steps · 83 bytes
+    D, its last beat a fill: open hat, closed 32nds and a kick. (+24 ghost notes to fill memory)
+
+18  D Pop & Lock · chorus
+    32 steps · 96 bytes
+    D for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+19  D Pop & Lock · breakdown
+    32 steps · 23 bytes
+    D as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+20  E Zap Toms
+    32 steps · 59 bytes
+    Electronic zap toms bounce on the off-beats (high on the "e"s, low on the "a"s), kick on 1 and the "and" of 3, clap stacks 2/4.
+
+21  E Zap Toms · ghosts
+    32 steps · 97 bytes
+    E with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+19 ghost notes to fill memory)
+
+22  E Zap Toms · fill
+    32 steps · 100 bytes
+    E, its last beat a fill: a kick roll in 32nds on the last beat. (+27 ghost notes to fill memory)
+
+23  E Zap Toms · chorus
+    32 steps · 96 bytes
+    E for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+13 ghost notes to fill memory)
+
+24  E Zap Toms · breakdown
+    32 steps · 22 bytes
+    E as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+25  F Machine Conga
+    32 steps · 60 bytes
+    Electronic congas play a tumbao (high on the off-beats, low on the "a" of 2) under a busy 16th kick and claps 2/4.
+
+26  F Machine Conga · ghosts
+    32 steps · 103 bytes
+    F with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+22 ghost notes to fill memory)
+
+27  F Machine Conga · fill
+    32 steps · 101 bytes
+    F, its last beat a fill: conga slaps high, high, low with a kick on the "and". (+28 ghost notes to fill memory)
+
+28  F Machine Conga · chorus
+    32 steps · 104 bytes
+    F for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+14 ghost notes to fill memory)
+
+29  F Machine Conga · breakdown
+    32 steps · 26 bytes
+    F as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+30  G Space Walk
+    32 steps · 70 bytes
+    Half-time electro: kick on 1 and the "a" of 2, one huge clap stack on 3 (clap + snare, clap ratcheted), 16th hats with an open hat on the "and" of 4.
+
+31  G Space Walk · ghosts
+    32 steps · 94 bytes
+    G with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+17 ghost notes to fill memory)
+
+32  G Space Walk · fill
+    32 steps · 102 bytes
+    G, its last beat a fill: zap-tom triplets across the beat. (+20 ghost notes to fill memory)
+
+33  G Space Walk · chorus
+    32 steps · 102 bytes
+    G for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+34  G Space Walk · breakdown
+    32 steps · 26 bytes
+    G as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+35  H Shuffle Electro
+    32 steps · 72 bytes · shuffle HH 16:62%, CW 16:62%, BD 16:62%
+    Electro with a 16th swing (62%) on hats, cowbell and kick: kick 1, "a" of 1, "and" of 3; claps 2/4.
+
+36  H Shuffle Electro · ghosts
+    32 steps · 120 bytes · shuffle HH 16:62%, CW 16:62%, BD 16:62%
+    H with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+24 ghost notes to fill memory)
+
+37  H Shuffle Electro · fill
+    32 steps · 119 bytes · shuffle HH 16:62%, CW 16:62%, BD 16:62%
+    H, its last beat a fill: zap toms falling high → low in 16ths. (+28 ghost notes to fill memory)
+
+38  H Shuffle Electro · chorus
+    32 steps · 132 bytes · shuffle HH 16:62%, CW 16:62%, BD 16:62%
+    H for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+39  H Shuffle Electro · breakdown
+    32 steps · 26 bytes · shuffle HH 16:62%, CW 16:62%, BD 16:62%
+    H as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+40  I Rim Shot Funk
+    32 steps · 46 bytes
+    Rimshots carry a funky 16th line, kick on 1 and the "and" of 2, clap 2/4, and a tambourine on the off-beat 8ths.
+
+41  I Rim Shot Funk · ghosts
+    32 steps · 78 bytes
+    I with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+11 ghost notes to fill memory)
+
+42  I Rim Shot Funk · fill
+    32 steps · 88 bytes
+    I, its last beat a fill: snare and clap together in 32nds across the beat. (+15 ghost notes to fill memory)
+
+43  I Rim Shot Funk · chorus
+    32 steps · 92 bytes
+    I for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+6 ghost notes to fill memory)
+
+44  I Rim Shot Funk · breakdown
+    32 steps · 20 bytes
+    I as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+45  J Bass Drum Talk
+    32 steps · 44 bytes
+    The kick takes the lead: a call in bar 1 (16ths around beat 3) and an answer in bar 2 (32nd double on the "a" of 2); clap stacks 2/4.
+
+46  J Bass Drum Talk · ghosts
+    32 steps · 91 bytes
+    J with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+23 ghost notes to fill memory)
+
+47  J Bass Drum Talk · fill
+    32 steps · 110 bytes
+    J, its last beat a fill: a 12-stroke rimshot burst (a buzz) on the last 16th. (+30 ghost notes to fill memory)
+
+48  J Bass Drum Talk · chorus
+    32 steps · 98 bytes
+    J for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+49  J Bass Drum Talk · breakdown
+    32 steps · 26 bytes
+    J as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+50  K Hand Claps
+    32 steps · 72 bytes
+    Claps everywhere: on 2 and 4, plus 16th clap pairs on the "a" of 3, flammed; kick four-on-the-floor; 16th cabasa (maracas).
+
+51  K Hand Claps · ghosts
+    32 steps · 94 bytes
+    K with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+18 ghost notes to fill memory)
+
+52  K Hand Claps · fill
+    32 steps · 107 bytes
+    K, its last beat a fill: a clap stutter: 16ths, then 32nds, then a 6-stroke burst. (+20 ghost notes to fill memory)
+
+53  K Hand Claps · chorus
+    32 steps · 98 bytes
+    K for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+54  K Hand Claps · breakdown
+    32 steps · 24 bytes
+    K as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+55  L Freeze
+    32 steps · 52 bytes
+    A "freeze" groove: bar 1 full, bar 2 stops on 2 (clap + kick together) and only the cowbell keeps time.
+
+56  L Freeze · ghosts
+    32 steps · 88 bytes
+    L with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+21 ghost notes to fill memory)
+
+57  L Freeze · fill
+    32 steps · 94 bytes
+    L, its last beat a fill: cowbell on every 16th, the last pair a 32nd ratchet. (+24 ghost notes to fill memory)
+
+58  L Freeze · chorus
+    32 steps · 100 bytes
+    L for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+59  L Freeze · breakdown
+    32 steps · 21 bytes
+    L as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+60  M Uprock
+    32 steps · 73 bytes
+    Busy uprock beat: 16th kicks on 1, "e", "and" of 2, 3, "a" of 3; snare + clap 2/4; 16th hats; conga slaps on the "and"s.
+
+61  M Uprock · ghosts
+    32 steps · 97 bytes
+    M with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+16 ghost notes to fill memory)
+
+62  M Uprock · fill
+    32 steps · 92 bytes
+    M, its last beat a fill: a freeze: kick + clap on the beat, then silence. (+19 ghost notes to fill memory)
+
+63  M Uprock · chorus
+    32 steps · 101 bytes
+    M for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+64  M Uprock · breakdown
+    32 steps · 28 bytes
+    M as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+65  N Video Game
+    32 steps · 44 bytes
+    Cold and quantised: kick 1 and 3 plus a 16th triplet pickup (ratchet x3) before 1, claps 2/4, high zap tom on every off-beat 8th.
+
+66  N Video Game · ghosts
+    32 steps · 96 bytes
+    N with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+27 ghost notes to fill memory)
+
+67  N Video Game · fill
+    32 steps · 94 bytes
+    N, its last beat a fill: open hat, closed 32nds and a kick. (+32 ghost notes to fill memory)
+
+68  N Video Game · chorus
+    32 steps · 112 bytes
+    N for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+69  N Video Game · breakdown
+    32 steps · 28 bytes
+    N as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+70  O Party Electro
+    32 steps · 72 bytes
+    Four-on-the-floor electro for the floor: claps 2/4 stacked with snare, open hats on the off-beats, cowbell on the "a"s, 16th cabasa.
+
+71  O Party Electro · ghosts
+    32 steps · 96 bytes
+    O with soft 16th kick ghosts, hat ghosts and rimshot ticks. (+18 ghost notes to fill memory)
+
+72  O Party Electro · fill
+    32 steps · 99 bytes
+    O, its last beat a fill: a kick roll in 32nds on the last beat. (+19 ghost notes to fill memory)
+
+73  O Party Electro · chorus
+    32 steps · 96 bytes
+    O for the chorus: claps stacked with the snare, a cowbell on the "a"s and 16th cabasa on top. (+18 ghost notes to fill memory)
+
+74  O Party Electro · breakdown
+    32 steps · 20 bytes
+    O as a breakdown: only the kick and the claps are left — the hats, cowbell and percussion drop out.
+
+75  Fill · A zap tom drop
+    16 steps · 50 bytes
+    One bar of A (Breaker) turning into zap toms falling high → low in 16ths. (+12 ghost notes to fill memory)
+
+76  Fill · B snare + clap 32nds
+    16 steps · 54 bytes
+    One bar of B (Robot Funk) turning into snare and clap together in 32nds across the beat. (+14 ghost notes to fill memory)
+
+77  Fill · C rim burst
+    16 steps · 68 bytes
+    One bar of C (Cowbell Line) turning into a 12-stroke rimshot burst (a buzz) on the last 16th. (+11 ghost notes to fill memory)
+
+78  Fill · D clap stutter
+    16 steps · 57 bytes
+    One bar of D (Pop & Lock) turning into a clap stutter: 16ths, then 32nds, then a 6-stroke burst. (+14 ghost notes to fill memory)
+
+79  Fill · E cowbell call
+    16 steps · 52 bytes
+    One bar of E (Zap Toms) turning into cowbell on every 16th, the last pair a 32nd ratchet. (+14 ghost notes to fill memory)
+
+80  Fill · F freeze
+    16 steps · 51 bytes
+    One bar of F (Machine Conga) turning into a freeze: kick + clap on the beat, then silence. (+17 ghost notes to fill memory)
+
+81  Fill · G hat open-close
+    16 steps · 53 bytes
+    One bar of G (Space Walk) turning into open hat, closed 32nds and a kick. (+13 ghost notes to fill memory)
+
+82  Fill · H kick roll
+    16 steps · 66 bytes · shuffle HH 16:62%, CW 16:62%, BD 16:62%
+    One bar of H (Shuffle Electro) turning into a kick roll in 32nds on the last beat. (+17 ghost notes to fill memory)
+
+83  Fill · I conga slap
+    16 steps · 42 bytes
+    One bar of I (Rim Shot Funk) turning into conga slaps high, high, low with a kick on the "and". (+9 ghost notes to fill memory)
+
+84  Fill · J tom triplets
+    16 steps · 57 bytes
+    One bar of J (Bass Drum Talk) turning into zap-tom triplets across the beat. (+19 ghost notes to fill memory)
+
+85  Fill · K zap tom drop
+    16 steps · 50 bytes
+    One bar of K (Hand Claps) turning into zap toms falling high → low in 16ths. (+12 ghost notes to fill memory)
+
+86  Fill · L snare + clap 32nds
+    16 steps · 55 bytes
+    One bar of L (Freeze) turning into snare and clap together in 32nds across the beat. (+10 ghost notes to fill memory)
+
+87  Fill · M rim burst
+    16 steps · 67 bytes
+    One bar of M (Uprock) turning into a 12-stroke rimshot burst (a buzz) on the last 16th. (+12 ghost notes to fill memory)
+
+88  Intro · cowbell + hats
+    32 steps · 76 bytes
+    Cowbell 3-3-2 and 16th hats alone, a clap pickup at the end.
+
+89  Intro · kick count
+    32 steps · 22 bytes
+    Kick on every beat, the last beat a 16th kick run.
+
+90  Intro · zap sweep
+    32 steps · 24 bytes
+    Zap toms sweep down over two bars, the kick enters on beat 1 of bar 2.
+
+91  Outro · freeze
+    32 steps · 44 bytes
+    One bar of the Breaker groove, then a freeze on 1 and silence.
+
+92  Outro · cowbell out
+    32 steps · 18 bytes
+    Only the cowbell figure, fading to a single hit.
+
+93  Ending · stab
+    32 steps · 59 bytes
+    Kick + clap stab on the "and" of 4 of bar 2 after a bar of hats.
+
+94  Breakdown · claps
+    32 steps · 40 bytes
+    Claps alone on 2 and 4, then 16th claps through bar 2.
+
+95  Breakdown · bass kick
+    32 steps · 26 bytes
+    The kick plays a syncopated bass line with nothing else but a rimshot on 4.
+
+96  Scratch break
+    32 steps · 54 bytes
+    Space for scratching: kick on 1 and the "and" of 2, claps on 4, 16th rimshot ratchets on the "a" of 2. (+12 ghost notes to fill memory)
+
+97  Electro roll-in
+    32 steps · 119 bytes
+    Two bars of build: kick 8ths, then 16ths; claps doubling to 32nds; zap tom at the end. (+11 ghost notes to fill memory)
+
+98  Conga + cowbell jam
+    32 steps · 61 bytes
+    Congas, cowbell and rim on their own: the percussion section of the groove. (+11 ghost notes to fill memory)
+
+99  Double-time electro
+    32 steps · 82 bytes
+    Double-time feel: kick on every 8th, clap on every beat 2 and 4 plus the "and" of 4, 16th hats. (+11 ghost notes to fill memory)

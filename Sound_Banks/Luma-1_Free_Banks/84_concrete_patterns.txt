@@ -1,0 +1,419 @@
+Musique Concrète Kit — 100 patterns for the Luma-1
+==================================================
+
+Found-sound grooves (written fresh): a fist on the kitchen table, torn paper, cutlery, a jar of rice, a ring of keys, saucepans, bottles, a mug and a pen click, all squeezed into 8 bits — typing, kettles, drawers, clocks, dripping taps, tape loops sliding against the beat, cut-ups and a locked groove.
+
+Tempo: 80–110 BPM (written at 96). Kit: 84_concrete_kit.zip (synthesised and crushed to 8 bits: table thump, paper rip, key-jingle hi-hat loop, cutlery, rice jar, key ring, saucepan (TOM slot), bottle (CONGA slot), mug clink (COWBELL slot), pen click).
+
+Voices: BD table thump · SN paper rip · HH key jingle · CP cutlery · CB rice jar (CABASA slot) · TB key ring (TAMB slot) · TH/TL saucepan high/low (TOM slot) · CH/CL bottle high/low (CONGA slot) · CW mug clink (COWBELL slot) · RM pen click
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Kitchen Table
+    32 steps · 36 bytes
+    A fist on the table on 1, the "and" of 2 and 3 (pushed in bar 2), crumpled paper on 2 and 4, keys jingling in 8ths, a mug clink answering.
+
+01  A Kitchen Table · ghosts
+    32 steps · 94 bytes
+    A with rice grains, soft paper and key rattles. (+28 ghost notes to fill memory)
+
+02  A Kitchen Table · fill
+    32 steps · 93 bytes
+    A, its last beat a fill: saucepans high, low, high, low. (+34 ghost notes to fill memory)
+
+03  A Kitchen Table · chorus
+    32 steps · 99 bytes
+    A for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+19 ghost notes to fill memory)
+
+04  A Kitchen Table · breakdown
+    32 steps · 34 bytes
+    A as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+05  B Washing Up
+    32 steps · 79 bytes
+    Cutlery clattering on 2 and 4 (a 32nd rattle in bar 2), the rice jar in 16ths, mug clinks off the beat, saucepans low and high.
+
+06  B Washing Up · ghosts
+    32 steps · 107 bytes
+    B with rice grains, soft paper and key rattles. (+15 ghost notes to fill memory)
+
+07  B Washing Up · fill
+    32 steps · 110 bytes
+    B, its last beat a fill: the rice jar in 32nds. (+19 ghost notes to fill memory)
+
+08  B Washing Up · chorus
+    32 steps · 108 bytes
+    B for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+19 ghost notes to fill memory)
+
+09  B Washing Up · breakdown
+    32 steps · 72 bytes
+    B as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+10  C Paper Rip
+    32 steps · 90 bytes
+    Paper torn as a snare: a 12-stroke rip on 2, a triplet tear on 4, a fist on 1 and around, pen clicks on the off-beats.
+
+11  C Paper Rip · ghosts
+    32 steps · 146 bytes
+    C with rice grains, soft paper and key rattles. (+27 ghost notes to fill memory)
+
+12  C Paper Rip · fill
+    32 steps · 135 bytes
+    C, its last beat a fill: the table on 1 and the "a", a mug clink between. (+33 ghost notes to fill memory)
+
+13  C Paper Rip · chorus
+    32 steps · 155 bytes
+    C for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+19 ghost notes to fill memory)
+
+14  C Paper Rip · breakdown
+    32 steps · 18 bytes
+    C as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+15  D Key Ring
+    32 steps · 77 bytes
+    A ring of keys shaken in 16ths with accents (TAMB slot), table thumps on 1 and the "and" of 3, paper on 2 and 4, pen clicks.
+
+16  D Key Ring · ghosts
+    32 steps · 110 bytes
+    D with rice grains, soft paper and key rattles. (+19 ghost notes to fill memory)
+
+17  D Key Ring · fill
+    32 steps · 106 bytes
+    D, its last beat a fill: a drawer: the latch, then the slam. (+25 ghost notes to fill memory)
+
+18  D Key Ring · chorus
+    32 steps · 114 bytes
+    D for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+9 ghost notes to fill memory)
+
+19  D Key Ring · breakdown
+    32 steps · 68 bytes
+    D as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+20  E Pots & Pans
+    32 steps · 36 bytes
+    A tune on two saucepans (high and low), the table on 1 and 3, a mug clink in bar 1.
+
+21  E Pots & Pans · ghosts
+    32 steps · 93 bytes
+    E with rice grains, soft paper and key rattles. (+29 ghost notes to fill memory)
+
+22  E Pots & Pans · fill
+    32 steps · 113 bytes
+    E, its last beat a fill: one long rip (12 strokes). (+35 ghost notes to fill memory)
+
+23  E Pots & Pans · chorus
+    32 steps · 108 bytes
+    E for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+19 ghost notes to fill memory)
+
+24  E Pots & Pans · breakdown
+    32 steps · 32 bytes
+    E as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+25  F Drawer Slam
+    32 steps · 38 bytes
+    A drawer: the latch clicks (pen) just before each slam (table), paper on 2 and 4, rice in 8ths.
+
+26  F Drawer Slam · ghosts
+    32 steps · 85 bytes
+    F with rice grains, soft paper and key rattles. (+20 ghost notes to fill memory)
+
+27  F Drawer Slam · fill
+    32 steps · 84 bytes
+    F, its last beat a fill: bottles high, low, high, low. (+27 ghost notes to fill memory)
+
+28  F Drawer Slam · chorus
+    32 steps · 97 bytes
+    F for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+19 ghost notes to fill memory)
+
+29  F Drawer Slam · breakdown
+    32 steps · 36 bytes
+    F as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+30  G Clock Tick
+    32 steps · 33 bytes
+    Tick (pen) and tock (low bottle) in 8ths, soft paper on 2 and 4, the table once per two bars, a key jingle on the last beat.
+
+31  G Clock Tick · ghosts
+    32 steps · 91 bytes
+    G with rice grains, soft paper and key rattles. (+29 ghost notes to fill memory)
+
+32  G Clock Tick · fill
+    32 steps · 94 bytes
+    G, its last beat a fill: pen clicks on every 16th, a triplet on the "and". (+33 ghost notes to fill memory)
+
+33  G Clock Tick · chorus
+    32 steps · 102 bytes
+    G for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+19 ghost notes to fill memory)
+
+34  G Clock Tick · breakdown
+    32 steps · 33 bytes
+    G as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+35  H Kettle
+    32 steps · 47 bytes
+    The rice jar coming to the boil: 8ths, then 16ths, then 32nds, a mug clink when it is ready; the table on the beats.
+
+36  H Kettle · ghosts
+    32 steps · 88 bytes
+    H with rice grains, soft paper and key rattles. (+20 ghost notes to fill memory)
+
+37  H Kettle · fill
+    32 steps · 97 bytes
+    H, its last beat a fill: cutlery clattering, a 32nd and a triplet rattle. (+25 ghost notes to fill memory)
+
+38  H Kettle · chorus
+    32 steps · 92 bytes
+    H for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+18 ghost notes to fill memory)
+
+39  H Kettle · breakdown
+    32 steps · 46 bytes
+    H as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+40  I Typewriter
+    32 steps · 45 bytes
+    Typing (pen clicks) in uneven 16ths, a mug "bell" at the end of the line and a table thump for the carriage return, paper on 2 and 4.
+
+41  I Typewriter · ghosts
+    32 steps · 83 bytes
+    I with rice grains, soft paper and key rattles. (+23 ghost notes to fill memory)
+
+42  I Typewriter · fill
+    32 steps · 84 bytes
+    I, its last beat a fill: the keys shaken on every 16th. (+24 ghost notes to fill memory)
+
+43  I Typewriter · chorus
+    32 steps · 92 bytes
+    I for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+18 ghost notes to fill memory)
+
+44  I Typewriter · breakdown
+    32 steps · 40 bytes
+    I as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+45  J Bottle Tune
+    32 steps · 36 bytes
+    Tapped bottles (high and low) in a 3-3-2 tune, the table on 1 and 3, paper on 2 and 4.
+
+46  J Bottle Tune · ghosts
+    32 steps · 90 bytes
+    J with rice grains, soft paper and key rattles. (+28 ghost notes to fill memory)
+
+47  J Bottle Tune · fill
+    32 steps · 80 bytes
+    J, its last beat a fill: a beat of silence (the tape cut). (+30 ghost notes to fill memory)
+
+48  J Bottle Tune · chorus
+    32 steps · 106 bytes
+    J for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+18 ghost notes to fill memory)
+
+49  J Bottle Tune · breakdown
+    32 steps · 24 bytes
+    J as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+50  K Spoons
+    24 steps · 46 bytes
+    Two bars of 6/8: spoons (cutlery) knee-hand-knee in 16ths, a 32nd rattle at the end, the table on the dotted beats, paper on the second 8th of each half.
+
+51  K Spoons · ghosts
+    24 steps · 76 bytes
+    K with rice grains, soft paper and key rattles. (+16 ghost notes to fill memory)
+
+52  K Spoons · fill
+    24 steps · 71 bytes
+    K, its last beat a fill: saucepans high, low, high, low. (+21 ghost notes to fill memory)
+
+53  K Spoons · chorus
+    24 steps · 87 bytes
+    K for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+12 ghost notes to fill memory)
+
+54  K Spoons · breakdown
+    24 steps · 10 bytes
+    K as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+55  L Tape Loop
+    32 steps · 47 bytes
+    A five-step loop (table, then a mug clink two 16ths later) sliding against paper on 2 and 4, keys soft in 8ths.
+
+56  L Tape Loop · ghosts
+    32 steps · 96 bytes
+    L with rice grains, soft paper and key rattles. (+27 ghost notes to fill memory)
+
+57  L Tape Loop · fill
+    32 steps · 104 bytes
+    L, its last beat a fill: the rice jar in 32nds. (+29 ghost notes to fill memory)
+
+58  L Tape Loop · chorus
+    32 steps · 100 bytes
+    L for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+18 ghost notes to fill memory)
+
+59  L Tape Loop · breakdown
+    32 steps · 41 bytes
+    L as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+60  M Cut-Up
+    32 steps · 77 bytes
+    Spliced tape: half a bar of table thumps, then a paper roll (32nds, triplets), in bar 2 the backbeat back and a rip that slows down (12, 6, 4, 2 strokes).
+
+61  M Cut-Up · ghosts
+    32 steps · 125 bytes
+    M with rice grains, soft paper and key rattles. (+26 ghost notes to fill memory)
+
+62  M Cut-Up · fill
+    32 steps · 85 bytes
+    M, its last beat a fill: the table on 1 and the "a", a mug clink between. (+30 ghost notes to fill memory)
+
+63  M Cut-Up · chorus
+    32 steps · 147 bytes
+    M for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+18 ghost notes to fill memory)
+
+64  M Cut-Up · breakdown
+    32 steps · 12 bytes
+    M as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+65  N Locked Groove
+    24 steps · 38 bytes
+    Two bars of 3/4 on a record with a locked groove: the same bar twice, the second one skipping (an extra table thump, a doubled clink).
+
+66  N Locked Groove · ghosts
+    24 steps · 77 bytes
+    N with rice grains, soft paper and key rattles. (+23 ghost notes to fill memory)
+
+67  N Locked Groove · fill
+    24 steps · 75 bytes
+    N, its last beat a fill: a drawer: the latch, then the slam. (+27 ghost notes to fill memory)
+
+68  N Locked Groove · chorus
+    24 steps · 78 bytes
+    N for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+14 ghost notes to fill memory)
+
+69  N Locked Groove · breakdown
+    24 steps · 29 bytes
+    N as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+70  O Found Orchestra
+    32 steps · 79 bytes
+    The whole kitchen: table, paper, rice in 16ths, keys on the off-beats, a mug on 1, saucepans and bottles answering, pen clicks.
+
+71  O Found Orchestra · ghosts
+    32 steps · 100 bytes
+    O with rice grains, soft paper and key rattles. (+12 ghost notes to fill memory)
+
+72  O Found Orchestra · fill
+    32 steps · 123 bytes
+    O, its last beat a fill: one long rip (12 strokes). (+19 ghost notes to fill memory)
+
+73  O Found Orchestra · chorus
+    32 steps · 108 bytes
+    O for the chorus: the rice jar soft in 16ths, a mug clink on 1, cutlery doubling the loud paper hits. (+16 ghost notes to fill memory)
+
+74  O Found Orchestra · breakdown
+    32 steps · 79 bytes
+    O as a breakdown: table and paper out; keys, rice, saucepans, bottles, mug and pen stay.
+
+75  Fill · A cutlery
+    16 steps · 62 bytes
+    One bar of A (Kitchen Table) turning into cutlery clattering, a 32nd and a triplet rattle. (+22 ghost notes to fill memory)
+
+76  Fill · B keys
+    16 steps · 55 bytes
+    One bar of B (Washing Up) turning into the keys shaken on every 16th. (+13 ghost notes to fill memory)
+
+77  Fill · C silence
+    16 steps · 63 bytes
+    One bar of C (Paper Rip) turning into a beat of silence (the tape cut). (+16 ghost notes to fill memory)
+
+78  Fill · D pots
+    16 steps · 58 bytes
+    One bar of D (Key Ring) turning into saucepans high, low, high, low. (+16 ghost notes to fill memory)
+
+79  Fill · E rice roll
+    16 steps · 63 bytes
+    One bar of E (Pots & Pans) turning into the rice jar in 32nds. (+21 ghost notes to fill memory)
+
+80  Fill · F mug + table
+    16 steps · 52 bytes
+    One bar of F (Drawer Slam) turning into the table on 1 and the "a", a mug clink between. (+20 ghost notes to fill memory)
+
+81  Fill · G drawer
+    16 steps · 54 bytes
+    One bar of G (Clock Tick) turning into a drawer: the latch, then the slam. (+24 ghost notes to fill memory)
+
+82  Fill · H paper rip
+    16 steps · 68 bytes
+    One bar of H (Kettle) turning into one long rip (12 strokes). (+21 ghost notes to fill memory)
+
+83  Fill · I bottles
+    16 steps · 53 bytes
+    One bar of I (Typewriter) turning into bottles high, low, high, low. (+18 ghost notes to fill memory)
+
+84  Fill · J pen clicks
+    16 steps · 57 bytes
+    One bar of J (Bottle Tune) turning into pen clicks on every 16th, a triplet on the "and". (+20 ghost notes to fill memory)
+
+85  Fill · K cutlery
+    12 steps · 49 bytes
+    One bar of K (Spoons) turning into cutlery clattering, a 32nd and a triplet rattle. (+15 ghost notes to fill memory)
+
+86  Fill · L keys
+    16 steps · 55 bytes
+    One bar of L (Tape Loop) turning into the keys shaken on every 16th. (+19 ghost notes to fill memory)
+
+87  Fill · M silence
+    16 steps · 55 bytes
+    One bar of M (Cut-Up) turning into a beat of silence (the tape cut). (+21 ghost notes to fill memory)
+
+88  Intro · kettle
+    32 steps · 42 bytes
+    The rice jar alone, from single grains to a 32nd boil.
+
+89  Intro · keys
+    32 steps · 32 bytes
+    Keys jingling in 8ths, then the table.
+
+90  Intro · typing
+    32 steps · 36 bytes
+    Two bars of typing (pen), a mug bell at the end.
+
+91  Outro · washing up
+    32 steps · 38 bytes
+    Cutlery and rice thinning out, one last clink.
+
+92  Outro · clock
+    32 steps · 24 bytes
+    Tick and tock alone, slowing (8ths, then quarters).
+
+93  Ending · drawer slam
+    16 steps · 11 bytes
+    A latch, a slam with paper and cutlery, a mug rolling (a clink a beat later).
+
+94  Breakdown · bottles
+    32 steps · 24 bytes
+    The bottle tune alone with a drip (high bottle) a few ticks late.
+
+95  Breakdown · rice
+    32 steps · 72 bytes
+    Rice in 16ths and the keys on the off-beats.
+
+96  Footsteps
+    32 steps · 36 bytes
+    Footsteps on paper: heel (table) and toe (paper) walking in 8ths, a key jingle every other step.
+
+97  Dripping Tap
+    32 steps · 34 bytes
+    Drips (high and low bottle) falling unevenly, some a few ticks early or late, the clock ticking.
+
+98  Phase Loop
+    32 steps · 25 bytes
+    Two loops at once: a mug clink every six 16ths, a pen click every seven, the table on 1 to show where the bar starts.
+
+99  Five Found
+    20 steps · 60 bytes
+    One bar of 5/4 (3+2): table on 1, 3 and 4, paper on 2 and 5, the keys in 8ths, a saucepan on the last 8th. (+22 ghost notes to fill memory)

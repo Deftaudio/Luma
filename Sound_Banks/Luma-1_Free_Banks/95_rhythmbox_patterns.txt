@@ -1,0 +1,419 @@
+Classic Rhythm Box Presets — 100 patterns for the Luma-1
+========================================================
+
+The styles of the old organ-top rhythm boxes (written fresh), played on the Luma-1's own voices: rock, rock 2, slow rock (12/8), shuffle, swing, waltz, jazz waltz, foxtrot, tango, bossa nova, samba, cha-cha, rhumba, beguine, mambo, march, polka, bolero, twist, disco, ballad, country, boogie, calypso and latin rock. Each style has four patterns: basic, variation, fill and ending (slots 4n to 4n+3). Patterns are exact (no notes added). Chains 1–8 play rock, bossa nova, samba, cha-cha, beguine, twist, disco and ballad as basic ×3, fill, variation ×3, fill, ending.
+
+Tempo: set per style (slow rock and ballad 60–80, waltz 90–180, bossa 120–140, samba and polka 100–130 in 2, march 110–120, the rest 100–130). No kit: these play on whatever is loaded, written for the Luma-1's stock sounds (cowbell, rim, conga, cabasa as maracas, clap as the march cymbal).
+
+Voices: BD kick · SN snare · HH hat (also the ride) · CP clap · CB cabasa (maracas) · TH/TL tom · CH/CL conga · CW cowbell · RM rim (also the clave)
+
+Pattern memory: 2051 of 7064 bytes used (5013 free).
+
+Chain 1: 00 00 00 02 01 01 01 02 03
+Chain 2: 36 36 36 38 37 37 37 38 39
+Chain 3: 40 40 40 42 41 41 41 42 43
+Chain 4: 44 44 44 46 45 45 45 46 47
+Chain 5: 52 52 52 54 53 53 53 54 55
+Chain 6: 72 72 72 74 73 73 73 74 75
+Chain 7: 76 76 76 78 77 77 77 78 79
+Chain 8: 80 80 80 82 81 81 81 82 83
+
+00  Rock · basic
+    16 steps · 16 bytes
+    Rock: kick on 1, 3 and the "and" of 3, snare on 2 and 4, hats in 8ths.
+
+01  Rock · variation
+    16 steps · 18 bytes
+    Rock, the variation (busier kick, an extra hit or an open hat).
+
+02  Rock · fill
+    16 steps · 20 bytes
+    Rock, the basic pattern ending in a fill.
+
+03  Rock · ending
+    16 steps · 12 bytes
+    Rock: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+04  Rock 2 · basic
+    16 steps · 32 bytes
+    Rock 2: a pushing kick, snare on 2 and 4, hats in 16ths.
+
+05  Rock 2 · variation
+    16 steps · 32 bytes
+    Rock 2, the variation (busier kick, an extra hit or an open hat).
+
+06  Rock 2 · fill
+    16 steps · 32 bytes
+    Rock 2, the basic pattern ending in a fill.
+
+07  Rock 2 · ending
+    16 steps · 20 bytes
+    Rock 2: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+08  Slow Rock · basic
+    24 steps · 24 bytes
+    Slow Rock: one bar of 12/8: hats on every 8th, kick on 1 and 3 (and the last 8th of 2), snare on 2 and 4.
+
+09  Slow Rock · variation
+    24 steps · 24 bytes
+    Slow Rock, the variation (busier kick, an extra hit or an open hat).
+
+10  Slow Rock · fill
+    24 steps · 24 bytes
+    Slow Rock, the basic pattern ending in a fill.
+
+11  Slow Rock · ending
+    24 steps · 18 bytes
+    Slow Rock: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+12  Shuffle · basic
+    16 steps · 16 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Shuffle: swung 8ths: kick on 1 and 3, snare on 2 and 4, the hat on every swung 8th.
+
+13  Shuffle · variation
+    16 steps · 16 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Shuffle, the variation (busier kick, an extra hit or an open hat).
+
+14  Shuffle · fill
+    16 steps · 16 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Shuffle, the basic pattern ending in a fill.
+
+15  Shuffle · ending
+    16 steps · 12 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Shuffle: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+16  Swing · basic
+    16 steps · 12 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Swing: the ride (hat) on 1, 2, the swung "and" of 2, 3, 4 and the "and" of 4; a soft kick on the beats; snare on 2 and 4 soft.
+
+17  Swing · variation
+    16 steps · 14 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Swing, the variation (busier kick, an extra hit or an open hat).
+
+18  Swing · fill
+    16 steps · 12 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Swing, the basic pattern ending in a fill.
+
+19  Swing · ending
+    16 steps · 10 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Swing: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+20  Waltz · basic
+    12 steps · 6 bytes
+    Waltz: one bar of 3/4: kick on 1, snare and hat on 2 and 3.
+
+21  Waltz · variation
+    12 steps · 8 bytes
+    Waltz, the variation (busier kick, an extra hit or an open hat).
+
+22  Waltz · fill
+    12 steps · 10 bytes
+    Waltz, the basic pattern ending in a fill.
+
+23  Waltz · ending
+    12 steps · 6 bytes
+    Waltz: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+24  Jazz Waltz · basic
+    12 steps · 8 bytes · shuffle HH 8:66%, SN 8:66%
+    Jazz Waltz: one bar of 3/4, swung: the ride on 1, 2, the "and" of 2 and 3, the kick on 1, the rim on 3.
+
+25  Jazz Waltz · variation
+    12 steps · 10 bytes · shuffle HH 8:66%, SN 8:66%
+    Jazz Waltz, the variation (busier kick, an extra hit or an open hat).
+
+26  Jazz Waltz · fill
+    12 steps · 10 bytes · shuffle HH 8:66%, SN 8:66%
+    Jazz Waltz, the basic pattern ending in a fill.
+
+27  Jazz Waltz · ending
+    12 steps · 8 bytes · shuffle HH 8:66%, SN 8:66%
+    Jazz Waltz: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+28  Foxtrot · basic
+    16 steps · 8 bytes
+    Foxtrot: kick on 1 and 3, a soft snare on 2 and 4, the hat on every beat.
+
+29  Foxtrot · variation
+    16 steps · 10 bytes
+    Foxtrot, the variation (busier kick, an extra hit or an open hat).
+
+30  Foxtrot · fill
+    16 steps · 10 bytes
+    Foxtrot, the basic pattern ending in a fill.
+
+31  Foxtrot · ending
+    16 steps · 8 bytes
+    Foxtrot: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+32  Tango · basic
+    16 steps · 16 bytes
+    Tango: the kick marking all four beats, the rim in a habanera figure, a snare on 4.
+
+33  Tango · variation
+    16 steps · 18 bytes
+    Tango, the variation (busier kick, an extra hit or an open hat).
+
+34  Tango · fill
+    16 steps · 18 bytes
+    Tango, the basic pattern ending in a fill.
+
+35  Tango · ending
+    16 steps · 12 bytes
+    Tango: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+36  Bossa Nova · basic
+    32 steps · 54 bytes
+    Bossa Nova: two bars: the kick in a dotted figure on every beat, the rim playing the bossa clave, hats in 8ths.
+
+37  Bossa Nova · variation
+    32 steps · 64 bytes
+    Bossa Nova, the variation (busier kick, an extra hit or an open hat).
+
+38  Bossa Nova · fill
+    32 steps · 54 bytes
+    Bossa Nova, the basic pattern ending in a fill.
+
+39  Bossa Nova · ending
+    32 steps · 32 bytes
+    Bossa Nova: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+40  Samba · basic
+    16 steps · 32 bytes
+    Samba: the kick (surdo) on 1, the "a" of 2, 3 and the "a" of 4, the rim in a tamborim line, the shaker in 16ths.
+
+41  Samba · variation
+    16 steps · 37 bytes
+    Samba, the variation (busier kick, an extra hit or an open hat).
+
+42  Samba · fill
+    16 steps · 32 bytes
+    Samba, the basic pattern ending in a fill.
+
+43  Samba · ending
+    16 steps · 20 bytes
+    Samba: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+44  Cha-Cha · basic
+    16 steps · 14 bytes
+    Cha-Cha: the cowbell on the beats, a kick on 1 and 3, the "cha-cha" on the snare and conga on 4 and its "and".
+
+45  Cha-Cha · variation
+    16 steps · 16 bytes
+    Cha-Cha, the variation (busier kick, an extra hit or an open hat).
+
+46  Cha-Cha · fill
+    16 steps · 16 bytes
+    Cha-Cha, the basic pattern ending in a fill.
+
+47  Cha-Cha · ending
+    16 steps · 10 bytes
+    Cha-Cha: the first half of the pattern (to the middle beat), then a final hit (kick and snare and cowbell) on the next beat, and silence.
+
+48  Rhumba · basic
+    16 steps · 24 bytes
+    Rhumba: the rim playing a 3-2 clave, the kick on the "and" of 2 and on 4, congas, the shaker in 8ths.
+
+49  Rhumba · variation
+    16 steps · 26 bytes
+    Rhumba, the variation (busier kick, an extra hit or an open hat).
+
+50  Rhumba · fill
+    16 steps · 26 bytes
+    Rhumba, the basic pattern ending in a fill.
+
+51  Rhumba · ending
+    16 steps · 17 bytes
+    Rhumba: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+52  Beguine · basic
+    16 steps · 22 bytes
+    Beguine: kick on 1 and 3, the rim on 2 and 4, the low conga on 1, the "and" of 2 and 3, the high conga between, shaker 8ths.
+
+53  Beguine · variation
+    16 steps · 22 bytes
+    Beguine, the variation (busier kick, an extra hit or an open hat).
+
+54  Beguine · fill
+    16 steps · 25 bytes
+    Beguine, the basic pattern ending in a fill.
+
+55  Beguine · ending
+    16 steps · 15 bytes
+    Beguine: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+56  Mambo · basic
+    32 steps · 44 bytes
+    Mambo: two bars: the mambo bell, the kick syncopated, conga tumbao.
+
+57  Mambo · variation
+    32 steps · 46 bytes
+    Mambo, the variation (busier kick, an extra hit or an open hat).
+
+58  Mambo · fill
+    32 steps · 48 bytes
+    Mambo, the basic pattern ending in a fill.
+
+59  Mambo · ending
+    32 steps · 29 bytes
+    Mambo: the first half of the pattern (to the middle beat), then a final hit (kick and snare and cowbell) on the next beat, and silence.
+
+60  March · basic
+    16 steps · 18 bytes
+    March: kick on 1 and 3, the snare with accents and soft taps, the clap (cymbal) on 2 and 4.
+
+61  March · variation
+    16 steps · 22 bytes
+    March, the variation (busier kick, an extra hit or an open hat).
+
+62  March · fill
+    16 steps · 21 bytes
+    March, the basic pattern ending in a fill.
+
+63  March · ending
+    16 steps · 13 bytes
+    March: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+64  Polka · basic
+    16 steps · 16 bytes
+    Polka: oom-pah: the kick on the beats, the snare on the "and"s.
+
+65  Polka · variation
+    16 steps · 16 bytes
+    Polka, the variation (busier kick, an extra hit or an open hat).
+
+66  Polka · fill
+    16 steps · 18 bytes
+    Polka, the basic pattern ending in a fill.
+
+67  Polka · ending
+    16 steps · 12 bytes
+    Polka: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+68  Bolero · basic
+    16 steps · 20 bytes
+    Bolero: a latin ballad: kick on 1 and 3, the rim on 2 and 4, the conga figure (low on 1 and 3, high in a long-short line).
+
+69  Bolero · variation
+    16 steps · 20 bytes
+    Bolero, the variation (busier kick, an extra hit or an open hat).
+
+70  Bolero · fill
+    16 steps · 23 bytes
+    Bolero, the basic pattern ending in a fill.
+
+71  Bolero · ending
+    16 steps · 14 bytes
+    Bolero: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+72  Twist · basic
+    16 steps · 18 bytes
+    Twist: rock and roll: a busy kick, snare on 2 and 4, hats in 8ths.
+
+73  Twist · variation
+    16 steps · 20 bytes
+    Twist, the variation (busier kick, an extra hit or an open hat).
+
+74  Twist · fill
+    16 steps · 18 bytes
+    Twist, the basic pattern ending in a fill.
+
+75  Twist · ending
+    16 steps · 14 bytes
+    Twist: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+76  Disco · basic
+    16 steps · 16 bytes
+    Disco: four on the floor, snare on 2 and 4, the hat open on the "and"s.
+
+77  Disco · variation
+    16 steps · 36 bytes
+    Disco, the variation (busier kick, an extra hit or an open hat).
+
+78  Disco · fill
+    16 steps · 20 bytes
+    Disco, the basic pattern ending in a fill.
+
+79  Disco · ending
+    16 steps · 12 bytes
+    Disco: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+80  Ballad · basic
+    16 steps · 16 bytes
+    Ballad: kick on 1 and the "and" of 3, the rim on 2 and 4, soft hats in 8ths.
+
+81  Ballad · variation
+    16 steps · 16 bytes
+    Ballad, the variation (busier kick, an extra hit or an open hat).
+
+82  Ballad · fill
+    16 steps · 16 bytes
+    Ballad, the basic pattern ending in a fill.
+
+83  Ballad · ending
+    16 steps · 12 bytes
+    Ballad: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+84  Country · basic
+    16 steps · 32 bytes
+    Country: two-beat: kick on 1 and 3, a train beat on the snare (soft 16ths with 2 and 4 loud).
+
+85  Country · variation
+    16 steps · 32 bytes
+    Country, the variation (busier kick, an extra hit or an open hat).
+
+86  Country · fill
+    16 steps · 32 bytes
+    Country, the basic pattern ending in a fill.
+
+87  Country · ending
+    16 steps · 20 bytes
+    Country: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+88  Boogie · basic
+    16 steps · 16 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Boogie: swung 8ths: kick on every beat, snare on 2 and 4, hats on every swung 8th.
+
+89  Boogie · variation
+    16 steps · 16 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Boogie, the variation (busier kick, an extra hit or an open hat).
+
+90  Boogie · fill
+    16 steps · 16 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Boogie, the basic pattern ending in a fill.
+
+91  Boogie · ending
+    16 steps · 12 bytes · shuffle HH 8:66%, SN 8:66%, BD 8:66%
+    Boogie: the first half of the pattern (to the middle beat), then a final hit (kick and snare) on the next beat, and silence.
+
+92  Calypso · basic
+    16 steps · 20 bytes
+    Calypso: kick on 1, the "a" of 1 and 3, snare on the "a" of 2 and 4, cowbell on the off-beats.
+
+93  Calypso · variation
+    16 steps · 28 bytes
+    Calypso, the variation (busier kick, an extra hit or an open hat).
+
+94  Calypso · fill
+    16 steps · 22 bytes
+    Calypso, the basic pattern ending in a fill.
+
+95  Calypso · ending
+    16 steps · 15 bytes
+    Calypso: the first half of the pattern (to the middle beat), then a final hit (kick and snare and cowbell) on the next beat, and silence.
+
+96  Latin Rock · basic
+    16 steps · 23 bytes
+    Latin Rock: a syncopated kick, snare on 2 and 4, the cowbell on the beats, congas.
+
+97  Latin Rock · variation
+    16 steps · 25 bytes
+    Latin Rock, the variation (busier kick, an extra hit or an open hat).
+
+98  Latin Rock · fill
+    16 steps · 26 bytes
+    Latin Rock, the basic pattern ending in a fill.
+
+99  Latin Rock · ending
+    16 steps · 18 bytes
+    Latin Rock: the first half of the pattern (to the middle beat), then a final hit (kick and snare and cowbell) on the next beat, and silence.

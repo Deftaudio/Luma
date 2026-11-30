@@ -1,0 +1,100 @@
+00  Amen Brother 1-2             32 steps   48 B
+01  Amen Brother 3-4             32 steps   43 B
+02  Amen 1+3 crash               32 steps   45 B
+03  Amen ghost rolls             32 steps   52 B
+04  Amen + swing hats            32 steps   79 B
+05  Amen kick drop roll          32 steps   60 B
+06  Amen ride wash               32 steps   76 B
+07  Amen snare flurry            32 steps   54 B
+08  Amen reverse edit            32 steps   48 B
+09  Amen stutter                 32 steps   42 B
+10  Amen + bongos                32 steps   63 B
+11  Amen Nuttah two-step         32 steps   46 B
+12  Edit: Renegade               32 steps   57 B
+13  Edit: Incredible             32 steps   54 B
+14  Edit: Valley                 32 steps   47 B
+15  Edit: Sound Murderer         32 steps   61 B
+16  Edit: Inner City             32 steps   51 B
+17  Edit: Super Sharp            32 steps   56 B
+18  Edit: Junglist               32 steps   66 B
+19  Edit: Original Sin           32 steps   62 B
+20  Edit: Terminator             32 steps   64 B
+21  Edit: Lighter                32 steps   68 B
+22  Think 160                    32 steps   48 B
+23  Think ghosted                32 steps   60 B
+24  Think + ride                 32 steps   68 B
+25  Think chopped                32 steps   48 B
+26  Think + tamb                 32 steps   96 B
+27  Think two-step               32 steps   56 B
+28  Think x Amen                 32 steps   50 B
+29  Think roller 16              16 steps   34 B
+30  Apache bongos                32 steps   54 B
+31  Apache shuffle               32 steps   60 B
+32  Apache x Amen                32 steps   57 B
+33  Apache rolling               32 steps   70 B
+34  Apache sparse 16             16 steps   41 B
+35  Apache fill                  32 steps   90 B
+36  Apache dub                   32 steps   47 B
+37  Apache tribal                32 steps   67 B
+38  Funky Drummer 170            32 steps   64 B
+39  Funky Drummer chop           32 steps   64 B
+40  Funky roll                   32 steps   92 B
+41  Hot Pants                    32 steps   52 B
+42  Hot Pants swing              32 steps   56 B
+43  Hot Pants edit               32 steps   48 B
+44  Funky x Pants                32 steps   58 B
+45  Funky ghost 16               16 steps   52 B
+46  Two-step                     32 steps   46 B
+47  Two-step ghosts              32 steps   46 B
+48  Sharp Shooter                32 steps   78 B
+49  Twist roller                 32 steps   74 B
+50  Brown Paper Bag              32 steps   48 B
+51  Rinse roller                 32 steps   44 B
+52  Step 16 ghosts               16 steps   34 B
+53  Step 16 kick run             16 steps   40 B
+54  Step dread                   32 steps   41 B
+55  Step + crash fill            32 steps   60 B
+56  Ragga riddim                 32 steps   79 B
+57  Ragga Amen                   32 steps   52 B
+58  Ragga skank                  32 steps   40 B
+59  Junglist massive             32 steps   66 B
+60  Ragga rewind                 32 steps   58 B
+61  Dancehall step               32 steps   90 B
+62  Ragga bongo                  32 steps   48 B
+63  Sound boy                    32 steps   54 B
+64  Horizons ride                32 steps   62 B
+65  Logical                      32 steps   62 B
+66  Ni Ten                       32 steps   38 B
+67  Atlantis                     32 steps   64 B
+68  Liquid shuffle               32 steps   82 B
+69  Rainfall                     32 steps   88 B
+70  Deep bongo                   32 steps   50 B
+71  Ghost ride 16                16 steps   32 B
+72  Techstep half                32 steps   66 B
+73  Wormhole                     32 steps   39 B
+74  Mutant                       32 steps   48 B
+75  No U-Turn                    32 steps   45 B
+76  Half-time drag               32 steps   46 B
+77  Tech step roll               32 steps   54 B
+78  Metal head                   32 steps   38 B
+79  Dark step 16                 16 steps   32 B
+80  Remarc rush                  32 steps  144 B
+81  Drill 16 a                   16 steps   66 B
+82  Drill 16 b                   16 steps   55 B
+83  Buzz roll                    32 steps  124 B
+84  Machine gun                  32 steps   87 B
+85  Glitch amen                  32 steps   44 B
+86  Flam field                   32 steps   50 B
+87  Tom chaos                    32 steps   90 B
+88  Fill: snare rise             16 steps   48 B
+89  Fill: tom run                16 steps   44 B
+90  Fill: amen edit              16 steps   34 B
+91  Fill: ride swell             16 steps   60 B
+92  Fill: bongo break            16 steps   63 B
+93  Fill: stop + crash           16 steps   19 B
+94  Fill: kick rush              16 steps   68 B
+95  Fill: 16th snares            16 steps   76 B
+96  Fill: drop out               16 steps   36 B
+97  Fill: rewind                 16 steps   49 B
+98  Intro: ride + rim            32 steps   55 B
+99  Breakdown: kick + tamb       32 steps   70 B

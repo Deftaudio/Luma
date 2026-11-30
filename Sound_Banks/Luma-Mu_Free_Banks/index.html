@@ -1,0 +1,583 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luma-Mu Free Banks</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1c1a;--muted:#6b675f;--line:#e4e0d8;--card:#fff;--accent:#b5542b;--chip:#f1ede6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17161a;--fg:#ecebe8;--muted:#a19d96;--line:#2f2d33;--card:#1f1e23;--accent:#e58a5c;--chip:#2a2930}}
+:root[data-theme="dark"]{--bg:#17161a;--fg:#ecebe8;--muted:#a19d96;--line:#2f2d33;--card:#1f1e23;--accent:#e58a5c;--chip:#2a2930}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{font-size:17px;margin:0;flex:1 1 auto}
+header input{flex:1 1 240px;max-width:400px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+main{max-width:1060px;margin:0 auto;padding:16px}
+.intro{color:var(--muted);max-width:780px}
+h2{font-size:21px;margin:34px 0 4px;padding-top:6px;border-top:2px solid var(--fg)}h2+p{color:var(--muted);margin-top:0}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:5px 8px;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.layout{max-width:420px}
+.bank{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0;scroll-margin-top:70px}
+.bank h3{margin:0 0 6px;font-size:19px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.bank h3 .num{color:var(--accent);min-width:2.2em}
+.dl{display:inline-block;padding:5px 12px;border-radius:8px;background:var(--accent);color:#fff;font-weight:600;font-size:14px}.dl:hover{text-decoration:none;opacity:.9}
+.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:10px 0}
+.slots div{background:var(--chip);border-radius:8px;padding:6px 8px;font-size:13px;overflow-wrap:anywhere}.slots b{display:block;font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase}
+.about{color:var(--muted);font-size:14px;margin:6px 0 0}
+.note{font-size:13px;color:var(--muted)}
+.top{font-size:13px;float:right}.hidden{display:none}.tw{overflow-x:auto}
+code{background:var(--chip);padding:1px 5px;border-radius:5px;font-size:13px}
+@media (max-width:640px){.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<header><h1>Luma-Mu Free Banks · 85 images</h1><input id="q" type="search" placeholder="Search banks and sounds…" aria-label="Search banks and sounds"></header>
+<main id="top">
+<p class="intro">Sample images for the Luma-Mu, made from the Luma-1 Free Banks kits (the bank numbers match). Each file is one 128 KiB bank: 8 slots, 16 KB of 8-bit uLaw each. Drag it onto the Luma-Mu editor in luma.tools, or write it to a PicoROM. Click a bank in the list to see its sounds; the button downloads the image.</p>
+<p class="intro">Every image has the same layout, so trigger cables never move. The Luma-1's shaker and tambourine are left out. The hi-hat, a loop on the Luma-1, is one hit at the decay the bank was written for. Sounds are resampled to the Mu's 12,908 Hz (pitch knob at noon), so they play at their original pitch; anything above about 6.4 kHz can't be reproduced, so hats sound darker than on the Luma-1. Sounds longer than a slot (1.27 s) are cut with a 30 ms fade.</p>
+<div class="tw"><table class="layout"><thead><tr><th>Slot</th><th>Sound</th><th>Luma-1 voice</th></tr></thead><tbody>
+<tr><td class="n">SLOT 0</td><td>kick</td><td>BASS</td></tr><tr><td class="n">SLOT 1</td><td>snare</td><td>SNARE</td></tr><tr><td class="n">SLOT 2</td><td>hi-hat</td><td>HIHAT</td></tr><tr><td class="n">SLOT 3</td><td>clap</td><td>CLAPS</td></tr><tr><td class="n">SLOT 4</td><td>tom</td><td>TOM</td></tr><tr><td class="n">SLOT 5</td><td>conga</td><td>CONGA</td></tr><tr><td class="n">SLOT 6</td><td>cowbell</td><td>COWBELL</td></tr><tr><td class="n">SLOT 7</td><td>rim</td><td>RIMSHOT</td></tr></tbody></table></div>
+<h2>Banks</h2>
+<h3 style="margin:18px 0 4px;font-size:15px">Native-era classics</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="10"><td class="n">10</td><td><a href="#mu-10">80s Synth-Pop</a></td><td><a href="10_synthpop_mu.bin" download><code>10_synthpop_mu.bin</code></a></td></tr>
+<tr data-bank="11"><td class="n">11</td><td><a href="#mu-11">Minneapolis Sound</a></td><td><a href="11_minneapolis_mu.bin" download><code>11_minneapolis_mu.bin</code></a></td></tr>
+<tr data-bank="12"><td class="n">12</td><td><a href="#mu-12">Early Electro / Electro-Funk</a></td><td><a href="12_electro_mu.bin" download><code>12_electro_mu.bin</code></a></td></tr>
+<tr data-bank="13"><td class="n">13</td><td><a href="#mu-13">Elektro2</a></td><td><a href="13_elektro2_mu.bin" download><code>13_elektro2_mu.bin</code></a></td></tr>
+<tr data-bank="14"><td class="n">14</td><td><a href="#mu-14">Boogie / Post-Disco</a></td><td><a href="14_boogie_mu.bin" download><code>14_boogie_mu.bin</code></a></td></tr>
+<tr data-bank="15"><td class="n">15</td><td><a href="#mu-15">New Jack Swing</a></td><td><a href="15_newjack_mu.bin" download><code>15_newjack_mu.bin</code></a></td></tr>
+<tr data-bank="16"><td class="n">16</td><td><a href="#mu-16">Italo Disco</a></td><td><a href="16_italo_mu.bin" download><code>16_italo_mu.bin</code></a></td></tr>
+<tr data-bank="17"><td class="n">17</td><td><a href="#mu-17">Freestyle / Latin Freestyle</a></td><td><a href="17_freestyle_mu.bin" download><code>17_freestyle_mu.bin</code></a></td></tr>
+<tr data-bank="18"><td class="n">18</td><td><a href="#mu-18">Sophisti-Pop / Yacht Rock</a></td><td><a href="18_sophistipop_mu.bin" download><code>18_sophistipop_mu.bin</code></a></td></tr>
+<tr data-bank="19"><td class="n">19</td><td><a href="#mu-19">80s Power Ballad</a></td><td><a href="19_powerballad_mu.bin" download><code>19_powerballad_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">Hip-hop lineage</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="20"><td class="n">20</td><td><a href="#mu-20">Golden Age Boom Bap</a></td><td><a href="20_boombap_mu.bin" download><code>20_boombap_mu.bin</code></a></td></tr>
+<tr data-bank="21"><td class="n">21</td><td><a href="#mu-21">Old School / Electro Rap (1982–86)</a></td><td><a href="21_oldschool_mu.bin" download><code>21_oldschool_mu.bin</code></a></td></tr>
+<tr data-bank="22"><td class="n">22</td><td><a href="#mu-22">West Coast G-Funk</a></td><td><a href="22_gfunk_mu.bin" download><code>22_gfunk_mu.bin</code></a></td></tr>
+<tr data-bank="23"><td class="n">23</td><td><a href="#mu-23">Lo-Fi Hip-Hop</a></td><td><a href="23_lofi_mu.bin" download><code>23_lofi_mu.bin</code></a></td></tr>
+<tr data-bank="24"><td class="n">24</td><td><a href="#mu-24">Dilla-Style / Off-Grid</a></td><td><a href="24_dilla_mu.bin" download><code>24_dilla_mu.bin</code></a></td></tr>
+<tr data-bank="25"><td class="n">25</td><td><a href="#mu-25">Memphis Phonk</a></td><td><a href="25_phonk_mu.bin" download><code>25_phonk_mu.bin</code></a></td></tr>
+<tr data-bank="26"><td class="n">26</td><td><a href="#mu-26">Trap (8-bit take)</a></td><td><a href="26_trap_mu.bin" download><code>26_trap_mu.bin</code></a></td></tr>
+<tr data-bank="27"><td class="n">27</td><td><a href="#mu-27">Drill (UK/NY)</a></td><td><a href="27_drill_mu.bin" download><code>27_drill_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">House &amp; techno</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="28"><td class="n">28</td><td><a href="#mu-28">Chicago House</a></td><td><a href="28_chicago_mu.bin" download><code>28_chicago_mu.bin</code></a></td></tr>
+<tr data-bank="29"><td class="n">29</td><td><a href="#mu-29">Detroit Techno</a></td><td><a href="29_detroit_mu.bin" download><code>29_detroit_mu.bin</code></a></td></tr>
+<tr data-bank="30"><td class="n">30</td><td><a href="#mu-30">Acid House</a></td><td><a href="30_acid_mu.bin" download><code>30_acid_mu.bin</code></a></td></tr>
+<tr data-bank="31"><td class="n">31</td><td><a href="#mu-31">Acid Kit</a></td><td><a href="31_acidkit_mu.bin" download><code>31_acidkit_mu.bin</code></a></td></tr>
+<tr data-bank="32"><td class="n">32</td><td><a href="#mu-32">Deep House</a></td><td><a href="32_deephouse_mu.bin" download><code>32_deephouse_mu.bin</code></a></td></tr>
+<tr data-bank="33"><td class="n">33</td><td><a href="#mu-33">Garage House / NY Garage</a></td><td><a href="33_garage_mu.bin" download><code>33_garage_mu.bin</code></a></td></tr>
+<tr data-bank="34"><td class="n">34</td><td><a href="#mu-34">Ghetto House / Juke</a></td><td><a href="34_juke_mu.bin" download><code>34_juke_mu.bin</code></a></td></tr>
+<tr data-bank="35"><td class="n">35</td><td><a href="#mu-35">Footwork</a></td><td><a href="35_footwork_mu.bin" download><code>35_footwork_mu.bin</code></a></td></tr>
+<tr data-bank="36"><td class="n">36</td><td><a href="#mu-36">Minimal / Microhouse</a></td><td><a href="36_minimal_mu.bin" download><code>36_minimal_mu.bin</code></a></td></tr>
+<tr data-bank="37"><td class="n">37</td><td><a href="#mu-37">EBM / Industrial Techno</a></td><td><a href="37_ebm_mu.bin" download><code>37_ebm_mu.bin</code></a></td></tr>
+<tr data-bank="38"><td class="n">38</td><td><a href="#mu-38">Lo-Fi House</a></td><td><a href="38_lofihouse_mu.bin" download><code>38_lofihouse_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">UK bass family</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="39"><td class="n">39</td><td><a href="#mu-39">UK Garage / 2-Step</a></td><td><a href="39_ukgarage_mu.bin" download><code>39_ukgarage_mu.bin</code></a></td></tr>
+<tr data-bank="40"><td class="n">40</td><td><a href="#mu-40">Speed Garage</a></td><td><a href="40_speedgarage_mu.bin" download><code>40_speedgarage_mu.bin</code></a></td></tr>
+<tr data-bank="41"><td class="n">41</td><td><a href="#mu-41">Dubstep (early, 2005-era)</a></td><td><a href="41_dubstep_mu.bin" download><code>41_dubstep_mu.bin</code></a></td></tr>
+<tr data-bank="42"><td class="n">42</td><td><a href="#mu-42">Grime</a></td><td><a href="42_grime_mu.bin" download><code>42_grime_mu.bin</code></a></td></tr>
+<tr data-bank="43"><td class="n">43</td><td><a href="#mu-43">UK Funky</a></td><td><a href="43_ukfunky_mu.bin" download><code>43_ukfunky_mu.bin</code></a></td></tr>
+<tr data-bank="44"><td class="n">44</td><td><a href="#mu-44">Drum &amp; Bass (Liquid / Neurofunk / Halftime)</a></td><td><a href="44_dnb_mu.bin" download><code>44_dnb_mu.bin</code></a></td></tr>
+<tr data-bank="45"><td class="n">45</td><td><a href="#mu-45">Jungle</a></td><td><a href="45_jungle_mu.bin" download><code>45_jungle_mu.bin</code></a></td></tr>
+<tr data-bank="46"><td class="n">46</td><td><a href="#mu-46">Breakcore</a></td><td><a href="46_breakcore_mu.bin" download><code>46_breakcore_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">World &amp; groove-based</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="47"><td class="n">47</td><td><a href="#mu-47">Afrobeat</a></td><td><a href="47_afrobeat_mu.bin" download><code>47_afrobeat_mu.bin</code></a></td></tr>
+<tr data-bank="48"><td class="n">48</td><td><a href="#mu-48">Afrobeats / Amapiano</a></td><td><a href="48_amapiano_mu.bin" download><code>48_amapiano_mu.bin</code></a></td></tr>
+<tr data-bank="49"><td class="n">49</td><td><a href="#mu-49">Baile Funk / Funk Carioca</a></td><td><a href="49_bailefunk_mu.bin" download><code>49_bailefunk_mu.bin</code></a></td></tr>
+<tr data-bank="50"><td class="n">50</td><td><a href="#mu-50">Reggaeton / Dembow</a></td><td><a href="50_reggaeton_mu.bin" download><code>50_reggaeton_mu.bin</code></a></td></tr>
+<tr data-bank="51"><td class="n">51</td><td><a href="#mu-51">Dancehall (digital, mid-80s)</a></td><td><a href="51_dancehall_mu.bin" download><code>51_dancehall_mu.bin</code></a></td></tr>
+<tr data-bank="52"><td class="n">52</td><td><a href="#mu-52">Dub / Roots Reggae</a></td><td><a href="52_dub_mu.bin" download><code>52_dub_mu.bin</code></a></td></tr>
+<tr data-bank="53"><td class="n">53</td><td><a href="#mu-53">Latin / Salsa Programming</a></td><td><a href="53_salsa_mu.bin" download><code>53_salsa_mu.bin</code></a></td></tr>
+<tr data-bank="54"><td class="n">54</td><td><a href="#mu-54">Bossa Nova / Samba Machine</a></td><td><a href="54_bossa_mu.bin" download><code>54_bossa_mu.bin</code></a></td></tr>
+<tr data-bank="55"><td class="n">55</td><td><a href="#mu-55">Cumbia / Digital Cumbia</a></td><td><a href="55_cumbia_mu.bin" download><code>55_cumbia_mu.bin</code></a></td></tr>
+<tr data-bank="56"><td class="n">56</td><td><a href="#mu-56">Kuduro / Gqom</a></td><td><a href="56_kuduro_mu.bin" download><code>56_kuduro_mu.bin</code></a></td></tr>
+<tr data-bank="57"><td class="n">57</td><td><a href="#mu-57">Middle Eastern Grooves</a></td><td><a href="57_middleeast_mu.bin" download><code>57_middleeast_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">Funk, soul &amp; R&amp;B</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="58"><td class="n">58</td><td><a href="#mu-58">Funk Drum Machine</a></td><td><a href="58_funk_mu.bin" download><code>58_funk_mu.bin</code></a></td></tr>
+<tr data-bank="59"><td class="n">59</td><td><a href="#mu-59">80s Quiet Storm R&amp;B</a></td><td><a href="59_quietstorm_mu.bin" download><code>59_quietstorm_mu.bin</code></a></td></tr>
+<tr data-bank="60"><td class="n">60</td><td><a href="#mu-60">90s R&amp;B / Swingbeat</a></td><td><a href="60_swingbeat_mu.bin" download><code>60_swingbeat_mu.bin</code></a></td></tr>
+<tr data-bank="61"><td class="n">61</td><td><a href="#mu-61">Neo-Soul</a></td><td><a href="61_neosoul_mu.bin" download><code>61_neosoul_mu.bin</code></a></td></tr>
+<tr data-bank="62"><td class="n">62</td><td><a href="#mu-62">Disco</a></td><td><a href="62_disco_mu.bin" download><code>62_disco_mu.bin</code></a></td></tr>
+<tr data-bank="63"><td class="n">63</td><td><a href="#mu-63">Gospel Chops</a></td><td><a href="63_gospel_mu.bin" download><code>63_gospel_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">Rock, wave &amp; alternative</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="64"><td class="n">64</td><td><a href="#mu-64">Post-Punk / Darkwave</a></td><td><a href="64_postpunk_mu.bin" download><code>64_postpunk_mu.bin</code></a></td></tr>
+<tr data-bank="65"><td class="n">65</td><td><a href="#mu-65">Goth Rock (drum machine)</a></td><td><a href="65_gothrock_mu.bin" download><code>65_gothrock_mu.bin</code></a></td></tr>
+<tr data-bank="66"><td class="n">66</td><td><a href="#mu-66">New Wave</a></td><td><a href="66_newwave_mu.bin" download><code>66_newwave_mu.bin</code></a></td></tr>
+<tr data-bank="67"><td class="n">67</td><td><a href="#mu-67">Coldwave / Minimal Wave</a></td><td><a href="67_coldwave_mu.bin" download><code>67_coldwave_mu.bin</code></a></td></tr>
+<tr data-bank="68"><td class="n">68</td><td><a href="#mu-68">Industrial (early)</a></td><td><a href="68_industrial_mu.bin" download><code>68_industrial_mu.bin</code></a></td></tr>
+<tr data-bank="69"><td class="n">69</td><td><a href="#mu-69">Shoegaze / Dream Pop</a></td><td><a href="69_shoegaze_mu.bin" download><code>69_shoegaze_mu.bin</code></a></td></tr>
+<tr data-bank="70"><td class="n">70</td><td><a href="#mu-70">Krautrock / Motorik</a></td><td><a href="70_motorik_mu.bin" download><code>70_motorik_mu.bin</code></a></td></tr>
+<tr data-bank="71"><td class="n">71</td><td><a href="#mu-71">Indie Bedroom Pop</a></td><td><a href="71_bedroompop_mu.bin" download><code>71_bedroompop_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">Modern retro &amp; internet genres</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="72"><td class="n">72</td><td><a href="#mu-72">Synthwave / Outrun</a></td><td><a href="72_synthwave_mu.bin" download><code>72_synthwave_mu.bin</code></a></td></tr>
+<tr data-bank="73"><td class="n">73</td><td><a href="#mu-73">Vaporwave</a></td><td><a href="73_vaporwave_mu.bin" download><code>73_vaporwave_mu.bin</code></a></td></tr>
+<tr data-bank="74"><td class="n">74</td><td><a href="#mu-74">Darksynth</a></td><td><a href="74_darksynth_mu.bin" download><code>74_darksynth_mu.bin</code></a></td></tr>
+<tr data-bank="75"><td class="n">75</td><td><a href="#mu-75">City Pop</a></td><td><a href="75_citypop_mu.bin" download><code>75_citypop_mu.bin</code></a></td></tr>
+<tr data-bank="76"><td class="n">76</td><td><a href="#mu-76">Chillwave</a></td><td><a href="76_chillwave_mu.bin" download><code>76_chillwave_mu.bin</code></a></td></tr>
+<tr data-bank="77"><td class="n">77</td><td><a href="#mu-77">Hyperpop</a></td><td><a href="77_hyperpop_mu.bin" download><code>77_hyperpop_mu.bin</code></a></td></tr>
+<tr data-bank="78"><td class="n">78</td><td><a href="#mu-78">Future Funk</a></td><td><a href="78_futurefunk_mu.bin" download><code>78_futurefunk_mu.bin</code></a></td></tr>
+<tr data-bank="79"><td class="n">79</td><td><a href="#mu-79">Chiptune / 8-bit Game Music</a></td><td><a href="79_chiptune_mu.bin" download><code>79_chiptune_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">Experimental &amp; sound design</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="80"><td class="n">80</td><td><a href="#mu-80">IDM</a></td><td><a href="80_idm_mu.bin" download><code>80_idm_mu.bin</code></a></td></tr>
+<tr data-bank="81"><td class="n">81</td><td><a href="#mu-81">Glitch</a></td><td><a href="81_glitch_mu.bin" download><code>81_glitch_mu.bin</code></a></td></tr>
+<tr data-bank="82"><td class="n">82</td><td><a href="#mu-82">Crunch Breaks</a></td><td><a href="82_crunchbreaks_mu.bin" download><code>82_crunchbreaks_mu.bin</code></a></td></tr>
+<tr data-bank="83"><td class="n">83</td><td><a href="#mu-83">Polyrhythm / Odd Meter</a></td><td><a href="83_oddmeter_mu.bin" download><code>83_oddmeter_mu.bin</code></a></td></tr>
+<tr data-bank="84"><td class="n">84</td><td><a href="#mu-84">Musique Concrète Kit</a></td><td><a href="84_concrete_mu.bin" download><code>84_concrete_mu.bin</code></a></td></tr>
+<tr data-bank="85"><td class="n">85</td><td><a href="#mu-85">Circuit-Bent / Broken Machine</a></td><td><a href="85_circuitbent_mu.bin" download><code>85_circuitbent_mu.bin</code></a></td></tr>
+<tr data-bank="86"><td class="n">86</td><td><a href="#mu-86">Ambient Percussion</a></td><td><a href="86_ambient_mu.bin" download><code>86_ambient_mu.bin</code></a></td></tr>
+<tr data-bank="87"><td class="n">87</td><td><a href="#mu-87">Metallic / Junk Percussion</a></td><td><a href="87_junk_mu.bin" download><code>87_junk_mu.bin</code></a></td></tr>
+<tr data-bank="88"><td class="n">88</td><td><a href="#mu-88">Body Percussion / Beatbox</a></td><td><a href="88_beatbox_mu.bin" download><code>88_beatbox_mu.bin</code></a></td></tr>
+<tr data-bank="89"><td class="n">89</td><td><a href="#mu-89">Orchestral Percussion</a></td><td><a href="89_orchestral_mu.bin" download><code>89_orchestral_mu.bin</code></a></td></tr>
+<tr data-bank="90"><td class="n">90</td><td><a href="#mu-90">Tape-Saturated / Cassette Kit</a></td><td><a href="90_tape_mu.bin" download><code>90_tape_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h3 style="margin:18px 0 4px;font-size:15px">Utility banks</h3><div class="tw"><table><thead><tr><th>Bank</th><th>Title</th><th>Download</th></tr></thead><tbody>
+<tr data-bank="91"><td class="n">91</td><td><a href="#mu-91">Fills &amp; Transitions Library</a></td><td><a href="91_fills_mu.bin" download><code>91_fills_mu.bin</code></a></td></tr>
+<tr data-bank="92"><td class="n">92</td><td><a href="#mu-92">Intros / Outros / Breakdowns</a></td><td><a href="92_arrange_mu.bin" download><code>92_arrange_mu.bin</code></a></td></tr>
+<tr data-bank="93"><td class="n">93</td><td><a href="#mu-93">Click &amp; Metronome Kit</a></td><td><a href="93_click_mu.bin" download><code>93_click_mu.bin</code></a></td></tr>
+<tr data-bank="94"><td class="n">94</td><td><a href="#mu-94">Percussion-Only Layers</a></td><td><a href="94_perclayers_mu.bin" download><code>94_perclayers_mu.bin</code></a></td></tr>
+</tbody></table></div>
+<h2>Native-era classics</h2><p>Where the Luma-1 shines: early-to-mid-80s drum-machine pop and dance.</p>
+<section class="bank" id="mu-10" data-bank="10"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">10</span>80s Synth-Pop <a class="dl" href="10_synthpop_mu.bin" download>Download 10_synthpop_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>kick</div><div><b>Slot 1 · snare</b>gated-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>tight-clap</div><div><b>Slot 4 · tom</b>synth-tom</div><div><b>Slot 5 · conga</b>syndrum</div><div><b>Slot 6 · cowbell</b>gated-crash</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 220 ms</p>
+<p class="about">Gated snares, tight claps and 16th cabasa over straight 4/4: the drum-machine pop of the early-to-mid 80s, written from scratch. Grooves come in verse, ghosted, fill, chorus and breakdown versions; fills are tom runs into the chorus, gated rolls and syn-drum drops.</p></section>
+<section class="bank" id="mu-11" data-bank="11"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">11</span>Minneapolis Sound <a class="dl" href="11_minneapolis_mu.bin" download>Download 11_minneapolis_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>dry-kick</div><div><b>Slot 1 · snare</b>low-snare</div><div><b>Slot 2 · hi-hat</b>dry-hat</div><div><b>Slot 3 · clap</b>sharp-clap</div><div><b>Slot 4 · tom</b>dry-tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 160 ms</p>
+<p class="about">Dry, punchy and sparse, after the early-80s Minneapolis funk-pop sound (written fresh, not copied): a tuned-down snare doubled by sharp claps, off-beat hats and lots of space. Grooves lean on micro-timing — late snares, pushed hats — and the kick often plays the bass line.</p></section>
+<section class="bank" id="mu-12" data-bank="12"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">12</span>Early Electro / Electro-Funk <a class="dl" href="12_electro_mu.bin" download>Download 12_electro_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>boom-kick</div><div><b>Slot 1 · snare</b>snappy-snare</div><div><b>Slot 2 · hi-hat</b>tick-hat</div><div><b>Slot 3 · clap</b>stack-clap</div><div><b>Slot 4 · tom</b>zap-tom</div><div><b>Slot 5 · conga</b>e-conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 120 ms</p>
+<p class="about">Hard kicks, clap stacks and cowbell: syncopated 16th kick patterns in the style of early-80s electro (all written fresh). Grooves use flammed clap stacks, 32nd ratchets, a 3-3-2 cowbell, zap toms and electronic congas.</p></section>
+<section class="bank" id="mu-13" data-bank="13"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">13</span>Elektro2 <a class="dl" href="13_elektro2_mu.bin" download>Download 13_elektro2_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>Electro Kick</div><div><b>Slot 1 · snare</b>Electro Snare</div><div><b>Slot 2 · hi-hat</b>Electro Hat</div><div><b>Slot 3 · clap</b>Electro Clap</div><div><b>Slot 4 · tom</b>Zap Tom</div><div><b>Slot 5 · conga</b>Zap Conga</div><div><b>Slot 6 · cowbell</b>Electro Bell 2</div><div><b>Slot 7 · rim</b>Electro Rim</div></div>
+<p class="note">Hi-hat decay 90 ms · kick trimmed to 1.27 s</p>
+<p class="about">A user-contributed electro kit and its 29 original patterns (slots 00–28, kept exactly as programmed), expanded to 100: each of the seven original grooves (Bell Groove, Conga Groove, Breakbeat, Rim Groove, Rim &amp; Conga, Minimal, Dirt Layer) gets two-bar versions, a ghost-note version, snare and zap-tom edits, the original dirt-layer doubling, a 3-3-2 bell lead, a kick drop, a break-in and 32nd hats. The kit's own playback settings come with it (126 BPM, hi-hat decay 90 ms, the bell pitched up).</p></section>
+<section class="bank" id="mu-14" data-bank="14"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">14</span>Boogie / Post-Disco <a class="dl" href="14_boogie_mu.bin" download>Download 14_boogie_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>warm-kick</div><div><b>Slot 1 · snare</b>bright-snare</div><div><b>Slot 2 · hi-hat</b>open-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 320 ms</p>
+<p class="about">Warm kick, open hats and congas with a laid-back swing: early-80s boogie and post-disco (written fresh). Most grooves swing their 16ths at 58% (tambourine, cabasa, congas, hats) against a straight kick and snare; the snare often sits behind the beat.</p></section>
+<section class="bank" id="mu-15" data-bank="15"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">15</span>New Jack Swing <a class="dl" href="15_newjack_mu.bin" download>Download 15_newjack_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punch-kick</div><div><b>Slot 1 · snare</b>snare-clap</div><div><b>Slot 2 · hi-hat</b>crisp-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>timbale</div><div><b>Slot 6 · cowbell</b>chirp</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 140 ms</p>
+<p class="about">Heavily swung 16ths (62–66%) on the kick, hats and percussion against a layered snare + clap backbeat, with the signature busy kick runs: 32nd doubles, triplet ratchets and stutters. Written fresh in the late-80s / early-90s style.</p></section>
+<section class="bank" id="mu-16" data-bank="16"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">16</span>Italo Disco <a class="dl" href="16_italo_mu.bin" download>Download 16_italo_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>thump-kick</div><div><b>Slot 1 · snare</b>clap-snare</div><div><b>Slot 2 · hi-hat</b>bright-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>swept-tom</div><div><b>Slot 5 · conga</b>zap</div><div><b>Slot 6 · cowbell</b>crash</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 300 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">Four-on-the-floor kick, off-beat open hats and claps, with synth-tom rolls on the fill bars and syn-perc zaps: the mid-80s Euro dance sound, written fresh. Fills use ratcheted tom runs, 32nd snare rolls and crash stops.</p></section>
+<section class="bank" id="mu-17" data-bank="17"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">17</span>Freestyle / Latin Freestyle <a class="dl" href="17_freestyle_mu.bin" download>Download 17_freestyle_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>electro-kick</div><div><b>Slot 1 · snare</b>tight-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>timbale</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>timbale-rim</div></div>
+<p class="note">Hi-hat decay 150 ms</p>
+<p class="about">Electro beats with Latin percussion: timbales (TOM slot) and congas trade fills, the cowbell plays clave, and the snare stutters in 32nds, triplets and buzzes. Written fresh in the mid-to-late 80s freestyle style.</p></section>
+<section class="bank" id="mu-18" data-bank="18"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">18</span>Sophisti-Pop / Yacht Rock <a class="dl" href="18_sophistipop_mu.bin" download>Download 18_sophistipop_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>soft-kick</div><div><b>Slot 1 · snare</b>brush</div><div><b>Slot 2 · hi-hat</b>soft-hat</div><div><b>Slot 3 · clap</b>finger-snap</div><div><b>Slot 4 · tom</b>soft-tom</div><div><b>Slot 5 · conga</b>bongo</div><div><b>Slot 6 · cowbell</b>triangle</div><div><b>Slot 7 · rim</b>rim-click</div></div>
+<p class="note">Hi-hat decay 200 ms</p>
+<p class="about">Smooth mid-tempo grooves played softly: rim clicks, 16th shaker, brushed-sounding snare swirls, finger snaps, bongos and a triangle, with a light 54% swing. Written fresh in the style of mid-80s sophisti-pop and late-70s/80s yacht rock.</p></section>
+<section class="bank" id="mu-19" data-bank="19"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">19</span>80s Power Ballad <a class="dl" href="19_powerballad_mu.bin" download>Download 19_powerballad_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>big-kick</div><div><b>Slot 1 · snare</b>huge-gated-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>gated-clap</div><div><b>Slot 4 · tom</b>rack-tom</div><div><b>Slot 5 · conga</b>floor-tom</div><div><b>Slot 6 · cowbell</b>crash</div><div><b>Slot 7 · rim</b>cross-stick</div></div>
+<p class="note">Hi-hat decay 260 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">A huge gated snare, big tom fills across four drums (rack toms in the TOM slot, floor toms in the CONGA slot) and crashes, in slow 6/8 and 4/4. 6/8 patterns are 24 steps (two bars of 12 sixteenths). Written fresh in the style of mid-to-late-80s rock ballads.</p></section>
+<h2>Hip-hop lineage</h2><p>From old-school electro rap to drill.</p>
+<section class="bank" id="mu-20" data-bank="20"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">20</span>Golden Age Boom Bap <a class="dl" href="20_boombap_mu.bin" download>Download 20_boombap_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>dusty-kick</div><div><b>Slot 1 · snare</b>crunchy-snare</div><div><b>Slot 2 · hi-hat</b>gritty-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>low-tom</div><div><b>Slot 5 · conga</b>bongo</div><div><b>Slot 6 · cowbell</b>scratch</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 170 ms</p>
+<p class="about">Dusty, bit-crushed hits and swung 16ths (58–62%), after late-80s / early-90s sampler hip-hop (written fresh). Kick patterns shift around a heavy 2-and-4 snare that often drags behind the beat; shaker, tambourine and bongos fill in like chopped breaks, and scratches mark the turnarounds.</p></section>
+<section class="bank" id="mu-21" data-bank="21"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">21</span>Old School / Electro Rap (1982–86) <a class="dl" href="21_oldschool_mu.bin" download>Download 21_oldschool_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punch-kick</div><div><b>Slot 1 · snare</b>crisp-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>big-clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 200 ms</p>
+<p class="about">Early drum-machine rap, written fresh: the straight, programmed patterns of the 808-era records played on Linn-style sounds — punchy kick, crisp snare and claps. Claps call and answer the snare, toms and cowbell mark the bar ends, and the snare rolls are machine-tight 32nds and 64ths.</p></section>
+<section class="bank" id="mu-22" data-bank="22"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">22</span>West Coast G-Funk <a class="dl" href="22_gfunk_mu.bin" download>Download 22_gfunk_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>round-kick</div><div><b>Slot 1 · snare</b>soft-snare</div><div><b>Slot 2 · hi-hat</b>smooth-hat</div><div><b>Slot 3 · clap</b>wide-clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>high-tick</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 220 ms</p>
+<p class="about">Laid-back swing (58–62%) with a clap on 2 and 4 and a swung 16th shaker on almost everything, after early-90s West Coast G-funk (written fresh). Kicks roll with the bass line, claps and snares sit behind the beat, and congas, rims and tambourine add the bounce.</p></section>
+<section class="bank" id="mu-23" data-bank="23"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">23</span>Lo-Fi Hip-Hop <a class="dl" href="23_lofi_mu.bin" download>Download 23_lofi_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>soft-kick</div><div><b>Slot 1 · snare</b>dull-snare</div><div><b>Slot 2 · hi-hat</b>dark-hat</div><div><b>Slot 3 · clap</b>snap-clap</div><div><b>Slot 4 · tom</b>detuned-tom</div><div><b>Slot 5 · conga</b>bongo</div><div><b>Slot 6 · cowbell</b>soft-bell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 150 ms</p>
+<p class="about">Wobbly, detuned and filtered hits with drunk timing: swing at 58–62% plus hits pushed a few ticks late or early, so the beat sways like a worn tape (written fresh). Snares sit softly behind the beat, rims and brush-like shakers replace the backbeat in places, and the kit is low-passed, detuned and saturated.</p></section>
+<section class="bank" id="mu-24" data-bank="24"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">24</span>Dilla-Style / Off-Grid <a class="dl" href="24_dilla_mu.bin" download>Download 24_dilla_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>thick-kick</div><div><b>Slot 1 · snare</b>crunchy-snare</div><div><b>Slot 2 · hi-hat</b>dark-hat</div><div><b>Slot 3 · clap</b>soft-clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>bongo</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 160 ms</p>
+<p class="about">Unquantised feel on a step sequencer, written fresh in the style of late-90s off-grid beatmaking: the Luma-1 places hits up to 5 ticks late or early (a tick is 1/12 of a 16th), so every snare drags behind the beat, the hats rush ahead and the kick wanders by a different amount each time. No LM-1 shuffle: the swing comes from those per-hit offsets.</p></section>
+<section class="bank" id="mu-25" data-bank="25"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">25</span>Memphis Phonk <a class="dl" href="25_phonk_mu.bin" download>Download 25_phonk_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>distorted-kick</div><div><b>Slot 1 · snare</b>dark-snare</div><div><b>Slot 2 · hi-hat</b>gritty-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>dark-808</div><div><b>Slot 5 · conga</b>cowbell-2</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 120 ms</p>
+<p class="about">Cowbell melodies, dark detuned 808 kicks and triplet hats, after 90s Memphis rap and modern phonk (written fresh). Half-time at 130–140 BPM: the snare lands on beat 3. The cowbell plays real three-note melodies — the COWBELL slot plus a second cowbell in the CONGA slot at its high and low pitch — and the TOM slot holds a long detuned 808 at two pitches.</p></section>
+<section class="bank" id="mu-26" data-bank="26"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">26</span>Trap (8-bit take) <a class="dl" href="26_trap_mu.bin" download>Download 26_trap_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>808-kick</div><div><b>Slot 1 · snare</b>crunchy-snare</div><div><b>Slot 2 · hi-hat</b>sizzle-hat</div><div><b>Slot 3 · clap</b>big-clap</div><div><b>Slot 4 · tom</b>long-808</div><div><b>Slot 5 · conga</b>glide-808</div><div><b>Slot 6 · cowbell</b>tick</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 110 ms · kick trimmed to 1.27 s</p>
+<p class="about">Trap drums on an 8-bit drum machine, written fresh: half-time at 140 BPM (clap + snare on beat 3), hats rolling in 32nds (ratchet x2), 16th triplets (x3), 64ths (x4) and 32nd triplets (x6), and long tuned-down 808s — straight in the TOM slot, gliding in the CONGA slot, each at two pitches. The lo-fi grit of the 8-bit samples sets it apart from the usual trap kits.</p></section>
+<section class="bank" id="mu-27" data-bank="27"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">27</span>Drill (UK/NY) <a class="dl" href="27_drill_mu.bin" download>Download 27_drill_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>tight-kick</div><div><b>Slot 1 · snare</b>sharp-snare</div><div><b>Slot 2 · hi-hat</b>crisp-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>808</div><div><b>Slot 5 · conga</b>slide-808</div><div><b>Slot 6 · cowbell</b>high-tick</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 100 ms</p>
+<p class="about">UK and NY drill, written fresh: about 142 BPM in half-time, with the distinctive off-beat snare — on beat 3, then pulled to the &quot;a&quot; of 2 or pushed to the &quot;e&quot; of 4 — hats skipping in 3-3-2 and triplet groups, and sliding 808s done with tuning: the TOM slot holds a straight 808 and the CONGA slot an 808 that glides down, each at a high and low pitch.</p></section>
+<h2>House &amp; techno</h2><p>Chicago, Detroit and what came after.</p>
+<section class="bank" id="mu-28" data-bank="28"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">28</span>Chicago House <a class="dl" href="28_chicago_mu.bin" download>Download 28_chicago_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>linn-kick</div><div><b>Slot 1 · snare</b>linn-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>linn-clap</div><div><b>Slot 4 · tom</b>linn-tom</div><div><b>Slot 5 · conga</b>linn-conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 280 ms</p>
+<p class="about">Jacking claps, swung hats and shaker over four-on-the-floor, after mid-80s Chicago house (written fresh) — built for the LinnDrum-style sound: claps jack in 16ths around the backbeat, hats and shakers swing at 58–62%, congas, cowbell and toms come and go.</p></section>
+<section class="bank" id="mu-29" data-bank="29"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">29</span>Detroit Techno <a class="dl" href="29_detroit_mu.bin" download>Download 29_detroit_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>tight-kick</div><div><b>Slot 1 · snare</b>thin-snare</div><div><b>Slot 2 · hi-hat</b>metal-hat</div><div><b>Slot 3 · clap</b>dry-clap</div><div><b>Slot 4 · tom</b>synth-tom</div><div><b>Slot 5 · conga</b>zap</div><div><b>Slot 6 · cowbell</b>ping</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 200 ms</p>
+<p class="about">Cold, minimal hits with syncopated rims and claps, after late-80s / early-90s Detroit techno (written fresh): a steady four-on-the-floor kick under rims in 3-3-2 lines, claps on unexpected 16ths, metallic pings and synth zaps — leaving room for strings and pads.</p></section>
+<section class="bank" id="mu-30" data-bank="30"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">30</span>Acid House <a class="dl" href="30_acid_mu.bin" download>Download 30_acid_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>hard-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>bright-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 300 ms</p>
+<p class="about">Punchy four-on-the-floor drums made to sit under a 303 bass line, after late-80s acid house (written fresh): a hard kick, claps on 2 and 4, open hats on the off-beats and very little in the low mids, so the squelch carries the track. Breakdowns drop the kick for 303 solos.</p></section>
+<section class="bank" id="mu-31" data-bank="31"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">31</span>Acid Kit <a class="dl" href="31_acidkit_mu.bin" download>Download 31_acidkit_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>909-style Kick</div><div><b>Slot 1 · snare</b>909-style Snare</div><div><b>Slot 2 · hi-hat</b>909-style Hat</div><div><b>Slot 3 · clap</b>909-style Clap</div><div><b>Slot 4 · tom</b>303 Squelch A1</div><div><b>Slot 5 · conga</b>303 Note A1</div><div><b>Slot 6 · cowbell</b>House Stab Am9</div><div><b>Slot 7 · rim</b>303 Accent A2</div></div>
+<p class="note">Hi-hat decay 80 ms</p>
+<p class="about">A user-contributed acid house kit and its 36 original patterns with their 8 chains (slots 00–35 and chains 1–8, kept exactly as programmed), expanded to 100: each of the eight original grooves (Squelch, Off-beat, Swung 16ths, Two-bar Line, Stab Groove, Ride Groove, Broken Kick, Acid Accent) gets a two-bar version, a snare build, a ghost-note version, the original house stab (or the groove without it), the ride added or taken out, a kick drop, a break-in and a 303 solo. The 303 is in the TOM (squelch), CONGA (note) and RIMSHOT (accent) slots, tuned to A. The kit's own playback settings come with it (124 BPM, hi-hat decay 80 ms, tom and conga pitches).</p></section>
+<section class="bank" id="mu-32" data-bank="32"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">32</span>Deep House <a class="dl" href="32_deephouse_mu.bin" download>Download 32_deephouse_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>soft-kick</div><div><b>Slot 1 · snare</b>soft-snare</div><div><b>Slot 2 · hi-hat</b>soft-hat</div><div><b>Slot 3 · clap</b>soft-clap</div><div><b>Slot 4 · tom</b>soft-tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 240 ms</p>
+<p class="about">Soft kick, rim-and-shaker grooves and gentle swing (54–58%), after late-80s / 90s deep house (written fresh): rims replace the snare, a swung shaker carries the time, congas and bongos walk between the beats, claps arrive softly and late.</p></section>
+<section class="bank" id="mu-33" data-bank="33"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">33</span>Garage House / NY Garage <a class="dl" href="33_garage_mu.bin" download>Download 33_garage_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>warm-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 260 ms</p>
+<p class="about">Shuffled hats (62–66%) and organ-friendly grooves, after late-80s / early-90s New York garage (written fresh): snare and clap together on 2 and 4, gospel claps, shuffled tambourine and shaker, skipping kicks, and gaps left for organ stabs and vocals.</p></section>
+<section class="bank" id="mu-34" data-bank="34"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">34</span>Ghetto House / Juke <a class="dl" href="34_juke_mu.bin" download>Download 34_juke_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>808-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>tight-hat</div><div><b>Slot 3 · clap</b>sharp-clap</div><div><b>Slot 4 · tom</b>808-tom</div><div><b>Slot 5 · conga</b>808-conga</div><div><b>Slot 6 · cowbell</b>808-cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 110 ms</p>
+<p class="about">Chicago ghetto house and juke at 160 BPM (written fresh): rapid 16th kick runs and dotted-8th kicks, claps chopped into 32nds, triplets and 64th bursts, cowbell and tom rattles, 8th hats. Raw, repetitive and made for dancing.</p></section>
+<section class="bank" id="mu-35" data-bank="35"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">35</span>Footwork <a class="dl" href="35_footwork_mu.bin" download>Download 35_footwork_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>808-boom</div><div><b>Slot 1 · snare</b>snappy-snare</div><div><b>Slot 2 · hi-hat</b>tight-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>808-tom</div><div><b>Slot 5 · conga</b>808-conga</div><div><b>Slot 6 · cowbell</b>808-cowbell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 100 ms</p>
+<p class="about">Chicago footwork at 160 BPM (written fresh): polyrhythmic kicks in dotted 8ths (3 against 4) and fives, snares in 16th triplets on a half-time beat 3, and stutters everywhere — 32nd kicks, 64th claps, 32nd-triplet hats and tom triplets.</p></section>
+<section class="bank" id="mu-36" data-bank="36"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">36</span>Minimal / Microhouse <a class="dl" href="36_minimal_mu.bin" download>Download 36_minimal_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>short-kick</div><div><b>Slot 1 · snare</b>short-snare</div><div><b>Slot 2 · hi-hat</b>tick-hat</div><div><b>Slot 3 · clap</b>short-clap</div><div><b>Slot 4 · tom</b>blip</div><div><b>Slot 5 · conga</b>wood-block</div><div><b>Slot 6 · cowbell</b>click</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 60 ms</p>
+<p class="about">Clicky percussion with the shortest sample tails possible, after 2000s minimal and microhouse (written fresh): a steady kick, clicks, rims and wood blocks placed a tick or two off the grid, light 54% swing, lots of space. Every kit sound is a few milliseconds of attack and almost no tail.</p></section>
+<section class="bank" id="mu-37" data-bank="37"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">37</span>EBM / Industrial Techno <a class="dl" href="37_ebm_mu.bin" download>Download 37_ebm_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>distorted-kick</div><div><b>Slot 1 · snare</b>gated-snare</div><div><b>Slot 2 · hi-hat</b>harsh-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>metal-tom</div><div><b>Slot 5 · conga</b>metal-hit</div><div><b>Slot 6 · cowbell</b>anvil</div><div><b>Slot 7 · rim</b>metal-rim</div></div>
+<p class="note">Hi-hat decay 120 ms</p>
+<p class="about">Electronic body music and industrial techno (written fresh): distorted kicks, gated snares, driving 8ths (kick or hats on every 8th), and metallic percussion — anvil clangs, metal hits at two pitches, iron toms, noise bursts and rim ticks.</p></section>
+<section class="bank" id="mu-38" data-bank="38"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">38</span>Lo-Fi House <a class="dl" href="38_lofihouse_mu.bin" download>Download 38_lofihouse_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>driven-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>dull-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 220 ms</p>
+<p class="about">Tape-warped, saturated house with a loose feel (written fresh, in the style of 2010s lo-fi house): four-on-the-floor under claps, hats and percussion that drift a few ticks early and late, 58% swing on the shakers and hats, and a kit that is detuned, low-passed and driven like a worn cassette.</p></section>
+<h2>UK bass family</h2><p>Garage, dubstep, grime, drum &amp; bass and jungle.</p>
+<section class="bank" id="mu-39" data-bank="39"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">39</span>UK Garage / 2-Step <a class="dl" href="39_ukgarage_mu.bin" download>Download 39_ukgarage_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punchy-kick</div><div><b>Slot 1 · snare</b>crisp-snare</div><div><b>Slot 2 · hi-hat</b>crisp-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>bongo</div><div><b>Slot 6 · cowbell</b>tick</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 140 ms</p>
+<p class="about">Late-90s UK garage and 2-step (written fresh): skippy kicks that skip beats 2 and 4, snare + clap on 2 and 4, hats and percussion shuffled hard (62–66%), and rimshots placed a tick or two off the grid — the swing comes from both.</p></section>
+<section class="bank" id="mu-40" data-bank="40"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">40</span>Speed Garage <a class="dl" href="40_speedgarage_mu.bin" download>Download 40_speedgarage_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>hard-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>open-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>zap</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 280 ms</p>
+<p class="about">Late-90s speed garage (written fresh): four-on-the-floor with heavy swing (66–70%) and rolling open hats — open on every off-beat and often on every &quot;a&quot; too — snare + clap on 2 and 4, tambourine and zaps, leaving the low end for a big bass line.</p></section>
+<section class="bank" id="mu-41" data-bank="41"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">41</span>Dubstep (early, 2005-era) <a class="dl" href="41_dubstep_mu.bin" download>Download 41_dubstep_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>deep-kick</div><div><b>Slot 1 · snare</b>big-snare</div><div><b>Slot 2 · hi-hat</b>dark-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>sub-hit</div><div><b>Slot 5 · conga</b>tabla-perc</div><div><b>Slot 6 · cowbell</b>metal-clank</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 120 ms</p>
+<p class="about">Early South London dubstep (written fresh): half-time at 140 BPM with the snare on beat 3, sparse percussion — rims, tabla-like hits, metal clanks, swung or triplet hats — and long gaps for the sub bass and wobble. Sub hits sit in the TOM slot.</p></section>
+<section class="bank" id="mu-42" data-bank="42"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">42</span>Grime <a class="dl" href="42_grime_mu.bin" download>Download 42_grime_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>hard-kick</div><div><b>Slot 1 · snare</b>sharp-snare</div><div><b>Slot 2 · hi-hat</b>square-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>square-tom</div><div><b>Slot 5 · conga</b>square-blip</div><div><b>Slot 6 · cowbell</b>gunshot</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 100 ms</p>
+<p class="about">Early-2000s London grime at 140 BPM (written fresh): stark, half-time patterns with the snare on 3 — or double-time on 2 and 4 — and square-wave sounds: square toms and blips that play little riffs at two pitches, gunshots and 8-bar space for MCs.</p></section>
+<section class="bank" id="mu-43" data-bank="43"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">43</span>UK Funky <a class="dl" href="43_ukfunky_mu.bin" download>Download 43_ukfunky_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punchy-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 200 ms</p>
+<p class="about">Late-2000s UK funky (written fresh): tribal percussion — congas, cowbell, toms, rims and shaker — over syncopated kicks that avoid the straight four-on-the-floor (1, the &quot;a&quot; of 1, the &quot;and&quot; of 2 …), claps on 2 and 4, a light 58% swing, with soca, afro and garage influences.</p></section>
+<section class="bank" id="mu-44" data-bank="44"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">44</span>Drum &amp; Bass (Liquid / Neurofunk / Halftime) <a class="dl" href="44_dnb_mu.bin" download>Download 44_dnb_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punch-kick</div><div><b>Slot 1 · snare</b>crack-snare</div><div><b>Slot 2 · hi-hat</b>crisp-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>bongo-perc</div><div><b>Slot 6 · cowbell</b>ride</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 110 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">Drum &amp; bass at 174 BPM built on programmed two-step patterns, not chopped breaks (written fresh). Grooves A–E are liquid (ride, ghost snares, soft hats), F–J neurofunk (tight, loud 16th hats, layered snare + clap, stutters) and K–O halftime (snare on 3 only); &quot;Switch&quot; moves from halftime to two-step.</p></section>
+<section class="bank" id="mu-45" data-bank="45"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">45</span>Jungle <a class="dl" href="45_jungle_mu.bin" download>Download 45_jungle_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>open-hat</div><div><b>Slot 3 · clap</b>snare-rimshot</div><div><b>Slot 4 · tom</b>high-tom</div><div><b>Slot 5 · conga</b>CGA_combined</div><div><b>Slot 6 · cowbell</b>crash</div><div><b>Slot 7 · rim</b>snare-cross-stick</div></div>
+<p class="note">Hi-hat decay 150 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">100 jungle beats and 8 chains on chopped breakbeat grids: two-bar breaks, chops and re-orders, ghost rolls, ride washes, bongo-driven rollers, 16th-hat rollers, ragga and liquid patterns, fills and stops. 5.8 KB of the 7 KB pattern memory, leaving 1,264 bytes free for recording on the machine. For a jungle sound, raise the SNARE and BASS pitch a little — breaks were sped up.</p></section>
+<section class="bank" id="mu-46" data-bank="46"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">46</span>Breakcore <a class="dl" href="46_breakcore_mu.bin" download>Download 46_breakcore_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>gabber-kick</div><div><b>Slot 1 · snare</b>crunchy-snare</div><div><b>Slot 2 · hi-hat</b>harsh-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 80 ms</p>
+<p class="about">Breakcore at 220 BPM, entirely programmed — no Amen and no chopped breaks (written fresh): gabber kicks, snare storms whose ratchets climb from 32nds to 12-stroke bursts, 64th kick rolls, stutter edits, sudden silences and halftime drops.</p></section>
+<h2>World &amp; groove-based</h2><p>Afro, Caribbean, Latin, Brazilian and Middle Eastern rhythms.</p>
+<section class="bank" id="mu-47" data-bank="47"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">47</span>Afrobeat <a class="dl" href="47_afrobeat_mu.bin" download>Download 47_afrobeat_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>dry-kick</div><div><b>Slot 1 · snare</b>tight-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>clave</div></div>
+<p class="note">Hi-hat decay 200 ms</p>
+<p class="about">Afrobeat in the style of 70s Lagos drumming (written fresh): hi-hats in polyrhythmic groups of three against the beat, a kick that avoids the obvious beats, constant ghost snares, and congas, shaker and a 12/8-style bell talking to each other, lightly swung (54%).</p></section>
+<section class="bank" id="mu-48" data-bank="48"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">48</span>Afrobeats / Amapiano <a class="dl" href="48_amapiano_mu.bin" download>Download 48_amapiano_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>soft-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>soft-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>log-drum</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 180 ms</p>
+<p class="about">South African amapiano and West African afrobeats (written fresh). Grooves A–H are amapiano — a soft four-on-the-floor, swung shakers (58–62%), rims and claps, and the log drum (a tuned, woody bass percussion in the TOM slot, at two pitches) playing bass lines. I–O are afrobeats — 3-3-2 kicks, rim backbeats, shakers and congas.</p></section>
+<section class="bank" id="mu-49" data-bank="49"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">49</span>Baile Funk / Funk Carioca <a class="dl" href="49_bailefunk_mu.bin" download>Download 49_bailefunk_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>boom-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>big-clap</div><div><b>Slot 4 · tom</b>tambor</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 150 ms</p>
+<p class="about">Rio funk (written fresh): the tamborzão — a 3-3-4-3-3 drum cell on kick and a low &quot;tambor&quot; — under heavy claps on 2 and 4 with doubles, triplets and 16th storms, plus the older electro-based &quot;Volt&quot; style and faster 150-style grooves.</p></section>
+<section class="bank" id="mu-50" data-bank="50"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">50</span>Reggaeton / Dembow <a class="dl" href="50_reggaeton_mu.bin" download>Download 50_reggaeton_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punch-kick</div><div><b>Slot 1 · snare</b>snappy-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>timbal</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 160 ms</p>
+<p class="about">Reggaeton (written fresh): the dembow — kick on every beat, snare on the &quot;a&quot; of 1, the &quot;and&quot; of 2, the &quot;a&quot; of 3 and the &quot;and&quot; of 4 — and its variations: clap and rim dembows, half and shifted dembows, timbal answers, perreo, trapeton, moombahton and Dominican-style patterns.</p></section>
+<section class="bank" id="mu-51" data-bank="51"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">51</span>Dancehall (digital, mid-80s) <a class="dl" href="51_dancehall_mu.bin" download>Download 51_dancehall_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>keyboard-kick</div><div><b>Slot 1 · snare</b>keyboard-snare</div><div><b>Slot 2 · hi-hat</b>keyboard-hat</div><div><b>Slot 3 · clap</b>keyboard-clap</div><div><b>Slot 4 · tom</b>pew-tom</div><div><b>Slot 5 · conga</b>keyboard-conga</div><div><b>Slot 6 · cowbell</b>keyboard-cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 120 ms</p>
+<p class="about">Digital dancehall in the style of the mid-80s home-keyboard riddims (written fresh): sparse, robotic patterns — straight 8th or 16th hats at one level, kick and snare in simple shapes, keyboard toms going &quot;pew&quot;, cowbell and conga presets — the kind of programmed drums the Luma-1 suits well.</p></section>
+<section class="bank" id="mu-52" data-bank="52"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">52</span>Dub / Roots Reggae <a class="dl" href="52_dub_mu.bin" download>Download 52_dub_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>deep-kick</div><div><b>Slot 1 · snare</b>tight-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>hand-drum</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>cross-stick</div></div>
+<p class="note">Hi-hat decay 220 ms</p>
+<p class="about">Roots reggae and dub (written fresh): one drop (kick and cross-stick on 3 only), rockers (kick on 1 and 3) and steppers (kick on every beat), with cross-sticks, rims and triplet-leaning swung hats (66%), nyabinghi-style hand drums, tom rolls and dub echoes — hits repeated softer and later.</p></section>
+<section class="bank" id="mu-53" data-bank="53"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">53</span>Latin / Salsa Programming <a class="dl" href="53_salsa_mu.bin" download>Download 53_salsa_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>soft-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>timbales</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>mambo-bell</div><div><b>Slot 7 · rim</b>clave</div></div>
+<p class="note">Hi-hat decay 150 ms</p>
+<p class="about">Salsa and Latin programming (written fresh, on traditional rhythms): every pattern is one clave cycle (two bars) — son clave 3-2 or 2-3, or rumba clave — with the conga tumbao, cáscara on the timbale shell, the mambo bell, güiro, timbale abanicos and fills, and the anticipated bass on the kick; plus cha-cha, bolero, songo, guaguancó, mozambique and pachanga.</p></section>
+<section class="bank" id="mu-54" data-bank="54"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">54</span>Bossa Nova / Samba Machine <a class="dl" href="54_bossa_mu.bin" download>Download 54_bossa_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>soft-kick</div><div><b>Slot 1 · snare</b>brush</div><div><b>Slot 2 · hi-hat</b>soft-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>surdo</div><div><b>Slot 5 · conga</b>agogo</div><div><b>Slot 6 · cowbell</b>cuica</div><div><b>Slot 7 · rim</b>cross-stick</div></div>
+<p class="note">Hi-hat decay 220 ms</p>
+<p class="about">Brazilian rhythms in the manner of a classic rhythm box (written fresh, on traditional patterns). A–H are bossa nova: the cross-stick on the bossa clave (3-2 or 2-3), a soft dotted-quarter + 8th kick, shaker or brush 16ths. I–O are samba: surdos (TOM slot) high and low, tamborim in 16ths, agogô high and low (CONGA slot), cuíca, partido alto, samba-reggae and batucada.</p></section>
+<section class="bank" id="mu-55" data-bank="55"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">55</span>Cumbia / Digital Cumbia <a class="dl" href="55_cumbia_mu.bin" download>Download 55_cumbia_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>timbal</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>clave</div></div>
+<p class="note">Hi-hat decay 150 ms</p>
+<p class="about">Cumbia and digital cumbia (written fresh, on the traditional patterns): the güiro (CABASA slot) scraping long-short-short on every beat, a steady offbeat on the hats, rims, claps or cowbell, kick on 1 and 3, the llamador conga on the off-beats and the alegre answering — plus sonidera, villera, rebajada, chicha and electronic styles.</p></section>
+<section class="bank" id="mu-56" data-bank="56"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">56</span>Kuduro / Gqom <a class="dl" href="56_kuduro_mu.bin" download>Download 56_kuduro_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>hard-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>heavy-tom</div><div><b>Slot 5 · conga</b>perc</div><div><b>Slot 6 · cowbell</b>whistle</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 120 ms</p>
+<p class="about">Raw, broken-kick African club rhythms (written fresh). A–H are Angolan kuduro — fast, with broken kicks, snare rolls, toms and a &quot;batida&quot; in 3-3-2. I–O are South African gqom — no backbeat, the kick in broken shapes and the 3-step (every three 16ths), heavy toms, dark percussion and whistles.</p></section>
+<section class="bank" id="mu-57" data-bank="57"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">57</span>Middle Eastern Grooves <a class="dl" href="57_middleeast_mu.bin" download>Download 57_middleeast_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>davul</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>jingles</div><div><b>Slot 3 · clap</b>handclap</div><div><b>Slot 4 · tom</b>tabl</div><div><b>Slot 5 · conga</b>darbuka</div><div><b>Slot 6 · cowbell</b>finger-cymbals</div><div><b>Slot 7 · rim</b>ka</div></div>
+<p class="note">Hi-hat decay 140 ms</p>
+<p class="about">Middle Eastern rhythms on tuned drums (traditional rhythms, patterns written fresh): maqsum, baladi, saidi, malfuf, ayoub, wahda, fallahi, chiftetelli, masmoudi saghir and zaffa. The darbuka is in the CONGA slot (low = dum, high = tek), the tabl/davul in the TOM slot, ka strokes on the rim, the riq on the tambourine, finger cymbals on the cowbell, plus handclaps and pop versions with kick and snare.</p></section>
+<h2>Funk, soul &amp; R&amp;B</h2>
+<section class="bank" id="mu-58" data-bank="58"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">58</span>Funk Drum Machine <a class="dl" href="58_funk_mu.bin" download>Download 58_funk_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>tight-kick</div><div><b>Slot 1 · snare</b>crack-snare</div><div><b>Slot 2 · hi-hat</b>crisp-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 140 ms</p>
+<p class="about">Funk on a drum machine (written fresh): tight 16th hats with accents, the snare on 2 and 4 surrounded by ghost notes played as soft (low-velocity) snare hits, syncopated kicks, open-hat accents, linear patterns, cowbell and congas.</p></section>
+<section class="bank" id="mu-59" data-bank="59"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">59</span>80s Quiet Storm R&amp;B <a class="dl" href="59_quietstorm_mu.bin" download>Download 59_quietstorm_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>round-kick</div><div><b>Slot 1 · snare</b>soft-snare</div><div><b>Slot 2 · hi-hat</b>soft-hat</div><div><b>Slot 3 · clap</b>finger-snap</div><div><b>Slot 4 · tom</b>soft-tom</div><div><b>Slot 5 · conga</b>soft-conga</div><div><b>Slot 6 · cowbell</b>triangle</div><div><b>Slot 7 · rim</b>rim-click</div></div>
+<p class="note">Hi-hat decay 200 ms</p>
+<p class="about">Slow, warm mid-80s quiet-storm R&amp;B (written fresh): finger snaps on 2 and 4, rim clicks, soft kicks, a gently swung shaker (54%), soft congas and triangle — plus the stiff, one-level drum-machine ballad sound of the era.</p></section>
+<section class="bank" id="mu-60" data-bank="60"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">60</span>90s R&amp;B / Swingbeat <a class="dl" href="60_swingbeat_mu.bin" download>Download 60_swingbeat_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punch-kick</div><div><b>Slot 1 · snare</b>crisp-snare</div><div><b>Slot 2 · hi-hat</b>crisp-hat</div><div><b>Slot 3 · clap</b>snap-clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 140 ms</p>
+<p class="about">90s R&amp;B and swingbeat (written fresh): a crisp snare on 2 and 4, syncopated kick patterns that carry the hook, hats and percussion swung at 58–62%, finger snaps and rims, hip-hop soul weight and club-remix variants.</p></section>
+<section class="bank" id="mu-61" data-bank="61"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">61</span>Neo-Soul <a class="dl" href="61_neosoul_mu.bin" download>Download 61_neosoul_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>warm-kick</div><div><b>Slot 1 · snare</b>warm-snare</div><div><b>Slot 2 · hi-hat</b>brush-hat</div><div><b>Slot 3 · clap</b>snap-clap</div><div><b>Slot 4 · tom</b>soft-tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>rimshot</div></div>
+<p class="note">Hi-hat decay 170 ms</p>
+<p class="about">Neo-soul in the style of the late-90s / 2000s live-band sound (written fresh): humanized swing — a light 58% shuffle plus a different offset on nearly every hit, snares and rimshots behind the beat, hats rushed or dragged — with rimshots, soft brush-like hats and snare, snaps, soft congas and toms.</p></section>
+<section class="bank" id="mu-62" data-bank="62"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">62</span>Disco <a class="dl" href="62_disco_mu.bin" download>Download 62_disco_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>warm-kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>bright-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>syndrum</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 300 ms</p>
+<p class="about">Disco in the late-70s style (written fresh): kick on every beat, the open hat on every &quot;and&quot;, snare on 2 and 4, tambourine 8ths, with Philly 16ths, syndrum &quot;pews&quot; (TOM slot), conga breaks, cowbell, Euro disco and Hi-NRG.</p></section>
+<section class="bank" id="mu-63" data-bank="63"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">63</span>Gospel Chops <a class="dl" href="63_gospel_mu.bin" download>Download 63_gospel_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punch-kick</div><div><b>Slot 1 · snare</b>crack-snare</div><div><b>Slot 2 · hi-hat</b>crisp-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>rack-tom</div><div><b>Slot 5 · conga</b>floor-tom</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 140 ms</p>
+<p class="about">Gospel drumming and &quot;chops&quot; (written fresh): busy fills and dramatic tom runs down four toms (rack toms in the TOM slot, floor toms in the CONGA slot), 16th-triplet and sextuplet sheds, linear hand-foot patterns, snare buzzes and 64th chops, praise breaks, church shuffles and ballads.</p></section>
+<h2>Rock, wave &amp; alternative</h2>
+<section class="bank" id="mu-64" data-bank="64"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">64</span>Post-Punk / Darkwave <a class="dl" href="64_postpunk_mu.bin" download>Download 64_postpunk_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>tight-kick</div><div><b>Slot 1 · snare</b>bright-snare</div><div><b>Slot 2 · hi-hat</b>thin-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>rack-tom</div><div><b>Slot 5 · conga</b>floor-tom</div><div><b>Slot 6 · cowbell</b>metal-ping</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 120 ms</p>
+<p class="about">Post-punk and darkwave (written fresh): driving 8ths on hats, kick or floor tom, a heavy snare on 2 and 4 (or every beat), galloping kicks, tribal floor-tom pulses and darkwave machine grooves — dry, cold hits that leave room for a long reverb.</p></section>
+<section class="bank" id="mu-65" data-bank="65"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">65</span>Goth Rock (drum machine) <a class="dl" href="65_gothrock_mu.bin" download>Download 65_gothrock_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>hard-kick</div><div><b>Slot 1 · snare</b>huge-snare</div><div><b>Slot 2 · hi-hat</b>machine-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>rack-tom</div><div><b>Slot 5 · conga</b>floor-tom</div><div><b>Slot 6 · cowbell</b>metal-ping</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 100 ms</p>
+<p class="about">Mid-80s goth rock built on a drum machine (written fresh): mechanical and relentless — kick on every 8th, 16th hats at one level, a huge snare on 2 and 4 — and tom-heavy: four toms (rack toms in the TOM slot, floor toms in the CONGA slot) in ostinatos, 16th thunder, cascades and tribal patterns.</p></section>
+<section class="bank" id="mu-66" data-bank="66"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">66</span>New Wave <a class="dl" href="66_newwave_mu.bin" download>Download 66_newwave_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>bright-kick</div><div><b>Slot 1 · snare</b>snappy-snare</div><div><b>Slot 2 · hi-hat</b>tight-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 130 ms</p>
+<p class="about">Late-70s / early-80s new wave (written fresh): quirky, upbeat patterns — straight 8th hats, kicks off the expected beats, jerky snares, ska off-beats — with the cowbell as the accent and sometimes the hook, plus handclaps, congas and robotic synth-pop grooves.</p></section>
+<section class="bank" id="mu-67" data-bank="67"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">67</span>Coldwave / Minimal Wave <a class="dl" href="67_coldwave_mu.bin" download>Download 67_coldwave_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>thin-kick</div><div><b>Slot 1 · snare</b>noise-snare</div><div><b>Slot 2 · hi-hat</b>tick-hat</div><div><b>Slot 3 · clap</b>thin-clap</div><div><b>Slot 4 · tom</b>tin-tom</div><div><b>Slot 5 · conga</b>thin-conga</div><div><b>Slot 6 · cowbell</b>cheap-cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 90 ms</p>
+<p class="about">Late-70s / early-80s coldwave and minimal wave (written fresh): very sparse patterns on a cheap rhythm box — its presets (rock, disco, bossa) played cold and stiff, kick and snare and hats at one level, thin toms and claps, a rim or a cowbell for colour. The kit is crushed to sound cheap.</p></section>
+<section class="bank" id="mu-68" data-bank="68"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">68</span>Industrial (early) <a class="dl" href="68_industrial_mu.bin" download>Download 68_industrial_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>distorted-kick</div><div><b>Slot 1 · snare</b>harsh-snare</div><div><b>Slot 2 · hi-hat</b>crushed-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>war-tom</div><div><b>Slot 5 · conga</b>metal-hit</div><div><b>Slot 6 · cowbell</b>anvil</div><div><b>Slot 7 · rim</b>metal-rim</div></div>
+<p class="note">Hi-hat decay 90 ms</p>
+<p class="about">Early, late-80s industrial (written fresh): harsh, distorted hits and martial rhythms — military snare marches and rolls, war-tom batteries, stomping kicks on every 8th, anvils, metal hits at two pitches and noise bursts, bridging into body-music dance grooves.</p></section>
+<section class="bank" id="mu-69" data-bank="69"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">69</span>Shoegaze / Dream Pop <a class="dl" href="69_shoegaze_mu.bin" download>Download 69_shoegaze_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>round-kick</div><div><b>Slot 1 · snare</b>roomy-snare</div><div><b>Slot 2 · hi-hat</b>washy-hat</div><div><b>Slot 3 · clap</b>soft-clap</div><div><b>Slot 4 · tom</b>rack-tom</div><div><b>Slot 5 · conga</b>floor-tom</div><div><b>Slot 6 · cowbell</b>crash-wash</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 450 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">Shoegaze and dream pop (written fresh): simple, washy patterns made for heavy reverb, delay and fuzz — open hats on every 8th with the decay pot long (a cymbal wash), crash washes on 1, floor-tom pulses, plain kick and snare, tambourine and shaker shimmer, noise-pop walls and slow dream ballads.</p></section>
+<section class="bank" id="mu-70" data-bank="70"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">70</span>Krautrock / Motorik <a class="dl" href="70_motorik_mu.bin" download>Download 70_motorik_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>round-kick</div><div><b>Slot 1 · snare</b>dry-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>rack-tom</div><div><b>Slot 5 · conga</b>floor-tom</div><div><b>Slot 6 · cowbell</b>ride-bell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 150 ms</p>
+<p class="about">Krautrock and the motorik beat (written fresh): kick on 1, the &quot;and&quot; of 2 and 3, snare on 2 and 4, straight 8ths — played like a machine for minutes on end — with its variations on 16th hats, floor tom, ride bell, tambourine, four-on-the-floor, half-time and kosmische floating grooves.</p></section>
+<section class="bank" id="mu-71" data-bank="71"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">71</span>Indie Bedroom Pop <a class="dl" href="71_bedroompop_mu.bin" download>Download 71_bedroompop_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>soft-kick</div><div><b>Slot 1 · snare</b>papery-snare</div><div><b>Slot 2 · hi-hat</b>dull-hat</div><div><b>Slot 3 · clap</b>snap-clap</div><div><b>Slot 4 · tom</b>toy-tom</div><div><b>Slot 5 · conga</b>soft-conga</div><div><b>Slot 6 · cowbell</b>toy-cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 160 ms</p>
+<p class="about">Indie bedroom pop (written fresh): lo-fi, slightly sloppy machine grooves — a cheap drum machine with hits a tick or two late or early, a light 54% swing on the shakers, tambourine jangle, rims and claps, toy-box presets and tape-slowing endings, all through a lo-fi, detuned kit.</p></section>
+<h2>Modern retro &amp; internet genres</h2>
+<section class="bank" id="mu-72" data-bank="72"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">72</span>Synthwave / Outrun <a class="dl" href="72_synthwave_mu.bin" download>Download 72_synthwave_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punchy-kick</div><div><b>Slot 1 · snare</b>gated-snare</div><div><b>Slot 2 · hi-hat</b>bright-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>gated-rack-tom</div><div><b>Slot 5 · conga</b>gated-floor-tom</div><div><b>Slot 6 · cowbell</b>gated-crash</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 160 ms</p>
+<p class="about">Synthwave and outrun (written fresh, in the 80s-revival style): huge gated snares, kick pulses on every 8th, 80s movie-style fills down four gated toms (rack in TOM, floor in CONGA), gated crashes, chase scenes, power-ballad slow burns and end-credit grooves.</p></section>
+<section class="bank" id="mu-73" data-bank="73"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">73</span>Vaporwave <a class="dl" href="73_vaporwave_mu.bin" download>Download 73_vaporwave_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>slowed-kick</div><div><b>Slot 1 · snare</b>slowed-snare</div><div><b>Slot 2 · hi-hat</b>dull-hat</div><div><b>Slot 3 · clap</b>slowed-snap</div><div><b>Slot 4 · tom</b>slowed-tom</div><div><b>Slot 5 · conga</b>slowed-conga</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 200 ms</p>
+<p class="about">Vaporwave (written fresh): 80s pop, smooth jazz, mall muzak and commercial beats played slow on a pitched-down kit, then chopped (hits repeated as 32nd and triplet stutters, loops that skip and repeat) and screwed (half-time, dragged, tape-warped). The kit itself is detuned down and saturated.</p></section>
+<section class="bank" id="mu-74" data-bank="74"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">74</span>Darksynth <a class="dl" href="74_darksynth_mu.bin" download>Download 74_darksynth_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>distorted-kick</div><div><b>Slot 1 · snare</b>crushing-snare</div><div><b>Slot 2 · hi-hat</b>harsh-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>distorted-rack-tom</div><div><b>Slot 5 · conga</b>distorted-floor-tom</div><div><b>Slot 6 · cowbell</b>distorted-crash</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 100 ms</p>
+<p class="about">Darksynth (written fresh): the synthwave drum vocabulary made aggressive — distorted kicks on every 8th, crushing gated snares, gallops and blasts from metal, horror half-time, doom marches, ritual and assault tom patterns on four distorted toms (rack in TOM, floor in CONGA), and distorted crashes.</p></section>
+<section class="bank" id="mu-75" data-bank="75"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">75</span>City Pop <a class="dl" href="75_citypop_mu.bin" download>Download 75_citypop_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>punchy-kick</div><div><b>Slot 1 · snare</b>crisp-snare</div><div><b>Slot 2 · hi-hat</b>crisp-hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 170 ms</p>
+<p class="about">Japanese 80s city pop (written fresh): slick, syncopated session-drummer grooves — lightly swung 16th hats, kicks that dance around the bass line, ghost snares, open-hat accents, congas, tambourine and cowbell — plus disco-funk, ballad and drum-machine versions.</p></section>
+<section class="bank" id="mu-76" data-bank="76"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">76</span>Chillwave <a class="dl" href="76_chillwave_mu.bin" download>Download 76_chillwave_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>soft-kick</div><div><b>Slot 1 · snare</b>warm-snare</div><div><b>Slot 2 · hi-hat</b>hazy-hat</div><div><b>Slot 3 · clap</b>soft-clap</div><div><b>Slot 4 · tom</b>soft-tom</div><div><b>Slot 5 · conga</b>soft-conga</div><div><b>Slot 6 · cowbell</b>bell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 260 ms</p>
+<p class="about">Chillwave (written fresh): simple, hazy grooves with soft, saturated hits — kick, snare and open hats in plain shapes, soft claps and snaps, tambourine, shaker and soft congas, slowed-disco and drum-machine-haze variants — all through a warm, saturated, slightly detuned kit.</p></section>
+<section class="bank" id="mu-77" data-bank="77"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">77</span>Hyperpop <a class="dl" href="77_hyperpop_mu.bin" download>Download 77_hyperpop_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>crushed-kick</div><div><b>Slot 1 · snare</b>pitched-snare</div><div><b>Slot 2 · hi-hat</b>crushed-hat</div><div><b>Slot 3 · clap</b>pitched-clap</div><div><b>Slot 4 · tom</b>bubbly-tom</div><div><b>Slot 5 · conga</b>zap</div><div><b>Slot 6 · cowbell</b>ping</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 90 ms</p>
+<p class="about">Hyperpop (written fresh): pitched-up, distorted drums and chaotic fills at about 160 BPM — trap-style hat rolls, stutter edits (32nds, triplets, 64ths, 12-stroke buzzes), sudden half-time switches and drops, bubblegum toms, zaps and pings, nightcore drives and emo-pop energy.</p></section>
+<section class="bank" id="mu-78" data-bank="78"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">78</span>Future Funk <a class="dl" href="78_futurefunk_mu.bin" download>Download 78_futurefunk_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>filtered-kick</div><div><b>Slot 1 · snare</b>filtered-snare</div><div><b>Slot 2 · hi-hat</b>filtered-hat</div><div><b>Slot 3 · clap</b>filtered-clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 240 ms</p>
+<p class="about">Future funk (written fresh): filtered disco and boogie drums over a four-on-the-floor kick, with sidechain-style patterns — nothing but the kick on the beats, hats, shakers and claps ducking (soft right after the beat, loud on the &quot;and&quot;) — plus chopped, stuttering and skipping sample-loop moves.</p></section>
+<section class="bank" id="mu-79" data-bank="79"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">79</span>Chiptune / 8-bit Game Music <a class="dl" href="79_chiptune_mu.bin" download>Download 79_chiptune_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>noise-kick</div><div><b>Slot 1 · snare</b>noise-snare</div><div><b>Slot 2 · hi-hat</b>noise-hat</div><div><b>Slot 3 · clap</b>noise-clap</div><div><b>Slot 4 · tom</b>square-blip</div><div><b>Slot 5 · conga</b>triangle-blip</div><div><b>Slot 6 · cowbell</b>coin</div><div><b>Slot 7 · rim</b>tick</div></div>
+<p class="note">Hi-hat decay 60 ms</p>
+<p class="about">8-bit game music (written fresh): fast tempos, very short decays and noise-channel drums — noise kick, snare and hats, 32nd and triplet hat rolls — with four square/triangle blips (two in TOM, two in CONGA) playing arpeggio fills, coin blips and game cues: title screen, overworld, castle, boss battle, speed run, game over.</p></section>
+<h2>Experimental &amp; sound design</h2>
+<section class="bank" id="mu-80" data-bank="80"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">80</span>IDM <a class="dl" href="80_idm_mu.bin" download>Download 80_idm_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>micro-kick</div><div><b>Slot 1 · snare</b>glitch-snare</div><div><b>Slot 2 · hi-hat</b>digital-hat</div><div><b>Slot 3 · clap</b>granular-clap</div><div><b>Slot 4 · tom</b>fm-blip</div><div><b>Slot 5 · conga</b>bleep</div><div><b>Slot 6 · cowbell</b>glass-ping</div><div><b>Slot 7 · rim</b>click</div></div>
+<p class="note">Hi-hat decay 70 ms</p>
+<p class="about">Intelligent dance music (written fresh): broken 4/4 beats and irregular meters — one-bar 5/4, 9/8 and 11/8 patterns, two-bar 7/8, 5/8, 13/16 and 15/16 — with granular snare stutters, 32nd/triplet/64th/12-stroke ratchets, skipping three-step loops, five-against-four hat accents, click streams and four-pitch blip arpeggios.</p></section>
+<section class="bank" id="mu-81" data-bank="81"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">81</span>Glitch <a class="dl" href="81_glitch_mu.bin" download>Download 81_glitch_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>sub-kick</div><div><b>Slot 1 · snare</b>crush-snare</div><div><b>Slot 2 · hi-hat</b>fm-metal</div><div><b>Slot 3 · clap</b>grain-clap</div><div><b>Slot 4 · tom</b>blip</div><div><b>Slot 5 · conga</b>droplet</div><div><b>Slot 6 · cowbell</b>swell</div><div><b>Slot 7 · rim</b>impulse</div></div>
+<p class="note">Hi-hat decay 120 ms</p>
+<p class="about">62 complex glitch / IDM beats and 8 chains (6.8 KB — fewer, denser patterns rather than 100 thin ones). At 120 BPM a tick is 10.4 ms, so 12-stroke ratchets turn into pitched buzz tones, 2–6 strokes are rolls, and 1–5 tick offsets smear or flam hits: drill runs, snare combs, bouncing-ball accelerandos, retrigger cascades, tape stops.</p></section>
+<section class="bank" id="mu-82" data-bank="82"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">82</span>Crunch Breaks <a class="dl" href="82_crunchbreaks_mu.bin" download>Download 82_crunchbreaks_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>Break Kick Crunch</div><div><b>Slot 1 · snare</b>Break Snare Crunch</div><div><b>Slot 2 · hi-hat</b>Break Hat</div><div><b>Slot 3 · clap</b>Reverse Snare</div><div><b>Slot 4 · tom</b>Break Tom Crunch</div><div><b>Slot 5 · conga</b>Acid Blip</div><div><b>Slot 6 · cowbell</b>Jazz Ride</div><div><b>Slot 7 · rim</b>Rim Crunch</div></div>
+<p class="note">Hi-hat decay 80 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">A user-contributed drill'n'bass kit and its 16 original patterns with their 4 chains (slots 00–15 and chains 1–4, kept exactly as programmed), expanded to 100: each of the four original grooves (Ride Break, Rolling Break, 7/8 Ride in 14 steps, Blip Break) gets two-bar versions, ghost notes, snare edits and crunch-tom fills, an acid blip line, the jazz ride added or taken out, the reverse snare, glitch stutters, roll-snare triplets, half time, rims, a stop and a swung version. Chains 5–8 run through the expansions. The kit's own playback settings come with it (104 BPM, hi-hat decay 80 ms, tom and blip pitches).</p></section>
+<section class="bank" id="mu-83" data-bank="83"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">83</span>Polyrhythm / Odd Meter <a class="dl" href="83_oddmeter_mu.bin" download>Download 83_oddmeter_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>dry-kick</div><div><b>Slot 1 · snare</b>dry-snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>tom</div><div><b>Slot 5 · conga</b>hand-drum</div><div><b>Slot 6 · cowbell</b>woodblock</div><div><b>Slot 7 · rim</b>cross-stick</div></div>
+<p class="note">Hi-hat decay 90 ms</p>
+<p class="about">Odd meters and polyrhythms (written fresh): one-bar 5/4 (3+2 and 2+3), 9/8 (aksak 2+2+2+3 and 3+3+3), 11/8 (3+3+3+2 and 2+2+3+2+2), 13/8, 7/4 and 17/16 patterns; two-bar 7/8 (2+2+3 and 3+2+2) and 15/16; four-against-three, four-against-five, a dotted polymeter, 6/8–3/4 hemiola, and true three-against-four and quarter-note triplets placed with tick offsets.</p></section>
+<section class="bank" id="mu-84" data-bank="84"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">84</span>Musique Concrète Kit <a class="dl" href="84_concrete_mu.bin" download>Download 84_concrete_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>table-thump</div><div><b>Slot 1 · snare</b>paper-rip</div><div><b>Slot 2 · hi-hat</b>key-jingle</div><div><b>Slot 3 · clap</b>cutlery</div><div><b>Slot 4 · tom</b>saucepan</div><div><b>Slot 5 · conga</b>bottle</div><div><b>Slot 6 · cowbell</b>mug-clink</div><div><b>Slot 7 · rim</b>pen-click</div></div>
+<p class="note">Hi-hat decay 110 ms</p>
+<p class="about">Found-sound grooves (written fresh): a fist on the kitchen table, torn paper, cutlery, a jar of rice, a ring of keys, saucepans, bottles, a mug and a pen click, all squeezed into 8 bits — typing, kettles, drawers, clocks, dripping taps, tape loops sliding against the beat, cut-ups and a locked groove.</p></section>
+<section class="bank" id="mu-85" data-bank="85"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">85</span>Circuit-Bent / Broken Machine <a class="dl" href="85_circuitbent_mu.bin" download>Download 85_circuitbent_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>bent-kick</div><div><b>Slot 1 · snare</b>corrupted-snare</div><div><b>Slot 2 · hi-hat</b>glitched-hat</div><div><b>Slot 3 · clap</b>reversed-snare</div><div><b>Slot 4 · tom</b>toy-tom</div><div><b>Slot 5 · conga</b>voice-chip</div><div><b>Slot 6 · cowbell</b>broken-bell</div><div><b>Slot 7 · rim</b>pop</div></div>
+<p class="note">Hi-hat decay 60 ms</p>
+<p class="about">A drum machine with its circuits bent (written fresh): reversed snares swelling into the beat, a kick bent down to a growl, a toy tom jumping octaves, a glitching voice chip, feedback squeals and pops; buffers that stick (12-stroke and 32nd repeats), a clock that divides by five, dying batteries that drag each hit later, crossed wires that swap kick and snare, dropouts and a meltdown.</p></section>
+<section class="bank" id="mu-86" data-bank="86"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">86</span>Ambient Percussion <a class="dl" href="86_ambient_mu.bin" download>Download 86_ambient_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>felt-kick</div><div><b>Slot 1 · snare</b>brush-swish</div><div><b>Slot 2 · hi-hat</b>shimmer</div><div><b>Slot 3 · clap</b>finger-snap</div><div><b>Slot 4 · tom</b>frame-drum</div><div><b>Slot 5 · conga</b>water-drop</div><div><b>Slot 6 · cowbell</b>singing-bowl</div><div><b>Slot 7 · rim</b>wood-tick</div></div>
+<p class="note">Hi-hat decay 220 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">Soft, sparse pulses for drones and pads (written fresh): a felt kick heartbeat, brush breaths, finger snaps, rain on a shaker, chimes, a frame drum played with the fingers, tuned water drops, a singing bowl and a wood tick — slow 3-3-2 tunes, 3/4 and 5/4 drifts, dub echoes and drops that land a few ticks off the grid.</p></section>
+<section class="bank" id="mu-87" data-bank="87"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">87</span>Metallic / Junk Percussion <a class="dl" href="87_junk_mu.bin" download>Download 87_junk_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>oil-drum</div><div><b>Slot 1 · snare</b>trash-lid</div><div><b>Slot 2 · hi-hat</b>chain-rattle</div><div><b>Slot 3 · clap</b>spring-boing</div><div><b>Slot 4 · tom</b>pipe</div><div><b>Slot 5 · conga</b>tin-can</div><div><b>Slot 6 · cowbell</b>brake-drum</div><div><b>Slot 7 · rim</b>bolt</div></div>
+<p class="note">Hi-hat decay 80 ms</p>
+<p class="about">Junkyard percussion (written fresh): an oil drum, a trash-can lid, a rattling chain, a spring, a can of nails, bottle caps, two pipes, two tin cans, a brake drum and a bolt on a pipe, all crushed down — street bucket drumming, stomps, a brake-drum clave, a factory press out of step, a scrap march, a work song, tin-can conversations in 6/8 and pipe tunes in 5/4.</p></section>
+<section class="bank" id="mu-88" data-bank="88"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">88</span>Body Percussion / Beatbox <a class="dl" href="88_beatbox_mu.bin" download>Download 88_beatbox_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>mouth-kick</div><div><b>Slot 1 · snare</b>k-snare</div><div><b>Slot 2 · hi-hat</b>ts</div><div><b>Slot 3 · clap</b>hand-clap</div><div><b>Slot 4 · tom</b>chest-slap</div><div><b>Slot 5 · conga</b>click-pop</div><div><b>Slot 6 · cowbell</b>stomp</div><div><b>Slot 7 · rim</b>lip-pf</div></div>
+<p class="note">Hi-hat decay 70 ms</p>
+<p class="about">Mouth and body (written fresh): a mouth kick, an inward K-snare, &quot;ts&quot; hats, breath, lip &quot;pf&quot; rimshots, lip rolls, throat bass, tongue clicks and cheek pops, with claps, finger snaps, chest and thigh slaps and stomps — beatbox grooves and breakbeats, hand-on-body patting, stepping, clapping games, 12-count palmas, a battle routine and call and response.</p></section>
+<section class="bank" id="mu-89" data-bank="89"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">89</span>Orchestral Percussion <a class="dl" href="89_orchestral_mu.bin" download>Download 89_orchestral_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>concert-bass-drum</div><div><b>Slot 1 · snare</b>concert-snare</div><div><b>Slot 2 · hi-hat</b>suspended-cymbal</div><div><b>Slot 3 · clap</b>clash-cymbals</div><div><b>Slot 4 · tom</b>timpani</div><div><b>Slot 5 · conga</b>low-timpani</div><div><b>Slot 6 · cowbell</b>tam-tam</div><div><b>Slot 7 · rim</b>triangle</div></div>
+<p class="note">Hi-hat decay 400 ms · clap trimmed to 1.27 s; cowbell trimmed to 1.27 s</p>
+<p class="about">The orchestra's percussion section (written fresh): four timpani (two in TOM, two in CONGA) for fanfares, ostinatos and melodies, concert snare rolls and buzz rolls (64th, 6- and 12-stroke ratchets), ruffs and drags, bass drum with clash cymbals, a suspended cymbal rolled and let ring, tam-tam, triangle trills, tambourine and castanets — marches and cadences, a 3/4 ostinato, a waltz, a galop, a tarantella, a castanet dance, trailer hits, a funeral march, a storm and a 5/4 march.</p></section>
+<section class="bank" id="mu-90" data-bank="90"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">90</span>Tape-Saturated / Cassette Kit <a class="dl" href="90_tape_mu.bin" download>Download 90_tape_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>tape-kick</div><div><b>Slot 1 · snare</b>tape-snare</div><div><b>Slot 2 · hi-hat</b>tape-hat</div><div><b>Slot 3 · clap</b>tape-clap</div><div><b>Slot 4 · tom</b>tape-tom</div><div><b>Slot 5 · conga</b>tape-conga</div><div><b>Slot 6 · cowbell</b>tape-cowbell</div><div><b>Slot 7 · rim</b>tape-rim</div></div>
+<p class="note">Hi-hat decay 90 ms</p>
+<p class="about">A drum kit run through a tired cassette deck (written fresh): saturated, hissy, wobbling hits; grooves that drop out, drift with wow and flutter, loop badly off the pause button, slow to a tape stop, smear like a copy of a copy, get chewed in the heads and run out at the end of the side — home demos, headphone beats, cassette dub, mixtape breaks.</p></section>
+<h2>Utility banks</h2><p>Tools rather than genres: fills, arrangement blocks, metronomes, layers, presets and tempo ladders.</p>
+<section class="bank" id="mu-91" data-bank="91"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">91</span>Fills &amp; Transitions Library <a class="dl" href="91_fills_mu.bin" download>Download 91_fills_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>rack-tom</div><div><b>Slot 5 · conga</b>floor-tom</div><div><b>Slot 6 · cowbell</b>crash</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 110 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">A library of fills (written fresh), ten genres with ten fills each: rock, funk, hip-hop, house, drum &amp; bass, reggae, latin, metal, swing and 80s electronic. In each block of ten, five are one bar (the genre's groove turning into the fill) and five are two bars (a bar of groove, then a bar ending in a longer fill). Drop one in before a chorus, or copy the fill steps into your own pattern. Set the tempo for the genre (the range is in each description). Toms: two rack toms (TOM slot) and two floor toms (CONGA slot).</p></section>
+<section class="bank" id="mu-92" data-bank="92"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">92</span>Intros / Outros / Breakdowns <a class="dl" href="92_arrange_mu.bin" download>Download 92_arrange_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>rack-tom</div><div><b>Slot 5 · conga</b>floor-tom</div><div><b>Slot 6 · cowbell</b>crash</div><div><b>Slot 7 · rim</b>rim</div></div>
+<p class="note">Hi-hat decay 110 ms · cowbell trimmed to 1.27 s</p>
+<p class="about">Arrangement building blocks (written fresh) for rock, funk, hip-hop, house and drum &amp; bass: count-ins (4/4, 2-bar, 3/4, 6/8, 5/4, 7/8, swing, double time), intros (hats first, a drummer's intro, a snare riser), breakdowns (percussion only, kick only, half-time, the groove moved to the toms), builds (snare, kick and tom builds), drops and turnarounds (stop-time, a pickup fill, the crash bar after a build) and outros and endings (fade, ritardando, big finish, cold stop, button). Chain them between your own grooves; chains 1–5 are song skeletons per genre.</p></section>
+<section class="bank" id="mu-93" data-bank="93"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">93</span>Click &amp; Metronome Kit <a class="dl" href="93_click_mu.bin" download>Download 93_click_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>accent-beep</div><div><b>Slot 1 · snare</b>beat-beep</div><div><b>Slot 2 · hi-hat</b>tick</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>beep</div><div><b>Slot 5 · conga</b>woodblock</div><div><b>Slot 6 · cowbell</b>bar-bell</div><div><b>Slot 7 · rim</b>sync-pulse</div></div>
+<p class="note">Hi-hat decay 30 ms</p>
+<p class="about">Practice and live-sync tools (exact: no notes added to fill memory). Clicks in 4/4 (quarters, 8ths, 16ths, 8th and 16th triplets, swung 8ths and 16ths, 2 and 4, off-beats, gap clicks, dotted 8ths, accent shifts) and in 2/4, 3/4, 5/4, 6/8, 7/8 (two groupings), 9/8 (two groupings), 11/8, 12/8, 13/8 and 7/4 — each as beats, with 8ths and with 16ths; count-ins; polyrhythm trainers (3:2, 3:4, 4:3, 2:3, 4:5, 5:4, 3:8, hemiola, tick-placed triplets); sync pulses on the RIMSHOT out (1 per 16th, 8th, beat or bar, and 8, 12, 24 and 48 per quarter, straight or swung) for gear that takes an audio clock or trigger; and practice patterns (subdivision pyramids, upbeat 16ths, gaps, displaced downbeats, claves, phrase markers). Chains 1–4 are 4-, 8-, 12- and 16-bar phrase forms, 5–6 gap practice, 7 a count-in into a phrase, 8 four bars of 16th pulses.</p></section>
+<section class="bank" id="mu-94" data-bank="94"><a class="top" href="#top">↑ list</a>
+<h3><span class="num">94</span>Percussion-Only Layers <a class="dl" href="94_perclayers_mu.bin" download>Download 94_perclayers_mu.bin</a></h3>
+<div class="slots"><div><b>Slot 0 · kick</b>kick</div><div><b>Slot 1 · snare</b>snare</div><div><b>Slot 2 · hi-hat</b>hat</div><div><b>Slot 3 · clap</b>clap</div><div><b>Slot 4 · tom</b>bongo</div><div><b>Slot 5 · conga</b>conga</div><div><b>Slot 6 · cowbell</b>cowbell</div><div><b>Slot 7 · rim</b>clave</div></div>
+<p class="note">Hi-hat decay 90 ms</p>
+<p class="about">Percussion loops with no kick, snare or hi-hat (written fresh), to copy onto any groove in the Pattern Editor or to run alongside another drum machine: shaker (8ths, 16ths, push-pull, four swing amounts, triplets, 6/8, samba, disco, ballad …), tambourine (backbeats, quarters, gospel, rolls, flams, builds), congas and bongos (tumbao, bolero, cha-cha, house, disco, funk, afro 6/8, samba, martillo), cowbell (cha-cha, mambo, 6/8 bell, samba call), clave and rim (son and rumba 3-2 and 2-3, bossa, 6/8, cáscara, tresillo), combined layers for fifteen styles, and odd-meter layers (5/4, 7/8, 9/8, 3/4, 12/8, 11/8, 6/8). Ghost notes only go on the voices a layer already plays.</p></section>
+</main><script>
+(function(){var q=document.getElementById('q');var secs=[].slice.call(document.querySelectorAll('section.bank'));var rows=[].slice.call(document.querySelectorAll('tr[data-bank]'));
+q.addEventListener('input',function(){var t=q.value.trim().toLowerCase();var show={};
+secs.forEach(function(s){var ok=!t||s.textContent.toLowerCase().indexOf(t)>=0;s.classList.toggle('hidden',!ok);show[s.dataset.bank]=ok;});
+rows.forEach(function(r){r.classList.toggle('hidden',!show[r.dataset.bank]);});});})();
+</script></body></html>

@@ -1,0 +1,419 @@
+Kuduro / Gqom — 100 patterns for the Luma-1
+===========================================
+
+Raw, broken-kick African club rhythms (written fresh). A–H are Angolan kuduro — fast, with broken kicks, snare rolls, toms and a "batida" in 3-3-2. I–O are South African gqom — no backbeat, the kick in broken shapes and the 3-step (every three 16ths), heavy toms, dark percussion and whistles.
+
+Tempo: Kuduro 130–140 BPM, gqom 120–128 BPM. Kit: 56_kuduro_kit.zip (synthesised: hard kick, snare, hi-hat loop, clap, shaker, tambourine, heavy toms, percussion (CONGA slot), whistle (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL percussion (CONGA slot) · CW whistle (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Kuduro
+    32 steps · 72 bytes
+    Kuduro template: a broken kick (1, the "a" of 1, the "and" of 2, the "and" of 3, the "a" of 4), snare + clap on 2 and 4 with a 32nd roll on the last "a", 16th hats.
+
+01  A Kuduro · ghosts
+    32 steps · 120 bytes
+    A with soft kicks in the gaps, soft percussion and rims. (+30 ghost notes to fill memory)
+
+02  A Kuduro · fill
+    32 steps · 117 bytes
+    A, its last beat a fill: toms high, high, low, low. (+32 ghost notes to fill memory)
+
+03  A Kuduro · chorus
+    32 steps · 122 bytes
+    A for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+32 ghost notes to fill memory)
+
+04  A Kuduro · breakdown
+    32 steps · 20 bytes
+    A as a breakdown: the kick and toms only.
+
+05  B Batida
+    32 steps · 34 bytes
+    The batida: kick in 3-3-2 (1, the "a" of 1, the "and" of 2) repeating, snare on 4, toms high on the "e" of 2 and low on the "and" of 4.
+
+06  B Batida · ghosts
+    32 steps · 101 bytes
+    B with soft kicks in the gaps, soft percussion and rims. (+35 ghost notes to fill memory)
+
+07  B Batida · fill
+    32 steps · 96 bytes
+    B, its last beat a fill: a stop: silence. (+41 ghost notes to fill memory)
+
+08  B Batida · chorus
+    32 steps · 106 bytes
+    B for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+30 ghost notes to fill memory)
+
+09  B Batida · breakdown
+    32 steps · 30 bytes
+    B as a breakdown: the kick and toms only.
+
+10  C Snare Roll Kuduro
+    32 steps · 60 bytes
+    Snare rolls in 32nds on the "a" of 2 and 4, broken kick, clap on 2 and 4, hats 8ths.
+
+11  C Snare Roll Kuduro · ghosts
+    32 steps · 123 bytes
+    C with soft kicks in the gaps, soft percussion and rims. (+37 ghost notes to fill memory)
+
+12  C Snare Roll Kuduro · fill
+    32 steps · 123 bytes
+    C, its last beat a fill: claps in triplets on the beat. (+42 ghost notes to fill memory)
+
+13  C Snare Roll Kuduro · chorus
+    32 steps · 126 bytes
+    C for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+32 ghost notes to fill memory)
+
+14  C Snare Roll Kuduro · breakdown
+    32 steps · 20 bytes
+    C as a breakdown: the kick and toms only.
+
+15  D Tom Kuduro
+    32 steps · 46 bytes
+    Toms rolling in 16ths on beat 4 (high, high, low, low), kick broken, clap on 2, open hat on the "and" of 2.
+
+16  D Tom Kuduro · ghosts
+    32 steps · 111 bytes
+    D with soft kicks in the gaps, soft percussion and rims. (+33 ghost notes to fill memory)
+
+17  D Tom Kuduro · fill
+    32 steps · 113 bytes
+    D, its last beat a fill: a low tom in triplets on the "and". (+41 ghost notes to fill memory)
+
+18  D Tom Kuduro · chorus
+    32 steps · 116 bytes
+    D for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+28 ghost notes to fill memory)
+
+19  D Tom Kuduro · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: the kick and toms only.
+
+20  E Kuduro Perc
+    32 steps · 48 bytes
+    Percussion (CONGA slot) in a broken 16th line, kick 1 and the "and" of 2 and 3, snare + clap on 4, whistle (COWBELL slot) on the "a" of 4 in bar 2.
+
+21  E Kuduro Perc · ghosts
+    32 steps · 96 bytes
+    E with soft kicks in the gaps, soft percussion and rims. (+25 ghost notes to fill memory)
+
+22  E Kuduro Perc · fill
+    32 steps · 97 bytes
+    E, its last beat a fill: kicks on every 16th. (+31 ghost notes to fill memory)
+
+23  E Kuduro Perc · chorus
+    32 steps · 100 bytes
+    E for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+17 ghost notes to fill memory)
+
+24  E Kuduro Perc · breakdown
+    32 steps · 20 bytes
+    E as a breakdown: the kick and toms only.
+
+25  F Fast Kuduro
+    32 steps · 70 bytes
+    Faster feel: kick 16ths on beat 1 and the "and" of 3, snare + clap on 2 and 4, hats 16ths, toms low on the "a" of 3.
+
+26  F Fast Kuduro · ghosts
+    32 steps · 116 bytes
+    F with soft kicks in the gaps, soft percussion and rims. (+27 ghost notes to fill memory)
+
+27  F Fast Kuduro · fill
+    32 steps · 115 bytes
+    F, its last beat a fill: percussion high, low, high, low. (+30 ghost notes to fill memory)
+
+28  F Fast Kuduro · chorus
+    32 steps · 118 bytes
+    F for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+30 ghost notes to fill memory)
+
+29  F Fast Kuduro · breakdown
+    32 steps · 24 bytes
+    F as a breakdown: the kick and toms only.
+
+30  G Kuduro Stutter
+    32 steps · 48 bytes
+    The kick stutters in 32nds on the "a" of 1 and 3, snare on 2 and 4, rims on the "and"s.
+
+31  G Kuduro Stutter · ghosts
+    32 steps · 104 bytes
+    G with soft kicks in the gaps, soft percussion and rims. (+30 ghost notes to fill memory)
+
+32  G Kuduro Stutter · fill
+    32 steps · 100 bytes
+    G, its last beat a fill: rims on the "e", "and" and "a". (+33 ghost notes to fill memory)
+
+33  G Kuduro Stutter · chorus
+    32 steps · 108 bytes
+    G for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+24 ghost notes to fill memory)
+
+34  G Kuduro Stutter · breakdown
+    32 steps · 24 bytes
+    G as a breakdown: the kick and toms only.
+
+35  H Luanda
+    32 steps · 68 bytes
+    Kick 1, the "a" of 1, the "and" of 2 and the "e" of 4, snare + clap on 4, shaker 16ths, a whistle on the "and" of 2.
+
+36  H Luanda · ghosts
+    32 steps · 116 bytes
+    H with soft kicks in the gaps, soft percussion and rims. (+30 ghost notes to fill memory)
+
+37  H Luanda · fill
+    32 steps · 123 bytes
+    H, its last beat a fill: a 32nd snare roll. (+32 ghost notes to fill memory)
+
+38  H Luanda · chorus
+    32 steps · 116 bytes
+    H for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+32 ghost notes to fill memory)
+
+39  H Luanda · breakdown
+    32 steps · 20 bytes
+    H as a breakdown: the kick and toms only.
+
+40  I Gqom
+    32 steps · 32 bytes
+    Gqom template: no backbeat — a broken kick (1, the "a" of 1, the "and" of 2, the "e" of 4), a heavy tom low on 3, percussion (CONGA slot) high on the "e"s, dark and repetitive.
+
+41  I Gqom · ghosts
+    32 steps · 92 bytes
+    I with soft kicks in the gaps, soft percussion and rims. (+32 ghost notes to fill memory)
+
+42  I Gqom · fill
+    32 steps · 92 bytes
+    I, its last beat a fill: whistles on the "e" and "a". (+37 ghost notes to fill memory)
+
+43  I Gqom · chorus
+    32 steps · 98 bytes
+    I for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+26 ghost notes to fill memory)
+
+44  I Gqom · breakdown
+    32 steps · 20 bytes
+    I as a breakdown: the kick and toms only.
+
+45  J 3-Step
+    32 steps · 32 bytes
+    The 3-step: a triplet-feeling kick (every three 16ths), toms high on the "and" of 2, percussion low on the "a"s.
+
+46  J 3-Step · ghosts
+    32 steps · 92 bytes
+    J with soft kicks in the gaps, soft percussion and rims. (+30 ghost notes to fill memory)
+
+47  J 3-Step · fill
+    32 steps · 93 bytes
+    J, its last beat a fill: a 32nd kick on the "a". (+37 ghost notes to fill memory)
+
+48  J 3-Step · chorus
+    32 steps · 96 bytes
+    J for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+28 ghost notes to fill memory)
+
+49  J 3-Step · breakdown
+    32 steps · 26 bytes
+    J as a breakdown: the kick and toms only.
+
+50  K Gqom Tom
+    32 steps · 26 bytes
+    Toms carry it: high on the "e" of 1 and the "and" of 3, low on 2 and the "a" of 4, kick on 1 and the "and" of 2, a clap on 4 of bar 2.
+
+51  K Gqom Tom · ghosts
+    32 steps · 98 bytes
+    K with soft kicks in the gaps, soft percussion and rims. (+38 ghost notes to fill memory)
+
+52  K Gqom Tom · fill
+    32 steps · 100 bytes
+    K, its last beat a fill: toms high, high, low, low. (+43 ghost notes to fill memory)
+
+53  K Gqom Tom · chorus
+    32 steps · 102 bytes
+    K for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+28 ghost notes to fill memory)
+
+54  K Gqom Tom · breakdown
+    32 steps · 24 bytes
+    K as a breakdown: the kick and toms only.
+
+55  L Gqom Whistle
+    32 steps · 70 bytes
+    A whistle (COWBELL slot) on the "and" of 1 and the "a" of 3, broken kick, percussion in 16ths soft.
+
+56  L Gqom Whistle · ghosts
+    32 steps · 116 bytes
+    L with soft kicks in the gaps, soft percussion and rims. (+24 ghost notes to fill memory)
+
+57  L Gqom Whistle · fill
+    32 steps · 110 bytes
+    L, its last beat a fill: a stop: silence. (+30 ghost notes to fill memory)
+
+58  L Gqom Whistle · chorus
+    32 steps · 116 bytes
+    L for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+16 ghost notes to fill memory)
+
+59  L Gqom Whistle · breakdown
+    32 steps · 20 bytes
+    L as a breakdown: the kick and toms only.
+
+60  M Dark Gqom
+    32 steps · 20 bytes
+    Dark and sparse: kick on 1 and the "a" of 2, a tom low on the "and" of 3, a rim on the "e" of 4.
+
+61  M Dark Gqom · ghosts
+    32 steps · 76 bytes
+    M with soft kicks in the gaps, soft percussion and rims. (+31 ghost notes to fill memory)
+
+62  M Dark Gqom · fill
+    32 steps · 76 bytes
+    M, its last beat a fill: claps in triplets on the beat. (+32 ghost notes to fill memory)
+
+63  M Dark Gqom · chorus
+    32 steps · 92 bytes
+    M for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+30 ghost notes to fill memory)
+
+64  M Dark Gqom · breakdown
+    32 steps · 20 bytes
+    M as a breakdown: the kick and toms only.
+
+65  N Gqom Clap
+    32 steps · 44 bytes
+    Claps in triplets on the "and" of 2, broken kick, toms high on the "a" of 3, percussion low on the "e"s.
+
+66  N Gqom Clap · ghosts
+    32 steps · 99 bytes
+    N with soft kicks in the gaps, soft percussion and rims. (+29 ghost notes to fill memory)
+
+67  N Gqom Clap · fill
+    32 steps · 105 bytes
+    N, its last beat a fill: a low tom in triplets on the "and". (+36 ghost notes to fill memory)
+
+68  N Gqom Clap · chorus
+    32 steps · 104 bytes
+    N for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+22 ghost notes to fill memory)
+
+69  N Gqom Clap · breakdown
+    32 steps · 20 bytes
+    N as a breakdown: the kick and toms only.
+
+70  O Durban
+    32 steps · 44 bytes
+    Everything: 3-step kick, toms high and low, percussion, a whistle on the last "a", a clap on 4.
+
+71  O Durban · ghosts
+    32 steps · 95 bytes
+    O with soft kicks in the gaps, soft percussion and rims. (+25 ghost notes to fill memory)
+
+72  O Durban · fill
+    32 steps · 96 bytes
+    O, its last beat a fill: kicks on every 16th. (+31 ghost notes to fill memory)
+
+73  O Durban · chorus
+    32 steps · 100 bytes
+    O for the chorus: a clap on 4, a shaker on the off-beats and a whistle on the "and" of 2. (+24 ghost notes to fill memory)
+
+74  O Durban · breakdown
+    32 steps · 32 bytes
+    O as a breakdown: the kick and toms only.
+
+75  Fill · A snare roll
+    16 steps · 65 bytes
+    One bar of A (Kuduro) turning into a 32nd snare roll. (+16 ghost notes to fill memory)
+
+76  Fill · B whistle
+    16 steps · 46 bytes
+    One bar of B (Batida) turning into whistles on the "e" and "a". (+19 ghost notes to fill memory)
+
+77  Fill · C kick stutter
+    16 steps · 57 bytes
+    One bar of C (Snare Roll Kuduro) turning into a 32nd kick on the "a". (+21 ghost notes to fill memory)
+
+78  Fill · D tom roll
+    16 steps · 57 bytes
+    One bar of D (Tom Kuduro) turning into toms high, high, low, low. (+21 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 46 bytes
+    One bar of E (Kuduro Perc) turning into a stop: silence. (+18 ghost notes to fill memory)
+
+80  Fill · F clap triplets
+    16 steps · 59 bytes
+    One bar of F (Fast Kuduro) turning into claps in triplets on the beat. (+17 ghost notes to fill memory)
+
+81  Fill · G tom triplets
+    16 steps · 56 bytes
+    One bar of G (Kuduro Stutter) turning into a low tom in triplets on the "and". (+19 ghost notes to fill memory)
+
+82  Fill · H kick run
+    16 steps · 57 bytes
+    One bar of H (Luanda) turning into kicks on every 16th. (+16 ghost notes to fill memory)
+
+83  Fill · I perc run
+    16 steps · 50 bytes
+    One bar of I (Gqom) turning into percussion high, low, high, low. (+18 ghost notes to fill memory)
+
+84  Fill · J rim run
+    16 steps · 43 bytes
+    One bar of J (3-Step) turning into rims on the "e", "and" and "a". (+16 ghost notes to fill memory)
+
+85  Fill · K snare roll
+    16 steps · 60 bytes
+    One bar of K (Gqom Tom) turning into a 32nd snare roll. (+21 ghost notes to fill memory)
+
+86  Fill · L whistle
+    16 steps · 54 bytes
+    One bar of L (Gqom Whistle) turning into whistles on the "e" and "a". (+15 ghost notes to fill memory)
+
+87  Fill · M kick stutter
+    16 steps · 38 bytes
+    One bar of M (Dark Gqom) turning into a 32nd kick on the "a". (+16 ghost notes to fill memory)
+
+88  Intro · kick
+    32 steps · 20 bytes
+    The broken kuduro kick alone.
+
+89  Intro · 3-step
+    32 steps · 24 bytes
+    The 3-step kick alone.
+
+90  Intro · toms
+    32 steps · 22 bytes
+    Toms calling in.
+
+91  Outro · kuduro
+    32 steps · 42 bytes
+    One bar of Kuduro, then a kick + snare on 1.
+
+92  Outro · gqom
+    32 steps · 22 bytes
+    One bar of Gqom, then a low tom on 1.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + clap + tom on 1, silence.
+
+94  Breakdown · perc
+    32 steps · 30 bytes
+    Percussion alone in a broken line.
+
+95  Breakdown · whistle
+    32 steps · 18 bytes
+    Whistle and rims in the silence.
+
+96  Kuduro dance-off
+    32 steps · 113 bytes
+    Snare rolls on every beat of bar 2 over the broken kick. (+41 ghost notes to fill memory)
+
+97  Gqom drop
+    32 steps · 82 bytes
+    Silence for two beats, then the gqom kick and toms. (+39 ghost notes to fill memory)
+
+98  Tarraxinha
+    32 steps · 80 bytes
+    Slower and heavier: kick on 1 and the "and" of 2, snare on 3, rims in 16ths soft. (+16 ghost notes to fill memory)
+
+99  Afro-house broken
+    32 steps · 112 bytes
+    Between afro house and gqom: kick on 1 and 3 with the "a" of 2, shaker 16ths, toms and percussion. (+24 ghost notes to fill memory)

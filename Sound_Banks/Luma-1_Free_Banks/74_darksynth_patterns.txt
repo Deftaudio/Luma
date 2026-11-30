@@ -1,0 +1,419 @@
+Darksynth — 100 patterns for the Luma-1
+=======================================
+
+Darksynth (written fresh): the synthwave drum vocabulary made aggressive — distorted kicks on every 8th, crushing gated snares, gallops and blasts from metal, horror half-time, doom marches, ritual and assault tom patterns on four distorted toms (rack in TOM, floor in CONGA), and distorted crashes.
+
+Tempo: 100–140 BPM. Kit: 74_darksynth_kit.zip (synthesised and distorted: distorted kick, crushing gated snare, harsh hi-hat loop, clap, noise shaker, tambourine, distorted rack tom (TOM slot), distorted floor tom (CONGA slot), distorted crash (COWBELL slot), rim).
+
+Voices: BD kick · SN gated snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL rack tom (TOM slot) · CH/CL floor tom (CONGA slot) · CW crash (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Darksynth
+    32 steps · 73 bytes
+    The template: a distorted kick on every 8th, a crushing gated snare on 2 and 4, 16th hats, a distorted crash on 1 of bar 1. (+4 ghost notes to fill memory)
+
+01  A Darksynth · ghosts
+    32 steps · 97 bytes
+    A with soft snares and soft toms. (+18 ghost notes to fill memory)
+
+02  A Darksynth · fill
+    32 steps · 96 bytes
+    A, its last beat a fill: rack high, rack low, floor high, floor low. (+21 ghost notes to fill memory)
+
+03  A Darksynth · chorus
+    32 steps · 98 bytes
+    A for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+20 ghost notes to fill memory)
+
+04  A Darksynth · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: the kick and toms only.
+
+05  B Half-Time Horror
+    32 steps · 32 bytes
+    Half-time and menacing: kick on 1 and the "and" of 2, snare on 3, floor toms on every "a". (+2 ghost notes to fill memory)
+
+06  B Half-Time Horror · ghosts
+    32 steps · 80 bytes
+    B with soft snares and soft toms. (+28 ghost notes to fill memory)
+
+07  B Half-Time Horror · fill
+    32 steps · 81 bytes
+    B, its last beat a fill: a crash on the beat. (+34 ghost notes to fill memory)
+
+08  B Half-Time Horror · chorus
+    32 steps · 106 bytes
+    B for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+18 ghost notes to fill memory)
+
+09  B Half-Time Horror · breakdown
+    32 steps · 24 bytes
+    B as a breakdown: the kick and toms only.
+
+10  C Gallop Synth
+    32 steps · 48 bytes
+    A galloping kick (1, the "and" of 1, its "a", 3 …), snare 2/4, 8th hats — metal-tinged. (+4 ghost notes to fill memory)
+
+11  C Gallop Synth · ghosts
+    32 steps · 96 bytes
+    C with soft snares and soft toms. (+26 ghost notes to fill memory)
+
+12  C Gallop Synth · fill
+    32 steps · 100 bytes
+    C, its last beat a fill: a 64th snare burst on the "and". (+32 ghost notes to fill memory)
+
+13  C Gallop Synth · chorus
+    32 steps · 98 bytes
+    C for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+20 ghost notes to fill memory)
+
+14  C Gallop Synth · breakdown
+    32 steps · 24 bytes
+    C as a breakdown: the kick and toms only.
+
+15  D Blast
+    32 steps · 52 bytes
+    A synth "blast": kick on every 16th of beat 1 and 3, snare on 2 and 4, crash on every beat of bar 2. (+4 ghost notes to fill memory)
+
+16  D Blast · ghosts
+    32 steps · 92 bytes
+    D with soft snares and soft toms. (+24 ghost notes to fill memory)
+
+17  D Blast · fill
+    32 steps · 90 bytes
+    D, its last beat a fill: kick and crash on the "and". (+27 ghost notes to fill memory)
+
+18  D Blast · chorus
+    32 steps · 101 bytes
+    D for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+20 ghost notes to fill memory)
+
+19  D Blast · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: the kick and toms only.
+
+20  E Industrial Drive
+    32 steps · 72 bytes
+    Kick on every beat, snare + clap 2/4, metal-like rims on every "e", 16th hats. (+4 ghost notes to fill memory)
+
+21  E Industrial Drive · ghosts
+    32 steps · 96 bytes
+    E with soft snares and soft toms. (+18 ghost notes to fill memory)
+
+22  E Industrial Drive · fill
+    32 steps · 110 bytes
+    E, its last beat a fill: a 32nd snare roll. (+23 ghost notes to fill memory)
+
+23  E Industrial Drive · chorus
+    32 steps · 98 bytes
+    E for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+20 ghost notes to fill memory)
+
+24  E Industrial Drive · breakdown
+    32 steps · 16 bytes
+    E as a breakdown: the kick and toms only.
+
+25  F Tom Assault
+    32 steps · 56 bytes
+    Distorted toms in 16ths through bar 2 (rack high, rack low, floor high, floor low), the blast in bar 1. (+2 ghost notes to fill memory)
+
+26  F Tom Assault · ghosts
+    32 steps · 98 bytes
+    F with soft snares and soft toms. (+25 ghost notes to fill memory)
+
+27  F Tom Assault · fill
+    32 steps · 96 bytes
+    F, its last beat a fill: floor toms high, high, low, low. (+30 ghost notes to fill memory)
+
+28  F Tom Assault · chorus
+    32 steps · 105 bytes
+    F for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+14 ghost notes to fill memory)
+
+29  F Tom Assault · breakdown
+    32 steps · 52 bytes
+    F as a breakdown: the kick and toms only.
+
+30  G Chase
+    32 steps · 54 bytes
+    A chase: kick on every 8th, snare on 2 and 4 with a 32nd flam, open hat on the "and" of 4, crash on 1. (+6 ghost notes to fill memory)
+
+31  G Chase · ghosts
+    32 steps · 106 bytes
+    G with soft snares and soft toms. (+30 ghost notes to fill memory)
+
+32  G Chase · fill
+    32 steps · 112 bytes
+    G, its last beat a fill: rack toms in triplets. (+35 ghost notes to fill memory)
+
+33  G Chase · chorus
+    32 steps · 106 bytes
+    G for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+22 ghost notes to fill memory)
+
+34  G Chase · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: the kick and toms only.
+
+35  H Doom March
+    32 steps · 74 bytes
+    A doom march: snare 16ths with accents on 2 and 4, kick on every beat, floor tom on 1. (+4 ghost notes to fill memory)
+
+36  H Doom March · ghosts
+    32 steps · 98 bytes
+    H with soft snares and soft toms. (+18 ghost notes to fill memory)
+
+37  H Doom March · fill
+    32 steps · 96 bytes
+    H, its last beat a fill: kicks on every 16th. (+19 ghost notes to fill memory)
+
+38  H Doom March · chorus
+    32 steps · 98 bytes
+    H for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+20 ghost notes to fill memory)
+
+39  H Doom March · breakdown
+    32 steps · 18 bytes
+    H as a breakdown: the kick and toms only.
+
+40  I Cyber Groove
+    32 steps · 74 bytes
+    Kick 1, the "and" of 2, 3 and the "a" of 3, snare 2/4, 16th hats with open accents, rack tom on the "a" of 4. (+4 ghost notes to fill memory)
+
+41  I Cyber Groove · ghosts
+    32 steps · 98 bytes
+    I with soft snares and soft toms. (+18 ghost notes to fill memory)
+
+42  I Cyber Groove · fill
+    32 steps · 91 bytes
+    I, its last beat a fill: a dead stop. (+21 ghost notes to fill memory)
+
+43  I Cyber Groove · chorus
+    32 steps · 100 bytes
+    I for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+20 ghost notes to fill memory)
+
+44  I Cyber Groove · breakdown
+    32 steps · 24 bytes
+    I as a breakdown: the kick and toms only.
+
+45  J Double Time
+    32 steps · 50 bytes
+    Double-time: snare on every "and", kick on every beat, crash on 1 — frantic. (+8 ghost notes to fill memory)
+
+46  J Double Time · ghosts
+    32 steps · 106 bytes
+    J with soft snares and soft toms. (+34 ghost notes to fill memory)
+
+47  J Double Time · fill
+    32 steps · 103 bytes
+    J, its last beat a fill: claps on the "and" and "a". (+39 ghost notes to fill memory)
+
+48  J Double Time · chorus
+    32 steps · 110 bytes
+    J for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+24 ghost notes to fill memory)
+
+49  J Double Time · breakdown
+    32 steps · 16 bytes
+    J as a breakdown: the kick and toms only.
+
+50  K Breakdown Riff
+    32 steps · 30 bytes
+    A metal-style breakdown: kick in 16th bursts with the riff (1, its "e", the "and" of 2, 3, its "e"), snare on 3, crash on 1. (+2 ghost notes to fill memory)
+
+51  K Breakdown Riff · ghosts
+    32 steps · 72 bytes
+    K with soft snares and soft toms. (+23 ghost notes to fill memory)
+
+52  K Breakdown Riff · fill
+    32 steps · 76 bytes
+    K, its last beat a fill: rack high, rack low, floor high, floor low. (+28 ghost notes to fill memory)
+
+53  K Breakdown Riff · chorus
+    32 steps · 98 bytes
+    K for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+18 ghost notes to fill memory)
+
+54  K Breakdown Riff · breakdown
+    32 steps · 24 bytes
+    K as a breakdown: the kick and toms only.
+
+55  L Synth Stomp
+    32 steps · 40 bytes
+    Stomp: kick on 1 and 3, snare + clap on 2 and 4, floor toms on the "and"s. (+4 ghost notes to fill memory)
+
+56  L Synth Stomp · ghosts
+    32 steps · 96 bytes
+    L with soft snares and soft toms. (+30 ghost notes to fill memory)
+
+57  L Synth Stomp · fill
+    32 steps · 90 bytes
+    L, its last beat a fill: a crash on the beat. (+35 ghost notes to fill memory)
+
+58  L Synth Stomp · chorus
+    32 steps · 106 bytes
+    L for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+20 ghost notes to fill memory)
+
+59  L Synth Stomp · breakdown
+    32 steps · 24 bytes
+    L as a breakdown: the kick and toms only.
+
+60  M Ritual
+    32 steps · 44 bytes
+    Ritual toms: rack high on the "a"s, floor low on the beats, kick with the floor toms, snare on 4. (+2 ghost notes to fill memory)
+
+61  M Ritual · ghosts
+    32 steps · 92 bytes
+    M with soft snares and soft toms. (+29 ghost notes to fill memory)
+
+62  M Ritual · fill
+    32 steps · 96 bytes
+    M, its last beat a fill: a 64th snare burst on the "and". (+34 ghost notes to fill memory)
+
+63  M Ritual · chorus
+    32 steps · 108 bytes
+    M for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+18 ghost notes to fill memory)
+
+64  M Ritual · breakdown
+    32 steps · 40 bytes
+    M as a breakdown: the kick and toms only.
+
+65  N Glitch Dark
+    32 steps · 96 bytes
+    Stuttering: the snare in 32nd triplets on 2, the kick in 32nds on the "and" of 3, 16th hats. (+4 ghost notes to fill memory)
+
+66  N Glitch Dark · ghosts
+    32 steps · 120 bytes
+    N with soft snares and soft toms. (+18 ghost notes to fill memory)
+
+67  N Glitch Dark · fill
+    32 steps · 115 bytes
+    N, its last beat a fill: kick and crash on the "and". (+20 ghost notes to fill memory)
+
+68  N Glitch Dark · chorus
+    32 steps · 120 bytes
+    N for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+19 ghost notes to fill memory)
+
+69  N Glitch Dark · breakdown
+    32 steps · 20 bytes
+    N as a breakdown: the kick and toms only.
+
+70  O Final Boss
+    32 steps · 74 bytes
+    Everything: kick on every 8th, snare + clap 2/4, 16th hats, crash on 1, a four-tom run at the end. (+3 ghost notes to fill memory)
+
+71  O Final Boss · ghosts
+    32 steps · 98 bytes
+    O with soft snares and soft toms. (+17 ghost notes to fill memory)
+
+72  O Final Boss · fill
+    32 steps · 110 bytes
+    O, its last beat a fill: a 32nd snare roll. (+22 ghost notes to fill memory)
+
+73  O Final Boss · chorus
+    32 steps · 98 bytes
+    O for the chorus: a crash on 1, a clap under the snare and noise-like shaker 16ths. (+18 ghost notes to fill memory)
+
+74  O Final Boss · breakdown
+    32 steps · 38 bytes
+    O as a breakdown: the kick and toms only.
+
+75  Fill · A kick 16ths
+    16 steps · 57 bytes
+    One bar of A (Darksynth) turning into kicks on every 16th. (+16 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 46 bytes
+    One bar of B (Half-Time Horror) turning into a dead stop. (+21 ghost notes to fill memory)
+
+77  Fill · C clap pair
+    16 steps · 55 bytes
+    One bar of C (Gallop Synth) turning into claps on the "and" and "a". (+22 ghost notes to fill memory)
+
+78  Fill · D four-tom run
+    16 steps · 53 bytes
+    One bar of D (Blast) turning into rack high, rack low, floor high, floor low. (+18 ghost notes to fill memory)
+
+79  Fill · E crash
+    16 steps · 53 bytes
+    One bar of E (Industrial Drive) turning into a crash on the beat. (+18 ghost notes to fill memory)
+
+80  Fill · F snare 64ths
+    16 steps · 62 bytes
+    One bar of F (Tom Assault) turning into a 64th snare burst on the "and". (+25 ghost notes to fill memory)
+
+81  Fill · G kick + crash
+    16 steps · 60 bytes
+    One bar of G (Chase) turning into kick and crash on the "and". (+24 ghost notes to fill memory)
+
+82  Fill · H snare 32nds
+    16 steps · 72 bytes
+    One bar of H (Doom March) turning into a 32nd snare roll. (+19 ghost notes to fill memory)
+
+83  Fill · I floor toms
+    16 steps · 54 bytes
+    One bar of I (Cyber Groove) turning into floor toms high, high, low, low. (+16 ghost notes to fill memory)
+
+84  Fill · J tom triplets
+    16 steps · 67 bytes
+    One bar of J (Double Time) turning into rack toms in triplets. (+26 ghost notes to fill memory)
+
+85  Fill · K kick 16ths
+    16 steps · 51 bytes
+    One bar of K (Breakdown Riff) turning into kicks on every 16th. (+20 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 40 bytes
+    One bar of L (Synth Stomp) turning into a dead stop. (+16 ghost notes to fill memory)
+
+87  Fill · M clap pair
+    16 steps · 48 bytes
+    One bar of M (Ritual) turning into claps on the "and" and "a". (+19 ghost notes to fill memory)
+
+88  Intro · kick pulse
+    32 steps · 32 bytes
+    The distorted kick on every 8th alone.
+
+89  Intro · toms
+    32 steps · 14 bytes
+    A tom call: floor, rack, floor, rack, then a crash.
+
+90  Intro · hats
+    32 steps · 64 bytes
+    16th hats and a snare on the last 4.
+
+91  Outro · darksynth
+    32 steps · 40 bytes
+    One bar of Darksynth, then kick + snare + crash on 1.
+
+92  Outro · grind
+    32 steps · 24 bytes
+    The kick slowing from 8ths to quarters.
+
+93  Ending · hit
+    32 steps · 14 bytes
+    Everything on 1, silence.
+
+94  Breakdown · ritual
+    32 steps · 32 bytes
+    Ritual toms alone.
+
+95  Breakdown · snare
+    32 steps · 40 bytes
+    The gated snare on 2 and 4 and hats. (+4 ghost notes to fill memory)
+
+96  Build
+    32 steps · 152 bytes
+    Snare from 8ths to 16ths to 32nds over the kick, crash on the last 1. (+47 ghost notes to fill memory)
+
+97  Drop
+    32 steps · 38 bytes
+    A beat of silence, then the full assault with a crash. (+3 ghost notes to fill memory)
+
+98  Machine dark
+    32 steps · 94 bytes
+    Pure machine: kick, snare, hats, all at one level. (+19 ghost notes to fill memory)
+
+99  Slow dread
+    32 steps · 60 bytes
+    Slow: kick on 1, snare on 3, crash on 1, nothing else. (+25 ghost notes to fill memory)

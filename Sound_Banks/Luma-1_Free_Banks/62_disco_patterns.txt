@@ -1,0 +1,419 @@
+Disco — 100 patterns for the Luma-1
+===================================
+
+Disco in the late-70s style (written fresh): kick on every beat, the open hat on every "and", snare on 2 and 4, tambourine 8ths, with Philly 16ths, syndrum "pews" (TOM slot), conga breaks, cowbell, Euro disco and Hi-NRG.
+
+Tempo: 112–128 BPM. Kit: 62_disco_kit.zip (synthesised: warm kick, snare, bright hi-hat loop (open with the decay pot), clap, shaker, tambourine, syndrum (TOM slot), congas, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat (decay pot long: open "and"s) · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL syndrum (TOM slot) · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Disco
+    32 steps · 48 bytes
+    The template: kick on every beat, open hat on every "and" (closed on the beats), snare on 2 and 4, tambourine on every 8th.
+
+01  A Disco · ghosts
+    32 steps · 90 bytes
+    A with ghost snares and soft congas. (+15 ghost notes to fill memory)
+
+02  A Disco · fill
+    32 steps · 92 bytes
+    A, its last beat a fill: syndrums high, high, low, low. (+21 ghost notes to fill memory)
+
+03  A Disco · chorus
+    32 steps · 104 bytes
+    A for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+04  A Disco · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: the kick and the open hats only.
+
+05  B Philly
+    32 steps · 80 bytes
+    Philly soul-disco: kick 4/4, 16th hats with the open one on the "and"s, snare 2/4 with a ghost on the "a" of 4, tambourine 8ths.
+
+06  B Philly · ghosts
+    32 steps · 109 bytes
+    B with ghost snares and soft congas. (+13 ghost notes to fill memory)
+
+07  B Philly · fill
+    32 steps · 109 bytes
+    B, its last beat a fill: congas high, low, high, low. (+20 ghost notes to fill memory)
+
+08  B Philly · chorus
+    32 steps · 116 bytes
+    B for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+10 ghost notes to fill memory)
+
+09  B Philly · breakdown
+    32 steps · 64 bytes
+    B as a breakdown: the kick and the open hats only.
+
+10  C Syndrum Disco
+    32 steps · 44 bytes
+    Syndrums (TOM slot) "pew" on the "a" of 2 (high) and the "a" of 4 (low), kick 4/4, open hats on the "and"s, clap on 2 and 4.
+
+11  C Syndrum Disco · ghosts
+    32 steps · 84 bytes
+    C with ghost snares and soft congas. (+14 ghost notes to fill memory)
+
+12  C Syndrum Disco · fill
+    32 steps · 81 bytes
+    C, its last beat a fill: claps on the "and" and "a". (+20 ghost notes to fill memory)
+
+13  C Syndrum Disco · chorus
+    32 steps · 104 bytes
+    C for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+14  C Syndrum Disco · breakdown
+    32 steps · 32 bytes
+    C as a breakdown: the kick and the open hats only.
+
+15  D Conga Disco
+    32 steps · 62 bytes
+    Congas in 16ths (high on the "e"s and "a"s, low on the "and" of 4), kick 4/4, open hats, snare 2/4.
+
+16  D Conga Disco · ghosts
+    32 steps · 90 bytes
+    D with ghost snares and soft congas. (+8 ghost notes to fill memory)
+
+17  D Conga Disco · fill
+    32 steps · 87 bytes
+    D, its last beat a fill: a 32nd snare drag. (+14 ghost notes to fill memory)
+
+18  D Conga Disco · chorus
+    32 steps · 104 bytes
+    D for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+19  D Conga Disco · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: the kick and the open hats only.
+
+20  E Cowbell Disco
+    32 steps · 72 bytes
+    Cowbell on the off-beat 8ths with the open hats, kick 4/4, snare 2/4, tambourine 16ths soft.
+
+21  E Cowbell Disco · ghosts
+    32 steps · 96 bytes
+    E with ghost snares and soft congas. (+7 ghost notes to fill memory)
+
+22  E Cowbell Disco · fill
+    32 steps · 97 bytes
+    E, its last beat a fill: open hats on every 16th. (+14 ghost notes to fill memory)
+
+23  E Cowbell Disco · chorus
+    32 steps · 104 bytes
+    E for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+24  E Cowbell Disco · breakdown
+    32 steps · 32 bytes
+    E as a breakdown: the kick and the open hats only.
+
+25  F Snare Disco
+    32 steps · 36 bytes
+    The snare on every beat (marching disco), kick 4/4, open hats on the "and"s, clap on 2 and 4.
+
+26  F Snare Disco · ghosts
+    32 steps · 76 bytes
+    F with ghost snares and soft congas. (+14 ghost notes to fill memory)
+
+27  F Snare Disco · fill
+    32 steps · 75 bytes
+    F, its last beat a fill: a syndrum on the "and" in 32nds. (+20 ghost notes to fill memory)
+
+28  F Snare Disco · chorus
+    32 steps · 104 bytes
+    F for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+29  F Snare Disco · breakdown
+    32 steps · 32 bytes
+    F as a breakdown: the kick and the open hats only.
+
+30  G Disco Break
+    32 steps · 56 bytes
+    The break: kick and congas only, the open hat on the "and"s, snare on 4 of bar 2.
+
+31  G Disco Break · ghosts
+    32 steps · 84 bytes
+    G with ghost snares and soft congas. (+10 ghost notes to fill memory)
+
+32  G Disco Break · fill
+    32 steps · 108 bytes
+    G, its last beat a fill: a tambourine shake on the beat. (+17 ghost notes to fill memory)
+
+33  G Disco Break · chorus
+    32 steps · 104 bytes
+    G for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+34  G Disco Break · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: the kick and the open hats only.
+
+35  H Shuffle Disco
+    32 steps · 96 bytes · shuffle HH 16:58%, TB 16:58%
+    Swung (58%) tambourine and hats, kick 4/4, snare 2/4.
+
+36  H Shuffle Disco · ghosts
+    32 steps · 136 bytes · shuffle HH 16:58%, TB 16:58%
+    H with ghost snares and soft congas. (+15 ghost notes to fill memory)
+
+37  H Shuffle Disco · fill
+    32 steps · 133 bytes · shuffle HH 16:58%, TB 16:58%
+    H, its last beat a fill: snare on every 16th. (+21 ghost notes to fill memory)
+
+38  H Shuffle Disco · chorus
+    32 steps · 138 bytes · shuffle HH 16:58%, TB 16:58%
+    H for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+21 ghost notes to fill memory)
+
+39  H Shuffle Disco · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%, TB 16:58%
+    H as a breakdown: the kick and the open hats only.
+
+40  I Euro Disco
+    32 steps · 42 bytes
+    Euro disco: kick 4/4, clap on 2 and 4, open hats on the "and"s, syndrums on the "and" of 4 high and the "a" low.
+
+41  I Euro Disco · ghosts
+    32 steps · 84 bytes
+    I with ghost snares and soft congas. (+15 ghost notes to fill memory)
+
+42  I Euro Disco · fill
+    32 steps · 78 bytes
+    I, its last beat a fill: a stop: just the kick. (+21 ghost notes to fill memory)
+
+43  I Euro Disco · chorus
+    32 steps · 104 bytes
+    I for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+44  I Euro Disco · breakdown
+    32 steps · 32 bytes
+    I as a breakdown: the kick and the open hats only.
+
+45  J Octave Kick
+    32 steps · 56 bytes
+    Kick 4/4 with a skip on the "a" of 2 and 4, snare 2/4, open hats, tambourine 8ths.
+
+46  J Octave Kick · ghosts
+    32 steps · 95 bytes
+    J with ghost snares and soft congas. (+15 ghost notes to fill memory)
+
+47  J Octave Kick · fill
+    32 steps · 93 bytes
+    J, its last beat a fill: cowbell on the "e" and "a". (+22 ghost notes to fill memory)
+
+48  J Octave Kick · chorus
+    32 steps · 108 bytes
+    J for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+49  J Octave Kick · breakdown
+    32 steps · 40 bytes
+    J as a breakdown: the kick and the open hats only.
+
+50  K Disco Roll
+    32 steps · 52 bytes
+    A 16th snare roll through beat 4 of bar 2, kick 4/4, open hats, tambourine.
+
+51  K Disco Roll · ghosts
+    32 steps · 90 bytes
+    K with ghost snares and soft congas. (+15 ghost notes to fill memory)
+
+52  K Disco Roll · fill
+    32 steps · 92 bytes
+    K, its last beat a fill: syndrums high, high, low, low. (+21 ghost notes to fill memory)
+
+53  K Disco Roll · chorus
+    32 steps · 106 bytes
+    K for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+54  K Disco Roll · breakdown
+    32 steps · 32 bytes
+    K as a breakdown: the kick and the open hats only.
+
+55  L Strings Disco
+    32 steps · 64 bytes
+    Lighter, for strings: kick 4/4, snare on 2 and 4 soft, open hats on the "and"s, shaker 16ths.
+
+56  L Strings Disco · ghosts
+    32 steps · 89 bytes
+    L with ghost snares and soft congas. (+11 ghost notes to fill memory)
+
+57  L Strings Disco · fill
+    32 steps · 90 bytes
+    L, its last beat a fill: congas high, low, high, low. (+18 ghost notes to fill memory)
+
+58  L Strings Disco · chorus
+    32 steps · 112 bytes
+    L for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+8 ghost notes to fill memory)
+
+59  L Strings Disco · breakdown
+    32 steps · 32 bytes
+    L as a breakdown: the kick and the open hats only.
+
+60  M Funky Disco
+    32 steps · 72 bytes
+    Funkier: kick 4/4, snare 2/4 with ghosts, 16th hats with open accents, cowbell on the "a"s.
+
+61  M Funky Disco · ghosts
+    32 steps · 90 bytes
+    M with ghost snares and soft congas. (+8 ghost notes to fill memory)
+
+62  M Funky Disco · fill
+    32 steps · 86 bytes
+    M, its last beat a fill: claps on the "and" and "a". (+12 ghost notes to fill memory)
+
+63  M Funky Disco · chorus
+    32 steps · 108 bytes
+    M for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+6 ghost notes to fill memory)
+
+64  M Funky Disco · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: the kick and the open hats only.
+
+65  N Hi-NRG
+    32 steps · 44 bytes
+    Hi-NRG: kick 4/4, clap + snare on 2 and 4, open hats on the "and"s, syndrum on every "a" of bar 2.
+
+66  N Hi-NRG · ghosts
+    32 steps · 82 bytes
+    N with ghost snares and soft congas. (+13 ghost notes to fill memory)
+
+67  N Hi-NRG · fill
+    32 steps · 79 bytes
+    N, its last beat a fill: a 32nd snare drag. (+19 ghost notes to fill memory)
+
+68  N Hi-NRG · chorus
+    32 steps · 104 bytes
+    N for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+69  N Hi-NRG · breakdown
+    32 steps · 32 bytes
+    N as a breakdown: the kick and the open hats only.
+
+70  O Studio 54
+    32 steps · 64 bytes
+    Everything: kick 4/4, snare + clap 2/4, open hats, tambourine 8ths, congas, cowbell on the "and" of 4.
+
+71  O Studio 54 · ghosts
+    32 steps · 104 bytes
+    O with ghost snares and soft congas. (+14 ghost notes to fill memory)
+
+72  O Studio 54 · fill
+    32 steps · 104 bytes
+    O, its last beat a fill: open hats on every 16th. (+20 ghost notes to fill memory)
+
+73  O Studio 54 · chorus
+    32 steps · 104 bytes
+    O for the chorus: a clap under the snare, tambourine 16ths and a cowbell on the last "and". (+12 ghost notes to fill memory)
+
+74  O Studio 54 · breakdown
+    32 steps · 32 bytes
+    O as a breakdown: the kick and the open hats only.
+
+75  Fill · A snare 16ths
+    16 steps · 56 bytes
+    One bar of A (Disco) turning into snare on every 16th. (+16 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 58 bytes
+    One bar of B (Philly) turning into a stop: just the kick. (+16 ghost notes to fill memory)
+
+77  Fill · C cowbell
+    16 steps · 45 bytes
+    One bar of C (Syndrum Disco) turning into cowbell on the "e" and "a". (+13 ghost notes to fill memory)
+
+78  Fill · D syndrum run
+    16 steps · 48 bytes
+    One bar of D (Conga Disco) turning into syndrums high, high, low, low. (+8 ghost notes to fill memory)
+
+79  Fill · E conga run
+    16 steps · 51 bytes
+    One bar of E (Cowbell Disco) turning into congas high, low, high, low. (+8 ghost notes to fill memory)
+
+80  Fill · F clap pair
+    16 steps · 47 bytes
+    One bar of F (Snare Disco) turning into claps on the "and" and "a". (+15 ghost notes to fill memory)
+
+81  Fill · G snare drag
+    16 steps · 48 bytes
+    One bar of G (Disco Break) turning into a 32nd snare drag. (+11 ghost notes to fill memory)
+
+82  Fill · H open hats
+    16 steps · 76 bytes · shuffle HH 16:58%, TB 16:58%
+    One bar of H (Shuffle Disco) turning into open hats on every 16th. (+16 ghost notes to fill memory)
+
+83  Fill · I syndrum pew
+    16 steps · 49 bytes
+    One bar of I (Euro Disco) turning into a syndrum on the "and" in 32nds. (+16 ghost notes to fill memory)
+
+84  Fill · J tamb shake
+    16 steps · 75 bytes
+    One bar of J (Octave Kick) turning into a tambourine shake on the beat. (+16 ghost notes to fill memory)
+
+85  Fill · K snare 16ths
+    16 steps · 56 bytes
+    One bar of K (Disco Roll) turning into snare on every 16th. (+16 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 52 bytes
+    One bar of L (Strings Disco) turning into a stop: just the kick. (+16 ghost notes to fill memory)
+
+87  Fill · M cowbell
+    16 steps · 48 bytes
+    One bar of M (Funky Disco) turning into cowbell on the "e" and "a". (+10 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 32 bytes
+    The open-hat pattern alone.
+
+89  Intro · kick
+    32 steps · 16 bytes
+    Kick 4/4 alone, a snare on the last 4.
+
+90  Intro · drum roll
+    32 steps · 36 bytes
+    A snare roll and syndrums into the groove.
+
+91  Outro · disco
+    32 steps · 30 bytes
+    One bar of Disco, then a kick + open hat on 1.
+
+92  Outro · fade
+    32 steps · 28 bytes
+    Kick and hats, the hats leaving in bar 2.
+
+93  Ending · hit
+    32 steps · 14 bytes
+    Kick + snare + crash-like open hat + syndrum on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 60 bytes
+    Congas and tambourine.
+
+95  Breakdown · kick
+    32 steps · 16 bytes
+    Only the kick 4/4 — the floor-filler breakdown.
+
+96  Build
+    32 steps · 64 bytes
+    Snare building over two bars: 8ths, 16ths, then 32nds.
+
+97  Syndrum solo
+    32 steps · 52 bytes
+    Syndrums in 16ths high and low over the kick.
+
+98  Nu-disco
+    32 steps · 68 bytes · shuffle CB 16:58%
+    Modern nu-disco: kick 4/4, clap on 2 and 4, open hats on the "and"s, shaker 16ths swung.
+
+99  Disco stomp
+    32 steps · 40 bytes
+    Snare + clap on every beat with the kick, open hats, for the big chorus.

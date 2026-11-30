@@ -1,0 +1,419 @@
+Shoegaze / Dream Pop — 100 patterns for the Luma-1
+==================================================
+
+Shoegaze and dream pop (written fresh): simple, washy patterns made for heavy reverb, delay and fuzz — open hats on every 8th with the decay pot long (a cymbal wash), crash washes on 1, floor-tom pulses, plain kick and snare, tambourine and shaker shimmer, noise-pop walls and slow dream ballads.
+
+Tempo: 80–130 BPM. Kit: 69_shoegaze_kit.zip (synthesised: round kick, roomy snare, washy hi-hat loop (long decay), soft clap, shaker, tambourine, rack tom (TOM slot), floor tom (CONGA slot), crash wash (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat (decay pot long: wash) · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL rack tom (TOM slot) · CH/CL floor tom (CONGA slot) · CW crash wash (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Wash
+    32 steps · 40 bytes
+    The template: an open, washy hat on every 8th (long decay — a cymbal wash for the reverb), kick on 1 and 3, snare on 2 and 4. Simple, so the effects can do the rest. (+4 ghost notes to fill memory)
+
+01  A Wash · ghosts
+    32 steps · 90 bytes
+    A with soft snares and soft floor-tom notes in the wash. (+31 ghost notes to fill memory)
+
+02  A Wash · fill
+    32 steps · 88 bytes
+    A, its last beat a fill: floor toms on every 16th. (+34 ghost notes to fill memory)
+
+03  A Wash · chorus
+    32 steps · 106 bytes
+    A for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+37 ghost notes to fill memory)
+
+04  A Wash · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: only the washes and the tambourine.
+
+05  B Dream Pop
+    32 steps · 38 bytes
+    Lighter: closed hats on the 8ths, a soft snare on 2 and loud on 4, kick on 1 and the "and" of 2, tambourine on 4. (+2 ghost notes to fill memory)
+
+06  B Dream Pop · ghosts
+    32 steps · 86 bytes
+    B with soft snares and soft floor-tom notes in the wash. (+28 ghost notes to fill memory)
+
+07  B Dream Pop · fill
+    32 steps · 83 bytes
+    B, its last beat a fill: rack tom then floor tom. (+31 ghost notes to fill memory)
+
+08  B Dream Pop · chorus
+    32 steps · 100 bytes
+    B for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+34 ghost notes to fill memory)
+
+09  B Dream Pop · breakdown
+    32 steps · 34 bytes
+    B as a breakdown: only the washes and the tambourine.
+
+10  C Floor Tom Wash
+    32 steps · 44 bytes
+    Floor tom (CONGA slot) on every 8th instead of hats, snare on 2 and 4, a crash wash (COWBELL slot) on 1 of bar 1. (+4 ghost notes to fill memory)
+
+11  C Floor Tom Wash · ghosts
+    32 steps · 92 bytes
+    C with soft snares and soft floor-tom notes in the wash. (+30 ghost notes to fill memory)
+
+12  C Floor Tom Wash · fill
+    32 steps · 87 bytes
+    C, its last beat a fill: kicks on the "and" and "a". (+34 ghost notes to fill memory)
+
+13  C Floor Tom Wash · chorus
+    32 steps · 92 bytes
+    C for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+36 ghost notes to fill memory)
+
+14  C Floor Tom Wash · breakdown
+    32 steps · 12 bytes
+    C as a breakdown: only the washes and the tambourine.
+
+15  D Swirl
+    32 steps · 72 bytes
+    Swirling 16th hats soft with open accents on the "and"s, kick on 1 and 3, snare 2/4. (+4 ghost notes to fill memory)
+
+16  D Swirl · ghosts
+    32 steps · 88 bytes
+    D with soft snares and soft floor-tom notes in the wash. (+16 ghost notes to fill memory)
+
+17  D Swirl · fill
+    32 steps · 86 bytes
+    D, its last beat a fill: rack toms high, high, low, low. (+19 ghost notes to fill memory)
+
+18  D Swirl · chorus
+    32 steps · 104 bytes
+    D for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+20 ghost notes to fill memory)
+
+19  D Swirl · breakdown
+    32 steps · 64 bytes
+    D as a breakdown: only the washes and the tambourine.
+
+20  E Slowdive
+    32 steps · 22 bytes
+    Slow and wide: kick on 1, snare on 3, a crash wash on 1, open hats on the beats. (+2 ghost notes to fill memory)
+
+21  E Slowdive · ghosts
+    32 steps · 70 bytes
+    E with soft snares and soft floor-tom notes in the wash. (+28 ghost notes to fill memory)
+
+22  E Slowdive · fill
+    32 steps · 70 bytes
+    E, its last beat a fill: a crash wash on the beat. (+34 ghost notes to fill memory)
+
+23  E Slowdive · chorus
+    32 steps · 92 bytes
+    E for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+34 ghost notes to fill memory)
+
+24  E Slowdive · breakdown
+    32 steps · 18 bytes
+    E as a breakdown: only the washes and the tambourine.
+
+25  F Noise Pop
+    32 steps · 56 bytes
+    Noise pop: kick on every beat, snare on 2 and 4, open hats on every 8th, tambourine 8ths. (+4 ghost notes to fill memory)
+
+26  F Noise Pop · ghosts
+    32 steps · 104 bytes
+    F with soft snares and soft floor-tom notes in the wash. (+32 ghost notes to fill memory)
+
+27  F Noise Pop · fill
+    32 steps · 102 bytes
+    F, its last beat a fill: snare on every 16th, soft to loud. (+34 ghost notes to fill memory)
+
+28  F Noise Pop · chorus
+    32 steps · 104 bytes
+    F for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+36 ghost notes to fill memory)
+
+29  F Noise Pop · breakdown
+    32 steps · 48 bytes
+    F as a breakdown: only the washes and the tambourine.
+
+30  G Tom Haze
+    32 steps · 38 bytes
+    Rack and floor toms in 8ths (rack on the "and"s, floor on the beats), snare on 4, a wash on 1. (+2 ghost notes to fill memory)
+
+31  G Tom Haze · ghosts
+    32 steps · 86 bytes
+    G with soft snares and soft floor-tom notes in the wash. (+28 ghost notes to fill memory)
+
+32  G Tom Haze · fill
+    32 steps · 83 bytes
+    G, its last beat a fill: open hats on every 16th. (+31 ghost notes to fill memory)
+
+33  G Tom Haze · chorus
+    32 steps · 86 bytes
+    G for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+34 ghost notes to fill memory)
+
+34  G Tom Haze · breakdown
+    32 steps · 12 bytes
+    G as a breakdown: only the washes and the tambourine.
+
+35  H Glide
+    32 steps · 40 bytes
+    Gliding: kick on 1 and the "a" of 2, snare on 2 and 4, washy hats on the off-beats only. (+4 ghost notes to fill memory)
+
+36  H Glide · ghosts
+    32 steps · 84 bytes
+    H with soft snares and soft floor-tom notes in the wash. (+28 ghost notes to fill memory)
+
+37  H Glide · fill
+    32 steps · 86 bytes
+    H, its last beat a fill: the snare on the beat and the "and". (+35 ghost notes to fill memory)
+
+38  H Glide · chorus
+    32 steps · 102 bytes
+    H for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+34 ghost notes to fill memory)
+
+39  H Glide · breakdown
+    32 steps · 18 bytes
+    H as a breakdown: only the washes and the tambourine.
+
+40  I Shimmer
+    32 steps · 84 bytes
+    Shimmer: shaker 16ths and tambourine 8ths over a soft kick on 1 and 3 and a snare on 4. (+2 ghost notes to fill memory)
+
+41  I Shimmer · ghosts
+    32 steps · 100 bytes
+    I with soft snares and soft floor-tom notes in the wash. (+16 ghost notes to fill memory)
+
+42  I Shimmer · fill
+    32 steps · 94 bytes
+    I, its last beat a fill: a stop: only the wash keeps ringing. (+19 ghost notes to fill memory)
+
+43  I Shimmer · chorus
+    32 steps · 100 bytes
+    I for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+18 ghost notes to fill memory)
+
+44  I Shimmer · breakdown
+    32 steps · 80 bytes
+    I as a breakdown: only the washes and the tambourine.
+
+45  J Wall
+    32 steps · 40 bytes
+    A wall of sound: kick on every 8th, snare + clap on 2 and 4, open hats on every 8th. (+4 ghost notes to fill memory)
+
+46  J Wall · ghosts
+    32 steps · 88 bytes
+    J with soft snares and soft floor-tom notes in the wash. (+30 ghost notes to fill memory)
+
+47  J Wall · fill
+    32 steps · 106 bytes
+    J, its last beat a fill: a tambourine shake on the beat. (+35 ghost notes to fill memory)
+
+48  J Wall · chorus
+    32 steps · 104 bytes
+    J for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+36 ghost notes to fill memory)
+
+49  J Wall · breakdown
+    32 steps · 32 bytes
+    J as a breakdown: only the washes and the tambourine.
+
+50  K Half-Time Dream
+    32 steps · 37 bytes
+    Half-time: kick on 1, snare on 3, closed hats 8ths, a crash wash on 1 of bar 2. (+2 ghost notes to fill memory)
+
+51  K Half-Time Dream · ghosts
+    32 steps · 85 bytes
+    K with soft snares and soft floor-tom notes in the wash. (+28 ghost notes to fill memory)
+
+52  K Half-Time Dream · fill
+    32 steps · 85 bytes
+    K, its last beat a fill: floor toms on every 16th. (+32 ghost notes to fill memory)
+
+53  K Half-Time Dream · chorus
+    32 steps · 100 bytes
+    K for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+34 ghost notes to fill memory)
+
+54  K Half-Time Dream · breakdown
+    32 steps · 33 bytes
+    K as a breakdown: only the washes and the tambourine.
+
+55  L Waltz Haze
+    32 steps · 36 bytes
+    A 6/8-feel waltz over 4/4: kick every three 8ths, snare on 4, washy hats on the 8ths. (+2 ghost notes to fill memory)
+
+56  L Waltz Haze · ghosts
+    32 steps · 84 bytes
+    L with soft snares and soft floor-tom notes in the wash. (+28 ghost notes to fill memory)
+
+57  L Waltz Haze · fill
+    32 steps · 82 bytes
+    L, its last beat a fill: rack tom then floor tom. (+31 ghost notes to fill memory)
+
+58  L Waltz Haze · chorus
+    32 steps · 100 bytes
+    L for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+34 ghost notes to fill memory)
+
+59  L Waltz Haze · breakdown
+    32 steps · 32 bytes
+    L as a breakdown: only the washes and the tambourine.
+
+60  M Drone
+    32 steps · 32 bytes
+    For a drone: kick on every beat soft, open hats on every 8th, nothing else.
+
+61  M Drone · ghosts
+    32 steps · 80 bytes
+    M with soft snares and soft floor-tom notes in the wash. (+26 ghost notes to fill memory)
+
+62  M Drone · fill
+    32 steps · 78 bytes
+    M, its last beat a fill: kicks on the "and" and "a". (+31 ghost notes to fill memory)
+
+63  M Drone · chorus
+    32 steps · 96 bytes
+    M for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+32 ghost notes to fill memory)
+
+64  M Drone · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: only the washes and the tambourine.
+
+65  N Rim Dream
+    32 steps · 64 bytes
+    Rims instead of the snare on 2 and 4, kick on 1 and 3, soft 16th hats.
+
+66  N Rim Dream · ghosts
+    32 steps · 80 bytes
+    N with soft snares and soft floor-tom notes in the wash. (+10 ghost notes to fill memory)
+
+67  N Rim Dream · fill
+    32 steps · 80 bytes
+    N, its last beat a fill: rack toms high, high, low, low. (+16 ghost notes to fill memory)
+
+68  N Rim Dream · chorus
+    32 steps · 96 bytes
+    N for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+16 ghost notes to fill memory)
+
+69  N Rim Dream · breakdown
+    32 steps · 64 bytes
+    N as a breakdown: only the washes and the tambourine.
+
+70  O Crescendo
+    32 steps · 44 bytes
+    Building: bar 1 with closed hats, bar 2 with open washes, a snare on every beat of bar 2. (+6 ghost notes to fill memory)
+
+71  O Crescendo · ghosts
+    32 steps · 92 bytes
+    O with soft snares and soft floor-tom notes in the wash. (+32 ghost notes to fill memory)
+
+72  O Crescendo · fill
+    32 steps · 88 bytes
+    O, its last beat a fill: a crash wash on the beat. (+37 ghost notes to fill memory)
+
+73  O Crescendo · chorus
+    32 steps · 108 bytes
+    O for the chorus: a crash wash on 1, tambourine 8ths and a clap on 2 and 4. (+38 ghost notes to fill memory)
+
+74  O Crescendo · breakdown
+    32 steps · 32 bytes
+    O as a breakdown: only the washes and the tambourine.
+
+75  Fill · A snare 8ths
+    32 steps · 90 bytes
+    Two bars of A (Wash), the second ending in the snare on the beat and the "and". (+37 ghost notes to fill memory)
+
+76  Fill · B stop
+    32 steps · 81 bytes
+    Two bars of B (Dream Pop), the second ending in a stop: only the wash keeps ringing. (+33 ghost notes to fill memory)
+
+77  Fill · C tamb shake
+    32 steps · 109 bytes
+    Two bars of C (Floor Tom Wash), the second ending in a tambourine shake on the beat. (+35 ghost notes to fill memory)
+
+78  Fill · D floor toms
+    32 steps · 86 bytes
+    Two bars of D (Swirl), the second ending in floor toms on every 16th. (+19 ghost notes to fill memory)
+
+79  Fill · E tom drop
+    32 steps · 72 bytes
+    Two bars of E (Slowdive), the second ending in rack tom then floor tom. (+32 ghost notes to fill memory)
+
+80  Fill · F kick double
+    32 steps · 98 bytes
+    Two bars of F (Noise Pop), the second ending in kicks on the "and" and "a". (+34 ghost notes to fill memory)
+
+81  Fill · G rack toms
+    32 steps · 83 bytes
+    Two bars of G (Tom Haze), the second ending in rack toms high, high, low, low. (+31 ghost notes to fill memory)
+
+82  Fill · H wash
+    32 steps · 80 bytes
+    Two bars of H (Glide), the second ending in a crash wash on the beat. (+33 ghost notes to fill memory)
+
+83  Fill · I snare 16ths
+    32 steps · 98 bytes
+    Two bars of I (Shimmer), the second ending in snare on every 16th, soft to loud. (+18 ghost notes to fill memory)
+
+84  Fill · J open hats
+    32 steps · 86 bytes
+    Two bars of J (Wall), the second ending in open hats on every 16th. (+33 ghost notes to fill memory)
+
+85  Fill · K snare 8ths
+    32 steps · 89 bytes
+    Two bars of K (Half-Time Dream), the second ending in the snare on the beat and the "and". (+36 ghost notes to fill memory)
+
+86  Fill · L stop
+    32 steps · 80 bytes
+    Two bars of L (Waltz Haze), the second ending in a stop: only the wash keeps ringing. (+33 ghost notes to fill memory)
+
+87  Fill · M tamb shake
+    32 steps · 100 bytes
+    Two bars of M (Drone), the second ending in a tambourine shake on the beat. (+32 ghost notes to fill memory)
+
+88  Intro · wash
+    32 steps · 32 bytes
+    Open hats washing on every 8th alone.
+
+89  Intro · floor tom
+    32 steps · 32 bytes
+    The floor tom on every 8th alone.
+
+90  Intro · swell
+    32 steps · 18 bytes
+    Soft kick and a crash wash on 1 of each bar.
+
+91  Outro · wash
+    32 steps · 23 bytes
+    One bar of Wash, then a crash wash and silence.
+
+92  Outro · fade
+    32 steps · 24 bytes
+    The hats washing on, thinning out.
+
+93  Ending · ring out
+    32 steps · 14 bytes
+    Kick + snare + crash wash on 1, let it ring.
+
+94  Breakdown · tambourine
+    32 steps · 64 bytes
+    Tambourine 8ths and shaker only.
+
+95  Breakdown · kick
+    32 steps · 16 bytes
+    Only a soft kick on every beat.
+
+96  Build
+    32 steps · 130 bytes
+    Snare 8ths then 16ths with the kick on every beat, a wash on the last 1. (+48 ghost notes to fill memory)
+
+97  Feedback
+    32 steps · 80 bytes
+    Kick and snare stop: just the floor tom 16ths and a wash, like feedback swelling. (+24 ghost notes to fill memory)
+
+98  Dream ballad
+    32 steps · 64 bytes
+    Very slow: kick on 1, rim on 3, washes on the beats. (+32 ghost notes to fill memory)
+
+99  Motorik gaze
+    32 steps · 88 bytes
+    The motorik pulse under a wash: kick on 1, the "and" of 2 and 3, snare 2/4, washy 8ths. (+36 ghost notes to fill memory)

@@ -1,0 +1,419 @@
+Chillwave — 100 patterns for the Luma-1
+=======================================
+
+Chillwave (written fresh): simple, hazy grooves with soft, saturated hits — kick, snare and open hats in plain shapes, soft claps and snaps, tambourine, shaker and soft congas, slowed-disco and drum-machine-haze variants — all through a warm, saturated, slightly detuned kit.
+
+Tempo: 80–110 BPM. Kit: 76_chillwave_kit.zip (synthesised, soft and saturated: soft kick, warm snare, hazy hi-hat loop, soft clap, shaker, tambourine, soft toms, congas, bell (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap / snap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW bell (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Chillwave
+    32 steps · 34 bytes
+    The template: simple and hazy — a soft saturated kick on 1 and 3, a snare on 2 and 4, open hats on the "and"s, a tambourine on 4.
+
+01  A Chillwave · ghosts
+    32 steps · 82 bytes
+    A with soft snares, soft congas and shaker taps. (+23 ghost notes to fill memory)
+
+02  A Chillwave · fill
+    32 steps · 80 bytes
+    A, its last beat a fill: soft toms high then low. (+29 ghost notes to fill memory)
+
+03  A Chillwave · chorus
+    32 steps · 96 bytes
+    A for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+29 ghost notes to fill memory)
+
+04  A Chillwave · breakdown
+    32 steps · 22 bytes
+    A as a breakdown: the hats and percussion only.
+
+05  B Haze
+    32 steps · 72 bytes · shuffle CB 16:54%
+    Kick on 1 and the "a" of 2, a soft clap on 2 and 4, shaker 16ths soft and lightly swung.
+
+06  B Haze · ghosts
+    32 steps · 96 bytes · shuffle CB 16:54%
+    B with soft snares, soft congas and shaker taps. (+9 ghost notes to fill memory)
+
+07  B Haze · fill
+    32 steps · 96 bytes · shuffle CB 16:54%
+    B, its last beat a fill: a stop: the shaker alone. (+13 ghost notes to fill memory)
+
+08  B Haze · chorus
+    32 steps · 109 bytes · shuffle CB 16:54%
+    B for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+13 ghost notes to fill memory)
+
+09  B Haze · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    B as a breakdown: the hats and percussion only.
+
+10  C Summer Tape
+    32 steps · 48 bytes
+    Kick on every beat soft, snare on 2 and 4, 8th hats soft, tambourine 8ths.
+
+11  C Summer Tape · ghosts
+    32 steps · 97 bytes
+    C with soft snares, soft congas and shaker taps. (+23 ghost notes to fill memory)
+
+12  C Summer Tape · fill
+    32 steps · 93 bytes
+    C, its last beat a fill: snaps on the "and" and "a". (+29 ghost notes to fill memory)
+
+13  C Summer Tape · chorus
+    32 steps · 96 bytes
+    C for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+29 ghost notes to fill memory)
+
+14  C Summer Tape · breakdown
+    32 steps · 48 bytes
+    C as a breakdown: the hats and percussion only.
+
+15  D Glo
+    32 steps · 33 bytes
+    Glowing: kick 1 and 3, a snare on 4 only, open hats on every 8th soft, a bell on 1 of bar 2.
+
+16  D Glo · ghosts
+    32 steps · 81 bytes
+    D with soft snares, soft congas and shaker taps. (+23 ghost notes to fill memory)
+
+17  D Glo · fill
+    32 steps · 81 bytes
+    D, its last beat a fill: rims on the "and" and "a". (+29 ghost notes to fill memory)
+
+18  D Glo · chorus
+    32 steps · 95 bytes
+    D for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+29 ghost notes to fill memory)
+
+19  D Glo · breakdown
+    32 steps · 33 bytes
+    D as a breakdown: the hats and percussion only.
+
+20  E Lazy Afternoon
+    32 steps · 36 bytes
+    Lazy: kick on 1, snare on 3 a tick late, shaker 8ths, a rim on the "and" of 4.
+
+21  E Lazy Afternoon · ghosts
+    32 steps · 67 bytes
+    E with soft snares, soft congas and shaker taps. (+11 ghost notes to fill memory)
+
+22  E Lazy Afternoon · fill
+    32 steps · 70 bytes
+    E, its last beat a fill: an open hat on the "and". (+20 ghost notes to fill memory)
+
+23  E Lazy Afternoon · chorus
+    32 steps · 84 bytes
+    E for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+17 ghost notes to fill memory)
+
+24  E Lazy Afternoon · breakdown
+    32 steps · 32 bytes
+    E as a breakdown: the hats and percussion only.
+
+25  F Washed
+    32 steps · 68 bytes
+    Washed out: kick 1 and the "and" of 2, snare + clap 2/4 soft, 16th hats soft, an open hat on the "and" of 4.
+
+26  F Washed · ghosts
+    32 steps · 81 bytes
+    F with soft snares, soft congas and shaker taps. (+11 ghost notes to fill memory)
+
+27  F Washed · fill
+    32 steps · 102 bytes
+    F, its last beat a fill: a tambourine shake. (+16 ghost notes to fill memory)
+
+28  F Washed · chorus
+    32 steps · 93 bytes
+    F for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+13 ghost notes to fill memory)
+
+29  F Washed · breakdown
+    32 steps · 64 bytes
+    F as a breakdown: the hats and percussion only.
+
+30  G Pool
+    32 steps · 48 bytes
+    Pool-side: congas soft on the "e"s, kick 1 and 3, snap on 2 and 4, tambourine on the off-beats.
+
+31  G Pool · ghosts
+    32 steps · 84 bytes
+    G with soft snares, soft congas and shaker taps. (+19 ghost notes to fill memory)
+
+32  G Pool · fill
+    32 steps · 81 bytes
+    G, its last beat a fill: a soft kick on the "a". (+25 ghost notes to fill memory)
+
+33  G Pool · chorus
+    32 steps · 89 bytes
+    G for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+25 ghost notes to fill memory)
+
+34  G Pool · breakdown
+    32 steps · 34 bytes
+    G as a breakdown: the hats and percussion only.
+
+35  H Disco Haze
+    32 steps · 64 bytes · shuffle CB 16:54%
+    A slowed disco feel: kick on every beat, snare on 2 and 4, open hats on the "and"s, shaker swung.
+
+36  H Disco Haze · ghosts
+    32 steps · 92 bytes · shuffle CB 16:54%
+    H with soft snares, soft congas and shaker taps. (+10 ghost notes to fill memory)
+
+37  H Disco Haze · fill
+    32 steps · 88 bytes · shuffle CB 16:54%
+    H, its last beat a fill: a soft snare on the beat and the "and". (+14 ghost notes to fill memory)
+
+38  H Disco Haze · chorus
+    32 steps · 108 bytes · shuffle CB 16:54%
+    H for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+14 ghost notes to fill memory)
+
+39  H Disco Haze · breakdown
+    32 steps · 50 bytes · shuffle CB 16:54%
+    H as a breakdown: the hats and percussion only.
+
+40  I Dreamy Toms
+    32 steps · 38 bytes
+    Soft toms on the "a" of 2 (high) and the "and" of 4 (low), kick 1 and 3, snare 2/4, soft hats.
+
+41  I Dreamy Toms · ghosts
+    32 steps · 86 bytes
+    I with soft snares, soft congas and shaker taps. (+24 ghost notes to fill memory)
+
+42  I Dreamy Toms · fill
+    32 steps · 83 bytes
+    I, its last beat a fill: a bell on the "and". (+30 ghost notes to fill memory)
+
+43  I Dreamy Toms · chorus
+    32 steps · 100 bytes
+    I for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+30 ghost notes to fill memory)
+
+44  I Dreamy Toms · breakdown
+    32 steps · 32 bytes
+    I as a breakdown: the hats and percussion only.
+
+45  J VHS Memory
+    32 steps · 36 bytes
+    A soft kick on 1 and the "a" of 3, a snare on 2 and 4, hats drifting a tick off.
+
+46  J VHS Memory · ghosts
+    32 steps · 84 bytes
+    J with soft snares, soft congas and shaker taps. (+24 ghost notes to fill memory)
+
+47  J VHS Memory · fill
+    32 steps · 82 bytes
+    J, its last beat a fill: soft congas high, low, high, low. (+26 ghost notes to fill memory)
+
+48  J VHS Memory · chorus
+    32 steps · 108 bytes
+    J for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+30 ghost notes to fill memory)
+
+49  J VHS Memory · breakdown
+    32 steps · 32 bytes
+    J as a breakdown: the hats and percussion only.
+
+50  K Synth Pop Haze
+    32 steps · 70 bytes
+    Kick 1 and the "and" of 3, clap on 2 and 4, 16th hats soft, a tambourine on the "and" of 4.
+
+51  K Synth Pop Haze · ghosts
+    32 steps · 92 bytes
+    K with soft snares, soft congas and shaker taps. (+14 ghost notes to fill memory)
+
+52  K Synth Pop Haze · fill
+    32 steps · 88 bytes
+    K, its last beat a fill: soft toms high then low. (+20 ghost notes to fill memory)
+
+53  K Synth Pop Haze · chorus
+    32 steps · 102 bytes
+    K for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+18 ghost notes to fill memory)
+
+54  K Synth Pop Haze · breakdown
+    32 steps · 66 bytes
+    K as a breakdown: the hats and percussion only.
+
+55  L Half-Time Haze
+    32 steps · 48 bytes
+    Half-time: kick on 1, snare on 3, open hats on the beats, shaker soft.
+
+56  L Half-Time Haze · ghosts
+    32 steps · 70 bytes
+    L with soft snares, soft congas and shaker taps. (+12 ghost notes to fill memory)
+
+57  L Half-Time Haze · fill
+    32 steps · 72 bytes
+    L, its last beat a fill: a stop: the shaker alone. (+18 ghost notes to fill memory)
+
+58  L Half-Time Haze · chorus
+    32 steps · 94 bytes
+    L for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+18 ghost notes to fill memory)
+
+59  L Half-Time Haze · breakdown
+    32 steps · 48 bytes
+    L as a breakdown: the hats and percussion only.
+
+60  M Sunburnt
+    32 steps · 34 bytes
+    Kick on every beat, rim on 2, snare on 4, 8th hats, a soft bell on the "and" of 2.
+
+61  M Sunburnt · ghosts
+    32 steps · 82 bytes
+    M with soft snares, soft congas and shaker taps. (+24 ghost notes to fill memory)
+
+62  M Sunburnt · fill
+    32 steps · 83 bytes
+    M, its last beat a fill: snaps on the "and" and "a". (+30 ghost notes to fill memory)
+
+63  M Sunburnt · chorus
+    32 steps · 96 bytes
+    M for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+30 ghost notes to fill memory)
+
+64  M Sunburnt · breakdown
+    32 steps · 34 bytes
+    M as a breakdown: the hats and percussion only.
+
+65  N Bedroom Glow
+    32 steps · 66 bytes
+    Softest: a soft kick on 1, a snap on 4, shaker 16ths very soft.
+
+66  N Bedroom Glow · ghosts
+    32 steps · 88 bytes
+    N with soft snares, soft congas and shaker taps. (+12 ghost notes to fill memory)
+
+67  N Bedroom Glow · fill
+    32 steps · 83 bytes
+    N, its last beat a fill: rims on the "and" and "a". (+18 ghost notes to fill memory)
+
+68  N Bedroom Glow · chorus
+    32 steps · 102 bytes
+    N for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+18 ghost notes to fill memory)
+
+69  N Bedroom Glow · breakdown
+    32 steps · 64 bytes
+    N as a breakdown: the hats and percussion only.
+
+70  O Chill Out
+    32 steps · 64 bytes
+    Everything soft: kick 1 and 3, snare + clap 2/4, open hats, tambourine 8ths, congas.
+
+71  O Chill Out · ghosts
+    32 steps · 97 bytes
+    O with soft snares, soft congas and shaker taps. (+16 ghost notes to fill memory)
+
+72  O Chill Out · fill
+    32 steps · 94 bytes
+    O, its last beat a fill: an open hat on the "and". (+22 ghost notes to fill memory)
+
+73  O Chill Out · chorus
+    32 steps · 96 bytes
+    O for the chorus: a soft clap on 2 and 4, tambourine 8ths and a bell on the last "and". (+21 ghost notes to fill memory)
+
+74  O Chill Out · breakdown
+    32 steps · 56 bytes
+    O as a breakdown: the hats and percussion only.
+
+75  Fill · A snare 8ths
+    32 steps · 78 bytes
+    Two bars of A (Chillwave), the second ending in a soft snare on the beat and the "and". (+27 ghost notes to fill memory)
+
+76  Fill · B bell
+    32 steps · 91 bytes · shuffle CB 16:54%
+    Two bars of B (Haze), the second ending in a bell on the "and". (+14 ghost notes to fill memory)
+
+77  Fill · C conga run
+    32 steps · 92 bytes
+    Two bars of C (Summer Tape), the second ending in soft congas high, low, high, low. (+25 ghost notes to fill memory)
+
+78  Fill · D soft toms
+    32 steps · 80 bytes
+    Two bars of D (Glo), the second ending in soft toms high then low. (+29 ghost notes to fill memory)
+
+79  Fill · E stop
+    32 steps · 70 bytes
+    Two bars of E (Lazy Afternoon), the second ending in a stop: the shaker alone. (+17 ghost notes to fill memory)
+
+80  Fill · F snap pair
+    32 steps · 81 bytes
+    Two bars of F (Washed), the second ending in snaps on the "and" and "a". (+16 ghost notes to fill memory)
+
+81  Fill · G rim pair
+    32 steps · 83 bytes
+    Two bars of G (Pool), the second ending in rims on the "and" and "a". (+25 ghost notes to fill memory)
+
+82  Fill · H open hat
+    32 steps · 86 bytes · shuffle CB 16:54%
+    Two bars of H (Disco Haze), the second ending in an open hat on the "and". (+14 ghost notes to fill memory)
+
+83  Fill · I tamb shake
+    32 steps · 104 bytes
+    Two bars of I (Dreamy Toms), the second ending in a tambourine shake. (+29 ghost notes to fill memory)
+
+84  Fill · J kick pickup
+    32 steps · 80 bytes
+    Two bars of J (VHS Memory), the second ending in a soft kick on the "a". (+29 ghost notes to fill memory)
+
+85  Fill · K snare 8ths
+    32 steps · 85 bytes
+    Two bars of K (Synth Pop Haze), the second ending in a soft snare on the beat and the "and". (+17 ghost notes to fill memory)
+
+86  Fill · L bell
+    32 steps · 67 bytes
+    Two bars of L (Half-Time Haze), the second ending in a bell on the "and". (+17 ghost notes to fill memory)
+
+87  Fill · M conga run
+    32 steps · 80 bytes
+    Two bars of M (Sunburnt), the second ending in soft congas high, low, high, low. (+25 ghost notes to fill memory)
+
+88  Intro · haze
+    32 steps · 64 bytes
+    Soft open hats and shaker.
+
+89  Intro · kick
+    32 steps · 16 bytes
+    A soft kick on 1 and 3 alone.
+
+90  Intro · bell
+    32 steps · 20 bytes
+    A bell and a tambourine.
+
+91  Outro · chillwave
+    32 steps · 24 bytes
+    One bar of Chillwave, then a soft kick and a bell.
+
+92  Outro · fade
+    32 steps · 50 bytes
+    Everything fading to the shaker.
+
+93  Ending · glow
+    32 steps · 14 bytes
+    A soft kick, open hat and bell on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 26 bytes
+    Soft congas alone.
+
+95  Breakdown · tambourine
+    32 steps · 32 bytes
+    Tambourine 8ths alone.
+
+96  Swell
+    32 steps · 71 bytes
+    A soft snare swelling in 16ths over bar 2. (+21 ghost notes to fill memory)
+
+97  Slow motion
+    32 steps · 42 bytes
+    Very slow: kick on 1, snare on 3, one open hat on the "and" of 4. (+14 ghost notes to fill memory)
+
+98  Dance haze
+    32 steps · 94 bytes · shuffle CB 16:54%
+    Kick on every beat, clap on 2 and 4, open hats, shaker swung. (+13 ghost notes to fill memory)
+
+99  Machine haze
+    32 steps · 73 bytes
+    A drum-machine haze: kick, snare and 8th hats at one soft level. (+25 ghost notes to fill memory)

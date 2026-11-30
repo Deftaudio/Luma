@@ -1,0 +1,419 @@
+Chicago House — 100 patterns for the Luma-1
+===========================================
+
+Jacking claps, swung hats and shaker over four-on-the-floor, after mid-80s Chicago house (written fresh) — built for the LinnDrum-style sound: claps jack in 16ths around the backbeat, hats and shakers swing at 58–62%, congas, cowbell and toms come and go.
+
+Tempo: 118–126 BPM. Kit: 28_chicago_kit.zip (synthesised LinnDrum-style: punchy kick, snare, hi-hat loop, big clap, shaker, tambourine, toms, congas, cowbell, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat (decay pot long: open off-beats) · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Jack
+    32 steps · 70 bytes · shuffle CB 16:58%, CP 16:58%
+    The template: four-on-the-floor, claps on 2 and 4 with a jacking extra on the "a" of 4, swung open hats on the off-beats, swung 16th shaker.
+
+01  A Jack · ghosts
+    32 steps · 90 bytes · shuffle CB 16:58%, CP 16:58%
+    A with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+02  A Jack · fill
+    32 steps · 76 bytes · shuffle CB 16:58%, CP 16:58%
+    A, its last beat a fill: claps in 16ths. (+7 ghost notes to fill memory)
+
+03  A Jack · chorus
+    32 steps · 99 bytes · shuffle CB 16:58%, CP 16:58%, TB 16:58%
+    A for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+04  A Jack · breakdown
+    32 steps · 70 bytes · shuffle CB 16:58%, CP 16:58%
+    A as a breakdown: the claps and percussion only — the kick drops out.
+
+05  B Clap Jack
+    32 steps · 74 bytes · shuffle HH 16:58%, CP 16:58%
+    Claps jacking in 16ths around the backbeat (the "a" of 1, 2, the "e" of 2, the "a" of 3, 4), kick on every beat, swung closed hats.
+
+06  B Clap Jack · ghosts
+    32 steps · 94 bytes · shuffle HH 16:58%, CP 16:58%
+    B with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+07  B Clap Jack · fill
+    32 steps · 82 bytes · shuffle HH 16:58%, CP 16:58%
+    B, its last beat a fill: congas high, low, high, low. (+7 ghost notes to fill memory)
+
+08  B Clap Jack · chorus
+    32 steps · 99 bytes · shuffle HH 16:58%, CP 16:58%, TB 16:58%
+    B for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+09  B Clap Jack · breakdown
+    32 steps · 74 bytes · shuffle HH 16:58%, CP 16:58%
+    B as a breakdown: the claps and percussion only — the kick drops out.
+
+10  C Warehouse
+    32 steps · 66 bytes · shuffle HH 16:58%
+    Raw warehouse jack: kick 4/4, snare + clap on 2 and 4, a cowbell on the "and" of 3, swung 16th hats with an open one on the last "and".
+
+11  C Warehouse · ghosts
+    32 steps · 92 bytes · shuffle HH 16:58%
+    C with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+12  C Warehouse · fill
+    32 steps · 77 bytes · shuffle HH 16:58%
+    C, its last beat a fill: an open hat on the beat and the "and". (+7 ghost notes to fill memory)
+
+13  C Warehouse · chorus
+    32 steps · 103 bytes · shuffle HH 16:58%, TB 16:58%
+    C for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+14  C Warehouse · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%
+    C as a breakdown: the claps and percussion only — the kick drops out.
+
+15  D Tambourine Jack
+    32 steps · 80 bytes · shuffle TB 16:58%
+    Swung 16th tambourine leading, kick 4/4, clap on 2 and 4, open hat on the off-beats.
+
+16  D Tambourine Jack · ghosts
+    32 steps · 106 bytes · shuffle TB 16:58%
+    D with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+17  D Tambourine Jack · fill
+    32 steps · 87 bytes · shuffle TB 16:58%
+    D, its last beat a fill: kicks on the beat and the "a". (+7 ghost notes to fill memory)
+
+18  D Tambourine Jack · chorus
+    32 steps · 98 bytes · shuffle TB 16:58%
+    D for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+19  D Tambourine Jack · breakdown
+    32 steps · 72 bytes · shuffle TB 16:58%
+    D as a breakdown: the claps and percussion only — the kick drops out.
+
+20  E Conga Jack
+    32 steps · 82 bytes · shuffle CH 16:58%, CL 16:58%, CB 16:58%
+    Congas (LinnDrum-style) swing between the beats — high on the "e"s, low on the "a"s — kick 4/4, clap 2/4, shaker 16ths.
+
+21  E Conga Jack · ghosts
+    32 steps · 108 bytes · shuffle CH 16:58%, CL 16:58%, CB 16:58%
+    E with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+22  E Conga Jack · fill
+    32 steps · 92 bytes · shuffle CH 16:58%, CL 16:58%, CB 16:58%
+    E, its last beat a fill: toms high, high, low, low. (+7 ghost notes to fill memory)
+
+23  E Conga Jack · chorus
+    32 steps · 101 bytes · shuffle CH 16:58%, CL 16:58%, CB 16:58%, TB 16:58%
+    E for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+6 ghost notes to fill memory)
+
+24  E Conga Jack · breakdown
+    32 steps · 82 bytes · shuffle CH 16:58%, CL 16:58%, CB 16:58%
+    E as a breakdown: the claps and percussion only — the kick drops out.
+
+25  F Skip Kick
+    32 steps · 72 bytes · shuffle HH 16:58%, BD 16:58%
+    Kick 4/4 plus a skip on the "a" of 2, clap 2/4, swung hats in 16ths, rim on the "e" of 4.
+
+26  F Skip Kick · ghosts
+    32 steps · 95 bytes · shuffle HH 16:58%, BD 16:58%
+    F with soft jacking claps, rim ticks and soft congas. (+6 ghost notes to fill memory)
+
+27  F Skip Kick · fill
+    32 steps · 77 bytes · shuffle HH 16:58%, BD 16:58%
+    F, its last beat a fill: cowbell on the "e" and the "a". (+6 ghost notes to fill memory)
+
+28  F Skip Kick · chorus
+    32 steps · 105 bytes · shuffle HH 16:58%, BD 16:58%, TB 16:58%
+    F for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+6 ghost notes to fill memory)
+
+29  F Skip Kick · breakdown
+    32 steps · 72 bytes · shuffle HH 16:58%, BD 16:58%
+    F as a breakdown: the claps and percussion only — the kick drops out.
+
+30  G Jack Your Body
+    32 steps · 42 bytes · shuffle CP 16:58%
+    Stripped jack: kick 4/4, claps in 16ths on beat 4 (4, "e", "and"), open hats on the off-beats.
+
+31  G Jack Your Body · ghosts
+    32 steps · 66 bytes · shuffle CP 16:58%
+    G with soft jacking claps, rim ticks and soft congas. (+6 ghost notes to fill memory)
+
+32  G Jack Your Body · fill
+    32 steps · 52 bytes · shuffle CP 16:58%
+    G, its last beat a fill: rims on the "e", "and" and "a". (+6 ghost notes to fill memory)
+
+33  G Jack Your Body · chorus
+    32 steps · 82 bytes · shuffle CP 16:58%, TB 16:58%
+    G for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+6 ghost notes to fill memory)
+
+34  G Jack Your Body · breakdown
+    32 steps · 32 bytes · shuffle CP 16:58%
+    G as a breakdown: the claps and percussion only — the kick drops out.
+
+35  H Cowbell House
+    32 steps · 74 bytes · shuffle CB 16:58%, CW 16:58%
+    Cowbell on the "and" of 1 and the "a" of 2 and 4, kick 4/4, snare + clap 2/4, swung shaker.
+
+36  H Cowbell House · ghosts
+    32 steps · 98 bytes · shuffle CB 16:58%, CW 16:58%
+    H with soft jacking claps, rim ticks and soft congas. (+6 ghost notes to fill memory)
+
+37  H Cowbell House · fill
+    32 steps · 91 bytes · shuffle CB 16:58%, CW 16:58%
+    H, its last beat a fill: a 32nd snare roll. (+6 ghost notes to fill memory)
+
+38  H Cowbell House · chorus
+    32 steps · 103 bytes · shuffle CB 16:58%, CW 16:58%, TB 16:58%
+    H for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+6 ghost notes to fill memory)
+
+39  H Cowbell House · breakdown
+    32 steps · 68 bytes · shuffle CB 16:58%, CW 16:58%
+    H as a breakdown: the claps and percussion only — the kick drops out.
+
+40  I Tom Jack
+    32 steps · 46 bytes · shuffle HH 16:58%, TL 16:58%
+    Toms answer the claps (high on the "a" of 2, low on the "and" and "a" of 4), kick 4/4, clap 2/4, swung hats.
+
+41  I Tom Jack · ghosts
+    32 steps · 68 bytes · shuffle HH 16:58%, TL 16:58%
+    I with soft jacking claps, rim ticks and soft congas. (+6 ghost notes to fill memory)
+
+42  I Tom Jack · fill
+    32 steps · 54 bytes · shuffle HH 16:58%, TL 16:58%
+    I, its last beat a fill: a stop: only the kick on the beat. (+7 ghost notes to fill memory)
+
+43  I Tom Jack · chorus
+    32 steps · 92 bytes · shuffle HH 16:58%, TL 16:58%, TB 16:58%
+    I for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+44  I Tom Jack · breakdown
+    32 steps · 36 bytes · shuffle HH 16:58%, TL 16:58%
+    I as a breakdown: the claps and percussion only — the kick drops out.
+
+45  J Snare Roll Jack
+    32 steps · 48 bytes · shuffle SN 16:58%
+    A snare roll in 32nds on beat 4 of bar 2 over kick 4/4, clap 2/4, swung open hats.
+
+46  J Snare Roll Jack · ghosts
+    32 steps · 74 bytes · shuffle SN 16:58%
+    J with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+47  J Snare Roll Jack · fill
+    32 steps · 51 bytes · shuffle SN 16:58%
+    J, its last beat a fill: claps in 16th triplets on the "and". (+7 ghost notes to fill memory)
+
+48  J Snare Roll Jack · chorus
+    32 steps · 97 bytes · shuffle SN 16:58%, TB 16:58%
+    J for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+49  J Snare Roll Jack · breakdown
+    32 steps · 26 bytes · shuffle SN 16:58%
+    J as a breakdown: the claps and percussion only — the kick drops out.
+
+50  K Rim Jack
+    32 steps · 68 bytes · shuffle RM 16:58%, CB 16:58%
+    Rimshots on every "e" (jacking), kick 4/4, clap 2/4, shaker 16ths swung.
+
+51  K Rim Jack · ghosts
+    32 steps · 94 bytes · shuffle RM 16:58%, CB 16:58%
+    K with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+52  K Rim Jack · fill
+    32 steps · 81 bytes · shuffle RM 16:58%, CB 16:58%
+    K, its last beat a fill: claps in 16ths. (+7 ghost notes to fill memory)
+
+53  K Rim Jack · chorus
+    32 steps · 103 bytes · shuffle RM 16:58%, CB 16:58%, TB 16:58%
+    K for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+54  K Rim Jack · breakdown
+    32 steps · 68 bytes · shuffle RM 16:58%, CB 16:58%
+    K as a breakdown: the claps and percussion only — the kick drops out.
+
+55  L Deep Jack
+    32 steps · 70 bytes · shuffle HH 16:58%
+    Softer: kick 4/4, rim on 2 and clap on 4, swung 16th hats mostly soft, conga on the "a" of 4.
+
+56  L Deep Jack · ghosts
+    32 steps · 92 bytes · shuffle HH 16:58%
+    L with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+57  L Deep Jack · fill
+    32 steps · 81 bytes · shuffle HH 16:58%
+    L, its last beat a fill: congas high, low, high, low. (+7 ghost notes to fill memory)
+
+58  L Deep Jack · chorus
+    32 steps · 101 bytes · shuffle HH 16:58%, TB 16:58%
+    L for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+59  L Deep Jack · breakdown
+    32 steps · 70 bytes · shuffle HH 16:58%
+    L as a breakdown: the claps and percussion only — the kick drops out.
+
+60  M Hard Jack
+    32 steps · 68 bytes · shuffle HH 16:62%
+    Hard swing (62%): kick 4/4, snare + clap 2/4 with a clap flam a tick or two ahead, 16th hats, open hat on the "and" of 4.
+
+61  M Hard Jack · ghosts
+    32 steps · 94 bytes · shuffle HH 16:62%
+    M with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+62  M Hard Jack · fill
+    32 steps · 78 bytes · shuffle HH 16:62%
+    M, its last beat a fill: an open hat on the beat and the "and". (+7 ghost notes to fill memory)
+
+63  M Hard Jack · chorus
+    32 steps · 119 bytes · shuffle HH 16:62%, TB 16:58%
+    M for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+64  M Hard Jack · breakdown
+    32 steps · 68 bytes · shuffle HH 16:62%
+    M as a breakdown: the claps and percussion only — the kick drops out.
+
+65  N Track Jack
+    32 steps · 74 bytes · shuffle CB 16:58%
+    For a DJ track: kick 4/4, claps on 2, 4 and the "and" of 4, tambourine on the beats, swung shaker, open hats.
+
+66  N Track Jack · ghosts
+    32 steps · 100 bytes · shuffle CB 16:58%
+    N with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+67  N Track Jack · fill
+    32 steps · 81 bytes · shuffle CB 16:58%
+    N, its last beat a fill: kicks on the beat and the "a". (+7 ghost notes to fill memory)
+
+68  N Track Jack · chorus
+    32 steps · 108 bytes · shuffle CB 16:58%, TB 16:58%
+    N for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+69  N Track Jack · breakdown
+    32 steps · 66 bytes · shuffle CB 16:58%
+    N as a breakdown: the claps and percussion only — the kick drops out.
+
+70  O Acid Jack
+    32 steps · 72 bytes · shuffle HH 16:58%, BD 16:58%
+    Busy jacking kick (4/4 with the "a" of 1 and the "and" of 3), clap 2/4, swung closed 16th hats, cowbell on the "e" of 2.
+
+71  O Acid Jack · ghosts
+    32 steps · 96 bytes · shuffle HH 16:58%, BD 16:58%
+    O with soft jacking claps, rim ticks and soft congas. (+7 ghost notes to fill memory)
+
+72  O Acid Jack · fill
+    32 steps · 85 bytes · shuffle HH 16:58%, BD 16:58%
+    O, its last beat a fill: toms high, high, low, low. (+7 ghost notes to fill memory)
+
+73  O Acid Jack · chorus
+    32 steps · 107 bytes · shuffle HH 16:58%, BD 16:58%, TB 16:58%
+    O for the chorus: a swung 16th tambourine, a clap on the "a" of 4 and a cowbell on the last "and". (+7 ghost notes to fill memory)
+
+74  O Acid Jack · breakdown
+    32 steps · 68 bytes · shuffle HH 16:58%, BD 16:58%
+    O as a breakdown: the claps and percussion only — the kick drops out.
+
+75  Fill · A snare roll
+    16 steps · 51 bytes · shuffle CB 16:58%, CP 16:58%
+    One bar of A (Jack) turning into a 32nd snare roll. (+7 ghost notes to fill memory)
+
+76  Fill · B kick stop
+    16 steps · 41 bytes · shuffle HH 16:58%, CP 16:58%
+    One bar of B (Clap Jack) turning into a stop: only the kick on the beat. (+7 ghost notes to fill memory)
+
+77  Fill · C clap triplet
+    16 steps · 46 bytes · shuffle HH 16:58%
+    One bar of C (Warehouse) turning into claps in 16th triplets on the "and". (+7 ghost notes to fill memory)
+
+78  Fill · D clap jack
+    16 steps · 52 bytes · shuffle TB 16:58%
+    One bar of D (Tambourine Jack) turning into claps in 16ths. (+7 ghost notes to fill memory)
+
+79  Fill · E conga run
+    16 steps · 52 bytes · shuffle CH 16:58%, CL 16:58%, CB 16:58%
+    One bar of E (Conga Jack) turning into congas high, low, high, low. (+7 ghost notes to fill memory)
+
+80  Fill · F open hat
+    16 steps · 43 bytes · shuffle HH 16:58%, BD 16:58%
+    One bar of F (Skip Kick) turning into an open hat on the beat and the "and". (+7 ghost notes to fill memory)
+
+81  Fill · G kick double
+    16 steps · 31 bytes · shuffle CP 16:58%
+    One bar of G (Jack Your Body) turning into kicks on the beat and the "a". (+7 ghost notes to fill memory)
+
+82  Fill · H tom run
+    16 steps · 49 bytes · shuffle CB 16:58%, CW 16:58%
+    One bar of H (Cowbell House) turning into toms high, high, low, low. (+7 ghost notes to fill memory)
+
+83  Fill · I cowbell
+    16 steps · 33 bytes · shuffle HH 16:58%, TL 16:58%
+    One bar of I (Tom Jack) turning into cowbell on the "e" and the "a". (+7 ghost notes to fill memory)
+
+84  Fill · J rim run
+    16 steps · 31 bytes · shuffle SN 16:58%
+    One bar of J (Snare Roll Jack) turning into rims on the "e", "and" and "a". (+7 ghost notes to fill memory)
+
+85  Fill · K snare roll
+    16 steps · 53 bytes · shuffle RM 16:58%, CB 16:58%
+    One bar of K (Rim Jack) turning into a 32nd snare roll. (+7 ghost notes to fill memory)
+
+86  Fill · L kick stop
+    16 steps · 40 bytes · shuffle HH 16:58%
+    One bar of L (Deep Jack) turning into a stop: only the kick on the beat. (+7 ghost notes to fill memory)
+
+87  Fill · M clap triplet
+    16 steps · 46 bytes · shuffle HH 16:62%
+    One bar of M (Hard Jack) turning into claps in 16th triplets on the "and". (+7 ghost notes to fill memory)
+
+88  Intro · kick
+    32 steps · 17 bytes
+    Kick 4/4 alone, a clap on the last 4.
+
+89  Intro · shaker + hats
+    32 steps · 64 bytes · shuffle CB 16:58%
+    Swung shaker and open hats, no kick.
+
+90  Intro · kick + clap
+    32 steps · 20 bytes
+    Kick 4/4 and claps on 2/4.
+
+91  Outro · kick
+    32 steps · 40 bytes · shuffle HH 16:58%
+    Kick 4/4 and swung hats, the hats stopping after bar 1.
+
+92  Outro · claps out
+    32 steps · 16 bytes
+    Kick and claps, ending on a single kick.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + clap + open hat on 1, then silence.
+
+94  Breakdown · congas
+    32 steps · 78 bytes · shuffle CH 16:58%, CL 16:58%, CB 16:58%
+    Congas and shaker, no kick.
+
+95  Breakdown · claps
+    32 steps · 28 bytes · shuffle CP 16:58%
+    Jacking claps alone.
+
+96  Build · claps
+    32 steps · 40 bytes
+    Claps on the beats, then 8ths, then 16ths, over kick 4/4.
+
+97  Jack monster
+    32 steps · 84 bytes · shuffle CB 16:58%, RM 16:58%
+    Everything jacking: kick 4/4, claps in 16ths on 2 and 4, rims on the "e"s, swung shaker and tambourine, open hats.
+
+98  Snare house
+    32 steps · 68 bytes · shuffle HH 16:58%
+    An old-school snare on every beat with claps on 2/4, kick 4/4, swung hats.
+
+99  Cowbell jam
+    32 steps · 56 bytes · shuffle CW 16:58%
+    Cowbell 16ths swung over kick 4/4 and claps 2/4.

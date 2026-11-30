@@ -1,0 +1,419 @@
+Freestyle / Latin Freestyle — 100 patterns for the Luma-1
+=========================================================
+
+Electro beats with Latin percussion: timbales (TOM slot) and congas trade fills, the cowbell plays clave, and the snare stutters in 32nds, triplets and buzzes. Written fresh in the mid-to-late 80s freestyle style.
+
+Tempo: 112–124 BPM (Heartbreak about 100). Kit: 17_freestyle_kit.zip (synthesised: electro kick, tight snare, clap, hi-hat loop, shaker, tambourine, timbales, congas, cowbell, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL timbale (TOM slot) · CH/CL conga · CW cowbell · RM rimshot (timbale shell)
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Freestyle Groove
+    32 steps · 74 bytes
+    The core: syncopated electro kick (1, "a" of 1, "and" of 2, 3), snare + clap 2/4, 16th hats, timbale (TOM slot) hits on the "a" of 4, conga on the "and"s.
+
+01  A Freestyle Groove · ghosts
+    32 steps · 99 bytes
+    A with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+02  A Freestyle Groove · fill
+    32 steps · 96 bytes
+    A, its last beat a fill: a timbale roll high to low in ratcheted 16ths. (+14 ghost notes to fill memory)
+
+03  A Freestyle Groove · chorus
+    32 steps · 96 bytes
+    A for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+14 ghost notes to fill memory)
+
+04  A Freestyle Groove · breakdown
+    32 steps · 34 bytes
+    A as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+05  B Stutter Snare
+    32 steps · 82 bytes
+    The snare stutters: 32nd ratchet on the "a" of 2 and a 6-stroke burst on the "a" of 4 in bar 2; electro kick; 16th hats.
+
+06  B Stutter Snare · ghosts
+    32 steps · 108 bytes
+    B with conga and timbale ghosts and soft snare grace notes. (+14 ghost notes to fill memory)
+
+07  B Stutter Snare · fill
+    32 steps · 90 bytes
+    B, its last beat a fill: timbale hits on the "e" and "and", cowbell + kick on the "a". (+14 ghost notes to fill memory)
+
+08  B Stutter Snare · chorus
+    32 steps · 110 bytes
+    B for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+14 ghost notes to fill memory)
+
+09  B Stutter Snare · breakdown
+    32 steps · 26 bytes
+    B as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+10  C Timbale Talk
+    32 steps · 70 bytes
+    Timbales lead (high on the "e"s, low on the "a"s) with a ratcheted high timbale on the "and" of 4; four-on-the-floor kick; claps 2/4.
+
+11  C Timbale Talk · ghosts
+    32 steps · 92 bytes
+    C with conga and timbale ghosts and soft snare grace notes. (+8 ghost notes to fill memory)
+
+12  C Timbale Talk · fill
+    32 steps · 89 bytes
+    C, its last beat a fill: conga slap, low timbale, high timbale, snare. (+14 ghost notes to fill memory)
+
+13  C Timbale Talk · chorus
+    32 steps · 98 bytes
+    C for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+14 ghost notes to fill memory)
+
+14  C Timbale Talk · breakdown
+    32 steps · 20 bytes
+    C as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+15  D Conga Electro
+    32 steps · 52 bytes
+    Congas play a tumbao over an electro kick and snare + clap backbeat; cowbell on the off-beat 8ths.
+
+16  D Conga Electro · ghosts
+    32 steps · 89 bytes
+    D with conga and timbale ghosts and soft snare grace notes. (+14 ghost notes to fill memory)
+
+17  D Conga Electro · fill
+    32 steps · 81 bytes
+    D, its last beat a fill: cowbell 16ths into a 32nd pair. (+14 ghost notes to fill memory)
+
+18  D Conga Electro · chorus
+    32 steps · 81 bytes
+    D for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+14 ghost notes to fill memory)
+
+19  D Conga Electro · breakdown
+    32 steps · 48 bytes
+    D as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+20  E Clave Freestyle
+    32 steps · 72 bytes
+    Cowbell plays a 3-2 clave over two bars; kick 1, "a" of 1, "and" of 3; claps 2/4; 16th cabasa (shaker).
+
+21  E Clave Freestyle · ghosts
+    32 steps · 98 bytes
+    E with conga and timbale ghosts and soft snare grace notes. (+14 ghost notes to fill memory)
+
+22  E Clave Freestyle · fill
+    32 steps · 91 bytes
+    E, its last beat a fill: congas high, high, low, high in 16ths. (+14 ghost notes to fill memory)
+
+23  E Clave Freestyle · chorus
+    32 steps · 100 bytes
+    E for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+14 ghost notes to fill memory)
+
+24  E Clave Freestyle · breakdown
+    32 steps · 68 bytes
+    E as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+25  F Club Stomp
+    32 steps · 56 bytes
+    Four-on-the-floor club freestyle: snare + clap 2/4, open hats off-beat, timbale flam on the "a" of 2, congas on the "e"s.
+
+26  F Club Stomp · ghosts
+    32 steps · 90 bytes
+    F with conga and timbale ghosts and soft snare grace notes. (+14 ghost notes to fill memory)
+
+27  F Club Stomp · fill
+    32 steps · 87 bytes
+    F, its last beat a fill: claps in 32nds into a triplet. (+14 ghost notes to fill memory)
+
+28  F Club Stomp · chorus
+    32 steps · 90 bytes
+    F for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+14 ghost notes to fill memory)
+
+29  F Club Stomp · breakdown
+    32 steps · 36 bytes
+    F as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+30  G Roll Call
+    32 steps · 84 bytes
+    Every second beat ends in a snare roll (16th triplets), kick 1 and the "and" of 2, claps on 2 and 4, 16th hats.
+
+31  G Roll Call · ghosts
+    32 steps · 109 bytes
+    G with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+32  G Roll Call · fill
+    32 steps · 97 bytes
+    G, its last beat a fill: a stop with one timbale hit on the "and". (+13 ghost notes to fill memory)
+
+33  G Roll Call · chorus
+    32 steps · 111 bytes
+    G for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+34  G Roll Call · breakdown
+    32 steps · 22 bytes
+    G as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+35  H Latin Hats
+    32 steps · 48 bytes
+    Hats on a 3-3-2 16th figure with opens, kick 1 and 3 with a 16th pickup, snare + clap 2/4, cabasa 8ths.
+
+36  H Latin Hats · ghosts
+    32 steps · 79 bytes
+    H with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+37  H Latin Hats · fill
+    32 steps · 89 bytes
+    H, its last beat a fill: a stuttered snare: 16th, 32nds, triplet, 6-stroke. (+13 ghost notes to fill memory)
+
+38  H Latin Hats · chorus
+    32 steps · 81 bytes
+    H for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+39  H Latin Hats · breakdown
+    32 steps · 40 bytes
+    H as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+40  I Rim Freestyle
+    32 steps · 38 bytes
+    Rimshot 16ths in a son-clave rhythm, kick 1 and the "a" of 2, snare + clap 2/4, conga slaps on the "and" of 4.
+
+41  I Rim Freestyle · ghosts
+    32 steps · 71 bytes
+    I with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+42  I Rim Freestyle · fill
+    32 steps · 81 bytes
+    I, its last beat a fill: a 12-stroke snare buzz across the last 16th. (+13 ghost notes to fill memory)
+
+43  I Rim Freestyle · chorus
+    32 steps · 73 bytes
+    I for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+44  I Rim Freestyle · breakdown
+    32 steps · 22 bytes
+    I as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+45  J Heartbreak
+    32 steps · 70 bytes
+    Mid-tempo freestyle ballad groove: kick on 1 and the "and" of 2, snare + clap on 2 and 4, timbale ghosts, soft 16th hats.
+
+46  J Heartbreak · ghosts
+    32 steps · 95 bytes
+    J with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+47  J Heartbreak · fill
+    32 steps · 100 bytes
+    J, its last beat a fill: kick on the beat and a snare stutter after it. (+13 ghost notes to fill memory)
+
+48  J Heartbreak · chorus
+    32 steps · 97 bytes
+    J for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+49  J Heartbreak · breakdown
+    32 steps · 20 bytes
+    J as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+50  K Snare Machine
+    32 steps · 80 bytes
+    Stuttered snares as a riff: 32nd pairs on the "e" of 2 and the "e" of 4, 12-stroke buzz on the last 16th of bar 2, electro kick.
+
+51  K Snare Machine · ghosts
+    32 steps · 112 bytes
+    K with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+52  K Snare Machine · fill
+    32 steps · 82 bytes
+    K, its last beat a fill: a timbale roll high to low in ratcheted 16ths. (+13 ghost notes to fill memory)
+
+53  K Snare Machine · chorus
+    32 steps · 112 bytes
+    K for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+54  K Snare Machine · breakdown
+    32 steps · 24 bytes
+    K as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+55  L Tumbao Kick
+    32 steps · 40 bytes
+    The kick plays a tumbao (the "and" of 2 and 4) with congas, claps on 2 and 4, open hat on the "and" of 4.
+
+56  L Tumbao Kick · ghosts
+    32 steps · 75 bytes
+    L with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+57  L Tumbao Kick · fill
+    32 steps · 67 bytes
+    L, its last beat a fill: timbale hits on the "e" and "and", cowbell + kick on the "a". (+13 ghost notes to fill memory)
+
+58  L Tumbao Kick · chorus
+    32 steps · 71 bytes
+    L for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+59  L Tumbao Kick · breakdown
+    32 steps · 40 bytes
+    L as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+60  M Electro Freestyle
+    32 steps · 74 bytes
+    Harder electro: 16th kicks (1, "e", "a" of 2, "and" of 3), snare + clap flam 2/4, 16th hats, timbale on the "a" of 4.
+
+61  M Electro Freestyle · ghosts
+    32 steps · 99 bytes
+    M with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+62  M Electro Freestyle · fill
+    32 steps · 90 bytes
+    M, its last beat a fill: conga slap, low timbale, high timbale, snare. (+13 ghost notes to fill memory)
+
+63  M Electro Freestyle · chorus
+    32 steps · 95 bytes
+    M for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+64  M Electro Freestyle · breakdown
+    32 steps · 24 bytes
+    M as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+65  N Paila Groove
+    32 steps · 52 bytes
+    Timbale shell (rim) pattern — the paila — on the rimshot, low timbale on 4, kick on the beats, claps 2/4.
+
+66  N Paila Groove · ghosts
+    32 steps · 82 bytes
+    N with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+67  N Paila Groove · fill
+    32 steps · 79 bytes
+    N, its last beat a fill: cowbell 16ths into a 32nd pair. (+13 ghost notes to fill memory)
+
+68  N Paila Groove · chorus
+    32 steps · 81 bytes
+    N for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+69  N Paila Groove · breakdown
+    32 steps · 20 bytes
+    N as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+70  O Dance Floor Latin
+    32 steps · 56 bytes
+    Peak time: four kicks, snare + clap 2/4, congas and timbales trading, cowbell on the off-beats, open hats.
+
+71  O Dance Floor Latin · ghosts
+    32 steps · 89 bytes
+    O with conga and timbale ghosts and soft snare grace notes. (+13 ghost notes to fill memory)
+
+72  O Dance Floor Latin · fill
+    32 steps · 82 bytes
+    O, its last beat a fill: congas high, high, low, high in 16ths. (+13 ghost notes to fill memory)
+
+73  O Dance Floor Latin · chorus
+    32 steps · 81 bytes
+    O for the chorus: cowbell on the off-beats, claps doubling every backbeat and a timbale accent on the "a" of 4. (+13 ghost notes to fill memory)
+
+74  O Dance Floor Latin · breakdown
+    32 steps · 32 bytes
+    O as a breakdown: the kick, the claps and the hand percussion only: snare, hats and timbales drop out.
+
+75  Fill · A stutter snare
+    16 steps · 67 bytes
+    One bar of A (Freestyle Groove) turning into a stuttered snare: 16th, 32nds, triplet, 6-stroke. (+12 ghost notes to fill memory)
+
+76  Fill · B snare buzz
+    16 steps · 71 bytes
+    One bar of B (Stutter Snare) turning into a 12-stroke snare buzz across the last 16th. (+13 ghost notes to fill memory)
+
+77  Fill · C kick + snare stutter
+    16 steps · 60 bytes
+    One bar of C (Timbale Talk) turning into kick on the beat and a snare stutter after it. (+10 ghost notes to fill memory)
+
+78  Fill · D timbale roll
+    16 steps · 55 bytes
+    One bar of D (Conga Electro) turning into a timbale roll high to low in ratcheted 16ths. (+13 ghost notes to fill memory)
+
+79  Fill · E timbale + crash
+    16 steps · 52 bytes
+    One bar of E (Clave Freestyle) turning into timbale hits on the "e" and "and", cowbell + kick on the "a". (+11 ghost notes to fill memory)
+
+80  Fill · F conga + timbale
+    16 steps · 50 bytes
+    One bar of F (Club Stomp) turning into conga slap, low timbale, high timbale, snare. (+13 ghost notes to fill memory)
+
+81  Fill · G cowbell run
+    16 steps · 62 bytes
+    One bar of G (Roll Call) turning into cowbell 16ths into a 32nd pair. (+13 ghost notes to fill memory)
+
+82  Fill · H conga roll
+    16 steps · 48 bytes
+    One bar of H (Latin Hats) turning into congas high, high, low, high in 16ths. (+13 ghost notes to fill memory)
+
+83  Fill · I clap stutter
+    16 steps · 50 bytes
+    One bar of I (Rim Freestyle) turning into claps in 32nds into a triplet. (+13 ghost notes to fill memory)
+
+84  Fill · J stop
+    16 steps · 49 bytes
+    One bar of J (Heartbreak) turning into a stop with one timbale hit on the "and". (+13 ghost notes to fill memory)
+
+85  Fill · K stutter snare
+    16 steps · 62 bytes
+    One bar of K (Snare Machine) turning into a stuttered snare: 16th, 32nds, triplet, 6-stroke. (+12 ghost notes to fill memory)
+
+86  Fill · L snare buzz
+    16 steps · 64 bytes
+    One bar of L (Tumbao Kick) turning into a 12-stroke snare buzz across the last 16th. (+13 ghost notes to fill memory)
+
+87  Fill · M kick + snare stutter
+    16 steps · 64 bytes
+    One bar of M (Electro Freestyle) turning into kick on the beat and a snare stutter after it. (+13 ghost notes to fill memory)
+
+88  Intro · timbale call
+    32 steps · 36 bytes
+    Timbales alone call the groove in with ratchets.
+
+89  Intro · kick + hats
+    32 steps · 86 bytes
+    Electro kick and 16th hats, a snare stutter at the end of bar 2.
+
+90  Intro · conga + clave
+    32 steps · 36 bytes
+    Congas and a 3-2 cowbell clave over two bars.
+
+91  Outro · stop
+    32 steps · 46 bytes
+    One bar of Freestyle Groove, then kick + snare + clap on 1 and a ringing timbale.
+
+92  Outro · percussion out
+    32 steps · 26 bytes
+    The kit drops out; congas and cowbell play out the last two bars.
+
+93  Ending · timbale break
+    32 steps · 33 bytes
+    A full timbale break across two bars ending on a kick + clap.
+
+94  Breakdown · conga solo
+    32 steps · 50 bytes
+    Congas alone with a cabasa: a percussion break.
+
+95  Breakdown · kick and claps
+    32 steps · 48 bytes
+    Kick on the beats and claps 2/4 with a clap stutter at the end.
+
+96  Stutter build
+    32 steps · 288 bytes
+    A two-bar snare build: 16ths, then 32nds, triplets, 6-strokes and a 12-stroke buzz.
+
+97  Timbale solo
+    32 steps · 52 bytes
+    A two-bar timbale solo over the kick: 16ths, ratchets and rim (paila) clicks.
+
+98  Mambo break
+    32 steps · 52 bytes
+    A mambo-style break: cowbell on every beat, congas tumbao, timbale on the "a"s, kick 1 and 3.
+
+99  Freestyle half-time
+    32 steps · 68 bytes
+    Half-time: kick 1 and the "a" of 2, snare + clap on 3, timbale ghosts, 16th hats.

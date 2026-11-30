@@ -1,0 +1,419 @@
+Coldwave / Minimal Wave — 100 patterns for the Luma-1
+=====================================================
+
+Late-70s / early-80s coldwave and minimal wave (written fresh): very sparse patterns on a cheap rhythm box — its presets (rock, disco, bossa) played cold and stiff, kick and snare and hats at one level, thin toms and claps, a rim or a cowbell for colour. The kit is crushed to sound cheap.
+
+Tempo: 100–130 BPM. Kit: 67_coldwave_kit.zip (synthesised and crushed to sound like a cheap 70s rhythm box: thin kick, noise snare, tick hi-hat loop, thin clap, noise shaker, tambourine, tin toms, thin congas, cheap cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Minimal Wave
+    32 steps · 48 bytes
+    The template: a cheap rhythm box — kick on 1 and 3, snare on 2 and 4, closed hats on the 8ths, nothing else. (+8 ghost notes to fill memory)
+
+01  A Minimal Wave · ghosts
+    32 steps · 97 bytes
+    A with soft hats and rims, still cheap and stiff. (+31 ghost notes to fill memory)
+
+02  A Minimal Wave · fill
+    32 steps · 97 bytes
+    A, its last beat a fill: thin toms high, high, low, low. (+32 ghost notes to fill memory)
+
+03  A Minimal Wave · chorus
+    32 steps · 101 bytes
+    A for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+04  A Minimal Wave · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+05  B Cold
+    32 steps · 48 bytes
+    Colder: kick on every beat, snare on 4 only, hats on the off-beats. (+8 ghost notes to fill memory)
+
+06  B Cold · ghosts
+    32 steps · 98 bytes
+    B with soft hats and rims, still cheap and stiff. (+27 ghost notes to fill memory)
+
+07  B Cold · fill
+    32 steps · 100 bytes
+    B, its last beat a fill: kicks on the beat and the "and". (+34 ghost notes to fill memory)
+
+08  B Cold · chorus
+    32 steps · 102 bytes
+    B for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+09  B Cold · breakdown
+    32 steps · 18 bytes
+    B as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+10  C Preset One
+    32 steps · 52 bytes
+    Like a preset on a cheap box: kick 1 and the "and" of 2, snare 2/4, hats 8ths, a clave-like rim on the "a" of 4. (+8 ghost notes to fill memory)
+
+11  C Preset One · ghosts
+    32 steps · 97 bytes
+    C with soft hats and rims, still cheap and stiff. (+29 ghost notes to fill memory)
+
+12  C Preset One · fill
+    32 steps · 93 bytes
+    C, its last beat a fill: rims on the "and" and "a". (+30 ghost notes to fill memory)
+
+13  C Preset One · chorus
+    32 steps · 102 bytes
+    C for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+14  C Preset One · breakdown
+    32 steps · 36 bytes
+    C as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+15  D Heartless
+    32 steps · 40 bytes
+    Kick on 1 only, snare on 3 only, hats in 8ths — the sparest possible. (+4 ghost notes to fill memory)
+
+16  D Heartless · ghosts
+    32 steps · 89 bytes
+    D with soft hats and rims, still cheap and stiff. (+27 ghost notes to fill memory)
+
+17  D Heartless · fill
+    32 steps · 90 bytes
+    D, its last beat a fill: congas high then low. (+29 ghost notes to fill memory)
+
+18  D Heartless · chorus
+    32 steps · 94 bytes
+    D for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+13 ghost notes to fill memory)
+
+19  D Heartless · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+20  E Tin Toms
+    32 steps · 36 bytes
+    Thin toms on the "and" of 4 (high in bar 1, low in bar 2), kick 1 and 3, snare 2/4. (+8 ghost notes to fill memory)
+
+21  E Tin Toms · ghosts
+    32 steps · 86 bytes
+    E with soft hats and rims, still cheap and stiff. (+27 ghost notes to fill memory)
+
+22  E Tin Toms · fill
+    32 steps · 78 bytes
+    E, its last beat a fill: a stop: silence. (+30 ghost notes to fill memory)
+
+23  E Tin Toms · chorus
+    32 steps · 87 bytes
+    E for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+24  E Tin Toms · breakdown
+    32 steps · 12 bytes
+    E as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+25  F Clap Box
+    32 steps · 84 bytes
+    A thin clap on 2 and 4 instead of the snare, kick on every beat, hats 16ths at one level. (+8 ghost notes to fill memory)
+
+26  F Clap Box · ghosts
+    32 steps · 102 bytes
+    F with soft hats and rims, still cheap and stiff. (+15 ghost notes to fill memory)
+
+27  F Clap Box · fill
+    32 steps · 95 bytes
+    F, its last beat a fill: a clap on the "a". (+18 ghost notes to fill memory)
+
+28  F Clap Box · chorus
+    32 steps · 102 bytes
+    F for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+29  F Clap Box · breakdown
+    32 steps · 64 bytes
+    F as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+30  G Bossa Box
+    32 steps · 28 bytes
+    The cheap box's bossa preset played cold: rim on the bossa clave, kick on 1 and 3. (+4 ghost notes to fill memory)
+
+31  G Bossa Box · ghosts
+    32 steps · 74 bytes
+    G with soft hats and rims, still cheap and stiff. (+23 ghost notes to fill memory)
+
+32  G Bossa Box · fill
+    32 steps · 79 bytes
+    G, its last beat a fill: snare on every 16th. (+27 ghost notes to fill memory)
+
+33  G Bossa Box · chorus
+    32 steps · 79 bytes
+    G for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+13 ghost notes to fill memory)
+
+34  G Bossa Box · breakdown
+    32 steps · 20 bytes
+    G as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+35  H Rock 1
+    32 steps · 52 bytes
+    The "Rock 1" preset: kick on 1, the "and" of 2 and 3, snare 2/4, hats 8ths. (+10 ghost notes to fill memory)
+
+36  H Rock 1 · ghosts
+    32 steps · 102 bytes
+    H with soft hats and rims, still cheap and stiff. (+33 ghost notes to fill memory)
+
+37  H Rock 1 · fill
+    32 steps · 104 bytes
+    H, its last beat a fill: the snare on the beat and the "and". (+36 ghost notes to fill memory)
+
+38  H Rock 1 · chorus
+    32 steps · 106 bytes
+    H for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+19 ghost notes to fill memory)
+
+39  H Rock 1 · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+40  I Waltz Wave
+    32 steps · 44 bytes
+    A waltz feel squeezed into 4/4 (kick every three 8ths), snare on 4, hats 8ths. (+6 ghost notes to fill memory)
+
+41  I Waltz Wave · ghosts
+    32 steps · 93 bytes
+    I with soft hats and rims, still cheap and stiff. (+29 ghost notes to fill memory)
+
+42  I Waltz Wave · fill
+    32 steps · 87 bytes
+    I, its last beat a fill: a cowbell on the "and". (+30 ghost notes to fill memory)
+
+43  I Waltz Wave · chorus
+    32 steps · 98 bytes
+    I for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+15 ghost notes to fill memory)
+
+44  I Waltz Wave · breakdown
+    32 steps · 32 bytes
+    I as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+45  J Cowbell Cold
+    32 steps · 40 bytes
+    A cheap cowbell on the "and" of 2 and 4, kick 1 and 3, snare 2/4. (+8 ghost notes to fill memory)
+
+46  J Cowbell Cold · ghosts
+    32 steps · 90 bytes
+    J with soft hats and rims, still cheap and stiff. (+27 ghost notes to fill memory)
+
+47  J Cowbell Cold · fill
+    32 steps · 85 bytes
+    J, its last beat a fill: an open hat on the beat. (+32 ghost notes to fill memory)
+
+48  J Cowbell Cold · chorus
+    32 steps · 93 bytes
+    J for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+49  J Cowbell Cold · breakdown
+    32 steps · 18 bytes
+    J as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+50  K Slow Machine
+    32 steps · 24 bytes
+    Slow and empty: kick on 1, snare on 3, a hat on 2 and 4. (+4 ghost notes to fill memory)
+
+51  K Slow Machine · ghosts
+    32 steps · 74 bytes
+    K with soft hats and rims, still cheap and stiff. (+23 ghost notes to fill memory)
+
+52  K Slow Machine · fill
+    32 steps · 78 bytes
+    K, its last beat a fill: thin toms high, high, low, low. (+29 ghost notes to fill memory)
+
+53  K Slow Machine · chorus
+    32 steps · 77 bytes
+    K for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+13 ghost notes to fill memory)
+
+54  K Slow Machine · breakdown
+    32 steps · 16 bytes
+    K as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+55  L Shaker Box
+    32 steps · 80 bytes
+    A noisy shaker 16ths, kick 1 and 3, snare 2/4. (+8 ghost notes to fill memory)
+
+56  L Shaker Box · ghosts
+    32 steps · 98 bytes
+    L with soft hats and rims, still cheap and stiff. (+15 ghost notes to fill memory)
+
+57  L Shaker Box · fill
+    32 steps · 98 bytes
+    L, its last beat a fill: kicks on the beat and the "and". (+20 ghost notes to fill memory)
+
+58  L Shaker Box · chorus
+    32 steps · 102 bytes
+    L for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+59  L Shaker Box · breakdown
+    32 steps · 64 bytes
+    L as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+60  M Disco Preset
+    32 steps · 48 bytes
+    The box's "Disco": kick 4/4, snare 2/4, open hats on the "and"s. (+8 ghost notes to fill memory)
+
+61  M Disco Preset · ghosts
+    32 steps · 98 bytes
+    M with soft hats and rims, still cheap and stiff. (+31 ghost notes to fill memory)
+
+62  M Disco Preset · fill
+    32 steps · 94 bytes
+    M, its last beat a fill: rims on the "and" and "a". (+31 ghost notes to fill memory)
+
+63  M Disco Preset · chorus
+    32 steps · 102 bytes
+    M for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+64  M Disco Preset · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+65  N Conga Preset
+    32 steps · 44 bytes
+    Thin congas on the "e"s and "a" of 4, kick on 1 and 3, a rim on 2 and 4. (+4 ghost notes to fill memory)
+
+66  N Conga Preset · ghosts
+    32 steps · 83 bytes
+    N with soft hats and rims, still cheap and stiff. (+23 ghost notes to fill memory)
+
+67  N Conga Preset · fill
+    32 steps · 84 bytes
+    N, its last beat a fill: congas high then low. (+29 ghost notes to fill memory)
+
+68  N Conga Preset · chorus
+    32 steps · 88 bytes
+    N for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+13 ghost notes to fill memory)
+
+69  N Conga Preset · breakdown
+    32 steps · 16 bytes
+    N as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+70  O Minimal Synth
+    32 steps · 54 bytes
+    For a minimal synth song: kick on every beat, snare + clap on 2 and 4, 8th hats, a tom on the last "a". (+8 ghost notes to fill memory)
+
+71  O Minimal Synth · ghosts
+    32 steps · 103 bytes
+    O with soft hats and rims, still cheap and stiff. (+31 ghost notes to fill memory)
+
+72  O Minimal Synth · fill
+    32 steps · 91 bytes
+    O, its last beat a fill: a stop: silence. (+29 ghost notes to fill memory)
+
+73  O Minimal Synth · chorus
+    32 steps · 103 bytes
+    O for the chorus: a thin clap on 2 and 4 and a shaker on the off-beats. (+17 ghost notes to fill memory)
+
+74  O Minimal Synth · breakdown
+    32 steps · 32 bytes
+    O as a breakdown: the hats alone, or whatever is left without kick and snare.
+
+75  Fill · A snare 8ths
+    32 steps · 99 bytes
+    Two bars of A (Minimal Wave), the second ending in the snare on the beat and the "and". (+34 ghost notes to fill memory)
+
+76  Fill · B cowbell
+    32 steps · 94 bytes
+    Two bars of B (Cold), the second ending in a cowbell on the "and". (+32 ghost notes to fill memory)
+
+77  Fill · C open hat
+    32 steps · 94 bytes
+    Two bars of C (Preset One), the second ending in an open hat on the beat. (+31 ghost notes to fill memory)
+
+78  Fill · D tin toms
+    32 steps · 92 bytes
+    Two bars of D (Heartless), the second ending in thin toms high, high, low, low. (+29 ghost notes to fill memory)
+
+79  Fill · E kick double
+    32 steps · 88 bytes
+    Two bars of E (Tin Toms), the second ending in kicks on the beat and the "and". (+34 ghost notes to fill memory)
+
+80  Fill · F rim pair
+    32 steps · 95 bytes
+    Two bars of F (Clap Box), the second ending in rims on the "and" and "a". (+16 ghost notes to fill memory)
+
+81  Fill · G conga
+    32 steps · 72 bytes
+    Two bars of G (Bossa Box), the second ending in congas high then low. (+25 ghost notes to fill memory)
+
+82  Fill · H stop
+    32 steps · 89 bytes
+    Two bars of H (Rock 1), the second ending in a stop: silence. (+30 ghost notes to fill memory)
+
+83  Fill · I clap
+    32 steps · 87 bytes
+    Two bars of I (Waltz Wave), the second ending in a clap on the "a". (+29 ghost notes to fill memory)
+
+84  Fill · J snare 16ths
+    32 steps · 93 bytes
+    Two bars of J (Cowbell Cold), the second ending in snare on every 16th. (+33 ghost notes to fill memory)
+
+85  Fill · K snare 8ths
+    32 steps · 78 bytes
+    Two bars of K (Slow Machine), the second ending in the snare on the beat and the "and". (+30 ghost notes to fill memory)
+
+86  Fill · L cowbell
+    32 steps · 91 bytes
+    Two bars of L (Shaker Box), the second ending in a cowbell on the "and". (+17 ghost notes to fill memory)
+
+87  Fill · M open hat
+    32 steps · 92 bytes
+    Two bars of M (Disco Preset), the second ending in an open hat on the beat. (+31 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 32 bytes
+    Cheap 8th hats alone.
+
+89  Intro · kick
+    32 steps · 16 bytes
+    The kick on 1 and 3 alone.
+
+90  Intro · rim
+    32 steps · 16 bytes
+    A rim on 2 and 4 alone.
+
+91  Outro · minimal
+    32 steps · 22 bytes
+    One bar of Minimal Wave, then a kick on 1.
+
+92  Outro · hats out
+    32 steps · 24 bytes
+    Hats only, stopping in bar 2.
+
+93  Ending · stop
+    32 steps · 12 bytes
+    Kick + snare on 1, silence.
+
+94  Breakdown · kick
+    32 steps · 32 bytes
+    Only the kick on every beat. (+8 ghost notes to fill memory)
+
+95  Breakdown · snare
+    32 steps · 24 bytes
+    Only the snare on 2 and 4. (+4 ghost notes to fill memory)
+
+96  Fill-in
+    32 steps · 102 bytes
+    The box's "fill" button: snare 16ths over beat 4 of bar 2. (+33 ghost notes to fill memory)
+
+97  Tempo drift
+    32 steps · 76 bytes
+    Kick and snare as if the tempo knob is drifting: hits slowly falling later. (+30 ghost notes to fill memory)
+
+98  Two-voice
+    32 steps · 95 bytes
+    Only two voices: kick and rim in 8ths, alternating. (+32 ghost notes to fill memory)
+
+99  Cold disco
+    32 steps · 98 bytes
+    Kick 4/4, clap on 4, open hats on the "and"s. (+32 ghost notes to fill memory)

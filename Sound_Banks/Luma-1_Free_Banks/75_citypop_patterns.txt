@@ -1,0 +1,419 @@
+City Pop — 100 patterns for the Luma-1
+======================================
+
+Japanese 80s city pop (written fresh): slick, syncopated session-drummer grooves — lightly swung 16th hats, kicks that dance around the bass line, ghost snares, open-hat accents, congas, tambourine and cowbell — plus disco-funk, ballad and drum-machine versions.
+
+Tempo: 96–124 BPM. Kit: 75_citypop_kit.zip (synthesised: punchy kick, crisp snare (soft = ghost), crisp hi-hat loop, clap, shaker, tambourine, toms, congas, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A City Pop
+    32 steps · 72 bytes · shuffle HH 16:54%
+    The template: slick 16th hats (lightly swung), a syncopated kick (1, the "a" of 1, the "and" of 2, the "and" of 3), snare on 2 and 4 with a ghost on the "a" of 4, open hat on the "and" of 4.
+
+01  A City Pop · ghosts
+    32 steps · 84 bytes · shuffle HH 16:54%
+    A with session-style ghost snares and soft kicks. (+6 ghost notes to fill memory)
+
+02  A City Pop · fill
+    32 steps · 84 bytes · shuffle HH 16:54%
+    A, its last beat a fill: toms high, high, low, low. (+7 ghost notes to fill memory)
+
+03  A City Pop · chorus
+    32 steps · 98 bytes · shuffle HH 16:54%, TB 16:54%
+    A for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+04  A City Pop · breakdown
+    32 steps · 64 bytes · shuffle HH 16:54%
+    A as a breakdown: the hats and percussion only — for the bass.
+
+05  B Night Tempo
+    32 steps · 88 bytes · shuffle HH 16:54%, TB 16:54%
+    Kick 1 and the "a" of 2, snare + clap 2/4, 16th hats, a tambourine on the off-beats, congas soft on the "e"s.
+
+06  B Night Tempo · ghosts
+    32 steps · 101 bytes · shuffle HH 16:54%, TB 16:54%
+    B with session-style ghost snares and soft kicks. (+7 ghost notes to fill memory)
+
+07  B Night Tempo · fill
+    32 steps · 92 bytes · shuffle HH 16:54%, TB 16:54%
+    B, its last beat a fill: an open hat on the "and". (+7 ghost notes to fill memory)
+
+08  B Night Tempo · chorus
+    32 steps · 99 bytes · shuffle HH 16:54%, TB 16:54%
+    B for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+09  B Night Tempo · breakdown
+    32 steps · 80 bytes · shuffle HH 16:54%, TB 16:54%
+    B as a breakdown: the hats and percussion only — for the bass.
+
+10  C Plastic Groove
+    32 steps · 40 bytes
+    A disco-funk city groove: kick on every beat with a skip on the "a" of 2, snare 2/4, open hats on the "and"s, cowbell on the "a" of 4.
+
+11  C Plastic Groove · ghosts
+    32 steps · 65 bytes
+    C with session-style ghost snares and soft kicks. (+7 ghost notes to fill memory)
+
+12  C Plastic Groove · fill
+    32 steps · 54 bytes
+    C, its last beat a fill: a 32nd snare drag. (+7 ghost notes to fill memory)
+
+13  C Plastic Groove · chorus
+    32 steps · 66 bytes · shuffle TB 16:54%
+    C for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+14  C Plastic Groove · breakdown
+    32 steps · 36 bytes
+    C as a breakdown: the hats and percussion only — for the bass.
+
+15  D Ghost Funk
+    32 steps · 64 bytes · shuffle HH 16:54%, SN 16:54%
+    Ghost snares in the style of a session drummer (the "e" of 2, the "a" of 3, the "e" of 4), kick 1, the "and" of 1, the "and" of 3, 16th hats.
+
+16  D Ghost Funk · ghosts
+    32 steps · 78 bytes · shuffle HH 16:54%, SN 16:54%
+    D with session-style ghost snares and soft kicks. (+2 ghost notes to fill memory)
+
+17  D Ghost Funk · fill
+    32 steps · 94 bytes · shuffle HH 16:54%, SN 16:54%
+    D, its last beat a fill: a tambourine shake. (+7 ghost notes to fill memory)
+
+18  D Ghost Funk · chorus
+    32 steps · 90 bytes · shuffle HH 16:54%, SN 16:54%, TB 16:54%
+    D for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+19  D Ghost Funk · breakdown
+    32 steps · 64 bytes · shuffle HH 16:54%, SN 16:54%
+    D as a breakdown: the hats and percussion only — for the bass.
+
+20  E Seaside Drive
+    32 steps · 64 bytes · shuffle CB 16:54%
+    Breezy: kick on 1 and the "and" of 2, rim on 2, snare on 4, shaker 16ths, open hat on the "and" of 4.
+
+21  E Seaside Drive · ghosts
+    32 steps · 68 bytes · shuffle CB 16:54%
+    E with session-style ghost snares and soft kicks. (+2 ghost notes to fill memory)
+
+22  E Seaside Drive · fill
+    32 steps · 72 bytes · shuffle CB 16:54%
+    E, its last beat a fill: congas high, low, high, low. (+4 ghost notes to fill memory)
+
+23  E Seaside Drive · chorus
+    32 steps · 80 bytes · shuffle CB 16:54%, TB 16:54%
+    E for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+2 ghost notes to fill memory)
+
+24  E Seaside Drive · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    E as a breakdown: the hats and percussion only — for the bass.
+
+25  F Syncopated
+    32 steps · 76 bytes · shuffle HH 16:54%
+    A busy syncopated kick (1, the "e" of 2, the "and" of 3, the "e" and "a" of 4), snare on 2 and 4, 16th hats.
+
+26  F Syncopated · ghosts
+    32 steps · 90 bytes · shuffle HH 16:54%
+    F with session-style ghost snares and soft kicks. (+7 ghost notes to fill memory)
+
+27  F Syncopated · fill
+    32 steps · 86 bytes · shuffle HH 16:54%
+    F, its last beat a fill: kick and snare alternating. (+7 ghost notes to fill memory)
+
+28  F Syncopated · chorus
+    32 steps · 102 bytes · shuffle HH 16:54%, TB 16:54%
+    F for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+29  F Syncopated · breakdown
+    32 steps · 64 bytes · shuffle HH 16:54%
+    F as a breakdown: the hats and percussion only — for the bass.
+
+30  G Ballad City
+    32 steps · 68 bytes · shuffle HH 16:54%
+    A city-pop ballad: kick on 1 and the "a" of 2, snare on 2 and 4 soft-loud, rim on the "and" of 4, soft 16th hats.
+
+31  G Ballad City · ghosts
+    32 steps · 84 bytes · shuffle HH 16:54%
+    G with session-style ghost snares and soft kicks. (+6 ghost notes to fill memory)
+
+32  G Ballad City · fill
+    32 steps · 77 bytes · shuffle HH 16:54%
+    G, its last beat a fill: claps on the "and" and "a". (+7 ghost notes to fill memory)
+
+33  G Ballad City · chorus
+    32 steps · 94 bytes · shuffle HH 16:54%, TB 16:54%
+    G for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+34  G Ballad City · breakdown
+    32 steps · 64 bytes · shuffle HH 16:54%
+    G as a breakdown: the hats and percussion only — for the bass.
+
+35  H Conga City
+    32 steps · 60 bytes
+    Congas in 16ths (high on the "e"s, low on the "a"s), kick 1 and the "and" of 3, snare 2/4, hats 8ths.
+
+36  H Conga City · ghosts
+    32 steps · 80 bytes
+    H with session-style ghost snares and soft kicks. (+7 ghost notes to fill memory)
+
+37  H Conga City · fill
+    32 steps · 71 bytes
+    H, its last beat a fill: ghost snares into a loud one on the "a". (+7 ghost notes to fill memory)
+
+38  H Conga City · chorus
+    32 steps · 85 bytes · shuffle TB 16:54%
+    H for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+39  H Conga City · breakdown
+    32 steps · 60 bytes
+    H as a breakdown: the hats and percussion only — for the bass.
+
+40  I Shuffle City
+    32 steps · 64 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    A stronger shuffle (62%) on hats and kick, snare 2/4 with a ghost before 4.
+
+41  I Shuffle City · ghosts
+    32 steps · 84 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    I with session-style ghost snares and soft kicks. (+5 ghost notes to fill memory)
+
+42  I Shuffle City · fill
+    32 steps · 78 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    I, its last beat a fill: a stop: just the shaker. (+7 ghost notes to fill memory)
+
+43  I Shuffle City · chorus
+    32 steps · 90 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%, TB 16:54%
+    I for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+44  I Shuffle City · breakdown
+    32 steps · 64 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    I as a breakdown: the hats and percussion only — for the bass.
+
+45  J Tom Accents
+    32 steps · 68 bytes · shuffle HH 16:54%
+    Toms accent the arrangement on the "a" of 2 (high) and the "and"–"a" of 4 (low), kick 1 and the "and" of 3, snare 2/4.
+
+46  J Tom Accents · ghosts
+    32 steps · 80 bytes · shuffle HH 16:54%
+    J with session-style ghost snares and soft kicks. (+7 ghost notes to fill memory)
+
+47  J Tom Accents · fill
+    32 steps · 76 bytes · shuffle HH 16:54%
+    J, its last beat a fill: a cowbell on the "e" and "a". (+7 ghost notes to fill memory)
+
+48  J Tom Accents · chorus
+    32 steps · 91 bytes · shuffle HH 16:54%, TB 16:54%
+    J for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+49  J Tom Accents · breakdown
+    32 steps · 56 bytes · shuffle HH 16:54%
+    J as a breakdown: the hats and percussion only — for the bass.
+
+50  K Clap Pop
+    32 steps · 78 bytes · shuffle HH 16:54%
+    Claps on 2, 4 and the "and" of 4, kick on 1 and the "a" of 1 and 3, 16th hats.
+
+51  K Clap Pop · ghosts
+    32 steps · 94 bytes · shuffle HH 16:54%
+    K with session-style ghost snares and soft kicks. (+8 ghost notes to fill memory)
+
+52  K Clap Pop · fill
+    32 steps · 90 bytes · shuffle HH 16:54%
+    K, its last beat a fill: toms high, high, low, low. (+8 ghost notes to fill memory)
+
+53  K Clap Pop · chorus
+    32 steps · 98 bytes · shuffle HH 16:54%, TB 16:54%
+    K for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+54  K Clap Pop · breakdown
+    32 steps · 64 bytes · shuffle HH 16:54%
+    K as a breakdown: the hats and percussion only — for the bass.
+
+55  L Smooth Session
+    32 steps · 56 bytes · shuffle HH 16:54%
+    A smooth session feel: kick 1, the "a" of 2, the "and" of 3; snare 2/4; ride-like hats; a cowbell tick on the "e" of 3.
+
+56  L Smooth Session · ghosts
+    32 steps · 76 bytes · shuffle HH 16:54%
+    L with session-style ghost snares and soft kicks. (+7 ghost notes to fill memory)
+
+57  L Smooth Session · fill
+    32 steps · 66 bytes · shuffle HH 16:54%
+    L, its last beat a fill: an open hat on the "and". (+7 ghost notes to fill memory)
+
+58  L Smooth Session · chorus
+    32 steps · 82 bytes · shuffle HH 16:54%, TB 16:54%
+    L for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+59  L Smooth Session · breakdown
+    32 steps · 44 bytes · shuffle HH 16:54%
+    L as a breakdown: the hats and percussion only — for the bass.
+
+60  M Bubble
+    32 steps · 74 bytes · shuffle CB 16:54%
+    A bubbly kick in 16th pairs (1–"e", the "and"–"a" of 2), snare 2/4, shaker 16ths, a tambourine on 4.
+
+61  M Bubble · ghosts
+    32 steps · 78 bytes · shuffle CB 16:54%
+    M with session-style ghost snares and soft kicks. (+2 ghost notes to fill memory)
+
+62  M Bubble · fill
+    32 steps · 75 bytes · shuffle CB 16:54%
+    M, its last beat a fill: a 32nd snare drag. (+2 ghost notes to fill memory)
+
+63  M Bubble · chorus
+    32 steps · 88 bytes · shuffle CB 16:54%, TB 16:54%
+    M for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+2 ghost notes to fill memory)
+
+64  M Bubble · breakdown
+    32 steps · 66 bytes · shuffle CB 16:54%
+    M as a breakdown: the hats and percussion only — for the bass.
+
+65  N Half-Time City
+    32 steps · 80 bytes · shuffle HH 16:54%
+    Half-time: kick 1 and the "a" of 2, snare on 3, 16th hats, congas soft.
+
+66  N Half-Time City · ghosts
+    32 steps · 91 bytes · shuffle HH 16:54%
+    N with session-style ghost snares and soft kicks. (+7 ghost notes to fill memory)
+
+67  N Half-Time City · fill
+    32 steps · 107 bytes · shuffle HH 16:54%
+    N, its last beat a fill: a tambourine shake. (+7 ghost notes to fill memory)
+
+68  N Half-Time City · chorus
+    32 steps · 102 bytes · shuffle HH 16:54%, TB 16:54%
+    N for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+69  N Half-Time City · breakdown
+    32 steps · 76 bytes · shuffle HH 16:54%
+    N as a breakdown: the hats and percussion only — for the bass.
+
+70  O Big Band City
+    32 steps · 98 bytes · shuffle HH 16:54%, TB 16:54%
+    Everything: syncopated kick, snare + clap 2/4 with ghosts, 16th hats with open accents, congas, tambourine, cowbell.
+
+71  O Big Band City · ghosts
+    32 steps · 104 bytes · shuffle HH 16:54%, TB 16:54%
+    O with session-style ghost snares and soft kicks. (+2 ghost notes to fill memory)
+
+72  O Big Band City · fill
+    32 steps · 103 bytes · shuffle HH 16:54%, TB 16:54%
+    O, its last beat a fill: congas high, low, high, low. (+7 ghost notes to fill memory)
+
+73  O Big Band City · chorus
+    32 steps · 109 bytes · shuffle HH 16:54%, TB 16:54%
+    O for the chorus: a clap on 2 and 4, tambourine on the off-beats and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+74  O Big Band City · breakdown
+    32 steps · 84 bytes · shuffle HH 16:54%, TB 16:54%
+    O as a breakdown: the hats and percussion only — for the bass.
+
+75  Fill · A ghost run
+    16 steps · 44 bytes · shuffle HH 16:54%
+    One bar of A (City Pop) turning into ghost snares into a loud one on the "a". (+5 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 54 bytes · shuffle HH 16:54%, TB 16:54%
+    One bar of B (Night Tempo) turning into a stop: just the shaker. (+7 ghost notes to fill memory)
+
+77  Fill · C cowbell
+    16 steps · 32 bytes
+    One bar of C (Plastic Groove) turning into a cowbell on the "e" and "a". (+7 ghost notes to fill memory)
+
+78  Fill · D tom run
+    16 steps · 45 bytes · shuffle HH 16:54%, SN 16:54%
+    One bar of D (Ghost Funk) turning into toms high, high, low, low. (+7 ghost notes to fill memory)
+
+79  Fill · E open hat
+    16 steps · 34 bytes · shuffle CB 16:54%
+    One bar of E (Seaside Drive) turning into an open hat on the "and". (+4 ghost notes to fill memory)
+
+80  Fill · F snare drag
+    16 steps · 42 bytes · shuffle HH 16:54%
+    One bar of F (Syncopated) turning into a 32nd snare drag. (+5 ghost notes to fill memory)
+
+81  Fill · G tamb shake
+    16 steps · 64 bytes · shuffle HH 16:54%
+    One bar of G (Ballad City) turning into a tambourine shake. (+7 ghost notes to fill memory)
+
+82  Fill · H conga run
+    16 steps · 43 bytes
+    One bar of H (Conga City) turning into congas high, low, high, low. (+7 ghost notes to fill memory)
+
+83  Fill · I kick + snare
+    16 steps · 46 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    One bar of I (Shuffle City) turning into kick and snare alternating. (+7 ghost notes to fill memory)
+
+84  Fill · J clap pair
+    16 steps · 43 bytes · shuffle HH 16:54%
+    One bar of J (Tom Accents) turning into claps on the "and" and "a". (+7 ghost notes to fill memory)
+
+85  Fill · K ghost run
+    16 steps · 45 bytes · shuffle HH 16:54%
+    One bar of K (Clap Pop) turning into ghost snares into a loud one on the "a". (+4 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 44 bytes · shuffle HH 16:54%
+    One bar of L (Smooth Session) turning into a stop: just the shaker. (+7 ghost notes to fill memory)
+
+87  Fill · M cowbell
+    16 steps · 40 bytes · shuffle CB 16:54%
+    One bar of M (Bubble) turning into a cowbell on the "e" and "a". (+4 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 64 bytes · shuffle HH 16:54%
+    Slick 16th hats alone.
+
+89  Intro · fill
+    32 steps · 22 bytes
+    A drum fill into the groove: toms and snare, then a cymbal.
+
+90  Intro · congas
+    32 steps · 92 bytes · shuffle CB 16:54%
+    Congas and shaker.
+
+91  Outro · city pop
+    32 steps · 42 bytes · shuffle HH 16:54%
+    One bar of City Pop, then a kick + snare + open hat on 1.
+
+92  Outro · fade
+    32 steps · 60 bytes · shuffle HH 16:54%
+    Hats and congas fading.
+
+93  Ending · hits
+    32 steps · 14 bytes
+    Band hits on 1, the "and" of 2 and the "a" of 3, then 1.
+
+94  Breakdown · bass room
+    32 steps · 68 bytes · shuffle HH 16:54%
+    Kick and hats only.
+
+95  Breakdown · percussion
+    32 steps · 84 bytes · shuffle CB 16:54%
+    Congas, shaker and cowbell.
+
+96  Key change lift
+    32 steps · 38 bytes
+    A lift into the last chorus: snare 16ths over bar 2 with a cymbal on 1.
+
+97  Studio funk
+    32 steps · 48 bytes
+    A studio-funk break: kick 1, the "and" of 1, the "and" of 3; snare 2 and the "e" of 4; ghosts.
+
+98  Drum machine city
+    32 steps · 68 bytes
+    The mid-80s machine version: kick 1 and 3, snare + clap 2/4, 16th hats at one level.
+
+99  Sunset ballad
+    32 steps · 32 bytes
+    A slow sunset: kick on 1, rim on 2 and 4, a snare on 3, soft hats.

@@ -1,0 +1,419 @@
+Footwork — 100 patterns for the Luma-1
+======================================
+
+Chicago footwork at 160 BPM (written fresh): polyrhythmic kicks in dotted 8ths (3 against 4) and fives, snares in 16th triplets on a half-time beat 3, and stutters everywhere — 32nd kicks, 64th claps, 32nd-triplet hats and tom triplets.
+
+Tempo: 155–165 BPM. Kit: 35_footwork_kit.zip (synthesised 808-style: long booming kick, snappy snare, tight hi-hat loop, clap, shaker, tambourine, 808 toms, congas, cowbell, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Footwork
+    32 steps · 56 bytes
+    The template: kicks in dotted 8ths (every three 16ths — 3 against 4), snare on 3 in 16th triplets (half-time), claps on 2 and 4, 8th hats.
+
+01  A Footwork · ghosts
+    32 steps · 88 bytes
+    A with soft kicks between the dotted ones and soft rims. (+11 ghost notes to fill memory)
+
+02  A Footwork · fill
+    32 steps · 105 bytes
+    A, its last beat a fill: snares in 16th triplets on every 16th. (+17 ghost notes to fill memory)
+
+03  A Footwork · chorus
+    32 steps · 98 bytes
+    A for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+17 ghost notes to fill memory)
+
+04  A Footwork · breakdown
+    32 steps · 44 bytes
+    A as a breakdown: the polyrhythmic kick alone, with the hats.
+
+05  B Triplet Snare
+    32 steps · 64 bytes
+    Snares in 16th triplets on every off-beat 8th of beat 3 and 4, kick on 1, the "a" of 1 and the "and" of 2.
+
+06  B Triplet Snare · ghosts
+    32 steps · 106 bytes
+    B with soft kicks between the dotted ones and soft rims. (+17 ghost notes to fill memory)
+
+07  B Triplet Snare · fill
+    32 steps · 104 bytes
+    B, its last beat a fill: a 64th clap burst on the beat. (+23 ghost notes to fill memory)
+
+08  B Triplet Snare · chorus
+    32 steps · 118 bytes
+    B for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+23 ghost notes to fill memory)
+
+09  B Triplet Snare · breakdown
+    32 steps · 24 bytes
+    B as a breakdown: the polyrhythmic kick alone, with the hats.
+
+10  C Stutter
+    32 steps · 66 bytes
+    Everything stutters: kick 32nds on 1, clap 64ths on the "and" of 2, snare triplet on 3, tom 32nds on the "a" of 4.
+
+11  C Stutter · ghosts
+    32 steps · 96 bytes
+    C with soft kicks between the dotted ones and soft rims. (+11 ghost notes to fill memory)
+
+12  C Stutter · fill
+    32 steps · 97 bytes
+    C, its last beat a fill: congas high, high, low. (+19 ghost notes to fill memory)
+
+13  C Stutter · chorus
+    32 steps · 115 bytes
+    C for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+17 ghost notes to fill memory)
+
+14  C Stutter · breakdown
+    32 steps · 36 bytes
+    C as a breakdown: the polyrhythmic kick alone, with the hats.
+
+15  D Five Over Four
+    32 steps · 48 bytes
+    Kicks grouped in fives (1, the "e" of 2, the "and" of 3, the "a" of 4 …) drifting against the bar, claps on 2 and 4, triplet hats on beat 4.
+
+16  D Five Over Four · ghosts
+    32 steps · 83 bytes
+    D with soft kicks between the dotted ones and soft rims. (+13 ghost notes to fill memory)
+
+17  D Five Over Four · fill
+    32 steps · 76 bytes
+    D, its last beat a fill: cowbells on the "e" and "a". (+19 ghost notes to fill memory)
+
+18  D Five Over Four · chorus
+    32 steps · 99 bytes
+    D for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+20 ghost notes to fill memory)
+
+19  D Five Over Four · breakdown
+    32 steps · 44 bytes
+    D as a breakdown: the polyrhythmic kick alone, with the hats.
+
+20  E Tom Triplets
+    32 steps · 50 bytes
+    Toms in 16th triplets (high on the "and" of 2, low on the "and" of 4), dotted-8th kicks, snare on 3.
+
+21  E Tom Triplets · ghosts
+    32 steps · 94 bytes
+    E with soft kicks between the dotted ones and soft rims. (+18 ghost notes to fill memory)
+
+22  E Tom Triplets · fill
+    32 steps · 96 bytes
+    E, its last beat a fill: toms in triplets high then low. (+24 ghost notes to fill memory)
+
+23  E Tom Triplets · chorus
+    32 steps · 111 bytes
+    E for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+24 ghost notes to fill memory)
+
+24  E Tom Triplets · breakdown
+    32 steps · 24 bytes
+    E as a breakdown: the polyrhythmic kick alone, with the hats.
+
+25  F Sparse Footwork
+    32 steps · 40 bytes
+    Sparse and tense: kick on 1 and the "a" of 2, snare triplet on 3, hats on the off-beat 8ths, a clap on the "a" of 4.
+
+26  F Sparse Footwork · ghosts
+    32 steps · 81 bytes
+    F with soft kicks between the dotted ones and soft rims. (+18 ghost notes to fill memory)
+
+27  F Sparse Footwork · fill
+    32 steps · 89 bytes
+    F, its last beat a fill: rims in 32nd triplets on the "and". (+23 ghost notes to fill memory)
+
+28  F Sparse Footwork · chorus
+    32 steps · 102 bytes
+    F for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+23 ghost notes to fill memory)
+
+29  F Sparse Footwork · breakdown
+    32 steps · 24 bytes
+    F as a breakdown: the polyrhythmic kick alone, with the hats.
+
+30  G Kick Polyrhythm
+    32 steps · 68 bytes
+    Kicks in dotted 8ths in bar 1 and quarter-note triplet feel (every 5 16ths) in bar 2, claps on 2 and 4, 16th hats.
+
+31  G Kick Polyrhythm · ghosts
+    32 steps · 90 bytes
+    G with soft kicks between the dotted ones and soft rims. (+9 ghost notes to fill memory)
+
+32  G Kick Polyrhythm · fill
+    32 steps · 109 bytes
+    G, its last beat a fill: hats in 32nd triplets on the beat and "and". (+15 ghost notes to fill memory)
+
+33  G Kick Polyrhythm · chorus
+    32 steps · 102 bytes
+    G for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+13 ghost notes to fill memory)
+
+34  G Kick Polyrhythm · breakdown
+    32 steps · 64 bytes
+    G as a breakdown: the polyrhythmic kick alone, with the hats.
+
+35  H Clap Stutter
+    32 steps · 58 bytes
+    Claps stutter: 32nds on 2, triplets on the "and" of 3, 64ths on 4; dotted-8th kicks.
+
+36  H Clap Stutter · ghosts
+    32 steps · 100 bytes
+    H with soft kicks between the dotted ones and soft rims. (+17 ghost notes to fill memory)
+
+37  H Clap Stutter · fill
+    32 steps · 97 bytes
+    H, its last beat a fill: a 32nd kick stutter on the beat and the "and". (+23 ghost notes to fill memory)
+
+38  H Clap Stutter · chorus
+    32 steps · 98 bytes
+    H for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+23 ghost notes to fill memory)
+
+39  H Clap Stutter · breakdown
+    32 steps · 24 bytes
+    H as a breakdown: the polyrhythmic kick alone, with the hats.
+
+40  I Rim Shuffle
+    32 steps · 64 bytes
+    Rims in 16th triplets on every beat, dotted-8th kicks, snare on 3.
+
+41  I Rim Shuffle · ghosts
+    32 steps · 105 bytes
+    I with soft kicks between the dotted ones and soft rims. (+17 ghost notes to fill memory)
+
+42  I Rim Shuffle · fill
+    32 steps · 96 bytes
+    I, its last beat a fill: a stop: silence, a kick on the "a". (+21 ghost notes to fill memory)
+
+43  I Rim Shuffle · chorus
+    32 steps · 123 bytes
+    I for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+23 ghost notes to fill memory)
+
+44  I Rim Shuffle · breakdown
+    32 steps · 24 bytes
+    I as a breakdown: the polyrhythmic kick alone, with the hats.
+
+45  J Half-Time Work
+    32 steps · 46 bytes
+    Half-time: kick 1, "a" of 1, "and" of 2 in bar 1 and dotted 8ths in bar 2, snare + clap on 3, triplet hats on 2 and 4.
+
+46  J Half-Time Work · ghosts
+    32 steps · 88 bytes
+    J with soft kicks between the dotted ones and soft rims. (+17 ghost notes to fill memory)
+
+47  J Half-Time Work · fill
+    32 steps · 89 bytes
+    J, its last beat a fill: kick on the beat, snare triplet on the "and". (+23 ghost notes to fill memory)
+
+48  J Half-Time Work · chorus
+    32 steps · 107 bytes
+    J for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+23 ghost notes to fill memory)
+
+49  J Half-Time Work · breakdown
+    32 steps · 42 bytes
+    J as a breakdown: the polyrhythmic kick alone, with the hats.
+
+50  K Cowbell Work
+    32 steps · 46 bytes
+    Cowbell in dotted 8ths against kicks on the beats, snare triplet on 3, claps 2/4.
+
+51  K Cowbell Work · ghosts
+    32 steps · 86 bytes
+    K with soft kicks between the dotted ones and soft rims. (+17 ghost notes to fill memory)
+
+52  K Cowbell Work · fill
+    32 steps · 104 bytes
+    K, its last beat a fill: snares in 16th triplets on every 16th. (+23 ghost notes to fill memory)
+
+53  K Cowbell Work · chorus
+    32 steps · 99 bytes
+    K for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+23 ghost notes to fill memory)
+
+54  K Cowbell Work · breakdown
+    32 steps · 16 bytes
+    K as a breakdown: the polyrhythmic kick alone, with the hats.
+
+55  L Snare Rush
+    32 steps · 42 bytes
+    Snares rushing in 16ths on beat 4 with a 32nd stutter at the end, dotted-8th kicks, claps 2/4.
+
+56  L Snare Rush · ghosts
+    32 steps · 80 bytes
+    L with soft kicks between the dotted ones and soft rims. (+15 ghost notes to fill memory)
+
+57  L Snare Rush · fill
+    32 steps · 80 bytes
+    L, its last beat a fill: a 64th clap burst on the beat. (+22 ghost notes to fill memory)
+
+58  L Snare Rush · chorus
+    32 steps · 92 bytes
+    L for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+21 ghost notes to fill memory)
+
+59  L Snare Rush · breakdown
+    32 steps · 24 bytes
+    L as a breakdown: the polyrhythmic kick alone, with the hats.
+
+60  M Conga Work
+    32 steps · 56 bytes
+    Congas in dotted 8ths (high, high, low …), kick on 1 and 3, snare triplet on 3, hats 8ths.
+
+61  M Conga Work · ghosts
+    32 steps · 86 bytes
+    M with soft kicks between the dotted ones and soft rims. (+11 ghost notes to fill memory)
+
+62  M Conga Work · fill
+    32 steps · 87 bytes
+    M, its last beat a fill: congas high, high, low. (+19 ghost notes to fill memory)
+
+63  M Conga Work · chorus
+    32 steps · 100 bytes
+    M for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+17 ghost notes to fill memory)
+
+64  M Conga Work · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: the polyrhythmic kick alone, with the hats.
+
+65  N Juke Work
+    32 steps · 44 bytes
+    Juke-flavoured: kick runs in 16ths on beat 1, dotted 8ths after, claps on 2 and 4 chopped in 32nds, open hat on the "and" of 4.
+
+66  N Juke Work · ghosts
+    32 steps · 86 bytes
+    N with soft kicks between the dotted ones and soft rims. (+17 ghost notes to fill memory)
+
+67  N Juke Work · fill
+    32 steps · 82 bytes
+    N, its last beat a fill: cowbells on the "e" and "a". (+23 ghost notes to fill memory)
+
+68  N Juke Work · chorus
+    32 steps · 90 bytes
+    N for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+23 ghost notes to fill memory)
+
+69  N Juke Work · breakdown
+    32 steps · 28 bytes
+    N as a breakdown: the polyrhythmic kick alone, with the hats.
+
+70  O Battle Footwork
+    32 steps · 96 bytes
+    For a battle: dotted-8th kicks, snare + clap triplets on 3, tom 32nds on the "a" of 2, 16th hats with a 64th roll on the last "and".
+
+71  O Battle Footwork · ghosts
+    32 steps · 118 bytes
+    O with soft kicks between the dotted ones and soft rims. (+8 ghost notes to fill memory)
+
+72  O Battle Footwork · fill
+    32 steps · 120 bytes
+    O, its last beat a fill: toms in triplets high then low. (+15 ghost notes to fill memory)
+
+73  O Battle Footwork · chorus
+    32 steps · 134 bytes
+    O for the chorus: claps on 2 and 4 chopped in 32nds and a triplet snare on the last "and". (+13 ghost notes to fill memory)
+
+74  O Battle Footwork · breakdown
+    32 steps · 76 bytes
+    O as a breakdown: the polyrhythmic kick alone, with the hats.
+
+75  Fill · A kick stutter
+    16 steps · 59 bytes
+    One bar of A (Footwork) turning into a 32nd kick stutter on the beat and the "and". (+17 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 53 bytes
+    One bar of B (Triplet Snare) turning into a stop: silence, a kick on the "a". (+17 ghost notes to fill memory)
+
+77  Fill · C snare + kick
+    16 steps · 65 bytes
+    One bar of C (Stutter) turning into kick on the beat, snare triplet on the "and". (+18 ghost notes to fill memory)
+
+78  Fill · D triplet snare
+    16 steps · 67 bytes
+    One bar of D (Five Over Four) turning into snares in 16th triplets on every 16th. (+16 ghost notes to fill memory)
+
+79  Fill · E clap 64ths
+    16 steps · 55 bytes
+    One bar of E (Tom Triplets) turning into a 64th clap burst on the beat. (+18 ghost notes to fill memory)
+
+80  Fill · F conga run
+    16 steps · 55 bytes
+    One bar of F (Sparse Footwork) turning into congas high, high, low. (+19 ghost notes to fill memory)
+
+81  Fill · G cowbell
+    16 steps · 50 bytes
+    One bar of G (Kick Polyrhythm) turning into cowbells on the "e" and "a". (+13 ghost notes to fill memory)
+
+82  Fill · H tom triplets
+    16 steps · 62 bytes
+    One bar of H (Clap Stutter) turning into toms in triplets high then low. (+18 ghost notes to fill memory)
+
+83  Fill · I rim roll
+    16 steps · 62 bytes
+    One bar of I (Rim Shuffle) turning into rims in 32nd triplets on the "and". (+15 ghost notes to fill memory)
+
+84  Fill · J hat stutter
+    16 steps · 73 bytes
+    One bar of J (Half-Time Work) turning into hats in 32nd triplets on the beat and "and". (+19 ghost notes to fill memory)
+
+85  Fill · K kick stutter
+    16 steps · 59 bytes
+    One bar of K (Cowbell Work) turning into a 32nd kick stutter on the beat and the "and". (+19 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 35 bytes
+    One bar of L (Snare Rush) turning into a stop: silence, a kick on the "a". (+12 ghost notes to fill memory)
+
+87  Fill · M snare + kick
+    16 steps · 61 bytes
+    One bar of M (Conga Work) turning into kick on the beat, snare triplet on the "and". (+18 ghost notes to fill memory)
+
+88  Intro · dotted kicks
+    32 steps · 24 bytes
+    The dotted-8th kicks alone.
+
+89  Intro · triplet snares
+    32 steps · 54 bytes
+    Triplet snares on beats 3 and 4.
+
+90  Intro · hats
+    32 steps · 33 bytes
+    8th hats and a clap on 4 of bar 2.
+
+91  Outro · kicks
+    32 steps · 27 bytes
+    Dotted kicks and claps, claps leaving in bar 2.
+
+92  Outro · stutter out
+    32 steps · 38 bytes
+    Snare triplets thinning out.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + clap on 1, then silence.
+
+94  Breakdown · toms
+    32 steps · 34 bytes
+    Tom triplets alone.
+
+95  Breakdown · congas
+    32 steps · 22 bytes
+    Dotted congas alone.
+
+96  Polyrhythm study
+    32 steps · 42 bytes
+    Kick in 3s, cowbell in 5s, claps in 4s.
+
+97  Stutter study
+    32 steps · 132 bytes
+    Every hit a burst: kick 32nds, clap 64ths, snare triplets, hats 32nd triplets.
+
+98  Ghost footwork
+    32 steps · 24 bytes
+    Very sparse: kick on 1, snare triplet on 3, nothing else.
+
+99  Full footwork
+    32 steps · 88 bytes
+    Everything: dotted kicks, triplet snares, claps 2/4, 16th hats, toms.

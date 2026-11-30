@@ -1,0 +1,419 @@
+Cumbia / Digital Cumbia — 100 patterns for the Luma-1
+=====================================================
+
+Cumbia and digital cumbia (written fresh, on the traditional patterns): the güiro (CABASA slot) scraping long-short-short on every beat, a steady offbeat on the hats, rims, claps or cowbell, kick on 1 and 3, the llamador conga on the off-beats and the alegre answering — plus sonidera, villera, rebajada, chicha and electronic styles.
+
+Tempo: 85–105 BPM (rebajada slower, villera faster). Kit: 55_cumbia_kit.zip (synthesised: kick, snare, hi-hat loop, clap, güiro (CABASA slot), tambourine, timbal (TOM slot), conga, cowbell, clave/rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB güiro (CABASA slot) · TB tambourine · TH/TL timbal (TOM slot) · CH/CL conga (alegre/llamador) · CW cowbell · RM clave / rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Cumbia
+    32 steps · 52 bytes
+    The template: güiro long-short-short on every beat (CABASA slot), the off-beat 8ths on a closed hat (the steady offbeat), kick on 1 and 3, conga low on the "and" of 2 and 4.
+
+01  A Cumbia · ghosts
+    32 steps · 84 bytes
+    A with soft conga taps and rims. (+13 ghost notes to fill memory)
+
+02  A Cumbia · fill
+    32 steps · 85 bytes
+    A, its last beat a fill: timbales high, high, low, low. (+20 ghost notes to fill memory)
+
+03  A Cumbia · chorus
+    32 steps · 94 bytes
+    A for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+04  A Cumbia · breakdown
+    32 steps · 52 bytes
+    A as a breakdown: the güiro and the offbeat only.
+
+05  B Cumbia Sonidera
+    32 steps · 49 bytes
+    Slower sonidera feel: güiro, kick on 1 and the "and" of 2, snare on the "and" of 4, off-beat hats, timbal high on the "a" of 4 in bar 2.
+
+06  B Cumbia Sonidera · ghosts
+    32 steps · 79 bytes
+    B with soft conga taps and rims. (+12 ghost notes to fill memory)
+
+07  B Cumbia Sonidera · fill
+    32 steps · 76 bytes
+    B, its last beat a fill: a stop: only the off-beat hat. (+19 ghost notes to fill memory)
+
+08  B Cumbia Sonidera · chorus
+    32 steps · 95 bytes
+    B for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+09  B Cumbia Sonidera · breakdown
+    32 steps · 48 bytes
+    B as a breakdown: the güiro and the offbeat only.
+
+10  C Llamador
+    32 steps · 62 bytes
+    The conga plays the llamador (low on every off-beat 8th), alegre high on the "e" of 2 and the "a" of 3, güiro, kick on 1 and 3.
+
+11  C Llamador · ghosts
+    32 steps · 92 bytes
+    C with soft conga taps and rims. (+13 ghost notes to fill memory)
+
+12  C Llamador · fill
+    32 steps · 89 bytes
+    C, its last beat a fill: kicks on the "and" and "a". (+18 ghost notes to fill memory)
+
+13  C Llamador · chorus
+    32 steps · 100 bytes
+    C for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+14  C Llamador · breakdown
+    32 steps · 62 bytes
+    C as a breakdown: the güiro and the offbeat only.
+
+15  D Digital Cumbia
+    32 steps · 68 bytes
+    Digital cumbia: an electronic kick on 1 and 3, clap on the "and" of 2 and 4 (the offbeat), güiro, hats 16ths soft.
+
+16  D Digital Cumbia · ghosts
+    32 steps · 92 bytes
+    D with soft conga taps and rims. (+14 ghost notes to fill memory)
+
+17  D Digital Cumbia · fill
+    32 steps · 110 bytes
+    D, its last beat a fill: a tambourine shake on the beat. (+19 ghost notes to fill memory)
+
+18  D Digital Cumbia · chorus
+    32 steps · 104 bytes
+    D for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+19  D Digital Cumbia · breakdown
+    32 steps · 64 bytes
+    D as a breakdown: the güiro and the offbeat only.
+
+20  E Cumbia Villera
+    32 steps · 56 bytes
+    Faster, harder: kick on every beat, snare on the "and" of 2 and 4, güiro, cowbell on the off-beat 8ths.
+
+21  E Cumbia Villera · ghosts
+    32 steps · 86 bytes
+    E with soft conga taps and rims. (+13 ghost notes to fill memory)
+
+22  E Cumbia Villera · fill
+    32 steps · 105 bytes
+    E, its last beat a fill: a long güiro scrape (12 strokes) on the beat. (+19 ghost notes to fill memory)
+
+23  E Cumbia Villera · chorus
+    32 steps · 94 bytes
+    E for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+24  E Cumbia Villera · breakdown
+    32 steps · 48 bytes
+    E as a breakdown: the güiro and the offbeat only.
+
+25  F Cumbia Rebajada
+    32 steps · 50 bytes
+    Slowed-down cumbia: sparse kick on 1, rim on the "and" of 2 and 4, güiro, conga low on the "a" of 4.
+
+26  F Cumbia Rebajada · ghosts
+    32 steps · 80 bytes
+    F with soft conga taps and rims. (+13 ghost notes to fill memory)
+
+27  F Cumbia Rebajada · fill
+    32 steps · 78 bytes
+    F, its last beat a fill: cowbell on the "e" and "a". (+19 ghost notes to fill memory)
+
+28  F Cumbia Rebajada · chorus
+    32 steps · 96 bytes
+    F for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+29  F Cumbia Rebajada · breakdown
+    32 steps · 50 bytes
+    F as a breakdown: the güiro and the offbeat only.
+
+30  G Timbal Cumbia
+    32 steps · 54 bytes
+    Timbales answer on the "a" of 2 (high) and the "and"–"a" of 4 (low), güiro, kick on 1 and 3, off-beat hats.
+
+31  G Timbal Cumbia · ghosts
+    32 steps · 82 bytes
+    G with soft conga taps and rims. (+10 ghost notes to fill memory)
+
+32  G Timbal Cumbia · fill
+    32 steps · 79 bytes
+    G, its last beat a fill: claps on the "and" and "a". (+17 ghost notes to fill memory)
+
+33  G Timbal Cumbia · chorus
+    32 steps · 96 bytes
+    G for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+16 ghost notes to fill memory)
+
+34  G Timbal Cumbia · breakdown
+    32 steps · 48 bytes
+    G as a breakdown: the güiro and the offbeat only.
+
+35  H Chucu-Chucu
+    32 steps · 66 bytes
+    The güiro doubled by a shaker-like hat in 16ths, kick on 1 and 3, snare + clap on the "and" of 4.
+
+36  H Chucu-Chucu · ghosts
+    32 steps · 90 bytes
+    H with soft conga taps and rims. (+14 ghost notes to fill memory)
+
+37  H Chucu-Chucu · fill
+    32 steps · 90 bytes
+    H, its last beat a fill: congas high, low, high, low. (+19 ghost notes to fill memory)
+
+38  H Chucu-Chucu · chorus
+    32 steps · 104 bytes
+    H for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+39  H Chucu-Chucu · breakdown
+    32 steps · 64 bytes
+    H as a breakdown: the güiro and the offbeat only.
+
+40  I Andean Cumbia
+    32 steps · 64 bytes
+    Chicha-style: kick on 1 and the "a" of 2 and 3, rim on the off-beat 8ths, güiro, conga high on the "e"s.
+
+41  I Andean Cumbia · ghosts
+    32 steps · 82 bytes
+    I with soft conga taps and rims. (+8 ghost notes to fill memory)
+
+42  I Andean Cumbia · fill
+    32 steps · 91 bytes
+    I, its last beat a fill: a 32nd snare roll. (+13 ghost notes to fill memory)
+
+43  I Andean Cumbia · chorus
+    32 steps · 98 bytes
+    I for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+12 ghost notes to fill memory)
+
+44  I Andean Cumbia · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: the güiro and the offbeat only.
+
+45  J Cumbia Pop
+    32 steps · 60 bytes
+    Pop cumbia: kick on every beat, clap on the offbeat 8ths of 2 and 4, güiro, tambourine on the beats.
+
+46  J Cumbia Pop · ghosts
+    32 steps · 90 bytes
+    J with soft conga taps and rims. (+12 ghost notes to fill memory)
+
+47  J Cumbia Pop · fill
+    32 steps · 87 bytes
+    J, its last beat a fill: rims on the "e", "and" and "a". (+18 ghost notes to fill memory)
+
+48  J Cumbia Pop · chorus
+    32 steps · 94 bytes
+    J for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+49  J Cumbia Pop · breakdown
+    32 steps · 48 bytes
+    J as a breakdown: the güiro and the offbeat only.
+
+50  K Electro Cumbia
+    32 steps · 50 bytes
+    Electronic: kick 1 and 3, snare on the "and" of 4, open hats on the off-beats, güiro, cowbell on the "a" of 2.
+
+51  K Electro Cumbia · ghosts
+    32 steps · 80 bytes
+    K with soft conga taps and rims. (+13 ghost notes to fill memory)
+
+52  K Electro Cumbia · fill
+    32 steps · 82 bytes
+    K, its last beat a fill: timbales high, high, low, low. (+18 ghost notes to fill memory)
+
+53  K Electro Cumbia · chorus
+    32 steps · 96 bytes
+    K for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+54  K Electro Cumbia · breakdown
+    32 steps · 48 bytes
+    K as a breakdown: the güiro and the offbeat only.
+
+55  L Tambora
+    32 steps · 56 bytes
+    A tambora feel: timbal low on 1 and the "a" of 1, rim on the "and"s, güiro.
+
+56  L Tambora · ghosts
+    32 steps · 84 bytes
+    L with soft conga taps and rims. (+11 ghost notes to fill memory)
+
+57  L Tambora · fill
+    32 steps · 82 bytes
+    L, its last beat a fill: a stop: only the off-beat hat. (+17 ghost notes to fill memory)
+
+58  L Tambora · chorus
+    32 steps · 96 bytes
+    L for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+16 ghost notes to fill memory)
+
+59  L Tambora · breakdown
+    32 steps · 48 bytes
+    L as a breakdown: the güiro and the offbeat only.
+
+60  M Conga Cumbia
+    32 steps · 72 bytes
+    Congas forward: high on the "e"s, low on the off-beat 8ths, kick on 1 and 3, güiro.
+
+61  M Conga Cumbia · ghosts
+    32 steps · 90 bytes
+    M with soft conga taps and rims. (+7 ghost notes to fill memory)
+
+62  M Conga Cumbia · fill
+    32 steps · 87 bytes
+    M, its last beat a fill: kicks on the "and" and "a". (+13 ghost notes to fill memory)
+
+63  M Conga Cumbia · chorus
+    32 steps · 98 bytes
+    M for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+12 ghost notes to fill memory)
+
+64  M Conga Cumbia · breakdown
+    32 steps · 72 bytes
+    M as a breakdown: the güiro and the offbeat only.
+
+65  N Cumbia Lenta
+    32 steps · 48 bytes
+    Very slow: kick on 1, snare on the "and" of 4, güiro soft, hats on the off-beats.
+
+66  N Cumbia Lenta · ghosts
+    32 steps · 78 bytes
+    N with soft conga taps and rims. (+13 ghost notes to fill memory)
+
+67  N Cumbia Lenta · fill
+    32 steps · 98 bytes
+    N, its last beat a fill: a tambourine shake on the beat. (+19 ghost notes to fill memory)
+
+68  N Cumbia Lenta · chorus
+    32 steps · 94 bytes
+    N for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+18 ghost notes to fill memory)
+
+69  N Cumbia Lenta · breakdown
+    32 steps · 48 bytes
+    N as a breakdown: the güiro and the offbeat only.
+
+70  O Fiesta
+    32 steps · 62 bytes
+    Everything: kick on every beat, snare + clap on the offbeats of 2 and 4, güiro, off-beat hats, congas, cowbell.
+
+71  O Fiesta · ghosts
+    32 steps · 88 bytes
+    O with soft conga taps and rims. (+11 ghost notes to fill memory)
+
+72  O Fiesta · fill
+    32 steps · 106 bytes
+    O, its last beat a fill: a long güiro scrape (12 strokes) on the beat. (+17 ghost notes to fill memory)
+
+73  O Fiesta · chorus
+    32 steps · 100 bytes
+    O for the chorus: a tambourine on the beats, a cowbell on the off-beats and a clap on the "and" of 4. (+16 ghost notes to fill memory)
+
+74  O Fiesta · breakdown
+    32 steps · 56 bytes
+    O as a breakdown: the güiro and the offbeat only.
+
+75  Fill · A conga run
+    16 steps · 49 bytes
+    One bar of A (Cumbia) turning into congas high, low, high, low. (+13 ghost notes to fill memory)
+
+76  Fill · B snare roll
+    16 steps · 57 bytes
+    One bar of B (Cumbia Sonidera) turning into a 32nd snare roll. (+14 ghost notes to fill memory)
+
+77  Fill · C rim run
+    16 steps · 48 bytes
+    One bar of C (Llamador) turning into rims on the "e", "and" and "a". (+11 ghost notes to fill memory)
+
+78  Fill · D timbal run
+    16 steps · 52 bytes
+    One bar of D (Digital Cumbia) turning into timbales high, high, low, low. (+13 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 49 bytes
+    One bar of E (Cumbia Villera) turning into a stop: only the off-beat hat. (+15 ghost notes to fill memory)
+
+80  Fill · F kick pickup
+    16 steps · 46 bytes
+    One bar of F (Cumbia Rebajada) turning into kicks on the "and" and "a". (+14 ghost notes to fill memory)
+
+81  Fill · G tamb shake
+    16 steps · 68 bytes
+    One bar of G (Timbal Cumbia) turning into a tambourine shake on the beat. (+14 ghost notes to fill memory)
+
+82  Fill · H güiro scrape
+    16 steps · 71 bytes
+    One bar of H (Chucu-Chucu) turning into a long güiro scrape (12 strokes) on the beat. (+15 ghost notes to fill memory)
+
+83  Fill · I cowbell
+    16 steps · 42 bytes
+    One bar of I (Andean Cumbia) turning into cowbell on the "e" and "a". (+9 ghost notes to fill memory)
+
+84  Fill · J clap pair
+    16 steps · 50 bytes
+    One bar of J (Cumbia Pop) turning into claps on the "and" and "a". (+14 ghost notes to fill memory)
+
+85  Fill · K conga run
+    16 steps · 48 bytes
+    One bar of K (Electro Cumbia) turning into congas high, low, high, low. (+12 ghost notes to fill memory)
+
+86  Fill · L snare roll
+    16 steps · 57 bytes
+    One bar of L (Tambora) turning into a 32nd snare roll. (+11 ghost notes to fill memory)
+
+87  Fill · M rim run
+    16 steps · 48 bytes
+    One bar of M (Conga Cumbia) turning into rims on the "e", "and" and "a". (+10 ghost notes to fill memory)
+
+88  Intro · güiro
+    32 steps · 48 bytes
+    The güiro alone.
+
+89  Intro · offbeat
+    32 steps · 48 bytes
+    Off-beat hats and güiro.
+
+90  Intro · timbales
+    32 steps · 42 bytes
+    A timbal call, then the güiro.
+
+91  Outro · cumbia
+    32 steps · 33 bytes
+    One bar of Cumbia, then a kick + timbal on 1.
+
+92  Outro · güiro out
+    32 steps · 48 bytes
+    Güiro and offbeat, the offbeat leaving in bar 2.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + timbal on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 26 bytes
+    The llamador and alegre alone.
+
+95  Breakdown · rims
+    32 steps · 48 bytes
+    Rims on the offbeat and güiro.
+
+96  Wepa
+    32 steps · 66 bytes
+    A shout-out break: kick + clap on 1, the "and" of 2 and 4, then the güiro. (+17 ghost notes to fill memory)
+
+97  Cumbia-house
+    32 steps · 82 bytes
+    Kick on every beat, open hats on the off-beats, güiro, clap on 2 and 4. (+18 ghost notes to fill memory)
+
+98  Champeta feel
+    32 steps · 68 bytes
+    Kick 1, the "a" of 1 and 3, snare on the "and" of 2 and 4, congas in 16ths. (+14 ghost notes to fill memory)
+
+99  Full band
+    32 steps · 86 bytes
+    Everything: güiro, offbeat hats, kick 1 and 3, snare offbeat, congas, timbal fill at the end. (+13 ghost notes to fill memory)

@@ -1,0 +1,419 @@
+Circuit-Bent / Broken Machine — 100 patterns for the Luma-1
+===========================================================
+
+A drum machine with its circuits bent (written fresh): reversed snares swelling into the beat, a kick bent down to a growl, a toy tom jumping octaves, a glitching voice chip, feedback squeals and pops; buffers that stick (12-stroke and 32nd repeats), a clock that divides by five, dying batteries that drag each hit later, crossed wires that swap kick and snare, dropouts and a meltdown.
+
+Tempo: 100–130 BPM (written at 116: the reversed snare is timed for it). Kit: 85_circuitbent_kit.zip (synthesised and corrupted: bent kick, corrupted snare, glitched hi-hat loop, reversed snare (CLAPS slot), buffer stutter, feedback squeal, bent toy tom (TOM slot), voice-chip glitch (CONGA slot), ring-modulated bell (COWBELL slot), pop).
+
+Voices: BD bent kick · SN corrupted snare · HH glitched hat · CP reversed snare (start two 16ths early) · CB buffer stutter (CABASA slot) · TB feedback squeal (TAMB slot) · TH/TL toy tom an octave apart (TOM slot) · CH/CL voice chip high/low (CONGA slot) · CW broken bell (COWBELL slot) · RM pop
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Reverse Backbeat
+    32 steps · 36 bytes
+    The reversed snare swelling into 2 and 4 (started two 16ths early), the corrupted snare on the beat, a bent kick on 1 and the "and" of 2, the glitched hat in 8ths.
+
+01  A Reverse Backbeat · ghosts
+    32 steps · 84 bytes
+    A with glitch hats, buffer stutters and corrupted snare ghosts. (+19 ghost notes to fill memory)
+
+02  A Reverse Backbeat · fill
+    32 steps · 82 bytes
+    A, its last beat a fill: the reversed snare swelling into the next downbeat, a click on the last 16th. (+23 ghost notes to fill memory)
+
+03  A Reverse Backbeat · chorus
+    32 steps · 85 bytes
+    A for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+04  A Reverse Backbeat · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+05  B Stuck Buffer
+    32 steps · 78 bytes
+    A buffer that sticks: the kick and hat freeze into 32nd, triplet and 12-stroke repeats at the end of each bar, snare on 2 and 4.
+
+06  B Stuck Buffer · ghosts
+    32 steps · 120 bytes
+    B with glitch hats, buffer stutters and corrupted snare ghosts. (+16 ghost notes to fill memory)
+
+07  B Stuck Buffer · fill
+    32 steps · 80 bytes
+    B, its last beat a fill: the power cut: silence. (+20 ghost notes to fill memory)
+
+08  B Stuck Buffer · chorus
+    32 steps · 125 bytes
+    B for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+09  B Stuck Buffer · breakdown
+    32 steps · 54 bytes
+    B as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+10  C Octave Jumps
+    32 steps · 51 bytes
+    The bent toy tom leaping between its two octaves in 16ths, a kick on 1 and 3, the corrupted snare on 4 only.
+
+11  C Octave Jumps · ghosts
+    32 steps · 88 bytes
+    C with glitch hats, buffer stutters and corrupted snare ghosts. (+19 ghost notes to fill memory)
+
+12  C Octave Jumps · fill
+    32 steps · 95 bytes
+    C, its last beat a fill: the kick in triplets, then 64ths. (+24 ghost notes to fill memory)
+
+13  C Octave Jumps · chorus
+    32 steps · 91 bytes
+    C for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+14  C Octave Jumps · breakdown
+    32 steps · 44 bytes
+    C as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+15  D Low Battery
+    32 steps · 34 bytes
+    The batteries dying: every hit of bar 2 lands a tick later than the one before (1–5 ticks), so the beat sags; kick, snare and hats in 8ths.
+
+16  D Low Battery · ghosts
+    32 steps · 82 bytes
+    D with glitch hats, buffer stutters and corrupted snare ghosts. (+19 ghost notes to fill memory)
+
+17  D Low Battery · fill
+    32 steps · 84 bytes
+    D, its last beat a fill: kick and snare sagging later on each 16th (2, 3, 4, 5 ticks). (+24 ghost notes to fill memory)
+
+18  D Low Battery · chorus
+    32 steps · 89 bytes
+    D for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+19  D Low Battery · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+20  E Short Circuit
+    32 steps · 55 bytes
+    Sparks: squeals (TAMB slot) and clicks in random-looking bursts, a kick on 1 and the "a" of 2, the snare on 3 in half-time.
+
+21  E Short Circuit · ghosts
+    32 steps · 89 bytes
+    E with glitch hats, buffer stutters and corrupted snare ghosts. (+14 ghost notes to fill memory)
+
+22  E Short Circuit · fill
+    32 steps · 79 bytes
+    E, its last beat a fill: the toy tom jumping octaves in 16ths. (+19 ghost notes to fill memory)
+
+23  E Short Circuit · chorus
+    32 steps · 93 bytes
+    E for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+24  E Short Circuit · breakdown
+    32 steps · 46 bytes
+    E as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+25  F Wrong Clock
+    32 steps · 70 bytes
+    A clock dividing by five: the kick and the voice chip every five 16ths, the snare holding 2 and 4, hats in 16ths accented on the fives.
+
+26  F Wrong Clock · ghosts
+    32 steps · 86 bytes
+    F with glitch hats, buffer stutters and corrupted snare ghosts. (+8 ghost notes to fill memory)
+
+27  F Wrong Clock · fill
+    32 steps · 95 bytes
+    F, its last beat a fill: a squeal in 32nds. (+10 ghost notes to fill memory)
+
+28  F Wrong Clock · chorus
+    32 steps · 90 bytes
+    F for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+29  F Wrong Clock · breakdown
+    32 steps · 70 bytes
+    F as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+30  G Dropout
+    32 steps · 28 bytes
+    A loose wire: the groove cuts out for a beat here and there (beat 3 of bar 1, beat 2 of bar 2), a pop where it comes back.
+
+31  G Dropout · ghosts
+    32 steps · 68 bytes
+    G with glitch hats, buffer stutters and corrupted snare ghosts. (+16 ghost notes to fill memory)
+
+32  G Dropout · fill
+    32 steps · 84 bytes
+    G, its last beat a fill: the buffer stutter (CABASA slot) in triplets and 64ths. (+16 ghost notes to fill memory)
+
+33  G Dropout · chorus
+    32 steps · 78 bytes
+    G for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+34  G Dropout · breakdown
+    32 steps · 28 bytes
+    G as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+35  H Feedback
+    32 steps · 66 bytes
+    Feedback building: the squeal soft, then loud, then in 32nds, the reversed snare into 4, the kick on the beats.
+
+36  H Feedback · ghosts
+    32 steps · 106 bytes
+    H with glitch hats, buffer stutters and corrupted snare ghosts. (+20 ghost notes to fill memory)
+
+37  H Feedback · fill
+    32 steps · 127 bytes
+    H, its last beat a fill: the snare stuck: 12 strokes, then 6. (+24 ghost notes to fill memory)
+
+38  H Feedback · chorus
+    32 steps · 108 bytes
+    H for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+39  H Feedback · breakdown
+    32 steps · 58 bytes
+    H as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+40  I Speak & Bend
+    32 steps · 48 bytes
+    The voice chip glitching high and low in a 3-3-2 figure, kick and snare under it, a broken bell on 1 of bar 2.
+
+41  I Speak & Bend · ghosts
+    32 steps · 86 bytes
+    I with glitch hats, buffer stutters and corrupted snare ghosts. (+19 ghost notes to fill memory)
+
+42  I Speak & Bend · fill
+    32 steps · 87 bytes
+    I, its last beat a fill: the voice chip high, low, high in triplets. (+24 ghost notes to fill memory)
+
+43  I Speak & Bend · chorus
+    32 steps · 93 bytes
+    I for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+44  I Speak & Bend · breakdown
+    32 steps · 36 bytes
+    I as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+45  J Crossed Wires
+    32 steps · 32 bytes
+    Bar 1 a normal beat; in bar 2 the wires are crossed and kick and snare swap places.
+
+46  J Crossed Wires · ghosts
+    32 steps · 80 bytes
+    J with glitch hats, buffer stutters and corrupted snare ghosts. (+18 ghost notes to fill memory)
+
+47  J Crossed Wires · fill
+    32 steps · 81 bytes
+    J, its last beat a fill: pops and a broken bell. (+23 ghost notes to fill memory)
+
+48  J Crossed Wires · chorus
+    32 steps · 85 bytes
+    J for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+49  J Crossed Wires · breakdown
+    32 steps · 32 bytes
+    J as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+50  K Overclocked
+    32 steps · 64 bytes
+    Running at double speed: every hit of the beat doubled into 32nds, the snare on 2 and 4 as 32nd pairs.
+
+51  K Overclocked · ghosts
+    32 steps · 112 bytes
+    K with glitch hats, buffer stutters and corrupted snare ghosts. (+18 ghost notes to fill memory)
+
+52  K Overclocked · fill
+    32 steps · 106 bytes
+    K, its last beat a fill: the reversed snare swelling into the next downbeat, a click on the last 16th. (+23 ghost notes to fill memory)
+
+53  K Overclocked · chorus
+    32 steps · 117 bytes
+    K for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+54  K Overclocked · breakdown
+    32 steps · 64 bytes
+    K as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+55  L Skipping Chip
+    32 steps · 66 bytes
+    A sample chip skipping: a three-step kick, hat, snare cell repeating across the bar lines, broken bells marking each bar.
+
+56  L Skipping Chip · ghosts
+    32 steps · 82 bytes
+    L with glitch hats, buffer stutters and corrupted snare ghosts. (+8 ghost notes to fill memory)
+
+57  L Skipping Chip · fill
+    32 steps · 78 bytes
+    L, its last beat a fill: the power cut: silence. (+10 ghost notes to fill memory)
+
+58  L Skipping Chip · chorus
+    32 steps · 86 bytes
+    L for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+59  L Skipping Chip · breakdown
+    32 steps · 25 bytes
+    L as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+60  M Bent Funk
+    32 steps · 66 bytes
+    A funk beat on a broken machine: syncopated bent kicks, ghostly corrupted snares, the reversed snare into 4, the glitched hat in 16ths.
+
+61  M Bent Funk · ghosts
+    32 steps · 82 bytes
+    M with glitch hats, buffer stutters and corrupted snare ghosts. (+8 ghost notes to fill memory)
+
+62  M Bent Funk · fill
+    32 steps · 92 bytes
+    M, its last beat a fill: the kick in triplets, then 64ths. (+10 ghost notes to fill memory)
+
+63  M Bent Funk · chorus
+    32 steps · 85 bytes
+    M for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+64  M Bent Funk · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+65  N Underclocked
+    32 steps · 28 bytes
+    Running slow: half-time, each hit dragged a few ticks late, the snare on 3 with a reversed swell into it.
+
+66  N Underclocked · ghosts
+    32 steps · 76 bytes
+    N with glitch hats, buffer stutters and corrupted snare ghosts. (+18 ghost notes to fill memory)
+
+67  N Underclocked · fill
+    32 steps · 82 bytes
+    N, its last beat a fill: kick and snare sagging later on each 16th (2, 3, 4, 5 ticks). (+24 ghost notes to fill memory)
+
+68  N Underclocked · chorus
+    32 steps · 83 bytes
+    N for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+69  N Underclocked · breakdown
+    32 steps · 16 bytes
+    N as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+70  O Meltdown
+    32 steps · 131 bytes
+    Everything failing at once: stuck 12-stroke snares, triplet kicks, octave-jumping toms, squeals and clicks, then a cut to silence on the last beat.
+
+71  O Meltdown · ghosts
+    32 steps · 158 bytes
+    O with glitch hats, buffer stutters and corrupted snare ghosts. (+13 ghost notes to fill memory)
+
+72  O Meltdown · fill
+    32 steps · 164 bytes
+    O, its last beat a fill: the toy tom jumping octaves in 16ths. (+17 ghost notes to fill memory)
+
+73  O Meltdown · chorus
+    32 steps · 161 bytes
+    O for the chorus: the buffer stutter (CABASA slot) on the off-beats, the broken bell on 1, the reversed snare swelling into every second beat. (+8 ghost notes to fill memory)
+
+74  O Meltdown · breakdown
+    32 steps · 34 bytes
+    O as a breakdown: kick and snare out; the glitched hat, squeals, clicks, toy tom, voice chip and bell stay.
+
+75  Fill · A stuck
+    16 steps · 82 bytes
+    One bar of A (Reverse Backbeat) turning into the snare stuck: 12 strokes, then 6. (+16 ghost notes to fill memory)
+
+76  Fill · B chip glitch
+    16 steps · 50 bytes
+    One bar of B (Stuck Buffer) turning into the voice chip high, low, high in triplets. (+16 ghost notes to fill memory)
+
+77  Fill · C pops
+    16 steps · 50 bytes
+    One bar of C (Octave Jumps) turning into pops and a broken bell. (+15 ghost notes to fill memory)
+
+78  Fill · D reverse swell
+    16 steps · 44 bytes
+    One bar of D (Low Battery) turning into the reversed snare swelling into the next downbeat, a click on the last 16th. (+14 ghost notes to fill memory)
+
+79  Fill · E cut
+    16 steps · 41 bytes
+    One bar of E (Short Circuit) turning into the power cut: silence. (+12 ghost notes to fill memory)
+
+80  Fill · F kick stutter
+    16 steps · 58 bytes
+    One bar of F (Wrong Clock) turning into the kick in triplets, then 64ths. (+9 ghost notes to fill memory)
+
+81  Fill · G sag
+    16 steps · 42 bytes
+    One bar of G (Dropout) turning into kick and snare sagging later on each 16th (2, 3, 4, 5 ticks). (+12 ghost notes to fill memory)
+
+82  Fill · H octaves
+    16 steps · 46 bytes
+    One bar of H (Feedback) turning into the toy tom jumping octaves in 16ths. (+15 ghost notes to fill memory)
+
+83  Fill · I squeal
+    16 steps · 57 bytes
+    One bar of I (Speak & Bend) turning into a squeal in 32nds. (+15 ghost notes to fill memory)
+
+84  Fill · J buffer
+    16 steps · 66 bytes
+    One bar of J (Crossed Wires) turning into the buffer stutter (CABASA slot) in triplets and 64ths. (+13 ghost notes to fill memory)
+
+85  Fill · K stuck
+    16 steps · 90 bytes
+    One bar of K (Overclocked) turning into the snare stuck: 12 strokes, then 6. (+15 ghost notes to fill memory)
+
+86  Fill · L chip glitch
+    16 steps · 48 bytes
+    One bar of L (Skipping Chip) turning into the voice chip high, low, high in triplets. (+9 ghost notes to fill memory)
+
+87  Fill · M pops
+    16 steps · 48 bytes
+    One bar of M (Bent Funk) turning into pops and a broken bell. (+8 ghost notes to fill memory)
+
+88  Intro · power on
+    32 steps · 33 bytes
+    Switching on: a pop, a rising squeal (soft, loud, 32nds), the voice chip, then the kick.
+
+89  Intro · reverse
+    32 steps · 18 bytes
+    Only reversed snares, swelling into each beat.
+
+90  Intro · boot loop
+    32 steps · 26 bytes
+    A machine stuck booting: the same half bar three times, cut short.
+
+91  Outro · power down
+    32 steps · 20 bytes
+    Switching off: the beat slowing down (each hit later and further apart), a last pop.
+
+92  Outro · decay
+    32 steps · 22 bytes
+    The glitched hat and the bell fading, soft.
+
+93  Ending · short
+    16 steps · 31 bytes
+    Everything on 1, then a squeal and a pop.
+
+94  Breakdown · voice chip
+    32 steps · 40 bytes
+    The voice chip alone, glitching in 3-3-2.
+
+95  Breakdown · toy tom
+    32 steps · 48 bytes
+    The bent toy tom in octaves, with clicks.
+
+96  Bit Error
+    32 steps · 76 bytes
+    A groove with single 16ths flipped: kicks and snares where they should not be, a hat missing every few steps. (+20 ghost notes to fill memory)
+
+97  Five Glitch
+    20 steps · 64 bytes
+    One bar of 5/4 on a broken machine: kick, snare and the reversed snare, the last beat stuck in 32nds. (+15 ghost notes to fill memory)
+
+98  Clock Slip
+    32 steps · 30 bytes
+    The clock slipping: kick and hats drift earlier and earlier against a steady snare.
+
+99  Circuit Melt
+    32 steps · 162 bytes
+    All hits ratcheting faster: 8ths, triplets, 64ths, 12 strokes. (+23 ghost notes to fill memory)

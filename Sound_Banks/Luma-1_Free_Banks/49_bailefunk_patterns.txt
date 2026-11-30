@@ -1,0 +1,419 @@
+Baile Funk / Funk Carioca — 100 patterns for the Luma-1
+=======================================================
+
+Rio funk (written fresh): the tamborzão — a 3-3-4-3-3 drum cell on kick and a low "tambor" — under heavy claps on 2 and 4 with doubles, triplets and 16th storms, plus the older electro-based "Volt" style and faster 150-style grooves.
+
+Tempo: 128–135 BPM (the 150 style at 150). Kit: 49_bailefunk_kit.zip (synthesised: booming kick, snare, hi-hat loop, big clap, shaker, tambourine, tambor (TOM slot), conga, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tambor high/low (TOM slot) · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Tamborzão
+    32 steps · 50 bytes
+    The template: kick in the tamborzão cell (1, the "a" of 1, the "and" of 2, the "and" of 3, the "a" of 3), the low tambor (TOM slot) answering on the "e" of 2 and the "e" of 4, claps on 2 and 4 with extra claps on the "a" of 4. (+6 ghost notes to fill memory)
+
+01  A Tamborzão · ghosts
+    32 steps · 96 bytes
+    A with soft claps and soft tambor notes. (+31 ghost notes to fill memory)
+
+02  A Tamborzão · fill
+    32 steps · 96 bytes
+    A, its last beat a fill: claps on every 16th. (+36 ghost notes to fill memory)
+
+03  A Tamborzão · chorus
+    32 steps · 104 bytes
+    A for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+37 ghost notes to fill memory)
+
+04  A Tamborzão · breakdown
+    32 steps · 38 bytes
+    A as a breakdown: the claps and the tambor only. (+6 ghost notes to fill memory)
+
+05  B Clap Storm
+    32 steps · 72 bytes
+    Claps on every 8th with accents on 2 and 4 and 16th doubles on beat 4, tamborzão kick. (+10 ghost notes to fill memory)
+
+06  B Clap Storm · ghosts
+    32 steps · 110 bytes
+    B with soft claps and soft tambor notes. (+26 ghost notes to fill memory)
+
+07  B Clap Storm · fill
+    32 steps · 98 bytes
+    B, its last beat a fill: a stop: one clap on the "a". (+30 ghost notes to fill memory)
+
+08  B Clap Storm · chorus
+    32 steps · 110 bytes
+    B for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+32 ghost notes to fill memory)
+
+09  B Clap Storm · breakdown
+    32 steps · 60 bytes
+    B as a breakdown: the claps and the tambor only. (+10 ghost notes to fill memory)
+
+10  C Volt
+    32 steps · 78 bytes
+    The older electro-style funk: kick 1 and the "a" of 2 and the "and" of 3, snare on 2 and 4, claps on the "and" of 4, 16th hats, cowbell on the "a"s. (+2 ghost notes to fill memory)
+
+11  C Volt · ghosts
+    32 steps · 102 bytes
+    C with soft claps and soft tambor notes. (+16 ghost notes to fill memory)
+
+12  C Volt · fill
+    32 steps · 99 bytes
+    C, its last beat a fill: congas high, low, high, low. (+18 ghost notes to fill memory)
+
+13  C Volt · chorus
+    32 steps · 110 bytes
+    C for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+18 ghost notes to fill memory)
+
+14  C Volt · breakdown
+    32 steps · 18 bytes
+    C as a breakdown: the claps and the tambor only. (+2 ghost notes to fill memory)
+
+15  D Tambor Line
+    32 steps · 46 bytes
+    Tambor high and low (TOM slot) playing the tamborzão with the kick, claps on 2 and 4, rims on the "and"s. (+4 ghost notes to fill memory)
+
+16  D Tambor Line · ghosts
+    32 steps · 100 bytes
+    D with soft claps and soft tambor notes. (+36 ghost notes to fill memory)
+
+17  D Tambor Line · fill
+    32 steps · 102 bytes
+    D, its last beat a fill: a 32nd clap burst on the "and". (+41 ghost notes to fill memory)
+
+18  D Tambor Line · chorus
+    32 steps · 108 bytes
+    D for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+42 ghost notes to fill memory)
+
+19  D Tambor Line · breakdown
+    32 steps · 44 bytes
+    D as a breakdown: the claps and the tambor only. (+4 ghost notes to fill memory)
+
+20  E Beatbox Funk
+    32 steps · 48 bytes
+    Beatbox-style: kick on the tamborzão, snare on 2 and 4 with a clap, a 32nd snare on the "a" of 4. (+4 ghost notes to fill memory)
+
+21  E Beatbox Funk · ghosts
+    32 steps · 99 bytes
+    E with soft claps and soft tambor notes. (+31 ghost notes to fill memory)
+
+22  E Beatbox Funk · fill
+    32 steps · 95 bytes
+    E, its last beat a fill: kicks on the beat and the "a". (+38 ghost notes to fill memory)
+
+23  E Beatbox Funk · chorus
+    32 steps · 110 bytes
+    E for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+38 ghost notes to fill memory)
+
+24  E Beatbox Funk · breakdown
+    32 steps · 24 bytes
+    E as a breakdown: the claps and the tambor only. (+4 ghost notes to fill memory)
+
+25  F Conga Funk
+    32 steps · 36 bytes
+    Congas playing the cell high and low, kick on 1 and the "and" of 3, claps on 2 and 4. (+4 ghost notes to fill memory)
+
+26  F Conga Funk · ghosts
+    32 steps · 95 bytes
+    F with soft claps and soft tambor notes. (+36 ghost notes to fill memory)
+
+27  F Conga Funk · fill
+    32 steps · 102 bytes
+    F, its last beat a fill: a 32nd snare roll. (+39 ghost notes to fill memory)
+
+28  F Conga Funk · chorus
+    32 steps · 100 bytes
+    F for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+42 ghost notes to fill memory)
+
+29  F Conga Funk · breakdown
+    32 steps · 24 bytes
+    F as a breakdown: the claps and the tambor only. (+4 ghost notes to fill memory)
+
+30  G Proibidão
+    32 steps · 30 bytes
+    Raw and minimal: kick in the tamborzão, one clap on 4, a cowbell on the "and" of 2. (+2 ghost notes to fill memory)
+
+31  G Proibidão · ghosts
+    32 steps · 85 bytes
+    G with soft claps and soft tambor notes. (+31 ghost notes to fill memory)
+
+32  G Proibidão · fill
+    32 steps · 84 bytes
+    G, its last beat a fill: rims on the "e", "and" and "a". (+36 ghost notes to fill memory)
+
+33  G Proibidão · chorus
+    32 steps · 94 bytes
+    G for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+38 ghost notes to fill memory)
+
+34  G Proibidão · breakdown
+    32 steps · 18 bytes
+    G as a breakdown: the claps and the tambor only. (+2 ghost notes to fill memory)
+
+35  H Clap Triplets
+    32 steps · 54 bytes
+    Claps in 16th triplets on 2 and 4, kick on the tamborzão, tambor low on the "e" of 4. (+4 ghost notes to fill memory)
+
+36  H Clap Triplets · ghosts
+    32 steps · 108 bytes
+    H with soft claps and soft tambor notes. (+32 ghost notes to fill memory)
+
+37  H Clap Triplets · fill
+    32 steps · 104 bytes
+    H, its last beat a fill: tambor high, high, low, low. (+37 ghost notes to fill memory)
+
+38  H Clap Triplets · chorus
+    32 steps · 110 bytes
+    H for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+40 ghost notes to fill memory)
+
+39  H Clap Triplets · breakdown
+    32 steps · 44 bytes
+    H as a breakdown: the claps and the tambor only. (+4 ghost notes to fill memory)
+
+40  I Montagem
+    32 steps · 80 bytes
+    Montagem style: kick 4/4 plus the "a" of 2, claps 2/4, 16th hats, tambor on the "a"s. (+4 ghost notes to fill memory)
+
+41  I Montagem · ghosts
+    32 steps · 108 bytes
+    I with soft claps and soft tambor notes. (+19 ghost notes to fill memory)
+
+42  I Montagem · fill
+    32 steps · 109 bytes
+    I, its last beat a fill: claps in triplets on the beat. (+26 ghost notes to fill memory)
+
+43  I Montagem · chorus
+    32 steps · 116 bytes
+    I for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+24 ghost notes to fill memory)
+
+44  I Montagem · breakdown
+    32 steps · 32 bytes
+    I as a breakdown: the claps and the tambor only. (+4 ghost notes to fill memory)
+
+45  J Funk 150
+    32 steps · 56 bytes
+    The faster 150 style: tamborzão kick, snare + clap on 2 and 4, hats 8ths, tambor high on the "e" of 2. (+4 ghost notes to fill memory)
+
+46  J Funk 150 · ghosts
+    32 steps · 108 bytes
+    J with soft claps and soft tambor notes. (+32 ghost notes to fill memory)
+
+47  J Funk 150 · fill
+    32 steps · 101 bytes
+    J, its last beat a fill: cowbell on the "e" and "a". (+36 ghost notes to fill memory)
+
+48  J Funk 150 · chorus
+    32 steps · 116 bytes
+    J for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+38 ghost notes to fill memory)
+
+49  J Funk 150 · breakdown
+    32 steps · 28 bytes
+    J as a breakdown: the claps and the tambor only. (+4 ghost notes to fill memory)
+
+50  K Whistle Funk
+    32 steps · 32 bytes
+    Sparse for a whistle and a vocal: kick 1 and the "and" of 3, claps 2 and 4, a tambor low on the "a" of 1. (+4 ghost notes to fill memory)
+
+51  K Whistle Funk · ghosts
+    32 steps · 81 bytes
+    K with soft claps and soft tambor notes. (+31 ghost notes to fill memory)
+
+52  K Whistle Funk · fill
+    32 steps · 78 bytes
+    K, its last beat a fill: claps on every 16th. (+29 ghost notes to fill memory)
+
+53  K Whistle Funk · chorus
+    32 steps · 100 bytes
+    K for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+42 ghost notes to fill memory)
+
+54  K Whistle Funk · breakdown
+    32 steps · 28 bytes
+    K as a breakdown: the claps and the tambor only. (+4 ghost notes to fill memory)
+
+55  L Rim Funk
+    32 steps · 52 bytes
+    Rims in the tamborzão cell, kick on 1 and 3, claps 2/4 with doubles. (+8 ghost notes to fill memory)
+
+56  L Rim Funk · ghosts
+    32 steps · 98 bytes
+    L with soft claps and soft tambor notes. (+32 ghost notes to fill memory)
+
+57  L Rim Funk · fill
+    32 steps · 96 bytes
+    L, its last beat a fill: a stop: one clap on the "a". (+38 ghost notes to fill memory)
+
+58  L Rim Funk · chorus
+    32 steps · 104 bytes
+    L for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+37 ghost notes to fill memory)
+
+59  L Rim Funk · breakdown
+    32 steps · 48 bytes
+    L as a breakdown: the claps and the tambor only. (+8 ghost notes to fill memory)
+
+60  M Tamborzão Pesado
+    32 steps · 60 bytes
+    Heavy: kick and tambor together on the cell, claps on 2 and 4 plus every "a" in bar 2. (+8 ghost notes to fill memory)
+
+61  M Tamborzão Pesado · ghosts
+    32 steps · 99 bytes
+    M with soft claps and soft tambor notes. (+28 ghost notes to fill memory)
+
+62  M Tamborzão Pesado · fill
+    32 steps · 102 bytes
+    M, its last beat a fill: congas high, low, high, low. (+35 ghost notes to fill memory)
+
+63  M Tamborzão Pesado · chorus
+    32 steps · 108 bytes
+    M for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+36 ghost notes to fill memory)
+
+64  M Tamborzão Pesado · breakdown
+    32 steps · 50 bytes
+    M as a breakdown: the claps and the tambor only. (+8 ghost notes to fill memory)
+
+65  N Funk Melody
+    32 steps · 50 bytes
+    Lighter funk melody: kick 1 and the "a" of 2, snare on 2 and 4, tambourine 16ths, cowbell on the "and" of 4.
+
+66  N Funk Melody · ghosts
+    32 steps · 80 bytes
+    N with soft claps and soft tambor notes. (+22 ghost notes to fill memory)
+
+67  N Funk Melody · fill
+    32 steps · 82 bytes
+    N, its last beat a fill: a 32nd clap burst on the "and". (+25 ghost notes to fill memory)
+
+68  N Funk Melody · chorus
+    32 steps · 94 bytes
+    N for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+26 ghost notes to fill memory)
+
+69  N Funk Melody · breakdown
+    32 steps · 12 bytes
+    N as a breakdown: the claps and the tambor only.
+
+70  O Baile
+    32 steps · 88 bytes
+    Everything at the baile: tamborzão kick, tambor high and low, claps 2/4 with doubles, 16th hats, cowbell. (+6 ghost notes to fill memory)
+
+71  O Baile · ghosts
+    32 steps · 111 bytes
+    O with soft claps and soft tambor notes. (+18 ghost notes to fill memory)
+
+72  O Baile · fill
+    32 steps · 105 bytes
+    O, its last beat a fill: kicks on the beat and the "a". (+24 ghost notes to fill memory)
+
+73  O Baile · chorus
+    32 steps · 120 bytes
+    O for the chorus: claps doubling on every 8th of beat 4, a cowbell on the "and" of 2 and the tambor low on the "e" of 4. (+25 ghost notes to fill memory)
+
+74  O Baile · breakdown
+    32 steps · 36 bytes
+    O as a breakdown: the claps and the tambor only. (+5 ghost notes to fill memory)
+
+75  Fill · A tambor run
+    16 steps · 52 bytes
+    One bar of A (Tamborzão) turning into tambor high, high, low, low. (+20 ghost notes to fill memory)
+
+76  Fill · B clap triplets
+    16 steps · 58 bytes
+    One bar of B (Clap Storm) turning into claps in triplets on the beat. (+20 ghost notes to fill memory)
+
+77  Fill · C cowbell
+    16 steps · 52 bytes
+    One bar of C (Volt) turning into cowbell on the "e" and "a". (+13 ghost notes to fill memory)
+
+78  Fill · D clap 16ths
+    16 steps · 49 bytes
+    One bar of D (Tambor Line) turning into claps on every 16th. (+18 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 49 bytes
+    One bar of E (Beatbox Funk) turning into a stop: one clap on the "a". (+22 ghost notes to fill memory)
+
+80  Fill · F conga run
+    16 steps · 52 bytes
+    One bar of F (Conga Funk) turning into congas high, low, high, low. (+21 ghost notes to fill memory)
+
+81  Fill · G clap 32nds
+    16 steps · 51 bytes
+    One bar of G (Proibidão) turning into a 32nd clap burst on the "and". (+23 ghost notes to fill memory)
+
+82  Fill · H kick cell
+    16 steps · 54 bytes
+    One bar of H (Clap Triplets) turning into kicks on the beat and the "a". (+22 ghost notes to fill memory)
+
+83  Fill · I snare roll
+    16 steps · 65 bytes
+    One bar of I (Montagem) turning into a 32nd snare roll. (+14 ghost notes to fill memory)
+
+84  Fill · J rim run
+    16 steps · 51 bytes
+    One bar of J (Funk 150) turning into rims on the "e", "and" and "a". (+18 ghost notes to fill memory)
+
+85  Fill · K tambor run
+    16 steps · 37 bytes
+    One bar of K (Whistle Funk) turning into tambor high, high, low, low. (+12 ghost notes to fill memory)
+
+86  Fill · L clap triplets
+    16 steps · 48 bytes
+    One bar of L (Rim Funk) turning into claps in triplets on the beat. (+18 ghost notes to fill memory)
+
+87  Fill · M cowbell
+    16 steps · 51 bytes
+    One bar of M (Tamborzão Pesado) turning into cowbell on the "e" and "a". (+20 ghost notes to fill memory)
+
+88  Intro · tamborzão
+    32 steps · 20 bytes
+    The tamborzão kick alone.
+
+89  Intro · claps
+    32 steps · 18 bytes
+    Claps on 2 and 4 and the "a" of 4 alone.
+
+90  Intro · tambor
+    32 steps · 20 bytes
+    The tambor high and low.
+
+91  Outro · tamborzão
+    32 steps · 26 bytes
+    One bar of Tamborzão, then a kick + clap on 1.
+
+92  Outro · claps out
+    32 steps · 26 bytes
+    Claps thinning out.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + clap + tambor on 1, silence.
+
+94  Breakdown · rims
+    32 steps · 28 bytes
+    Rims in the cell and claps.
+
+95  Breakdown · congas
+    32 steps · 20 bytes
+    Congas alone.
+
+96  Clap solo
+    32 steps · 96 bytes
+    Claps in 16ths with accents in the tamborzão cell. (+24 ghost notes to fill memory)
+
+97  Montagem build
+    32 steps · 96 bytes
+    Kick on the cell, claps building from 8ths to 16ths. (+22 ghost notes to fill memory)
+
+98  Funk drop
+    32 steps · 74 bytes
+    Silence for a beat, then the full tamborzão with claps on 2 and 4. (+30 ghost notes to fill memory)
+
+99  Double tamborzão
+    32 steps · 84 bytes
+    The cell twice as dense: kick and tambor alternating in 16ths. (+28 ghost notes to fill memory)

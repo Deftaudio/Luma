@@ -1,0 +1,419 @@
+IDM — 100 patterns for the Luma-1
+=================================
+
+Intelligent dance music (written fresh): broken 4/4 beats and irregular meters — one-bar 5/4, 9/8 and 11/8 patterns, two-bar 7/8, 5/8, 13/16 and 15/16 — with granular snare stutters, 32nd/triplet/64th/12-stroke ratchets, skipping three-step loops, five-against-four hat accents, click streams and four-pitch blip arpeggios.
+
+Tempo: 100–160 BPM (written at 124). Kit: 80_idm_kit.zip (synthesised: micro kick, glitch snare, digital hi-hat loop, granular clap, static, metallic tick, FM blip (TOM slot), bleep (CONGA slot), glass ping (COWBELL slot), click).
+
+Voices: BD micro kick · SN glitch snare · HH digital hat · CP granular clap · CB static (CABASA slot) · TB metallic tick (TAMB slot) · TH/TL FM blip high/low (TOM slot) · CH/CL bleep high/low (CONGA slot) · CW glass ping (COWBELL slot) · RM click
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Broken Four
+    32 steps · 54 bytes
+    4/4, broken: kick on 1, the "and" of 2 and 3 (then 1, the "a" of 1, 3, the "and" of 4), snare 2/4 with a late push on the last 16th, hats skipping with 32nd and triplet rolls.
+
+01  A Broken Four · ghosts
+    32 steps · 90 bytes
+    A with soft hats, snare grains and metallic ticks. (+16 ghost notes to fill memory)
+
+02  A Broken Four · fill
+    32 steps · 111 bytes
+    A, its last beat a fill: the snare accelerating: 32nds, triplets, 64ths, 6 strokes. (+23 ghost notes to fill memory)
+
+03  A Broken Four · chorus
+    32 steps · 102 bytes
+    A for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+16 ghost notes to fill memory)
+
+04  A Broken Four · breakdown
+    32 steps · 50 bytes
+    A as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+05  B Five Steps
+    20 steps · 39 bytes
+    One bar of 5/4 (3+2 beats): kick on 1, the "and" of 2, 4 and the "and" of 5; snare on 2, the "and" of 3 and 5; hats with a triplet and a 32nd roll; triangle blips answering.
+
+06  B Five Steps · ghosts
+    20 steps · 57 bytes
+    B with soft hats, snare grains and metallic ticks. (+6 ghost notes to fill memory)
+
+07  B Five Steps · fill
+    20 steps · 63 bytes
+    B, its last beat a fill: two triplet kick bursts. (+14 ghost notes to fill memory)
+
+08  B Five Steps · chorus
+    20 steps · 63 bytes
+    B for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+8 ghost notes to fill memory)
+
+09  B Five Steps · breakdown
+    20 steps · 37 bytes
+    B as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+10  C Seven Glitch
+    28 steps · 46 bytes
+    Two bars of 7/8 grouped 2+2+3: kick on each group start, snare on the second 8th of a group and pushed into the long group, hats in 8ths closing with a 32nd, triplet and 64th roll, clicks between.
+
+11  C Seven Glitch · ghosts
+    28 steps · 82 bytes
+    C with soft hats, snare grains and metallic ticks. (+16 ghost notes to fill memory)
+
+12  C Seven Glitch · fill
+    28 steps · 102 bytes
+    C, its last beat a fill: the clap as a 12-stroke cloud, then 6 strokes. (+25 ghost notes to fill memory)
+
+13  C Seven Glitch · chorus
+    28 steps · 93 bytes
+    C for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+15 ghost notes to fill memory)
+
+14  C Seven Glitch · breakdown
+    28 steps · 46 bytes
+    C as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+15  D Granular Snare
+    32 steps · 74 bytes
+    4/4: the snare split into grains — triplets on the "and" of 3, a 6-stroke cloud on 3 and an accelerating 32nd, triplet, 64th, 6-stroke run on beat 4 of bar 2; a snare a tick late on 4.
+
+16  D Granular Snare · ghosts
+    32 steps · 115 bytes
+    D with soft hats, snare grains and metallic ticks. (+20 ghost notes to fill memory)
+
+17  D Granular Snare · fill
+    32 steps · 113 bytes
+    D, its last beat a fill: the snare decelerating: 6 strokes, 64ths, triplets, 32nds. (+23 ghost notes to fill memory)
+
+18  D Granular Snare · chorus
+    32 steps · 132 bytes
+    D for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+16 ghost notes to fill memory)
+
+19  D Granular Snare · breakdown
+    32 steps · 30 bytes
+    D as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+20  E Clicks & Cuts
+    32 steps · 44 bytes
+    Microscopic: clicks (RIMSHOT slot) in an uneven stream, a kick on 1 and the "and" of 3, a snare on 3 then late in bar 2, soft hats on the off-beats, one glass ping.
+
+21  E Clicks & Cuts · ghosts
+    32 steps · 77 bytes
+    E with soft hats, snare grains and metallic ticks. (+16 ghost notes to fill memory)
+
+22  E Clicks & Cuts · fill
+    32 steps · 109 bytes
+    E, its last beat a fill: a 12-stroke click smear and a 6-stroke one. (+23 ghost notes to fill memory)
+
+23  E Clicks & Cuts · chorus
+    32 steps · 83 bytes
+    E for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+16 ghost notes to fill memory)
+
+24  E Clicks & Cuts · breakdown
+    32 steps · 42 bytes
+    E as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+25  F Drill Stutter
+    32 steps · 96 bytes
+    A chopped break in double time: snares jumping around the beat with 32nd and triplet stutters, a 32nd, triplet, 64th, 6-stroke roll at the end, hats in 16ths.
+
+26  F Drill Stutter · ghosts
+    32 steps · 114 bytes
+    F with soft hats, snare grains and metallic ticks. (+9 ghost notes to fill memory)
+
+27  F Drill Stutter · fill
+    32 steps · 90 bytes
+    F, its last beat a fill: a dropout: one beat of silence. (+18 ghost notes to fill memory)
+
+28  F Drill Stutter · chorus
+    32 steps · 124 bytes
+    F for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+11 ghost notes to fill memory)
+
+29  F Drill Stutter · breakdown
+    32 steps · 56 bytes
+    F as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+30  G Elevenths
+    22 steps · 38 bytes
+    One bar of 11/8 grouped 3+3+3+2: kick on the groups, snare on the second 8th of groups 1 and 3 and a triplet pair at the end, hats in 8ths, a blip closing each group.
+
+31  G Elevenths · ghosts
+    22 steps · 53 bytes
+    G with soft hats, snare grains and metallic ticks. (+6 ghost notes to fill memory)
+
+32  G Elevenths · fill
+    22 steps · 63 bytes
+    G, its last beat a fill: static (CABASA slot) in 32nds. (+13 ghost notes to fill memory)
+
+33  G Elevenths · chorus
+    22 steps · 65 bytes
+    G for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+7 ghost notes to fill memory)
+
+34  G Elevenths · breakdown
+    22 steps · 28 bytes
+    G as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+35  H Thirteen
+    26 steps · 38 bytes
+    Two bars of 13/16 grouped 4+4+5: kick on 1 and across the groups, snare on the second beat and the last group, a 32nd and triplet snare pair to close, hats in 8ths with the odd 16th left over.
+
+36  H Thirteen · ghosts
+    26 steps · 66 bytes
+    H with soft hats, snare grains and metallic ticks. (+13 ghost notes to fill memory)
+
+37  H Thirteen · fill
+    26 steps · 64 bytes
+    H, its last beat a fill: FM blip high, low, bleep high, low. (+21 ghost notes to fill memory)
+
+38  H Thirteen · chorus
+    26 steps · 72 bytes
+    H for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+14 ghost notes to fill memory)
+
+39  H Thirteen · breakdown
+    26 steps · 28 bytes
+    H as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+40  I Ambient Tick
+    32 steps · 38 bytes
+    Soft and sparse: a kick on 1 (and the "and" of 3 in bar 2), clicks on 2 and 4 with one a few ticks late, soft hats on 8ths, glass pings and a low blip.
+
+41  I Ambient Tick · ghosts
+    32 steps · 78 bytes
+    I with soft hats, snare grains and metallic ticks. (+16 ghost notes to fill memory)
+
+42  I Ambient Tick · fill
+    32 steps · 86 bytes
+    I, its last beat a fill: two 64th hat bursts. (+22 ghost notes to fill memory)
+
+43  I Ambient Tick · chorus
+    32 steps · 90 bytes
+    I for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+16 ghost notes to fill memory)
+
+44  I Ambient Tick · breakdown
+    32 steps · 38 bytes
+    I as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+45  J Bleep Arp
+    32 steps · 73 bytes
+    A four-pitch blip arpeggio in 16ths (FM blip high, low, bleep high, low) rising in bar 1 and falling in bar 2, kick on 1 and 3, snare 2/4.
+
+46  J Bleep Arp · ghosts
+    32 steps · 96 bytes
+    J with soft hats, snare grains and metallic ticks. (+17 ghost notes to fill memory)
+
+47  J Bleep Arp · fill
+    32 steps · 95 bytes
+    J, its last beat a fill: two glass pings and a snare. (+20 ghost notes to fill memory)
+
+48  J Bleep Arp · chorus
+    32 steps · 96 bytes
+    J for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+4 ghost notes to fill memory)
+
+49  J Bleep Arp · breakdown
+    32 steps · 64 bytes
+    J as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+50  K Five-Eight Bounce
+    20 steps · 30 bytes
+    Two bars of 5/8 grouped 3+2: kick on both groups, snare on the second 8th of each, a triplet snare at the end, hats in 8ths.
+
+51  K Five-Eight Bounce · ghosts
+    20 steps · 60 bytes
+    K with soft hats, snare grains and metallic ticks. (+14 ghost notes to fill memory)
+
+52  K Five-Eight Bounce · fill
+    20 steps · 76 bytes
+    K, its last beat a fill: the snare accelerating: 32nds, triplets, 64ths, 6 strokes. (+18 ghost notes to fill memory)
+
+53  K Five-Eight Bounce · chorus
+    20 steps · 63 bytes
+    K for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+10 ghost notes to fill memory)
+
+54  K Five-Eight Bounce · breakdown
+    20 steps · 20 bytes
+    K as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+55  L Skipping CD
+    32 steps · 68 bytes
+    4/4 snares under a skipping three-step loop: kick, hat and click each every three 16ths, so the figure slides across the bar lines; a 32nd hat now and then.
+
+56  L Skipping CD · ghosts
+    32 steps · 88 bytes
+    L with soft hats, snare grains and metallic ticks. (+12 ghost notes to fill memory)
+
+57  L Skipping CD · fill
+    32 steps · 96 bytes
+    L, its last beat a fill: two triplet kick bursts. (+18 ghost notes to fill memory)
+
+58  L Skipping CD · chorus
+    32 steps · 93 bytes
+    L for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+16 ghost notes to fill memory)
+
+59  L Skipping CD · breakdown
+    32 steps · 48 bytes
+    L as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+60  M Polymetric Hats
+    32 steps · 64 bytes
+    4/4 kick and snare under hats in 16ths accented every five, so the accent lands somewhere new on every beat.
+
+61  M Polymetric Hats · ghosts
+    32 steps · 84 bytes
+    M with soft hats, snare grains and metallic ticks. (+10 ghost notes to fill memory)
+
+62  M Polymetric Hats · fill
+    32 steps · 115 bytes
+    M, its last beat a fill: the clap as a 12-stroke cloud, then 6 strokes. (+18 ghost notes to fill memory)
+
+63  M Polymetric Hats · chorus
+    32 steps · 89 bytes
+    M for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+16 ghost notes to fill memory)
+
+64  M Polymetric Hats · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+65  N Halftime Mangle
+    32 steps · 69 bytes
+    Half-time: kick on 1 and around, snare on 3 as a triplet, then a 12-stroke smear on 3 of bar 2 and a 32nd, 64th, 64th tail; a clap on the first snare.
+
+66  N Halftime Mangle · ghosts
+    32 steps · 115 bytes
+    N with soft hats, snare grains and metallic ticks. (+22 ghost notes to fill memory)
+
+67  N Halftime Mangle · fill
+    32 steps · 122 bytes
+    N, its last beat a fill: the snare decelerating: 6 strokes, 64ths, triplets, 32nds. (+26 ghost notes to fill memory)
+
+68  N Halftime Mangle · chorus
+    32 steps · 122 bytes
+    N for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+16 ghost notes to fill memory)
+
+69  N Halftime Mangle · breakdown
+    32 steps · 18 bytes
+    N as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+70  O Total Collapse
+    32 steps · 118 bytes
+    Everything at once: a scattered kick ending in 32nd, triplet and 64th kicks, snares with triplet, 32nd, 64th and 12-stroke rolls, hats rolling, the static (CABASA slot) on 8ths until it all cuts out.
+
+71  O Total Collapse · ghosts
+    32 steps · 143 bytes
+    O with soft hats, snare grains and metallic ticks. (+12 ghost notes to fill memory)
+
+72  O Total Collapse · fill
+    32 steps · 133 bytes
+    O, its last beat a fill: a 12-stroke click smear and a 6-stroke one. (+19 ghost notes to fill memory)
+
+73  O Total Collapse · chorus
+    32 steps · 160 bytes
+    O for the chorus: the granular clap doubles every loud snare, static ticks on the off-beats, a glass ping on 1. (+15 ghost notes to fill memory)
+
+74  O Total Collapse · breakdown
+    32 steps · 48 bytes
+    O as a breakdown: kick and snare out; hats, clicks, static, blips and pings stay.
+
+75  Fill · A blip run
+    16 steps · 54 bytes
+    One bar of A (Broken Four) turning into FM blip high, low, bleep high, low. (+15 ghost notes to fill memory)
+
+76  Fill · B hat 64ths
+    20 steps · 66 bytes
+    One bar of B (Five Steps) turning into two 64th hat bursts. (+12 ghost notes to fill memory)
+
+77  Fill · C glass
+    14 steps · 41 bytes
+    One bar of C (Seven Glitch) turning into two glass pings and a snare. (+16 ghost notes to fill memory)
+
+78  Fill · D stutter
+    16 steps · 70 bytes
+    One bar of D (Granular Snare) turning into the snare accelerating: 32nds, triplets, 64ths, 6 strokes. (+16 ghost notes to fill memory)
+
+79  Fill · E kick triplets
+    16 steps · 54 bytes
+    One bar of E (Clicks & Cuts) turning into two triplet kick bursts. (+17 ghost notes to fill memory)
+
+80  Fill · F granular clap
+    16 steps · 77 bytes
+    One bar of F (Drill Stutter) turning into the clap as a 12-stroke cloud, then 6 strokes. (+12 ghost notes to fill memory)
+
+81  Fill · G reverse roll
+    22 steps · 75 bytes
+    One bar of G (Elevenths) turning into the snare decelerating: 6 strokes, 64ths, triplets, 32nds. (+12 ghost notes to fill memory)
+
+82  Fill · H click burst
+    13 steps · 64 bytes
+    One bar of H (Thirteen) turning into a 12-stroke click smear and a 6-stroke one. (+12 ghost notes to fill memory)
+
+83  Fill · I dropout
+    16 steps · 35 bytes
+    One bar of I (Ambient Tick) turning into a dropout: one beat of silence. (+12 ghost notes to fill memory)
+
+84  Fill · J static
+    16 steps · 59 bytes
+    One bar of J (Bleep Arp) turning into static (CABASA slot) in 32nds. (+12 ghost notes to fill memory)
+
+85  Fill · K blip run
+    10 steps · 27 bytes
+    One bar of K (Five-Eight Bounce) turning into FM blip high, low, bleep high, low. (+8 ghost notes to fill memory)
+
+86  Fill · L hat 64ths
+    16 steps · 62 bytes
+    One bar of L (Skipping CD) turning into two 64th hat bursts. (+14 ghost notes to fill memory)
+
+87  Fill · M glass
+    16 steps · 46 bytes
+    One bar of M (Polymetric Hats) turning into two glass pings and a snare. (+12 ghost notes to fill memory)
+
+88  Intro · boot
+    32 steps · 42 bytes
+    Start-up: clicks speeding up over two bars, a blip, then the kick.
+
+89  Intro · five
+    20 steps · 20 bytes
+    One bar of 5/4: only hats and clicks, the 3+2 shape in the accents.
+
+90  Intro · seven
+    28 steps · 30 bytes
+    Two bars of 7/8 (2+2+3): kick and clicks only.
+
+91  Outro · decay
+    32 steps · 24 bytes
+    Hats thinning to nothing, one last click.
+
+92  Outro · eleven
+    22 steps · 18 bytes
+    One bar of 11/8 (3+3+3+2): kick on the groups, a blip, fading hats.
+
+93  Ending · collapse
+    16 steps · 66 bytes
+    One bar: everything in rolls, then cut on beat 4.
+
+94  Breakdown · bleeps
+    32 steps · 48 bytes
+    The blip arpeggio alone, in triplets on the beats and 16ths between.
+
+95  Breakdown · granular
+    32 steps · 112 bytes
+    Only the granular clap and static: clouds on 2 and 4, static in 32nds.
+
+96  Fifteen
+    30 steps · 65 bytes
+    Two bars of 15/16 grouped 4+4+4+3: kick on 1, snare on 2 and the short group, hats in 8ths, a 32nd hat on the 15th 16th. (+19 ghost notes to fill memory)
+
+97  Nine Eight
+    18 steps · 46 bytes
+    One bar of 9/8 grouped 2+2+2+3: kick on the first groups, snare on the last, a triplet blip at the very end. (+12 ghost notes to fill memory)
+
+98  Accelerando
+    32 steps · 70 bytes
+    Kicks getting closer and closer (8, 6, 5, 4, 3, 2, 2, 1 steps apart), the snare on 2 and 4 holding the bar. (+29 ghost notes to fill memory)
+
+99  Metric Shift
+    32 steps · 84 bytes
+    4/4 heard as 3+3+3+3+4: kick and snare alternating on the dotted 8ths, hats in 16ths. (+16 ghost notes to fill memory)

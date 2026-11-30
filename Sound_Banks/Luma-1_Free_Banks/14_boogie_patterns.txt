@@ -1,0 +1,419 @@
+Boogie / Post-Disco — 100 patterns for the Luma-1
+=================================================
+
+Warm kick, open hats and congas with a laid-back swing: early-80s boogie and post-disco (written fresh). Most grooves swing their 16ths at 58% (tambourine, cabasa, congas, hats) against a straight kick and snare; the snare often sits behind the beat.
+
+Tempo: 108–120 BPM. Kit: 14_boogie_kit.zip (synthesised: warm round kick, bright snare, open-sounding hi-hat loop, clap, cabasa, tambourine, toms, congas, cowbell, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat (decay pot long for open hats) · CP clap · CB cabasa · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Boogie Down
+    32 steps · 78 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    Warm four-on-the-floor kick with a 16th pickup, snare + clap on 2 and 4, open hats on every off-beat, congas (high on the "and"s, low on the "a" of 2) and a swung 16th tambourine.
+
+01  A Boogie Down · ghosts
+    32 steps · 94 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    A with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+6 ghost notes to fill memory)
+
+02  A Boogie Down · fill
+    32 steps · 92 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    A, its last beat a fill: a conga roll, high to low, in 16ths. (+10 ghost notes to fill memory)
+
+03  A Boogie Down · chorus
+    32 steps · 96 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    A for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+10 ghost notes to fill memory)
+
+04  A Boogie Down · breakdown
+    32 steps · 74 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    A as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+05  B Laid Back
+    32 steps · 76 bytes · shuffle HH 16:58%
+    A slower, lazier boogie: kick on 1, the "a" of 2 and 3; the snare two ticks late on 2 and 4; swung 16th hats closing on the beats, open on the "and" of 4.
+
+06  B Laid Back · ghosts
+    32 steps · 104 bytes · shuffle HH 16:58%
+    B with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+10 ghost notes to fill memory)
+
+07  B Laid Back · fill
+    32 steps · 104 bytes · shuffle HH 16:58%
+    B, its last beat a fill: a tambourine roll in 32nds. (+12 ghost notes to fill memory)
+
+08  B Laid Back · chorus
+    32 steps · 116 bytes · shuffle HH 16:58%, TB 16:58%
+    B for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+9 ghost notes to fill memory)
+
+09  B Laid Back · breakdown
+    32 steps · 68 bytes · shuffle HH 16:58%
+    B as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+10  C Conga Line
+    32 steps · 52 bytes · shuffle CH 16:58%, CL 16:58%
+    The congas lead a full tumbao across two bars; kick on the beats, rimshot on 2 and 4 instead of a snare, open hats on the off-beats.
+
+11  C Conga Line · ghosts
+    32 steps · 87 bytes · shuffle CH 16:58%, CL 16:58%
+    C with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+13 ghost notes to fill memory)
+
+12  C Conga Line · fill
+    32 steps · 69 bytes · shuffle CH 16:58%, CL 16:58%
+    C, its last beat a fill: flammed claps on the "and" and the "a". (+12 ghost notes to fill memory)
+
+13  C Conga Line · chorus
+    32 steps · 98 bytes · shuffle CH 16:58%, CL 16:58%, TB 16:58%
+    C for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+10 ghost notes to fill memory)
+
+14  C Conga Line · breakdown
+    32 steps · 52 bytes · shuffle CH 16:58%, CL 16:58%
+    C as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+15  D Roller Rink
+    32 steps · 76 bytes · shuffle CB 16:58%
+    Bright and bouncy: kick on the beats, claps on 2 and 4 with a flam, 16th cabasa swung, cowbell on the "a" of 4.
+
+16  D Roller Rink · ghosts
+    32 steps · 102 bytes · shuffle CB 16:58%
+    D with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+17  D Roller Rink · fill
+    32 steps · 98 bytes · shuffle CB 16:58%
+    D, its last beat a fill: a tom roll with ratchets, high then low. (+12 ghost notes to fill memory)
+
+18  D Roller Rink · chorus
+    32 steps · 110 bytes · shuffle CB 16:58%, TB 16:58%
+    D for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+12 ghost notes to fill memory)
+
+19  D Roller Rink · breakdown
+    32 steps · 64 bytes · shuffle CB 16:58%
+    D as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+20  E Night Drive
+    32 steps · 43 bytes · shuffle HH 16:58%
+    Mid-tempo boogie: kick 1, "and" of 2, 3; snare 2/4 with a soft ghost before 4; open hat on the "and" of 2 and 4; congas answering in bar 2.
+
+21  E Night Drive · ghosts
+    32 steps · 69 bytes · shuffle HH 16:58%
+    E with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+9 ghost notes to fill memory)
+
+22  E Night Drive · fill
+    32 steps · 64 bytes · shuffle HH 16:58%
+    E, its last beat a fill: high tom, low tom and a snare on the "a". (+12 ghost notes to fill memory)
+
+23  E Night Drive · chorus
+    32 steps · 99 bytes · shuffle HH 16:58%, TB 16:58%
+    E for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+10 ghost notes to fill memory)
+
+24  E Night Drive · breakdown
+    32 steps · 39 bytes · shuffle HH 16:58%
+    E as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+25  F Tamb Shuffle
+    32 steps · 74 bytes · shuffle TB 16:62%
+    The tambourine carries the swing in 16ths with accents on the "and"s; kick on the beats; claps 2/4; a lone open hat on the "and" of 4.
+
+26  F Tamb Shuffle · ghosts
+    32 steps · 107 bytes · shuffle TB 16:62%
+    F with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+27  F Tamb Shuffle · fill
+    32 steps · 95 bytes · shuffle TB 16:62%
+    F, its last beat a fill: cowbell and high conga trading 16ths. (+12 ghost notes to fill memory)
+
+28  F Tamb Shuffle · chorus
+    32 steps · 97 bytes · shuffle TB 16:58%
+    F for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+12 ghost notes to fill memory)
+
+29  F Tamb Shuffle · breakdown
+    32 steps · 74 bytes · shuffle TB 16:62%
+    F as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+30  G Bass Pop
+    32 steps · 42 bytes · shuffle HH 16:58%
+    Kick following a popping bass: 1, "e" of 2, "and" of 3, "a" of 4; snare + clap 2/4; closed hats on the beats, open on the off-beats.
+
+31  G Bass Pop · ghosts
+    32 steps · 76 bytes · shuffle HH 16:58%
+    G with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+32  G Bass Pop · fill
+    32 steps · 67 bytes · shuffle HH 16:58%
+    G, its last beat a fill: kick and snare alternating in 16ths. (+12 ghost notes to fill memory)
+
+33  G Bass Pop · chorus
+    32 steps · 96 bytes · shuffle HH 16:58%, TB 16:58%
+    G for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+12 ghost notes to fill memory)
+
+34  G Bass Pop · breakdown
+    32 steps · 38 bytes · shuffle HH 16:58%
+    G as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+35  H Cowbell Strut
+    32 steps · 74 bytes · shuffle CB 16:58%, CW 16:58%
+    Cowbell on the off-beat 8ths with an extra "a" of 4, kick on the beats, snare 2/4, swung cabasa 16ths.
+
+36  H Cowbell Strut · ghosts
+    32 steps · 103 bytes · shuffle CB 16:58%, CW 16:58%
+    H with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+37  H Cowbell Strut · fill
+    32 steps · 91 bytes · shuffle CB 16:58%, CW 16:58%
+    H, its last beat a fill: an open hat on the "and" over a two-kick pickup. (+12 ghost notes to fill memory)
+
+38  H Cowbell Strut · chorus
+    32 steps · 113 bytes · shuffle CB 16:58%, CW 16:58%, TB 16:58%
+    H for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+12 ghost notes to fill memory)
+
+39  H Cowbell Strut · breakdown
+    32 steps · 64 bytes · shuffle CB 16:58%, CW 16:58%
+    H as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+40  I Half-Step Boogie
+    32 steps · 44 bytes · shuffle CH 16:58%, CL 16:58%
+    Half-time feel: kick on 1 and the "and" of 3, snare + clap on 3, open hats on the off-beats, congas filling the gaps.
+
+41  I Half-Step Boogie · ghosts
+    32 steps · 77 bytes · shuffle CH 16:58%, CL 16:58%
+    I with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+42  I Half-Step Boogie · fill
+    32 steps · 73 bytes · shuffle CH 16:58%, CL 16:58%
+    I, its last beat a fill: a soft snare drag into a loud one. (+12 ghost notes to fill memory)
+
+43  I Half-Step Boogie · chorus
+    32 steps · 86 bytes · shuffle CH 16:58%, CL 16:58%, TB 16:58%
+    I for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+10 ghost notes to fill memory)
+
+44  I Half-Step Boogie · breakdown
+    32 steps · 38 bytes · shuffle CH 16:58%, CL 16:58%
+    I as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+45  J Tom Boogie
+    32 steps · 40 bytes
+    Toms on the "a"s answer the snare (high in bar 1, low in bar 2); kick on the beats; snare 2/4; open hats off-beat.
+
+46  J Tom Boogie · ghosts
+    32 steps · 72 bytes
+    J with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+47  J Tom Boogie · fill
+    32 steps · 62 bytes
+    J, its last beat a fill: a beat of silence with only an open hat. (+12 ghost notes to fill memory)
+
+48  J Tom Boogie · chorus
+    32 steps · 99 bytes · shuffle TB 16:58%
+    J for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+12 ghost notes to fill memory)
+
+49  J Tom Boogie · breakdown
+    32 steps · 32 bytes
+    J as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+50  K Disco Hangover
+    32 steps · 68 bytes · shuffle HH 16:58%
+    Post-disco minimalism: kick on 1 and 3 only, clap on 2 and 4, 16th hats closing and opening on every "and".
+
+51  K Disco Hangover · ghosts
+    32 steps · 98 bytes · shuffle HH 16:58%
+    K with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+11 ghost notes to fill memory)
+
+52  K Disco Hangover · fill
+    32 steps · 91 bytes · shuffle HH 16:58%
+    K, its last beat a fill: a conga roll, high to low, in 16ths. (+12 ghost notes to fill memory)
+
+53  K Disco Hangover · chorus
+    32 steps · 108 bytes · shuffle HH 16:58%, TB 16:58%
+    K for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+10 ghost notes to fill memory)
+
+54  K Disco Hangover · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%
+    K as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+55  L Rim Groove
+    32 steps · 59 bytes · shuffle TB 16:58%
+    Rimshot on the "e" of 2 and the "and" of 4, kick 1 and the "and" of 2, snare 2/4, swung tambourine 8ths and congas on the "a"s.
+
+56  L Rim Groove · ghosts
+    32 steps · 84 bytes · shuffle TB 16:58%
+    L with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+10 ghost notes to fill memory)
+
+57  L Rim Groove · fill
+    32 steps · 89 bytes · shuffle TB 16:58%
+    L, its last beat a fill: a tambourine roll in 32nds. (+12 ghost notes to fill memory)
+
+58  L Rim Groove · chorus
+    32 steps · 107 bytes · shuffle TB 16:58%
+    L for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+12 ghost notes to fill memory)
+
+59  L Rim Groove · breakdown
+    32 steps · 49 bytes · shuffle TB 16:58%
+    L as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+60  M Sunset
+    32 steps · 36 bytes
+    A gentle 108 BPM boogie: kick 1 and the "a" of 2, soft snare on 2 and a loud one on 4, open hats on the off-beats, cabasa 8ths.
+
+61  M Sunset · ghosts
+    32 steps · 66 bytes
+    M with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+62  M Sunset · fill
+    32 steps · 59 bytes
+    M, its last beat a fill: flammed claps on the "and" and the "a". (+12 ghost notes to fill memory)
+
+63  M Sunset · chorus
+    32 steps · 95 bytes · shuffle TB 16:58%
+    M for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+12 ghost notes to fill memory)
+
+64  M Sunset · breakdown
+    32 steps · 36 bytes
+    M as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+65  N Floor Filler
+    32 steps · 76 bytes · shuffle HH 16:58%
+    Peak-time boogie: four kicks, snare + clap 2/4, 16th hats with off-beat opens, conga + cowbell call-and-response.
+
+66  N Floor Filler · ghosts
+    32 steps · 106 bytes · shuffle HH 16:58%
+    N with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+67  N Floor Filler · fill
+    32 steps · 100 bytes · shuffle HH 16:58%
+    N, its last beat a fill: a tom roll with ratchets, high then low. (+12 ghost notes to fill memory)
+
+68  N Floor Filler · chorus
+    32 steps · 116 bytes · shuffle HH 16:58%, TB 16:58%
+    N for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+10 ghost notes to fill memory)
+
+69  N Floor Filler · breakdown
+    32 steps · 68 bytes · shuffle HH 16:58%
+    N as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+70  O Syncopated Strut
+    32 steps · 74 bytes · shuffle CB 16:58%
+    Syncopated kick (1, "a" of 1, "and" of 3), snare 2/4 dragged by a 32nd ghost pair, open hat on the "and" of 2, swung 16th cabasa.
+
+71  O Syncopated Strut · ghosts
+    32 steps · 100 bytes · shuffle CB 16:58%
+    O with conga ghosts, swung tambourine grace notes and soft snare ghosts behind the beat. (+12 ghost notes to fill memory)
+
+72  O Syncopated Strut · fill
+    32 steps · 92 bytes · shuffle CB 16:58%
+    O, its last beat a fill: high tom, low tom and a snare on the "a". (+12 ghost notes to fill memory)
+
+73  O Syncopated Strut · chorus
+    32 steps · 116 bytes · shuffle CB 16:58%, TB 16:58%
+    O for the chorus: claps doubling the snare, a swung 16th tambourine and a cowbell on the "a" of 4. (+12 ghost notes to fill memory)
+
+74  O Syncopated Strut · breakdown
+    32 steps · 70 bytes · shuffle CB 16:58%
+    O as a breakdown: kick, hats and congas only: snare, claps, toms and cowbell drop out.
+
+75  Fill · A open hat + kick
+    16 steps · 48 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    One bar of A (Boogie Down) turning into an open hat on the "and" over a two-kick pickup. (+10 ghost notes to fill memory)
+
+76  Fill · B snare drag
+    16 steps · 54 bytes · shuffle HH 16:58%
+    One bar of B (Laid Back) turning into a soft snare drag into a loud one. (+9 ghost notes to fill memory)
+
+77  Fill · C break
+    16 steps · 46 bytes · shuffle CH 16:58%, CL 16:58%
+    One bar of C (Conga Line) turning into a beat of silence with only an open hat. (+12 ghost notes to fill memory)
+
+78  Fill · D conga roll
+    16 steps · 54 bytes · shuffle CB 16:58%
+    One bar of D (Roller Rink) turning into a conga roll, high to low, in 16ths. (+12 ghost notes to fill memory)
+
+79  Fill · E tamb roll
+    16 steps · 51 bytes · shuffle HH 16:58%
+    One bar of E (Night Drive) turning into a tambourine roll in 32nds. (+11 ghost notes to fill memory)
+
+80  Fill · F clap flams
+    16 steps · 54 bytes · shuffle TB 16:62%
+    One bar of F (Tamb Shuffle) turning into flammed claps on the "and" and the "a". (+12 ghost notes to fill memory)
+
+81  Fill · G tom roll
+    16 steps · 48 bytes · shuffle HH 16:58%
+    One bar of G (Bass Pop) turning into a tom roll with ratchets, high then low. (+12 ghost notes to fill memory)
+
+82  Fill · H tom pair
+    16 steps · 52 bytes · shuffle CB 16:58%, CW 16:58%
+    One bar of H (Cowbell Strut) turning into high tom, low tom and a snare on the "a". (+12 ghost notes to fill memory)
+
+83  Fill · I cowbell + conga
+    16 steps · 46 bytes · shuffle CH 16:58%, CL 16:58%
+    One bar of I (Half-Step Boogie) turning into cowbell and high conga trading 16ths. (+12 ghost notes to fill memory)
+
+84  Fill · J kick + snare
+    16 steps · 45 bytes
+    One bar of J (Tom Boogie) turning into kick and snare alternating in 16ths. (+13 ghost notes to fill memory)
+
+85  Fill · K open hat + kick
+    16 steps · 48 bytes · shuffle HH 16:58%
+    One bar of K (Disco Hangover) turning into an open hat on the "and" over a two-kick pickup. (+10 ghost notes to fill memory)
+
+86  Fill · L snare drag
+    16 steps · 51 bytes · shuffle TB 16:58%
+    One bar of L (Rim Groove) turning into a soft snare drag into a loud one. (+13 ghost notes to fill memory)
+
+87  Fill · M break
+    16 steps · 39 bytes
+    One bar of M (Sunset) turning into a beat of silence with only an open hat. (+13 ghost notes to fill memory)
+
+88  Intro · open hats
+    32 steps · 22 bytes
+    Open hats on the off-beats and a conga answer before the kick comes in.
+
+89  Intro · conga count
+    32 steps · 48 bytes · shuffle TB 16:58%
+    Congas alone, the tambourine entering in bar 2.
+
+90  Intro · kick + tamb
+    32 steps · 48 bytes · shuffle TB 16:58%
+    Four-on-the-floor kick and a swung tambourine.
+
+91  Outro · groove out
+    32 steps · 49 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    One bar of Boogie Down, then a kick + clap on 1 and an open hat ringing.
+
+92  Outro · congas out
+    32 steps · 26 bytes
+    The kit drops out and the congas play the last two bars.
+
+93  Ending · tom + crash
+    32 steps · 20 bytes
+    Tom roll down into a kick + open hat on the last 16th.
+
+94  Breakdown · bass and hats
+    32 steps · 28 bytes
+    Kick plays the bass line under open hats; nothing else.
+
+95  Breakdown · percussion
+    32 steps · 68 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    Congas, tambourine, cabasa and cowbell: the percussion section alone.
+
+96  Clap breakdown
+    32 steps · 46 bytes · shuffle TB 16:58%
+    Claps on 2 and 4 with flams and a tambourine; the kick drops in on the last beat.
+
+97  Build · snare 16ths
+    32 steps · 56 bytes · shuffle SN 16:58%
+    Two-bar build: snare 8ths, then swung 16ths, then 32nds; kick on the beats; open hat on the last "and".
+
+98  Hand percussion jam
+    32 steps · 68 bytes · shuffle TB 16:58%, CH 16:58%, CL 16:58%
+    Kick on 1 and 3 under a full hand-percussion groove: congas, tambourine, cowbell and rim.
+
+99  Two-step boogie
+    32 steps · 64 bytes · shuffle HH 16:58%
+    Kick on 1 and the "and" of 3 only, snare 2/4, swung 16th hats: the groove at its most relaxed.

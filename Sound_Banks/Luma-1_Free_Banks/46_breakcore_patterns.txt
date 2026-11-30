@@ -1,0 +1,419 @@
+Breakcore — 100 patterns for the Luma-1
+=======================================
+
+Breakcore at 220 BPM, entirely programmed — no Amen and no chopped breaks (written fresh): gabber kicks, snare storms whose ratchets climb from 32nds to 12-stroke bursts, 64th kick rolls, stutter edits, sudden silences and halftime drops.
+
+Tempo: 200–240 BPM (the kit sets 220). Kit: 46_breakcore_kit.zip (synthesised: distorted gabber kick, crunchy snare, harsh hi-hat loop, clap, noise burst (CABASA slot), tambourine, toms, congas, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB noise burst (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Chaos
+    32 steps · 86 bytes
+    The template at 220: kick 1, the "and" of 2 and 3, snare on 2 and 4 with a 64th burst on the "a" of 4, 16th hats, a 32nd-triplet kick roll on the "a" of 3 of bar 2.
+
+01  A Chaos · ghosts
+    32 steps · 86 bytes
+    A with soft snares, rims and hats in the gaps.
+
+02  A Chaos · fill
+    32 steps · 102 bytes
+    A, its last beat a fill: snare ratchets climbing 2-3-4-6.
+
+03  A Chaos · chorus
+    32 steps · 98 bytes
+    A for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a".
+
+04  A Chaos · breakdown
+    32 steps · 64 bytes
+    A as a breakdown: everything stops but the hats and percussion.
+
+05  B Gabber Core
+    32 steps · 48 bytes
+    A distorted gabber kick on every beat with 32nd doubles on the "a" of 2 and 4, snare on 2 and 4, open hats on the off-beats.
+
+06  B Gabber Core · ghosts
+    32 steps · 58 bytes
+    B with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+07  B Gabber Core · fill
+    32 steps · 66 bytes
+    B, its last beat a fill: a 12-stroke clap burst on the beat. (+1 ghost note to fill memory)
+
+08  B Gabber Core · chorus
+    32 steps · 66 bytes
+    B for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+09  B Gabber Core · breakdown
+    32 steps · 18 bytes
+    B as a breakdown: everything stops but the hats and percussion.
+
+10  C Snare Storm
+    32 steps · 80 bytes
+    Snare 8ths on beats 3–4 in bar 1, then 16ths in bar 2 with ratchets climbing 2-3-4-6, kick 1 and the "and" of 1, clap on 2.
+
+11  C Snare Storm · ghosts
+    32 steps · 92 bytes
+    C with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+12  C Snare Storm · fill
+    32 steps · 58 bytes
+    C, its last beat a fill: cowbell in 32nds on every 16th. (+1 ghost note to fill memory)
+
+13  C Snare Storm · chorus
+    32 steps · 90 bytes
+    C for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+14  C Snare Storm · breakdown
+    32 steps · 12 bytes
+    C as a breakdown: everything stops but the hats and percussion.
+
+15  D Cut-Up
+    32 steps · 92 bytes
+    Cut-up: each beat a different voice — kick roll, snare, toms, clap burst — like chopped edits.
+
+16  D Cut-Up · ghosts
+    32 steps · 99 bytes
+    D with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+17  D Cut-Up · fill
+    32 steps · 118 bytes
+    D, its last beat a fill: congas in 32nd triplets high then low. (+1 ghost note to fill memory)
+
+18  D Cut-Up · chorus
+    32 steps · 68 bytes
+    D for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+19  D Cut-Up · breakdown
+    32 steps · 12 bytes
+    D as a breakdown: everything stops but the hats and percussion.
+
+20  E Ragga Core
+    32 steps · 68 bytes
+    Ragga-style: a bashment kick (1, the "a" of 1, 3) under snare rolls on the "a"s, rims on the "and"s.
+
+21  E Ragga Core · ghosts
+    32 steps · 76 bytes
+    E with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+22  E Ragga Core · fill
+    32 steps · 76 bytes
+    E, its last beat a fill: toms in 32nds high, high, low, low. (+1 ghost note to fill memory)
+
+23  E Ragga Core · chorus
+    32 steps · 86 bytes
+    E for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+24  E Ragga Core · breakdown
+    32 steps · 18 bytes
+    E as a breakdown: everything stops but the hats and percussion.
+
+25  F Machine Gun
+    32 steps · 80 bytes
+    Kicks bursting on every off-beat 8th — 32nds in bar 1, 64ths in bar 2 — snare 2/4, cowbell on the "a"s.
+
+26  F Machine Gun · ghosts
+    32 steps · 88 bytes
+    F with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+27  F Machine Gun · fill
+    32 steps · 117 bytes
+    F, its last beat a fill: hats in 32nd triplets on every 16th. (+1 ghost note to fill memory)
+
+28  F Machine Gun · chorus
+    32 steps · 100 bytes
+    F for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+29  F Machine Gun · breakdown
+    32 steps · 18 bytes
+    F as a breakdown: everything stops but the hats and percussion.
+
+30  G Stutter Edit
+    32 steps · 100 bytes
+    Every hit stutters: snare 32nd triplets on 2, kick 32nds on the "and" of 2, a clap burst on 4 (64ths, then 12 strokes in bar 2), hats 32nds on the "a"s.
+
+31  G Stutter Edit · ghosts
+    32 steps · 108 bytes
+    G with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+32  G Stutter Edit · fill
+    32 steps · 90 bytes
+    G, its last beat a fill: kick and snare alternating in 32nds. (+1 ghost note to fill memory)
+
+33  G Stutter Edit · chorus
+    32 steps · 94 bytes
+    G for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+34  G Stutter Edit · breakdown
+    32 steps · 34 bytes
+    G as a breakdown: everything stops but the hats and percussion.
+
+35  H Halftime Break
+    32 steps · 56 bytes
+    A halftime drop at 220: kick 1, snare on 3, tom rolls in 32nd triplets on the "a" of 4.
+
+36  H Halftime Break · ghosts
+    32 steps · 69 bytes
+    H with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+37  H Halftime Break · fill
+    32 steps · 74 bytes
+    H, its last beat a fill: kicks in 64ths on every 16th. (+1 ghost note to fill memory)
+
+38  H Halftime Break · chorus
+    32 steps · 76 bytes
+    H for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+39  H Halftime Break · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: everything stops but the hats and percussion.
+
+40  I Tom Riot
+    32 steps · 52 bytes
+    Toms rolling through bar 2 (high, high, low, low …) in 32nds, kick 1 and 3, snare 2/4.
+
+41  I Tom Riot · ghosts
+    32 steps · 62 bytes
+    I with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+42  I Tom Riot · fill
+    32 steps · 43 bytes
+    I, its last beat a fill: a dead stop. (+1 ghost note to fill memory)
+
+43  I Tom Riot · chorus
+    32 steps · 71 bytes
+    I for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+44  I Tom Riot · breakdown
+    32 steps · 12 bytes
+    I as a breakdown: everything stops but the hats and percussion.
+
+45  J Speedcore
+    32 steps · 52 bytes
+    Kick on every 16th of bar 1, every 8th of bar 2, snare on 2 and 4 with claps.
+
+46  J Speedcore · ghosts
+    32 steps · 60 bytes
+    J with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+47  J Speedcore · fill
+    32 steps · 97 bytes
+    J, its last beat a fill: 12-stroke rim bursts on the "e" and "a". (+1 ghost note to fill memory)
+
+48  J Speedcore · chorus
+    32 steps · 70 bytes
+    J for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+49  J Speedcore · breakdown
+    32 steps · 12 bytes
+    J as a breakdown: everything stops but the hats and percussion.
+
+50  K Glitch Bomb
+    32 steps · 56 bytes
+    Silence and bursts: a kick on 1, a snare burst on the "and" of 2 (64ths, then 12 strokes in bar 2), a 64th clap on the "a" of 3, nothing else.
+
+51  K Glitch Bomb · ghosts
+    32 steps · 64 bytes
+    K with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+52  K Glitch Bomb · fill
+    32 steps · 88 bytes
+    K, its last beat a fill: snare ratchets climbing 2-3-4-6. (+1 ghost note to fill memory)
+
+53  K Glitch Bomb · chorus
+    32 steps · 84 bytes
+    K for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+54  K Glitch Bomb · breakdown
+    32 steps · 12 bytes
+    K as a breakdown: everything stops but the hats and percussion.
+
+55  L Cowbell Panic
+    32 steps · 76 bytes
+    Cowbell in 32nds on every 8th, kick 1, the "a" of 1 and the "and" of 3, snare 2/4.
+
+56  L Cowbell Panic · ghosts
+    32 steps · 86 bytes
+    L with soft snares, rims and hats in the gaps. (+1 ghost note to fill memory)
+
+57  L Cowbell Panic · fill
+    32 steps · 93 bytes
+    L, its last beat a fill: a 12-stroke clap burst on the beat. (+1 ghost note to fill memory)
+
+58  L Cowbell Panic · chorus
+    32 steps · 70 bytes
+    L for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a". (+1 ghost note to fill memory)
+
+59  L Cowbell Panic · breakdown
+    32 steps · 64 bytes
+    L as a breakdown: everything stops but the hats and percussion.
+
+60  M Breakbeat Free
+    32 steps · 64 bytes
+    A breakbeat shape written from scratch (no Amen): kick 1, the "and" of 1, the "and" of 3; snare 2, the "e" of 3 (displaced), 4; 16th hats.
+
+61  M Breakbeat Free · ghosts
+    32 steps · 64 bytes
+    M with soft snares, rims and hats in the gaps.
+
+62  M Breakbeat Free · fill
+    32 steps · 73 bytes
+    M, its last beat a fill: cowbell in 32nds on every 16th. (+1 ghost note to fill memory)
+
+63  M Breakbeat Free · chorus
+    32 steps · 82 bytes
+    M for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a".
+
+64  M Breakbeat Free · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: everything stops but the hats and percussion.
+
+65  N Hat Spray
+    32 steps · 84 bytes
+    Hats on every off-beat 8th — 32nds in bar 1, 32nd triplets in bar 2 — kick 1 and 3, snare + clap 2/4.
+
+66  N Hat Spray · ghosts
+    32 steps · 96 bytes
+    N with soft snares, rims and hats in the gaps.
+
+67  N Hat Spray · fill
+    32 steps · 117 bytes
+    N, its last beat a fill: congas in 32nd triplets high then low.
+
+68  N Hat Spray · chorus
+    32 steps · 100 bytes
+    N for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a".
+
+69  N Hat Spray · breakdown
+    32 steps · 66 bytes
+    N as a breakdown: everything stops but the hats and percussion.
+
+70  O Meltdown
+    32 steps · 132 bytes
+    Everything at once: a 16th kick (64th rolls on the "a"s in bar 2), snare + clap 2/4 in 32nds, toms, cowbell and hats in triplets.
+
+71  O Meltdown · ghosts
+    32 steps · 140 bytes
+    O with soft snares, rims and hats in the gaps.
+
+72  O Meltdown · fill
+    32 steps · 127 bytes
+    O, its last beat a fill: toms in 32nds high, high, low, low.
+
+73  O Meltdown · chorus
+    32 steps · 128 bytes
+    O for the chorus: claps under the snares, a cowbell on the "and"s and a 64th snare burst on the last "a".
+
+74  O Meltdown · breakdown
+    32 steps · 64 bytes
+    O as a breakdown: everything stops but the hats and percussion.
+
+75  Fill · A kick 64ths
+    16 steps · 56 bytes
+    One bar of A (Chaos) turning into kicks in 64ths on every 16th.
+
+76  Fill · B stop
+    16 steps · 18 bytes
+    One bar of B (Gabber Core) turning into a dead stop.
+
+77  Fill · C rim 12s
+    16 steps · 58 bytes
+    One bar of C (Snare Storm) turning into 12-stroke rim bursts on the "e" and "a".
+
+78  Fill · D snare climb
+    16 steps · 52 bytes
+    One bar of D (Cut-Up) turning into snare ratchets climbing 2-3-4-6.
+
+79  Fill · E clap burst
+    16 steps · 48 bytes
+    One bar of E (Ragga Core) turning into a 12-stroke clap burst on the beat.
+
+80  Fill · F cowbell 32nds
+    16 steps · 40 bytes
+    One bar of F (Machine Gun) turning into cowbell in 32nds on every 16th.
+
+81  Fill · G conga panic
+    16 steps · 78 bytes
+    One bar of G (Stutter Edit) turning into congas in 32nd triplets high then low.
+
+82  Fill · H tom riot
+    16 steps · 28 bytes
+    One bar of H (Halftime Break) turning into toms in 32nds high, high, low, low.
+
+83  Fill · I hat spray
+    16 steps · 54 bytes
+    One bar of I (Tom Riot) turning into hats in 32nd triplets on every 16th.
+
+84  Fill · J snare + kick
+    16 steps · 41 bytes
+    One bar of J (Speedcore) turning into kick and snare alternating in 32nds.
+
+85  Fill · K kick 64ths
+    16 steps · 52 bytes
+    One bar of K (Glitch Bomb) turning into kicks in 64ths on every 16th.
+
+86  Fill · L stop
+    16 steps · 31 bytes
+    One bar of L (Cowbell Panic) turning into a dead stop.
+
+87  Fill · M rim 12s
+    16 steps · 72 bytes
+    One bar of M (Breakbeat Free) turning into 12-stroke rim bursts on the "e" and "a".
+
+88  Intro · kick
+    32 steps · 16 bytes
+    The gabber kick on the beats, alone.
+
+89  Intro · snare climb
+    32 steps · 164 bytes
+    A snare climbing over two bars: quarters, 8ths, 16ths, 32nds, 64ths.
+
+90  Intro · glitch
+    32 steps · 72 bytes
+    Bursts in silence: a 12-stroke rim, a 64th clap.
+
+91  Outro · chaos
+    32 steps · 44 bytes
+    One bar of Chaos, then a kick + snare on 1.
+
+92  Outro · melt
+    32 steps · 32 bytes
+    Kicks slowing from 16ths to quarters.
+
+93  Ending · crash
+    32 steps · 14 bytes
+    Everything on 1 — kick, snare, clap, cowbell, toms — then silence.
+
+94  Breakdown · hats
+    32 steps · 98 bytes
+    Hat sprays alone.
+
+95  Breakdown · bursts
+    32 steps · 90 bytes
+    Rim and clap bursts in silence, the rims growing from 32nds to 12 strokes.
+
+96  Mash-up
+    32 steps · 70 bytes
+    A gabber bar then a cut-up bar.
+
+97  Drill 'n' bass
+    32 steps · 72 bytes
+    Drill 'n' bass: snare and kick trading 32nds across bar 2.
+
+98  Halftime meltdown
+    32 steps · 76 bytes
+    Halftime: kick on 1, snare on 3 as a 12-stroke burst, toms in triplets.
+
+99  Total chaos
+    32 steps · 190 bytes
+    Every voice in a burst somewhere in the bar.

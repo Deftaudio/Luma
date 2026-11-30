@@ -1,0 +1,419 @@
+Old School / Electro Rap (1982–86) — 100 patterns for the Luma-1
+================================================================
+
+Early drum-machine rap, written fresh: the straight, programmed patterns of the 808-era records played on Linn-style sounds — punchy kick, crisp snare and claps. Claps call and answer the snare, toms and cowbell mark the bar ends, and the snare rolls are machine-tight 32nds and 64ths.
+
+Tempo: 98–112 BPM. Kit: 21_oldschool_kit.zip (synthesised Linn-style: punchy kick, crisp snare, hi-hat loop, big clap, cabasa, tambourine, tom, conga, cowbell, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB cabasa · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Rap Machine
+    32 steps · 86 bytes
+    The early-rap drum machine: kick on 1, the "and" of 2 and the "and" of 3, snare on 2 and 4, a clap answering on the "and" of 4, straight 8th hats. (+26 ghost notes to fill memory)
+
+01  A Rap Machine · ghosts
+    32 steps · 94 bytes
+    A with soft cabasa 16ths, soft claps answering and soft kicks. (+28 ghost notes to fill memory)
+
+02  A Rap Machine · fill
+    32 steps · 95 bytes
+    A, its last beat a fill: three claps answering on the "e", "and" and "a". (+35 ghost notes to fill memory)
+
+03  A Rap Machine · chorus
+    32 steps · 102 bytes
+    A for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+34 ghost notes to fill memory)
+
+04  A Rap Machine · breakdown
+    32 steps · 24 bytes
+    A as a breakdown: kick and claps alone — for the MC to call out. (+2 ghost notes to fill memory)
+
+05  B Clap Call
+    32 steps · 89 bytes
+    Call and response: snare + clap on 2 and 4 call, two claps on the "e" and "and" of 4 answer; kick 1 and the "a" of 2. (+25 ghost notes to fill memory)
+
+06  B Clap Call · ghosts
+    32 steps · 95 bytes
+    B with soft cabasa 16ths, soft claps answering and soft kicks. (+26 ghost notes to fill memory)
+
+07  B Clap Call · fill
+    32 steps · 91 bytes
+    B, its last beat a fill: cowbell on the "e" and the "a". (+31 ghost notes to fill memory)
+
+08  B Clap Call · chorus
+    32 steps · 106 bytes
+    B for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+33 ghost notes to fill memory)
+
+09  B Clap Call · breakdown
+    32 steps · 38 bytes
+    B as a breakdown: kick and claps alone — for the MC to call out. (+7 ghost notes to fill memory)
+
+10  C Boom Kick
+    32 steps · 80 bytes
+    Long boomy kick in an electro rhythm (1, "a" of 1, "and" of 3, "e" of 4), snare 2/4, 16th hats with accents on the beats. (+12 ghost notes to fill memory)
+
+11  C Boom Kick · ghosts
+    32 steps · 88 bytes
+    C with soft cabasa 16ths, soft claps answering and soft kicks. (+18 ghost notes to fill memory)
+
+12  C Boom Kick · fill
+    32 steps · 87 bytes
+    C, its last beat a fill: a conga roll high to low. (+21 ghost notes to fill memory)
+
+13  C Boom Kick · chorus
+    32 steps · 102 bytes
+    C for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+22 ghost notes to fill memory)
+
+14  C Boom Kick · breakdown
+    32 steps · 20 bytes
+    C as a breakdown: kick and claps alone — for the MC to call out.
+
+15  D Cowbell Rap
+    32 steps · 88 bytes
+    Cowbell on the off-beat 8ths over kick 1 and the "and" of 3, snare 2/4, closed hats on the beats. (+29 ghost notes to fill memory)
+
+16  D Cowbell Rap · ghosts
+    32 steps · 93 bytes
+    D with soft cabasa 16ths, soft claps answering and soft kicks. (+31 ghost notes to fill memory)
+
+17  D Cowbell Rap · fill
+    32 steps · 92 bytes
+    D, its last beat a fill: rims on the "e" and "and", snare on the "a". (+35 ghost notes to fill memory)
+
+18  D Cowbell Rap · chorus
+    32 steps · 108 bytes
+    D for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+39 ghost notes to fill memory)
+
+19  D Cowbell Rap · breakdown
+    32 steps · 16 bytes
+    D as a breakdown: kick and claps alone — for the MC to call out.
+
+20  E Breaker
+    32 steps · 80 bytes
+    For breakers: kick 1, "and" of 1, "and" of 3 and "a" of 3, snare 2/4, claps doubling, open hat on the "and" of 2 and 4. (+22 ghost notes to fill memory)
+
+21  E Breaker · ghosts
+    32 steps · 88 bytes
+    E with soft cabasa 16ths, soft claps answering and soft kicks. (+24 ghost notes to fill memory)
+
+22  E Breaker · fill
+    32 steps · 87 bytes
+    E, its last beat a fill: toms high, high, low, low. (+30 ghost notes to fill memory)
+
+23  E Breaker · chorus
+    32 steps · 102 bytes
+    E for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+32 ghost notes to fill memory)
+
+24  E Breaker · breakdown
+    32 steps · 36 bytes
+    E as a breakdown: kick and claps alone — for the MC to call out. (+4 ghost notes to fill memory)
+
+25  F Tom Call
+    32 steps · 84 bytes
+    Toms call between the backbeats (high on the "and" of 2, low on the "a" of 4); kick 1 and 3; snare 2/4; 8th hats. (+24 ghost notes to fill memory)
+
+26  F Tom Call · ghosts
+    32 steps · 90 bytes
+    F with soft cabasa 16ths, soft claps answering and soft kicks. (+26 ghost notes to fill memory)
+
+27  F Tom Call · fill
+    32 steps · 90 bytes
+    F, its last beat a fill: a stop with a clap on the "a". (+33 ghost notes to fill memory)
+
+28  F Tom Call · chorus
+    32 steps · 104 bytes
+    F for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+32 ghost notes to fill memory)
+
+29  F Tom Call · breakdown
+    32 steps · 16 bytes
+    F as a breakdown: kick and claps alone — for the MC to call out.
+
+30  G Roll Snare
+    32 steps · 90 bytes
+    A 32nd snare roll on the "a" of 4 in bar 2 like an early drum machine, kick 1, "and" of 2, 3; claps on 2 and 4. (+25 ghost notes to fill memory)
+
+31  G Roll Snare · ghosts
+    32 steps · 98 bytes
+    G with soft cabasa 16ths, soft claps answering and soft kicks. (+27 ghost notes to fill memory)
+
+32  G Roll Snare · fill
+    32 steps · 89 bytes
+    G, its last beat a fill: a 32nd clap ratchet on the "and". (+33 ghost notes to fill memory)
+
+33  G Roll Snare · chorus
+    32 steps · 109 bytes
+    G for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+34 ghost notes to fill memory)
+
+34  G Roll Snare · breakdown
+    32 steps · 28 bytes
+    G as a breakdown: kick and claps alone — for the MC to call out. (+4 ghost notes to fill memory)
+
+35  H Electro Rap
+    32 steps · 80 bytes
+    Syncopated electro kick (1, "a" of 2, "and" of 3) with a rim on the "e" of 3, snare + clap 2/4, 16th hats. (+8 ghost notes to fill memory)
+
+36  H Electro Rap · ghosts
+    32 steps · 88 bytes
+    H with soft cabasa 16ths, soft claps answering and soft kicks. (+13 ghost notes to fill memory)
+
+37  H Electro Rap · fill
+    32 steps · 98 bytes
+    H, its last beat a fill: a 64th snare roll (ratchet x4) into a loud snare. (+20 ghost notes to fill memory)
+
+38  H Electro Rap · chorus
+    32 steps · 102 bytes
+    H for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+18 ghost notes to fill memory)
+
+39  H Electro Rap · breakdown
+    32 steps · 28 bytes
+    H as a breakdown: kick and claps alone — for the MC to call out. (+4 ghost notes to fill memory)
+
+40  I Clap Trade
+    32 steps · 84 bytes
+    Claps trade with the snare: snare on 2, claps on 4 and the "and" of 4; kick on 1, the "and" of 1 and 3. (+24 ghost notes to fill memory)
+
+41  I Clap Trade · ghosts
+    32 steps · 92 bytes
+    I with soft cabasa 16ths, soft claps answering and soft kicks. (+26 ghost notes to fill memory)
+
+42  I Clap Trade · fill
+    32 steps · 93 bytes
+    I, its last beat a fill: kick in 16th triplets on the beat, a clap on the "and". (+32 ghost notes to fill memory)
+
+43  I Clap Trade · chorus
+    32 steps · 98 bytes
+    I for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+32 ghost notes to fill memory)
+
+44  I Clap Trade · breakdown
+    32 steps · 32 bytes
+    I as a breakdown: kick and claps alone — for the MC to call out. (+4 ghost notes to fill memory)
+
+45  J Party Rap
+    32 steps · 104 bytes
+    The party groove: four kicks, snare + clap 2/4, cowbell on the "and"s, tambourine 16ths. (+32 ghost notes to fill memory)
+
+46  J Party Rap · ghosts
+    32 steps · 104 bytes
+    J with soft cabasa 16ths, soft claps answering and soft kicks. (+29 ghost notes to fill memory)
+
+47  J Party Rap · fill
+    32 steps · 98 bytes
+    J, its last beat a fill: an open hat on the beat and a kick on the "a". (+30 ghost notes to fill memory)
+
+48  J Party Rap · chorus
+    32 steps · 116 bytes
+    J for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+34 ghost notes to fill memory)
+
+49  J Party Rap · breakdown
+    32 steps · 28 bytes
+    J as a breakdown: kick and claps alone — for the MC to call out. (+4 ghost notes to fill memory)
+
+50  K Kick Answer
+    32 steps · 78 bytes
+    The kick answers the claps: claps on 2 and 4, kick pairs on the "and"–"a" of 2 and 4, a snare only on bar 2. (+18 ghost notes to fill memory)
+
+51  K Kick Answer · ghosts
+    32 steps · 86 bytes
+    K with soft cabasa 16ths, soft claps answering and soft kicks. (+21 ghost notes to fill memory)
+
+52  K Kick Answer · fill
+    32 steps · 90 bytes
+    K, its last beat a fill: three claps answering on the "e", "and" and "a". (+29 ghost notes to fill memory)
+
+53  K Kick Answer · chorus
+    32 steps · 98 bytes
+    K for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+28 ghost notes to fill memory)
+
+54  K Kick Answer · breakdown
+    32 steps · 36 bytes
+    K as a breakdown: kick and claps alone — for the MC to call out. (+4 ghost notes to fill memory)
+
+55  L Conga Rap
+    32 steps · 91 bytes
+    Congas over the beat (high on the off-beat 8ths, low on the "a"s), kick 1 and the "and" of 3, snare 2/4. (+30 ghost notes to fill memory)
+
+56  L Conga Rap · ghosts
+    32 steps · 95 bytes
+    L with soft cabasa 16ths, soft claps answering and soft kicks. (+31 ghost notes to fill memory)
+
+57  L Conga Rap · fill
+    32 steps · 93 bytes
+    L, its last beat a fill: cowbell on the "e" and the "a". (+34 ghost notes to fill memory)
+
+58  L Conga Rap · chorus
+    32 steps · 108 bytes
+    L for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+36 ghost notes to fill memory)
+
+59  L Conga Rap · breakdown
+    32 steps · 16 bytes
+    L as a breakdown: kick and claps alone — for the MC to call out.
+
+60  M Beat Box
+    32 steps · 82 bytes
+    Like a beat box: kick 1, "e" of 2, "and" of 3; snare on 2 and the "a" of 4; a soft clap on the "and" of 4. (+20 ghost notes to fill memory)
+
+61  M Beat Box · ghosts
+    32 steps · 88 bytes
+    M with soft cabasa 16ths, soft claps answering and soft kicks. (+21 ghost notes to fill memory)
+
+62  M Beat Box · fill
+    32 steps · 87 bytes
+    M, its last beat a fill: a conga roll high to low. (+27 ghost notes to fill memory)
+
+63  M Beat Box · chorus
+    32 steps · 100 bytes
+    M for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+30 ghost notes to fill memory)
+
+64  M Beat Box · breakdown
+    32 steps · 16 bytes
+    M as a breakdown: kick and claps alone — for the MC to call out.
+
+65  N Block Party
+    32 steps · 80 bytes
+    Kick 1 and 3 with an extra on the "a" of 3, snare + clap on 2 and 4, open hats on the off-beats. (+22 ghost notes to fill memory)
+
+66  N Block Party · ghosts
+    32 steps · 88 bytes
+    N with soft cabasa 16ths, soft claps answering and soft kicks. (+25 ghost notes to fill memory)
+
+67  N Block Party · fill
+    32 steps · 85 bytes
+    N, its last beat a fill: rims on the "e" and "and", snare on the "a". (+28 ghost notes to fill memory)
+
+68  N Block Party · chorus
+    32 steps · 102 bytes
+    N for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+32 ghost notes to fill memory)
+
+69  N Block Party · breakdown
+    32 steps · 28 bytes
+    N as a breakdown: kick and claps alone — for the MC to call out. (+4 ghost notes to fill memory)
+
+70  O Message Beat
+    32 steps · 84 bytes
+    A slow, deliberate rap beat: kick 1 and the "and" of 2, snare on 3 only, claps on the "and" of 3 and the "a" of 4, 8th hats. (+24 ghost notes to fill memory)
+
+71  O Message Beat · ghosts
+    32 steps · 92 bytes
+    O with soft cabasa 16ths, soft claps answering and soft kicks. (+26 ghost notes to fill memory)
+
+72  O Message Beat · fill
+    32 steps · 92 bytes
+    O, its last beat a fill: toms high, high, low, low. (+32 ghost notes to fill memory)
+
+73  O Message Beat · chorus
+    32 steps · 110 bytes
+    O for the chorus: claps doubled on every backbeat and answering on the "and" of 4, plus a tambourine on the beats. (+34 ghost notes to fill memory)
+
+74  O Message Beat · breakdown
+    32 steps · 21 bytes
+    O as a breakdown: kick and claps alone — for the MC to call out.
+
+75  Fill · A snare roll
+    16 steps · 48 bytes
+    One bar of A (Rap Machine) turning into a 64th snare roll (ratchet x4) into a loud snare. (+15 ghost notes to fill memory)
+
+76  Fill · B kick triplets
+    16 steps · 43 bytes
+    One bar of B (Clap Call) turning into kick in 16th triplets on the beat, a clap on the "and". (+13 ghost notes to fill memory)
+
+77  Fill · C open hat
+    16 steps · 38 bytes
+    One bar of C (Boom Kick) turning into an open hat on the beat and a kick on the "a". (+9 ghost notes to fill memory)
+
+78  Fill · D clap answer
+    16 steps · 43 bytes
+    One bar of D (Cowbell Rap) turning into three claps answering on the "e", "and" and "a". (+16 ghost notes to fill memory)
+
+79  Fill · E cowbell
+    16 steps · 40 bytes
+    One bar of E (Breaker) turning into cowbell on the "e" and the "a". (+15 ghost notes to fill memory)
+
+80  Fill · F conga roll
+    16 steps · 42 bytes
+    One bar of F (Tom Call) turning into a conga roll high to low. (+14 ghost notes to fill memory)
+
+81  Fill · G rim + snare
+    16 steps · 40 bytes
+    One bar of G (Roll Snare) turning into rims on the "e" and "and", snare on the "a". (+13 ghost notes to fill memory)
+
+82  Fill · H tom run
+    16 steps · 41 bytes
+    One bar of H (Electro Rap) turning into toms high, high, low, low. (+8 ghost notes to fill memory)
+
+83  Fill · I stop
+    16 steps · 39 bytes
+    One bar of I (Clap Trade) turning into a stop with a clap on the "a". (+15 ghost notes to fill memory)
+
+84  Fill · J clap ratchet
+    16 steps · 47 bytes
+    One bar of J (Party Rap) turning into a 32nd clap ratchet on the "and". (+15 ghost notes to fill memory)
+
+85  Fill · K snare roll
+    16 steps · 46 bytes
+    One bar of K (Kick Answer) turning into a 64th snare roll (ratchet x4) into a loud snare. (+13 ghost notes to fill memory)
+
+86  Fill · L kick triplets
+    16 steps · 46 bytes
+    One bar of L (Conga Rap) turning into kick in 16th triplets on the beat, a clap on the "and". (+15 ghost notes to fill memory)
+
+87  Fill · M open hat
+    16 steps · 38 bytes
+    One bar of M (Beat Box) turning into an open hat on the beat and a kick on the "a". (+12 ghost notes to fill memory)
+
+88  Intro · kick + claps
+    32 steps · 20 bytes
+    The kick and claps alone for two bars.
+
+89  Intro · cowbell
+    32 steps · 38 bytes
+    Cowbell and hats count in; a snare roll on the last beat.
+
+90  Intro · beat box
+    32 steps · 30 bytes
+    Kick and snare in a beat-box rhythm, hats arriving in bar 2.
+
+91  Outro · stop
+    32 steps · 24 bytes
+    One bar of Rap Machine, then a kick + snare + clap on 1.
+
+92  Outro · claps out
+    32 steps · 18 bytes
+    Claps only, thinning out to a single clap.
+
+93  Ending · roll
+    32 steps · 39 bytes
+    A snare roll building over bar 1, then a crash-like clap stack on 1.
+
+94  Breakdown · congas
+    32 steps · 32 bytes
+    Congas and a soft kick.
+
+95  Breakdown · claps call
+    32 steps · 20 bytes
+    Claps calling and answering, no drums.
+
+96  Scratch break
+    32 steps · 66 bytes
+    Kick and snare with the rim in 32nds (ratchet) on every "and" of 4, like a cut. (+22 ghost notes to fill memory)
+
+97  Hand claps
+    32 steps · 80 bytes
+    Claps on every 8th with accents on 2 and 4, kick on 1 and 3. (+28 ghost notes to fill memory)
+
+98  Electro march
+    32 steps · 88 bytes
+    A marching snare in 16ths with accents, kick on the beats. (+16 ghost notes to fill memory)
+
+99  Battle beat
+    32 steps · 82 bytes
+    Busy battle beat: kick 1, "and" of 1, "a" of 2, "and" of 3; snare + clap 2/4; 16th hats; cowbell on the "a" of 4. (+12 ghost notes to fill memory)

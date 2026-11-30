@@ -1,0 +1,419 @@
+Reggaeton / Dembow — 100 patterns for the Luma-1
+================================================
+
+Reggaeton (written fresh): the dembow — kick on every beat, snare on the "a" of 1, the "and" of 2, the "a" of 3 and the "and" of 4 — and its variations: clap and rim dembows, half and shifted dembows, timbal answers, perreo, trapeton, moombahton and Dominican-style patterns.
+
+Tempo: 88–100 BPM. Kit: 50_reggaeton_kit.zip (synthesised: punchy kick, snappy snare, hi-hat loop, clap, shaker, tambourine, timbal (TOM slot), conga, cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL timbal (TOM slot) · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Dembow
+    32 steps · 40 bytes
+    The template: kick on every beat, snare on the "a" of 1, the "and" of 2, the "a" of 3 and the "and" of 4 (the dembow), hats on the 8ths.
+
+01  A Dembow · ghosts
+    32 steps · 90 bytes
+    A with soft snares on the dembow's gaps and soft rims. (+19 ghost notes to fill memory)
+
+02  A Dembow · fill
+    32 steps · 92 bytes
+    A, its last beat a fill: timbales high, high, low, low. (+25 ghost notes to fill memory)
+
+03  A Dembow · chorus
+    32 steps · 106 bytes
+    A for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+25 ghost notes to fill memory)
+
+04  A Dembow · breakdown
+    32 steps · 40 bytes
+    A as a breakdown: the dembow alone without the kick.
+
+05  B Dembow Clap
+    32 steps · 68 bytes
+    The dembow on snare + clap together, kick 4/4, 16th hats with an open one on the "and" of 4.
+
+06  B Dembow Clap · ghosts
+    32 steps · 98 bytes
+    B with soft snares on the dembow's gaps and soft rims. (+12 ghost notes to fill memory)
+
+07  B Dembow Clap · fill
+    32 steps · 101 bytes
+    B, its last beat a fill: congas high, low, high, low. (+17 ghost notes to fill memory)
+
+08  B Dembow Clap · chorus
+    32 steps · 108 bytes
+    B for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+16 ghost notes to fill memory)
+
+09  B Dembow Clap · breakdown
+    32 steps · 68 bytes
+    B as a breakdown: the dembow alone without the kick.
+
+10  C Perreo
+    32 steps · 40 bytes
+    Perreo: kick 4/4, the dembow on a rim, a clap on 2 and 4, a timbal (TOM slot) low on the "a" of 4.
+
+11  C Perreo · ghosts
+    32 steps · 78 bytes
+    C with soft snares on the dembow's gaps and soft rims. (+14 ghost notes to fill memory)
+
+12  C Perreo · fill
+    32 steps · 76 bytes
+    C, its last beat a fill: cowbell on the "e" and "a". (+21 ghost notes to fill memory)
+
+13  C Perreo · chorus
+    32 steps · 90 bytes
+    C for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+20 ghost notes to fill memory)
+
+14  C Perreo · breakdown
+    32 steps · 26 bytes
+    C as a breakdown: the dembow alone without the kick.
+
+15  D Timbal Dembow
+    32 steps · 48 bytes
+    Timbales answer the dembow (high on the "e" of 2, low on the "e" of 4), kick 4/4, dembow snare, hats 8ths.
+
+16  D Timbal Dembow · ghosts
+    32 steps · 96 bytes
+    D with soft snares on the dembow's gaps and soft rims. (+20 ghost notes to fill memory)
+
+17  D Timbal Dembow · fill
+    32 steps · 93 bytes
+    D, its last beat a fill: an open hat on the "and". (+26 ghost notes to fill memory)
+
+18  D Timbal Dembow · chorus
+    32 steps · 112 bytes
+    D for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+26 ghost notes to fill memory)
+
+19  D Timbal Dembow · breakdown
+    32 steps · 40 bytes
+    D as a breakdown: the dembow alone without the kick.
+
+20  E Old School
+    32 steps · 72 bytes
+    Early-2000s style: kick 4/4, dembow snare, a cowbell on the off-beats, tambourine 16ths.
+
+21  E Old School · ghosts
+    32 steps · 112 bytes
+    E with soft snares on the dembow's gaps and soft rims. (+20 ghost notes to fill memory)
+
+22  E Old School · fill
+    32 steps · 107 bytes
+    E, its last beat a fill: a stop: just the kick. (+26 ghost notes to fill memory)
+
+23  E Old School · chorus
+    32 steps · 120 bytes
+    E for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+26 ghost notes to fill memory)
+
+24  E Old School · breakdown
+    32 steps · 18 bytes
+    E as a breakdown: the dembow alone without the kick.
+
+25  F Dembow Roll
+    32 steps · 46 bytes
+    The dembow with a snare roll in 32nds on the "and" of 4 of bar 2, kick 4/4, hats 8ths.
+
+26  F Dembow Roll · ghosts
+    32 steps · 96 bytes
+    F with soft snares on the dembow's gaps and soft rims. (+19 ghost notes to fill memory)
+
+27  F Dembow Roll · fill
+    32 steps · 108 bytes
+    F, its last beat a fill: hats in triplets on every 16th. (+24 ghost notes to fill memory)
+
+28  F Dembow Roll · chorus
+    32 steps · 112 bytes
+    F for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+25 ghost notes to fill memory)
+
+29  F Dembow Roll · breakdown
+    32 steps · 46 bytes
+    F as a breakdown: the dembow alone without the kick.
+
+30  G Half Dembow
+    32 steps · 32 bytes
+    Half the dembow: snare only on the "and" of 2 and the "and" of 4, kick 4/4, rim on the "a"s.
+
+31  G Half Dembow · ghosts
+    32 steps · 80 bytes
+    G with soft snares on the dembow's gaps and soft rims. (+18 ghost notes to fill memory)
+
+32  G Half Dembow · fill
+    32 steps · 80 bytes
+    G, its last beat a fill: rims in triplets on the "and". (+23 ghost notes to fill memory)
+
+33  G Half Dembow · chorus
+    32 steps · 96 bytes
+    G for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+24 ghost notes to fill memory)
+
+34  G Half Dembow · breakdown
+    32 steps · 18 bytes
+    G as a breakdown: the dembow alone without the kick.
+
+35  H Trapeton
+    32 steps · 88 bytes
+    Reggaeton meets trap: kick 4/4, dembow clap, hats in 16ths with triplet rolls on the "a" of 2 and 4.
+
+36  H Trapeton · ghosts
+    32 steps · 116 bytes
+    H with soft snares on the dembow's gaps and soft rims. (+10 ghost notes to fill memory)
+
+37  H Trapeton · fill
+    32 steps · 119 bytes
+    H, its last beat a fill: a 32nd snare roll. (+14 ghost notes to fill memory)
+
+38  H Trapeton · chorus
+    32 steps · 124 bytes
+    H for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+14 ghost notes to fill memory)
+
+39  H Trapeton · breakdown
+    32 steps · 88 bytes
+    H as a breakdown: the dembow alone without the kick.
+
+40  I Conga Dembow
+    32 steps · 72 bytes
+    Congas in the dembow (high on the "a"s, low on the "and"s), kick 4/4, snare on 2 and 4 soft, shaker.
+
+41  I Conga Dembow · ghosts
+    32 steps · 100 bytes
+    I with soft snares on the dembow's gaps and soft rims. (+10 ghost notes to fill memory)
+
+42  I Conga Dembow · fill
+    32 steps · 98 bytes
+    I, its last beat a fill: claps on the "and" and "a". (+16 ghost notes to fill memory)
+
+43  I Conga Dembow · chorus
+    32 steps · 108 bytes
+    I for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+14 ghost notes to fill memory)
+
+44  I Conga Dembow · breakdown
+    32 steps · 26 bytes
+    I as a breakdown: the dembow alone without the kick.
+
+45  J Romantic
+    32 steps · 66 bytes
+    Softer, for a romantic song: kick 4/4 soft, rim dembow, shaker 16ths, a clap on 4.
+
+46  J Romantic · ghosts
+    32 steps · 82 bytes
+    J with soft snares on the dembow's gaps and soft rims. (+5 ghost notes to fill memory)
+
+47  J Romantic · fill
+    32 steps · 81 bytes
+    J, its last beat a fill: kicks on the beat and the "a". (+10 ghost notes to fill memory)
+
+48  J Romantic · chorus
+    32 steps · 96 bytes
+    J for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+8 ghost notes to fill memory)
+
+49  J Romantic · breakdown
+    32 steps · 22 bytes
+    J as a breakdown: the dembow alone without the kick.
+
+50  K Dembow Shift
+    32 steps · 40 bytes
+    The dembow shifted a 16th later in bar 2 (on the beats' "and"s and "a"s become "e"s), kick 4/4, hats 8ths.
+
+51  K Dembow Shift · ghosts
+    32 steps · 92 bytes
+    K with soft snares on the dembow's gaps and soft rims. (+20 ghost notes to fill memory)
+
+52  K Dembow Shift · fill
+    32 steps · 94 bytes
+    K, its last beat a fill: timbales high, high, low, low. (+27 ghost notes to fill memory)
+
+53  K Dembow Shift · chorus
+    32 steps · 108 bytes
+    K for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+26 ghost notes to fill memory)
+
+54  K Dembow Shift · breakdown
+    32 steps · 40 bytes
+    K as a breakdown: the dembow alone without the kick.
+
+55  L Kick Dembow
+    32 steps · 48 bytes
+    Extra kicks on the "a" of 2 and 4, dembow snare, open hats on the off-beats.
+
+56  L Kick Dembow · ghosts
+    32 steps · 92 bytes
+    L with soft snares on the dembow's gaps and soft rims. (+16 ghost notes to fill memory)
+
+57  L Kick Dembow · fill
+    32 steps · 94 bytes
+    L, its last beat a fill: congas high, low, high, low. (+23 ghost notes to fill memory)
+
+58  L Kick Dembow · chorus
+    32 steps · 108 bytes
+    L for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+22 ghost notes to fill memory)
+
+59  L Kick Dembow · breakdown
+    32 steps · 26 bytes
+    L as a breakdown: the dembow alone without the kick.
+
+60  M Cowbell Dembow
+    32 steps · 52 bytes
+    Cowbell 16ths with accents on the dembow, kick 4/4, clap on the dembow.
+
+61  M Cowbell Dembow · ghosts
+    32 steps · 104 bytes
+    M with soft snares on the dembow's gaps and soft rims. (+24 ghost notes to fill memory)
+
+62  M Cowbell Dembow · fill
+    32 steps · 100 bytes
+    M, its last beat a fill: cowbell on the "e" and "a". (+29 ghost notes to fill memory)
+
+63  M Cowbell Dembow · chorus
+    32 steps · 107 bytes
+    M for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+29 ghost notes to fill memory)
+
+64  M Cowbell Dembow · breakdown
+    32 steps · 18 bytes
+    M as a breakdown: the dembow alone without the kick.
+
+65  N Neoperreo
+    32 steps · 28 bytes
+    Darker and minimal: kick 4/4, snare on the "and" of 2 and the "a" of 3 only, a timbal low on the "and" of 4, no hats.
+
+66  N Neoperreo · ghosts
+    32 steps · 82 bytes
+    N with soft snares on the dembow's gaps and soft rims. (+21 ghost notes to fill memory)
+
+67  N Neoperreo · fill
+    32 steps · 80 bytes
+    N, its last beat a fill: an open hat on the "and". (+27 ghost notes to fill memory)
+
+68  N Neoperreo · chorus
+    32 steps · 97 bytes
+    N for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+27 ghost notes to fill memory)
+
+69  N Neoperreo · breakdown
+    32 steps · 16 bytes
+    N as a breakdown: the dembow alone without the kick.
+
+70  O Club Dembow
+    32 steps · 82 bytes
+    Everything: kick 4/4, dembow snare + clap, 16th hats, tambourine, timbal fills on the "a" of 4 in bar 2.
+
+71  O Club Dembow · ghosts
+    32 steps · 108 bytes
+    O with soft snares on the dembow's gaps and soft rims. (+9 ghost notes to fill memory)
+
+72  O Club Dembow · fill
+    32 steps · 102 bytes
+    O, its last beat a fill: a stop: just the kick. (+15 ghost notes to fill memory)
+
+73  O Club Dembow · chorus
+    32 steps · 108 bytes
+    O for the chorus: a clap on the dembow, a tambourine on the beats and an open hat on the last "and". (+13 ghost notes to fill memory)
+
+74  O Club Dembow · breakdown
+    32 steps · 72 bytes
+    O as a breakdown: the dembow alone without the kick.
+
+75  Fill · A snare 32nds
+    16 steps · 56 bytes
+    One bar of A (Dembow) turning into a 32nd snare roll. (+12 ghost notes to fill memory)
+
+76  Fill · B clap pair
+    16 steps · 50 bytes
+    One bar of B (Dembow Clap) turning into claps on the "and" and "a". (+10 ghost notes to fill memory)
+
+77  Fill · C kick double
+    16 steps · 37 bytes
+    One bar of C (Perreo) turning into kicks on the beat and the "a". (+10 ghost notes to fill memory)
+
+78  Fill · D timbal run
+    16 steps · 51 bytes
+    One bar of D (Timbal Dembow) turning into timbales high, high, low, low. (+14 ghost notes to fill memory)
+
+79  Fill · E conga roll
+    16 steps · 57 bytes
+    One bar of E (Old School) turning into congas high, low, high, low. (+14 ghost notes to fill memory)
+
+80  Fill · F cowbell
+    16 steps · 46 bytes
+    One bar of F (Dembow Roll) turning into cowbell on the "e" and "a". (+14 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 38 bytes
+    One bar of G (Half Dembow) turning into an open hat on the "and". (+12 ghost notes to fill memory)
+
+82  Fill · H stop
+    16 steps · 53 bytes
+    One bar of H (Trapeton) turning into a stop: just the kick. (+10 ghost notes to fill memory)
+
+83  Fill · I hat triplets
+    16 steps · 67 bytes
+    One bar of I (Conga Dembow) turning into hats in triplets on every 16th. (+8 ghost notes to fill memory)
+
+84  Fill · J rim triplets
+    16 steps · 42 bytes
+    One bar of J (Romantic) turning into rims in triplets on the "and". (+6 ghost notes to fill memory)
+
+85  Fill · K snare 32nds
+    16 steps · 56 bytes
+    One bar of K (Dembow Shift) turning into a 32nd snare roll. (+12 ghost notes to fill memory)
+
+86  Fill · L clap pair
+    16 steps · 47 bytes
+    One bar of L (Kick Dembow) turning into claps on the "and" and "a". (+13 ghost notes to fill memory)
+
+87  Fill · M kick double
+    16 steps · 52 bytes
+    One bar of M (Cowbell Dembow) turning into kicks on the beat and the "a". (+15 ghost notes to fill memory)
+
+88  Intro · dembow
+    32 steps · 18 bytes
+    The dembow snare alone.
+
+89  Intro · kick
+    32 steps · 32 bytes
+    Kick 4/4 and hats.
+
+90  Intro · timbales
+    32 steps · 22 bytes
+    A timbal call into the groove.
+
+91  Outro · dembow
+    32 steps · 26 bytes
+    One bar of Dembow, then a kick + snare on 1.
+
+92  Outro · kick out
+    32 steps · 24 bytes
+    Kick and dembow, the dembow leaving in bar 2.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + clap on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 72 bytes
+    Congas in the dembow and shaker.
+
+95  Breakdown · rim
+    32 steps · 40 bytes
+    Rim dembow and hats.
+
+96  Build
+    32 steps · 102 bytes
+    Snare building from the dembow to 16ths to 32nds over kick 4/4. (+19 ghost notes to fill memory)
+
+97  Drop
+    32 steps · 37 bytes
+    A beat of silence, then the full dembow.
+
+98  Moombahton
+    32 steps · 94 bytes
+    Moombahton-style: kick 4/4, dembow snare, 16th shaker, toms on the "a"s, a little slower (108). (+13 ghost notes to fill memory)
+
+99  Dembow dominicano
+    32 steps · 94 bytes
+    Dominican dembow feel: kick 4/4, snare dembow with extra 16ths on the "e" of 3, clap on 2 and 4, hats 16ths. (+13 ghost notes to fill memory)

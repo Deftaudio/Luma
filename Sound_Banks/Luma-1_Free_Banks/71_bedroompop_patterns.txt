@@ -1,0 +1,419 @@
+Indie Bedroom Pop — 100 patterns for the Luma-1
+===============================================
+
+Indie bedroom pop (written fresh): lo-fi, slightly sloppy machine grooves — a cheap drum machine with hits a tick or two late or early, a light 54% swing on the shakers, tambourine jangle, rims and claps, toy-box presets and tape-slowing endings, all through a lo-fi, detuned kit.
+
+Tempo: 80–120 BPM. Kit: 71_bedroompop_kit.zip (synthesised, lo-fi: soft kick, papery snare, dull hi-hat loop, snap-clap, shaker, tambourine, toy toms, soft congas, toy cowbell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Bedroom
+    32 steps · 40 bytes
+    The template: a cheap machine played a little sloppy — kick on 1 and 3, snare on 2 and 4 a tick or two late, 8th hats drifting early and late.
+
+01  A Bedroom · ghosts
+    32 steps · 86 bytes
+    A with soft, slightly late snares, rims and shaker taps. (+17 ghost notes to fill memory)
+
+02  A Bedroom · fill
+    32 steps · 86 bytes
+    A, its last beat a fill: snares on the "e", "and" and "a", each later. (+23 ghost notes to fill memory)
+
+03  A Bedroom · chorus
+    32 steps · 108 bytes
+    A for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+23 ghost notes to fill memory)
+
+04  A Bedroom · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: the hats and the percussion only.
+
+05  B Lo-Fi Pop
+    32 steps · 68 bytes · shuffle CB 16:54%
+    Kick on 1 and the "and" of 2, a clap on 2 and 4, shaker 16ths swung lightly, a tambourine on 4.
+
+06  B Lo-Fi Pop · ghosts
+    32 steps · 94 bytes · shuffle CB 16:54%
+    B with soft, slightly late snares, rims and shaker taps. (+7 ghost notes to fill memory)
+
+07  B Lo-Fi Pop · fill
+    32 steps · 91 bytes · shuffle CB 16:54%
+    B, its last beat a fill: claps on the "and" and "a". (+14 ghost notes to fill memory)
+
+08  B Lo-Fi Pop · chorus
+    32 steps · 110 bytes · shuffle CB 16:54%
+    B for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+14 ghost notes to fill memory)
+
+09  B Lo-Fi Pop · breakdown
+    32 steps · 66 bytes · shuffle CB 16:54%
+    B as a breakdown: the hats and the percussion only.
+
+10  C Cassette
+    32 steps · 32 bytes
+    Rims instead of the snare, a soft kick on 1 and the "a" of 2, hats on the off-beats, all slightly off the grid.
+
+11  C Cassette · ghosts
+    32 steps · 80 bytes
+    C with soft, slightly late snares, rims and shaker taps. (+18 ghost notes to fill memory)
+
+12  C Cassette · fill
+    32 steps · 79 bytes
+    C, its last beat a fill: a cowbell on the "e" and "a". (+24 ghost notes to fill memory)
+
+13  C Cassette · chorus
+    32 steps · 102 bytes
+    C for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+24 ghost notes to fill memory)
+
+14  C Cassette · breakdown
+    32 steps · 26 bytes
+    C as a breakdown: the hats and the percussion only.
+
+15  D Jangle
+    32 steps · 42 bytes
+    Jangly: tambourine on every 8th, kick on 1 and 3, snare on 2 and 4, a soft open hat on the "and" of 4.
+
+16  D Jangle · ghosts
+    32 steps · 90 bytes
+    D with soft, slightly late snares, rims and shaker taps. (+18 ghost notes to fill memory)
+
+17  D Jangle · fill
+    32 steps · 91 bytes
+    D, its last beat a fill: soft congas high, low, high, low. (+24 ghost notes to fill memory)
+
+18  D Jangle · chorus
+    32 steps · 98 bytes
+    D for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+24 ghost notes to fill memory)
+
+19  D Jangle · breakdown
+    32 steps · 34 bytes
+    D as a breakdown: the hats and the percussion only.
+
+20  E Toy Box
+    32 steps · 24 bytes
+    A toy drum machine: kick on every beat, snare on 4, a cowbell on the "and" of 2 and the "a" of 4.
+
+21  E Toy Box · ghosts
+    32 steps · 71 bytes
+    E with soft, slightly late snares, rims and shaker taps. (+18 ghost notes to fill memory)
+
+22  E Toy Box · fill
+    32 steps · 71 bytes
+    E, its last beat a fill: a stop: just the shaker. (+22 ghost notes to fill memory)
+
+23  E Toy Box · chorus
+    32 steps · 91 bytes
+    E for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+24 ghost notes to fill memory)
+
+24  E Toy Box · breakdown
+    32 steps · 12 bytes
+    E as a breakdown: the hats and the percussion only.
+
+25  F Sleepy
+    32 steps · 68 bytes · shuffle CB 16:54%
+    Sleepy: kick on 1, snare on 3 late, soft hats in 8ths, a shaker on the off-beats.
+
+26  F Sleepy · ghosts
+    32 steps · 96 bytes · shuffle CB 16:54%
+    F with soft, slightly late snares, rims and shaker taps. (+8 ghost notes to fill memory)
+
+27  F Sleepy · fill
+    32 steps · 111 bytes · shuffle CB 16:54%
+    F, its last beat a fill: a tambourine shake on the beat. (+14 ghost notes to fill memory)
+
+28  F Sleepy · chorus
+    32 steps · 112 bytes · shuffle CB 16:54%
+    F for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+14 ghost notes to fill memory)
+
+29  F Sleepy · breakdown
+    32 steps · 64 bytes · shuffle CB 16:54%
+    F as a breakdown: the hats and the percussion only.
+
+30  G Indie Dance
+    32 steps · 40 bytes
+    Indie dance: kick on every beat, clap on 2 and 4, open hats on the "and"s, a little loose.
+
+31  G Indie Dance · ghosts
+    32 steps · 88 bytes
+    G with soft, slightly late snares, rims and shaker taps. (+18 ghost notes to fill memory)
+
+32  G Indie Dance · fill
+    32 steps · 88 bytes
+    G, its last beat a fill: rims on the "e", "and" and "a". (+24 ghost notes to fill memory)
+
+33  G Indie Dance · chorus
+    32 steps · 104 bytes
+    G for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+24 ghost notes to fill memory)
+
+34  G Indie Dance · breakdown
+    32 steps · 18 bytes
+    G as a breakdown: the hats and the percussion only.
+
+35  H Garage Band
+    32 steps · 42 bytes
+    Like a demo: kick 1, the "and" of 2 and 3, snare 2/4, 8th hats, a tom on the last "a" — the snare a tick late.
+
+36  H Garage Band · ghosts
+    32 steps · 90 bytes
+    H with soft, slightly late snares, rims and shaker taps. (+18 ghost notes to fill memory)
+
+37  H Garage Band · fill
+    32 steps · 84 bytes
+    H, its last beat a fill: toms high then low. (+24 ghost notes to fill memory)
+
+38  H Garage Band · chorus
+    32 steps · 106 bytes
+    H for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+24 ghost notes to fill memory)
+
+39  H Garage Band · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: the hats and the percussion only.
+
+40  I Bossa Bedroom
+    32 steps · 74 bytes · shuffle CB 16:54%
+    The cheap box's bossa preset, sloppy: rim on the bossa clave, soft kick on 1 and 3, shaker.
+
+41  I Bossa Bedroom · ghosts
+    32 steps · 102 bytes · shuffle CB 16:54%
+    I with soft, slightly late snares, rims and shaker taps. (+8 ghost notes to fill memory)
+
+42  I Bossa Bedroom · fill
+    32 steps · 96 bytes · shuffle CB 16:54%
+    I, its last beat a fill: an open hat on the "and". (+14 ghost notes to fill memory)
+
+43  I Bossa Bedroom · chorus
+    32 steps · 117 bytes · shuffle CB 16:54%
+    I for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+14 ghost notes to fill memory)
+
+44  I Bossa Bedroom · breakdown
+    32 steps · 74 bytes · shuffle CB 16:54%
+    I as a breakdown: the hats and the percussion only.
+
+45  J Snap Pop
+    32 steps · 68 bytes
+    Finger-snap-like claps on 2 and 4, kick on 1 and the "a" of 3, soft 16th hats.
+
+46  J Snap Pop · ghosts
+    32 steps · 96 bytes
+    J with soft, slightly late snares, rims and shaker taps. (+10 ghost notes to fill memory)
+
+47  J Snap Pop · fill
+    32 steps · 95 bytes
+    J, its last beat a fill: kicks on the "and" and "a", the last late. (+16 ghost notes to fill memory)
+
+48  J Snap Pop · chorus
+    32 steps · 106 bytes
+    J for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+13 ghost notes to fill memory)
+
+49  J Snap Pop · breakdown
+    32 steps · 64 bytes
+    J as a breakdown: the hats and the percussion only.
+
+50  K Wobbly
+    32 steps · 48 bytes
+    Everything wobbles: kick late on 3, snare early on 2 and late on 4, hats drifting.
+
+51  K Wobbly · ghosts
+    32 steps · 94 bytes
+    K with soft, slightly late snares, rims and shaker taps. (+17 ghost notes to fill memory)
+
+52  K Wobbly · fill
+    32 steps · 94 bytes
+    K, its last beat a fill: snares on the "e", "and" and "a", each later. (+23 ghost notes to fill memory)
+
+53  K Wobbly · chorus
+    32 steps · 118 bytes
+    K for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+23 ghost notes to fill memory)
+
+54  K Wobbly · breakdown
+    32 steps · 34 bytes
+    K as a breakdown: the hats and the percussion only.
+
+55  L Conga Pop
+    32 steps · 36 bytes
+    Soft congas on the "e"s and the "a" of 4, kick on 1 and 3, rim on 2 and 4.
+
+56  L Conga Pop · ghosts
+    32 steps · 77 bytes
+    L with soft, slightly late snares, rims and shaker taps. (+18 ghost notes to fill memory)
+
+57  L Conga Pop · fill
+    32 steps · 75 bytes
+    L, its last beat a fill: claps on the "and" and "a". (+23 ghost notes to fill memory)
+
+58  L Conga Pop · chorus
+    32 steps · 99 bytes
+    L for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+23 ghost notes to fill memory)
+
+59  L Conga Pop · breakdown
+    32 steps · 30 bytes
+    L as a breakdown: the hats and the percussion only.
+
+60  M Half-Time Bedroom
+    32 steps · 70 bytes · shuffle CB 16:54%
+    Half-time: kick on 1 and the "a" of 2, snare on 3, shaker 16ths, a tambourine on the "and" of 4.
+
+61  M Half-Time Bedroom · ghosts
+    32 steps · 96 bytes · shuffle CB 16:54%
+    M with soft, slightly late snares, rims and shaker taps. (+7 ghost notes to fill memory)
+
+62  M Half-Time Bedroom · fill
+    32 steps · 91 bytes · shuffle CB 16:54%
+    M, its last beat a fill: a cowbell on the "e" and "a". (+13 ghost notes to fill memory)
+
+63  M Half-Time Bedroom · chorus
+    32 steps · 110 bytes · shuffle CB 16:54%
+    M for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+13 ghost notes to fill memory)
+
+64  M Half-Time Bedroom · breakdown
+    32 steps · 66 bytes · shuffle CB 16:54%
+    M as a breakdown: the hats and the percussion only.
+
+65  N Preset Rock
+    32 steps · 34 bytes
+    The box's rock preset: kick 1 and 3, snare 2/4, 8th hats — stiff, then a sloppy snare fill on beat 4 of bar 2.
+
+66  N Preset Rock · ghosts
+    32 steps · 78 bytes
+    N with soft, slightly late snares, rims and shaker taps. (+16 ghost notes to fill memory)
+
+67  N Preset Rock · fill
+    32 steps · 80 bytes
+    N, its last beat a fill: soft congas high, low, high, low. (+23 ghost notes to fill memory)
+
+68  N Preset Rock · chorus
+    32 steps · 95 bytes
+    N for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+22 ghost notes to fill memory)
+
+69  N Preset Rock · breakdown
+    32 steps · 30 bytes
+    N as a breakdown: the hats and the percussion only.
+
+70  O Whole Room
+    32 steps · 98 bytes · shuffle CB 16:54%
+    Everything: kick, snare + clap 2/4 loose, 8th hats, tambourine, shaker, a cowbell on the last "and".
+
+71  O Whole Room · ghosts
+    32 steps · 124 bytes · shuffle CB 16:54%
+    O with soft, slightly late snares, rims and shaker taps. (+7 ghost notes to fill memory)
+
+72  O Whole Room · fill
+    32 steps · 118 bytes · shuffle CB 16:54%
+    O, its last beat a fill: a stop: just the shaker. (+13 ghost notes to fill memory)
+
+73  O Whole Room · chorus
+    32 steps · 124 bytes · shuffle CB 16:54%
+    O for the chorus: a tambourine on the off-beats, a clap on 2 and 4 a little late and a cowbell on the last "and". (+13 ghost notes to fill memory)
+
+74  O Whole Room · breakdown
+    32 steps · 80 bytes · shuffle CB 16:54%
+    O as a breakdown: the hats and the percussion only.
+
+75  Fill · A tom drop
+    16 steps · 54 bytes
+    One bar of A (Bedroom) turning into toms high then low. (+19 ghost notes to fill memory)
+
+76  Fill · B open hat
+    16 steps · 51 bytes · shuffle CB 16:54%
+    One bar of B (Lo-Fi Pop) turning into an open hat on the "and". (+12 ghost notes to fill memory)
+
+77  Fill · C kick pickup
+    16 steps · 50 bytes
+    One bar of C (Cassette) turning into kicks on the "and" and "a", the last late. (+17 ghost notes to fill memory)
+
+78  Fill · D sloppy snares
+    16 steps · 57 bytes
+    One bar of D (Jangle) turning into snares on the "e", "and" and "a", each later. (+18 ghost notes to fill memory)
+
+79  Fill · E clap pair
+    16 steps · 39 bytes
+    One bar of E (Toy Box) turning into claps on the "and" and "a". (+13 ghost notes to fill memory)
+
+80  Fill · F cowbell
+    16 steps · 56 bytes · shuffle CB 16:54%
+    One bar of F (Sleepy) turning into a cowbell on the "e" and "a". (+13 ghost notes to fill memory)
+
+81  Fill · G conga roll
+    16 steps · 58 bytes
+    One bar of G (Indie Dance) turning into soft congas high, low, high, low. (+19 ghost notes to fill memory)
+
+82  Fill · H stop
+    16 steps · 54 bytes
+    One bar of H (Garage Band) turning into a stop: just the shaker. (+16 ghost notes to fill memory)
+
+83  Fill · I tamb shake
+    16 steps · 73 bytes · shuffle CB 16:54%
+    One bar of I (Bossa Bedroom) turning into a tambourine shake on the beat. (+11 ghost notes to fill memory)
+
+84  Fill · J rim run
+    16 steps · 51 bytes
+    One bar of J (Snap Pop) turning into rims on the "e", "and" and "a". (+10 ghost notes to fill memory)
+
+85  Fill · K tom drop
+    16 steps · 58 bytes
+    One bar of K (Wobbly) turning into toms high then low. (+19 ghost notes to fill memory)
+
+86  Fill · L open hat
+    16 steps · 49 bytes
+    One bar of L (Conga Pop) turning into an open hat on the "and". (+19 ghost notes to fill memory)
+
+87  Fill · M kick pickup
+    16 steps · 52 bytes · shuffle CB 16:54%
+    One bar of M (Half-Time Bedroom) turning into kicks on the "and" and "a", the last late. (+11 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 32 bytes
+    Sloppy 8th hats alone.
+
+89  Intro · shaker
+    32 steps · 64 bytes · shuffle CB 16:54%
+    Shaker 16ths and a soft kick.
+
+90  Intro · preset
+    32 steps · 16 bytes
+    The box's count-in: four cowbells, then the beat.
+
+91  Outro · bedroom
+    32 steps · 26 bytes
+    One bar of Bedroom, then a soft kick.
+
+92  Outro · tape stop
+    32 steps · 16 bytes
+    Hits falling later and later, like the tape slowing.
+
+93  Ending · stop
+    32 steps · 12 bytes
+    Kick + snare on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 84 bytes · shuffle CB 16:54%
+    Soft congas and shaker.
+
+95  Breakdown · tambourine
+    32 steps · 32 bytes
+    Tambourine 8ths alone.
+
+96  Bedroom build
+    32 steps · 82 bytes
+    Snare 8ths then 16ths, a bit sloppy, over a kick on every beat. (+17 ghost notes to fill memory)
+
+97  Lullaby
+    32 steps · 48 bytes
+    Very soft: kick on 1, rim on 3, a cowbell-bell on the "and" of 4. (+14 ghost notes to fill memory)
+
+98  Dance break
+    32 steps · 94 bytes · shuffle CB 16:54%
+    Kick on every beat, clap on 2 and 4, shaker 16ths, open hats. (+13 ghost notes to fill memory)
+
+99  Overdub
+    32 steps · 98 bytes
+    Two takes at once: the snare on 2 and 4 and again a few ticks later, hats doubled the same way. (+13 ghost notes to fill memory)

@@ -1,0 +1,419 @@
+Garage House / NY Garage — 100 patterns for the Luma-1
+======================================================
+
+Shuffled hats (62–66%) and organ-friendly grooves, after late-80s / early-90s New York garage (written fresh): snare and clap together on 2 and 4, gospel claps, shuffled tambourine and shaker, skipping kicks, and gaps left for organ stabs and vocals.
+
+Tempo: 118–126 BPM. Kit: 33_garage_kit.zip (synthesised: warm kick, snare, shuffling hi-hat loop, clap, shaker, tambourine, toms, congas, cowbell, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Garage
+    32 steps · 72 bytes · shuffle HH 16:62%
+    The template: kick 4/4, snare + clap on 2 and 4, shuffled 16th hats (62%), open hat on the off-beats, tambourine on the beats — room for an organ riff.
+
+01  A Garage · ghosts
+    32 steps · 96 bytes · shuffle HH 16:62%
+    A with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+02  A Garage · fill
+    32 steps · 81 bytes · shuffle HH 16:62%
+    A, its last beat a fill: a shuffled snare drag into a loud snare. (+6 ghost notes to fill memory)
+
+03  A Garage · chorus
+    32 steps · 102 bytes · shuffle HH 16:62%, TB 16:62%
+    A for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+04  A Garage · breakdown
+    32 steps · 72 bytes · shuffle HH 16:62%
+    A as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+05  B Organ Bounce
+    32 steps · 68 bytes · shuffle CB 16:62%, BD 16:62%
+    Bouncing kick (4/4 plus the "a" of 2 and 4), clap 2/4, shuffled shaker, open hats on the off-beats.
+
+06  B Organ Bounce · ghosts
+    32 steps · 92 bytes · shuffle CB 16:62%, BD 16:62%
+    B with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+07  B Organ Bounce · fill
+    32 steps · 79 bytes · shuffle CB 16:62%, BD 16:62%
+    B, its last beat a fill: congas high, low, high, low. (+6 ghost notes to fill memory)
+
+08  B Organ Bounce · chorus
+    32 steps · 98 bytes · shuffle CB 16:62%, BD 16:62%, TB 16:62%
+    B for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+09  B Organ Bounce · breakdown
+    32 steps · 68 bytes · shuffle CB 16:62%, BD 16:62%
+    B as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+10  C Paradise
+    32 steps · 72 bytes · shuffle HH 16:62%, SN 16:62%
+    Kick 4/4, snare on 2 and 4 with a ghost before each, shuffled hats, conga on the "e" of 3 and the "a" of 4.
+
+11  C Paradise · ghosts
+    32 steps · 96 bytes · shuffle HH 16:62%, SN 16:62%
+    C with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+12  C Paradise · fill
+    32 steps · 78 bytes · shuffle HH 16:62%, SN 16:62%
+    C, its last beat a fill: cowbell on the "e" and "a". (+6 ghost notes to fill memory)
+
+13  C Paradise · chorus
+    32 steps · 102 bytes · shuffle HH 16:62%, SN 16:62%, TB 16:62%
+    C for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+14  C Paradise · breakdown
+    32 steps · 64 bytes · shuffle HH 16:62%, SN 16:62%
+    C as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+15  D Gospel Clap
+    32 steps · 74 bytes · shuffle TB 16:62%, CP 16:62%
+    Gospel claps on 2 and 4 plus the "and" of 4, kick 4/4, tambourine shuffled 16ths, open hat on the "and" of 2.
+
+16  D Gospel Clap · ghosts
+    32 steps · 98 bytes · shuffle TB 16:62%, CP 16:62%
+    D with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+17  D Gospel Clap · fill
+    32 steps · 83 bytes · shuffle TB 16:62%, CP 16:62%
+    D, its last beat a fill: snare in 16th triplets on the "and". (+6 ghost notes to fill memory)
+
+18  D Gospel Clap · chorus
+    32 steps · 87 bytes · shuffle TB 16:62%, CP 16:62%
+    D for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+19  D Gospel Clap · breakdown
+    32 steps · 66 bytes · shuffle TB 16:62%, CP 16:62%
+    D as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+20  E Hard Shuffle
+    32 steps · 68 bytes · shuffle HH 16:66%, RM 16:66%
+    Heavy shuffle (66%) on the hats and rims, kick 4/4, snare + clap 2/4.
+
+21  E Hard Shuffle · ghosts
+    32 steps · 92 bytes · shuffle HH 16:66%, RM 16:66%
+    E with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+22  E Hard Shuffle · fill
+    32 steps · 79 bytes · shuffle HH 16:66%, RM 16:66%
+    E, its last beat a fill: toms high, high, low, low. (+6 ghost notes to fill memory)
+
+23  E Hard Shuffle · chorus
+    32 steps · 114 bytes · shuffle HH 16:66%, RM 16:66%, TB 16:62%
+    E for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+24  E Hard Shuffle · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%, RM 16:66%
+    E as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+25  F Soul Garage
+    32 steps · 70 bytes · shuffle HH 16:62%
+    Kick 4/4, clap on 4 only, rim on 2, shuffled hats soft, a cowbell on the "a" of 3.
+
+26  F Soul Garage · ghosts
+    32 steps · 94 bytes · shuffle HH 16:62%
+    F with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+27  F Soul Garage · fill
+    32 steps · 75 bytes · shuffle HH 16:62%
+    F, its last beat a fill: an open hat on the "and". (+6 ghost notes to fill memory)
+
+28  F Soul Garage · chorus
+    32 steps · 100 bytes · shuffle HH 16:62%, TB 16:62%
+    F for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+29  F Soul Garage · breakdown
+    32 steps · 66 bytes · shuffle HH 16:62%
+    F as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+30  G Conga Garage
+    32 steps · 60 bytes · shuffle CH 16:62%, CL 16:62%
+    Congas shuffled in 16ths between the beats, kick 4/4, snare + clap 2/4, open hats.
+
+31  G Conga Garage · ghosts
+    32 steps · 84 bytes · shuffle CH 16:62%, CL 16:62%
+    G with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+32  G Conga Garage · fill
+    32 steps · 68 bytes · shuffle CH 16:62%, CL 16:62%
+    G, its last beat a fill: kicks on the "and" and "a". (+6 ghost notes to fill memory)
+
+33  G Conga Garage · chorus
+    32 steps · 84 bytes · shuffle CH 16:62%, CL 16:62%, TB 16:62%
+    G for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+34  G Conga Garage · breakdown
+    32 steps · 26 bytes · shuffle CH 16:62%, CL 16:62%
+    G as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+35  H Skip Garage
+    32 steps · 68 bytes · shuffle HH 16:62%, BD 16:62%
+    Skippy kick (1, the "and" of 2, 3, the "a" of 3, 4), clap 2/4, shuffled 16th hats.
+
+36  H Skip Garage · ghosts
+    32 steps · 92 bytes · shuffle HH 16:62%, BD 16:62%
+    H with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+37  H Skip Garage · fill
+    32 steps · 77 bytes · shuffle HH 16:62%, BD 16:62%
+    H, its last beat a fill: claps on the "e", "and" and "a". (+6 ghost notes to fill memory)
+
+38  H Skip Garage · chorus
+    32 steps · 98 bytes · shuffle HH 16:62%, BD 16:62%, TB 16:62%
+    H for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+39  H Skip Garage · breakdown
+    32 steps · 68 bytes · shuffle HH 16:62%, BD 16:62%
+    H as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+40  I Tom Garage
+    32 steps · 76 bytes · shuffle CB 16:62%, TL 16:62%
+    Toms answer the organ on the "a" of 2 (high) and the "and"–"a" of 4 (low), kick 4/4, clap 2/4, shuffled shaker.
+
+41  I Tom Garage · ghosts
+    32 steps · 100 bytes · shuffle CB 16:62%, TL 16:62%
+    I with shuffled ghost snares, soft claps and conga taps. (+6 ghost notes to fill memory)
+
+42  I Tom Garage · fill
+    32 steps · 81 bytes · shuffle CB 16:62%, TL 16:62%
+    I, its last beat a fill: a stop: just the tambourine. (+7 ghost notes to fill memory)
+
+43  I Tom Garage · chorus
+    32 steps · 104 bytes · shuffle CB 16:62%, TL 16:62%, TB 16:62%
+    I for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+44  I Tom Garage · breakdown
+    32 steps · 68 bytes · shuffle CB 16:62%, TL 16:62%
+    I as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+45  J Club Garage
+    32 steps · 80 bytes · shuffle HH 16:62%, TB 16:62%
+    Kick 4/4, snare + clap 2/4, shuffled hats, tambourine on the off-beats, rim on the "e" of 4.
+
+46  J Club Garage · ghosts
+    32 steps · 106 bytes · shuffle HH 16:62%, TB 16:62%
+    J with shuffled ghost snares, soft claps and conga taps. (+7 ghost notes to fill memory)
+
+47  J Club Garage · fill
+    32 steps · 106 bytes · shuffle HH 16:62%, TB 16:62%
+    J, its last beat a fill: a tambourine shake on the beat. (+7 ghost notes to fill memory)
+
+48  J Club Garage · chorus
+    32 steps · 110 bytes · shuffle HH 16:62%, TB 16:62%
+    J for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+49  J Club Garage · breakdown
+    32 steps · 76 bytes · shuffle HH 16:62%, TB 16:62%
+    J as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+50  K Sunday Service
+    32 steps · 72 bytes · shuffle TB 16:62%
+    Handclaps on every beat with accents on 2 and 4 (a church feel), kick 4/4, shuffled tambourine.
+
+51  K Sunday Service · ghosts
+    32 steps · 98 bytes · shuffle TB 16:62%
+    K with shuffled ghost snares, soft claps and conga taps. (+7 ghost notes to fill memory)
+
+52  K Sunday Service · fill
+    32 steps · 83 bytes · shuffle TB 16:62%
+    K, its last beat a fill: a shuffled snare drag into a loud snare. (+7 ghost notes to fill memory)
+
+53  K Sunday Service · chorus
+    32 steps · 87 bytes · shuffle TB 16:62%
+    K for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+54  K Sunday Service · breakdown
+    32 steps · 64 bytes · shuffle TB 16:62%
+    K as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+55  L Snare Roll Garage
+    32 steps · 40 bytes · shuffle SN 16:62%
+    A shuffled snare roll on beat 4 of bar 2, kick 4/4, clap 2/4, open hats.
+
+56  L Snare Roll Garage · ghosts
+    32 steps · 66 bytes · shuffle SN 16:62%
+    L with shuffled ghost snares, soft claps and conga taps. (+7 ghost notes to fill memory)
+
+57  L Snare Roll Garage · fill
+    32 steps · 53 bytes · shuffle SN 16:62%
+    L, its last beat a fill: congas high, low, high, low. (+7 ghost notes to fill memory)
+
+58  L Snare Roll Garage · chorus
+    32 steps · 86 bytes · shuffle SN 16:62%, TB 16:62%
+    L for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+59  L Snare Roll Garage · breakdown
+    32 steps · 26 bytes · shuffle SN 16:62%
+    L as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+60  M Deep Garage
+    32 steps · 68 bytes · shuffle CB 16:62%
+    Softer: kick 4/4, rim on 2 and 4, shuffled 16th shaker, a soft clap on the "a" of 4.
+
+61  M Deep Garage · ghosts
+    32 steps · 94 bytes · shuffle CB 16:62%
+    M with shuffled ghost snares, soft claps and conga taps. (+7 ghost notes to fill memory)
+
+62  M Deep Garage · fill
+    32 steps · 76 bytes · shuffle CB 16:62%
+    M, its last beat a fill: cowbell on the "e" and "a". (+7 ghost notes to fill memory)
+
+63  M Deep Garage · chorus
+    32 steps · 100 bytes · shuffle CB 16:62%, TB 16:62%
+    M for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+64  M Deep Garage · breakdown
+    32 steps · 68 bytes · shuffle CB 16:62%
+    M as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+65  N Vocal Garage
+    32 steps · 54 bytes · shuffle HH 16:62%
+    For a vocal: kick 4/4, clap 2/4, shuffled hats on the off-beats only, a cowbell on the "and" of 4 of bar 2.
+
+66  N Vocal Garage · ghosts
+    32 steps · 80 bytes · shuffle HH 16:62%
+    N with shuffled ghost snares, soft claps and conga taps. (+7 ghost notes to fill memory)
+
+67  N Vocal Garage · fill
+    32 steps · 65 bytes · shuffle HH 16:62%
+    N, its last beat a fill: snare in 16th triplets on the "and". (+7 ghost notes to fill memory)
+
+68  N Vocal Garage · chorus
+    32 steps · 87 bytes · shuffle HH 16:62%, TB 16:62%
+    N for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+69  N Vocal Garage · breakdown
+    32 steps · 42 bytes · shuffle HH 16:62%
+    N as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+70  O Shuffle Funk
+    32 steps · 68 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    Funky shuffled kick (4/4 plus the "e" of 2 and the "and" of 3), snare + clap 2/4 with a ghost snare on the "a" of 4, hats shuffled.
+
+71  O Shuffle Funk · ghosts
+    32 steps · 94 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    O with shuffled ghost snares, soft claps and conga taps. (+7 ghost notes to fill memory)
+
+72  O Shuffle Funk · fill
+    32 steps · 81 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    O, its last beat a fill: toms high, high, low, low. (+7 ghost notes to fill memory)
+
+73  O Shuffle Funk · chorus
+    32 steps · 100 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%, TB 16:62%
+    O for the chorus: shuffled 16th tambourine, claps doubled on the "and" of 4 and an open hat on the last "and". (+7 ghost notes to fill memory)
+
+74  O Shuffle Funk · breakdown
+    32 steps · 68 bytes · shuffle HH 16:62%, BD 16:62%, SN 16:62%
+    O as a breakdown: the hats, claps and tambourine only — the organ takes over.
+
+75  Fill · A clap run
+    16 steps · 47 bytes · shuffle HH 16:62%
+    One bar of A (Garage) turning into claps on the "e", "and" and "a". (+7 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 39 bytes · shuffle CB 16:62%, BD 16:62%
+    One bar of B (Organ Bounce) turning into a stop: just the tambourine. (+6 ghost notes to fill memory)
+
+77  Fill · C tamb shake
+    16 steps · 62 bytes · shuffle HH 16:62%, SN 16:62%
+    One bar of C (Paradise) turning into a tambourine shake on the beat. (+6 ghost notes to fill memory)
+
+78  Fill · D snare drag
+    16 steps · 46 bytes · shuffle TB 16:62%, CP 16:62%
+    One bar of D (Gospel Clap) turning into a shuffled snare drag into a loud snare. (+6 ghost notes to fill memory)
+
+79  Fill · E conga roll
+    16 steps · 45 bytes · shuffle HH 16:66%, RM 16:66%
+    One bar of E (Hard Shuffle) turning into congas high, low, high, low. (+6 ghost notes to fill memory)
+
+80  Fill · F cowbell
+    16 steps · 42 bytes · shuffle HH 16:62%
+    One bar of F (Soul Garage) turning into cowbell on the "e" and "a". (+6 ghost notes to fill memory)
+
+81  Fill · G snare triplets
+    16 steps · 40 bytes · shuffle CH 16:62%, CL 16:62%
+    One bar of G (Conga Garage) turning into snare in 16th triplets on the "and". (+6 ghost notes to fill memory)
+
+82  Fill · H tom run
+    16 steps · 45 bytes · shuffle HH 16:62%, BD 16:62%
+    One bar of H (Skip Garage) turning into toms high, high, low, low. (+6 ghost notes to fill memory)
+
+83  Fill · I open hat
+    16 steps · 41 bytes · shuffle CB 16:62%, TL 16:62%
+    One bar of I (Tom Garage) turning into an open hat on the "and". (+6 ghost notes to fill memory)
+
+84  Fill · J kick skip
+    16 steps · 43 bytes · shuffle HH 16:62%, TB 16:62%
+    One bar of J (Club Garage) turning into kicks on the "and" and "a". (+6 ghost notes to fill memory)
+
+85  Fill · K clap run
+    16 steps · 45 bytes · shuffle TB 16:62%
+    One bar of K (Sunday Service) turning into claps on the "e", "and" and "a". (+6 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 27 bytes · shuffle SN 16:62%
+    One bar of L (Snare Roll Garage) turning into a stop: just the tambourine. (+6 ghost notes to fill memory)
+
+87  Fill · M tamb shake
+    16 steps · 60 bytes · shuffle CB 16:62%
+    One bar of M (Deep Garage) turning into a tambourine shake on the beat. (+6 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 64 bytes · shuffle HH 16:62%
+    Shuffled hats alone.
+
+89  Intro · kick + tamb
+    32 steps · 24 bytes
+    Kick 4/4 and tambourine on the beats.
+
+90  Intro · claps
+    32 steps · 24 bytes
+    Gospel claps and kick.
+
+91  Outro · kick
+    32 steps · 40 bytes · shuffle HH 16:62%
+    Kick and shuffled hats, the hats leaving in bar 2.
+
+92  Outro · claps
+    32 steps · 16 bytes
+    Claps and tambourine fading.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + clap on 1 and an open hat, then silence.
+
+94  Breakdown · congas
+    32 steps · 78 bytes · shuffle CH 16:62%, CL 16:62%, CB 16:62%
+    Congas and shaker.
+
+95  Breakdown · claps
+    32 steps · 16 bytes
+    Church claps alone.
+
+96  Diva build
+    32 steps · 48 bytes · shuffle SN 16:62%
+    Snare building in shuffled 8ths then 16ths over kick 4/4.
+
+97  Garage groove
+    32 steps · 92 bytes · shuffle HH 16:62%, TB 16:62%
+    Everything: kick 4/4, snare + clap 2/4, shuffled hats and tambourine, congas, cowbell.
+
+98  Speed garage
+    32 steps · 68 bytes · shuffle HH 16:66%, BD 16:66%
+    Faster-feel: kick 4/4 with skips, snare on 2 and 4 plus the "a" of 4, heavy shuffle hats.
+
+99  Organ stab
+    32 steps · 72 bytes · shuffle HH 16:62%
+    Stabs with the organ: kick + clap on the "and" of 2 and the "a" of 3, kick 4/4 otherwise, shuffled hats.

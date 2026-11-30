@@ -1,0 +1,419 @@
+Fills & Transitions Library — 100 patterns for the Luma-1
+=========================================================
+
+A library of fills (written fresh), ten genres with ten fills each: rock, funk, hip-hop, house, drum & bass, reggae, latin, metal, swing and 80s electronic. In each block of ten, five are one bar (the genre's groove turning into the fill) and five are two bars (a bar of groove, then a bar ending in a longer fill). Drop one in before a chorus, or copy the fill steps into your own pattern. Set the tempo for the genre (the range is in each description). Toms: two rack toms (TOM slot) and two floor toms (CONGA slot).
+
+Tempo: set per genre (ranges in the descriptions; the kit sets 110). Kit: 91_fills_kit.zip (synthesised studio kit: kick, snare, hi-hat loop, clap, shaker, tambourine, rack toms (TOM slot), floor toms (CONGA slot), crash (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL rack tom high/low (TOM slot) · CH/CL floor tom high/low (CONGA slot) · CW crash (COWBELL slot) · RM rim
+
+Pattern memory: 4260 of 7064 bytes used (2804 free).
+
+Chain 1: 00 01 02 03 04 05 06 07 08 09
+Chain 2: 10 11 12 13 14 15 16 17 18 19
+Chain 3: 20 21 22 23 24 25 26 27 28 29
+Chain 4: 30 31 32 33 34 35 36 37 38 39
+Chain 5: 40 41 42 43 44 45 46 47 48 49
+Chain 6: 50 51 52 53 54 55 56 57 58 59
+Chain 7: 60 61 62 63 64 65 66 67 68 69
+Chain 8: 70 71 72 73 74 75 76 77 78 79
+
+00  Rock · snare 16ths
+    16 steps · 26 bytes
+    Rock (100–140 BPM): one bar of the groove turning into snare on every 16th of beat 4. (+3 ghost notes to fill memory)
+
+01  Rock · tom run
+    16 steps · 26 bytes
+    Rock (100–140 BPM): one bar of the groove turning into the four toms down, high to low, in 16ths. (+3 ghost notes to fill memory)
+
+02  Rock · snare and toms
+    16 steps · 28 bytes
+    Rock (100–140 BPM): one bar of the groove turning into two snares, two of each tom, high to low, across beats 3–4. (+2 ghost notes to fill memory)
+
+03  Rock · kick-snare 16ths
+    16 steps · 26 bytes
+    Rock (100–140 BPM): one bar of the groove turning into kick and snare alternating. (+3 ghost notes to fill memory)
+
+04  Rock · 8th triplets
+    16 steps · 24 bytes
+    Rock (100–140 BPM): one bar of the groove turning into beats 3–4 in 8th-note triplets: snare, high tom, low tom, snare, high tom, floor tom (tick-placed). (+2 ghost notes to fill memory)
+
+05  Rock · whole-bar toms (2 bars)
+    32 steps · 51 bytes
+    Rock (100–140 BPM): a bar of the groove, then a bar ending in a whole bar: snare, then each tom in turn in 16ths, kick on the beats. (+4 ghost notes to fill memory)
+
+06  Rock · snare build (2 bars)
+    32 steps · 56 bytes
+    Rock (100–140 BPM): a bar of the groove, then a bar ending in the snare in 8ths, then 16ths, then 32nds. (+4 ghost notes to fill memory)
+
+07  Rock · stabs (2 bars)
+    32 steps · 45 bytes
+    Rock (100–140 BPM): a bar of the groove, then a bar ending in kick, snare and crash together on a dotted-8th figure. (+6 ghost notes to fill memory)
+
+08  Rock · linear (2 bars)
+    32 steps · 52 bytes
+    Rock (100–140 BPM): a bar of the groove, then a bar ending in kick, snare and floor tom never together, in a rolling 16th line. (+6 ghost notes to fill memory)
+
+09  Rock · roll (2 bars)
+    32 steps · 76 bytes
+    Rock (100–140 BPM): a bar of the groove, then a bar ending in a snare roll: 32nds, then triplets. (+6 ghost notes to fill memory)
+
+10  Funk · ghost run
+    16 steps · 32 bytes
+    Funk (90–115 BPM): one bar of the groove turning into soft, loud, soft, loud snares.
+
+11  Funk · kick-snare
+    16 steps · 32 bytes
+    Funk (90–115 BPM): one bar of the groove turning into kick and snare trading 16ths.
+
+12  Funk · open hat
+    16 steps · 28 bytes
+    Funk (90–115 BPM): one bar of the groove turning into an open hat and a snare on the "and".
+
+13  Funk · tom stabs
+    16 steps · 26 bytes
+    Funk (90–115 BPM): one bar of the groove turning into two high toms, a low tom, two snares.
+
+14  Funk · 32nd snare
+    16 steps · 34 bytes
+    Funk (90–115 BPM): one bar of the groove turning into a snare and a 32nd pair.
+
+15  Funk · stop-time (2 bars)
+    32 steps · 44 bytes
+    Funk (90–115 BPM): a bar of the groove, then a bar ending in a whole bar of stops: kick, snare and crash only on the hits.
+
+16  Funk · clap line (2 bars)
+    32 steps · 58 bytes
+    Funk (90–115 BPM): a bar of the groove, then a bar ending in claps in a syncopated line.
+
+17  Funk · ghost cascade (2 bars)
+    32 steps · 64 bytes
+    Funk (90–115 BPM): a bar of the groove, then a bar ending in soft snares with accents every fourth.
+
+18  Funk · break (2 bars)
+    32 steps · 56 bytes
+    Funk (90–115 BPM): a bar of the groove, then a bar ending in a whole-bar drum break: busy kick, snare with ghosts and a 32nd at the end.
+
+19  Funk · tom 16ths (2 bars)
+    32 steps · 64 bytes
+    Funk (90–115 BPM): a bar of the groove, then a bar ending in high toms, then low, then floor, in 16ths.
+
+20  Hip-Hop · kick stutter
+    16 steps · 30 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): one bar of the groove turning into two kicks and a triplet kick. (+3 ghost notes to fill memory)
+
+21  Hip-Hop · hat roll
+    16 steps · 38 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): one bar of the groove turning into hats in 32nds, then triplets. (+2 ghost notes to fill memory)
+
+22  Hip-Hop · drop out
+    16 steps · 18 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): one bar of the groove turning into everything stops for the last beat. (+1 ghost note to fill memory)
+
+23  Hip-Hop · snare drag
+    16 steps · 24 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): one bar of the groove turning into a soft snare, then a late loud one. (+3 ghost notes to fill memory)
+
+24  Hip-Hop · clap + snare
+    16 steps · 26 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): one bar of the groove turning into snare and clap together on the "and" and "a". (+3 ghost notes to fill memory)
+
+25  Hip-Hop · half-bar mute (2 bars)
+    32 steps · 62 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): a bar of the groove, then a bar ending in the second half of the bar: only the kick and a hat roll. (+4 ghost notes to fill memory)
+
+26  Hip-Hop · snare chop (2 bars)
+    32 steps · 52 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): a bar of the groove, then a bar ending in a chopped snare: 16ths, a triplet, a gap, a 32nd. (+4 ghost notes to fill memory)
+
+27  Hip-Hop · rim break (2 bars)
+    32 steps · 42 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): a bar of the groove, then a bar ending in the rim takes over the hats. (+4 ghost notes to fill memory)
+
+28  Hip-Hop · kick chop (2 bars)
+    32 steps · 46 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): a bar of the groove, then a bar ending in the kick chopped into 16ths. (+4 ghost notes to fill memory)
+
+29  Hip-Hop · scratch-style (2 bars)
+    32 steps · 56 bytes · shuffle HH 16:58%, BD 16:58%
+    Hip-Hop (80–100 BPM): a bar of the groove, then a bar ending in snares and claps trading 32nds and triplets. (+4 ghost notes to fill memory)
+
+30  House · kick drop
+    16 steps · 25 bytes
+    House (118–128 BPM): one bar of the groove turning into the kick drops out for the last beat. (+5 ghost notes to fill memory)
+
+31  House · clap roll
+    16 steps · 31 bytes
+    House (118–128 BPM): one bar of the groove turning into claps in 16ths. (+5 ghost notes to fill memory)
+
+32  House · snare 32nds
+    16 steps · 39 bytes
+    House (118–128 BPM): one bar of the groove turning into a 32nd snare roll. (+5 ghost notes to fill memory)
+
+33  House · tom 16ths
+    16 steps · 33 bytes
+    House (118–128 BPM): one bar of the groove turning into toms in 16ths over the kick. (+6 ghost notes to fill memory)
+
+34  House · hat 32nds
+    16 steps · 41 bytes
+    House (118–128 BPM): one bar of the groove turning into closed hats in 32nds. (+6 ghost notes to fill memory)
+
+35  House · build-up (2 bars)
+    32 steps · 56 bytes
+    House (118–128 BPM): a bar of the groove, then a bar ending in a snare build: quarters, 8ths, 16ths, 32nds over the bar. (+7 ghost notes to fill memory)
+
+36  House · breakdown into drop (2 bars)
+    32 steps · 63 bytes
+    House (118–128 BPM): a bar of the groove, then a bar ending in the kick out for the second half, a clap roll into the drop. (+10 ghost notes to fill memory)
+
+37  House · crash stabs (2 bars)
+    32 steps · 55 bytes
+    House (118–128 BPM): a bar of the groove, then a bar ending in crash and kick on the off-beat 8ths. (+11 ghost notes to fill memory)
+
+38  House · filter-style (2 bars)
+    32 steps · 63 bytes
+    House (118–128 BPM): a bar of the groove, then a bar ending in only the hats, opening up in 16ths. (+10 ghost notes to fill memory)
+
+39  House · tom tumble (2 bars)
+    32 steps · 67 bytes
+    House (118–128 BPM): a bar of the groove, then a bar ending in the four toms tumbling down in 16ths. (+12 ghost notes to fill memory)
+
+40  Drum & Bass · snare rush
+    16 steps · 30 bytes
+    Drum & Bass (160–176 BPM): one bar of the groove turning into snares in 16ths and 32nds. (+3 ghost notes to fill memory)
+
+41  Drum & Bass · chop
+    16 steps · 26 bytes
+    Drum & Bass (160–176 BPM): one bar of the groove turning into a chopped break: kick, snare, snare, kick. (+3 ghost notes to fill memory)
+
+42  Drum & Bass · tom triplets
+    16 steps · 30 bytes
+    Drum & Bass (160–176 BPM): one bar of the groove turning into toms in 16th triplets. (+3 ghost notes to fill memory)
+
+43  Drum & Bass · ghost run
+    16 steps · 26 bytes
+    Drum & Bass (160–176 BPM): one bar of the groove turning into soft snares rising to an accent. (+3 ghost notes to fill memory)
+
+44  Drum & Bass · stop
+    16 steps · 18 bytes
+    Drum & Bass (160–176 BPM): one bar of the groove turning into a beat of silence before the drop. (+2 ghost notes to fill memory)
+
+45  Drum & Bass · amen-style (2 bars)
+    32 steps · 42 bytes
+    Drum & Bass (160–176 BPM): a bar of the groove, then a bar ending in a whole bar of chopped break: syncopated kicks, snares on and around the beat. (+4 ghost notes to fill memory)
+
+46  Drum & Bass · roll up (2 bars)
+    32 steps · 68 bytes
+    Drum & Bass (160–176 BPM): a bar of the groove, then a bar ending in snares accelerating: 16ths, 32nds, 64ths. (+6 ghost notes to fill memory)
+
+47  Drum & Bass · half-time switch (2 bars)
+    32 steps · 40 bytes
+    Drum & Bass (160–176 BPM): a bar of the groove, then a bar ending in the second half in half-time: snare only on 4. (+6 ghost notes to fill memory)
+
+48  Drum & Bass · tom roll (2 bars)
+    32 steps · 52 bytes
+    Drum & Bass (160–176 BPM): a bar of the groove, then a bar ending in toms in 32nds, high to low. (+6 ghost notes to fill memory)
+
+49  Drum & Bass · snare edits (2 bars)
+    32 steps · 76 bytes
+    Drum & Bass (160–176 BPM): a bar of the groove, then a bar ending in snares with 6-stroke and 12-stroke smears. (+6 ghost notes to fill memory)
+
+50  Reggae · rim triplet
+    16 steps · 26 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): one bar of the groove turning into rims in a triplet on the beat. (+4 ghost notes to fill memory)
+
+51  Reggae · flam into 1
+    16 steps · 24 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): one bar of the groove turning into a flam (clap a tick early) on the snare on the "a". (+4 ghost notes to fill memory)
+
+52  Reggae · snare roll
+    16 steps · 44 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): one bar of the groove turning into a 32nd snare roll on the "and". (+4 ghost notes to fill memory)
+
+53  Reggae · tom pair
+    16 steps · 24 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): one bar of the groove turning into high tom, then floor tom. (+4 ghost notes to fill memory)
+
+54  Reggae · dub drop
+    16 steps · 22 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): one bar of the groove turning into the drop: everything stops but the rim. (+4 ghost notes to fill memory)
+
+55  Reggae · tom triplets (2 bars)
+    32 steps · 50 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): a bar of the groove, then a bar ending in a whole beat of toms in 8th triplets, high to floor, over two beats. (+7 ghost notes to fill memory)
+
+56  Reggae · steppers roll (2 bars)
+    32 steps · 50 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): a bar of the groove, then a bar ending in the kick on every beat and a snare roll on beat 4. (+7 ghost notes to fill memory)
+
+57  Reggae · rim and snare (2 bars)
+    32 steps · 46 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): a bar of the groove, then a bar ending in rim and snare trading 8ths. (+7 ghost notes to fill memory)
+
+58  Reggae · rockers break (2 bars)
+    32 steps · 48 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): a bar of the groove, then a bar ending in kick on 1 and 3, snare on the "and"s, a floor tom at the end. (+7 ghost notes to fill memory)
+
+59  Reggae · echo snare (2 bars)
+    32 steps · 44 bytes · shuffle HH 16:62%
+    Reggae (70–90 BPM): a bar of the groove, then a bar ending in one snare, then soft snares later and later like an echo. (+7 ghost notes to fill memory)
+
+60  Latin · abanico
+    16 steps · 34 bytes
+    Latin (90–200 BPM): one bar of the groove turning into a snare roll into a rim on the beat (a "fan"). (+4 ghost notes to fill memory)
+
+61  Latin · tom cascade
+    16 steps · 30 bytes
+    Latin (90–200 BPM): one bar of the groove turning into high toms down to the floor toms. (+4 ghost notes to fill memory)
+
+62  Latin · rim break
+    16 steps · 26 bytes
+    Latin (90–200 BPM): one bar of the groove turning into rims on the off-beats. (+4 ghost notes to fill memory)
+
+63  Latin · flam
+    16 steps · 27 bytes
+    Latin (90–200 BPM): one bar of the groove turning into a flammed high tom and a crash-kick. (+4 ghost notes to fill memory)
+
+64  Latin · 16th toms
+    16 steps · 30 bytes
+    Latin (90–200 BPM): one bar of the groove turning into high and low toms alternating. (+4 ghost notes to fill memory)
+
+65  Latin · timbale solo (2 bars)
+    32 steps · 58 bytes
+    Latin (90–200 BPM): a bar of the groove, then a bar ending in a whole bar on the toms: syncopated high and low, rims between, a roll at the end. (+6 ghost notes to fill memory)
+
+66  Latin · montuno break (2 bars)
+    32 steps · 51 bytes
+    Latin (90–200 BPM): a bar of the groove, then a bar ending in kick, snare and crash on the "and"s. (+9 ghost notes to fill memory)
+
+67  Latin · clave stop (2 bars)
+    32 steps · 49 bytes
+    Latin (90–200 BPM): a bar of the groove, then a bar ending in only the rims, playing a 2-3 clave figure. (+9 ghost notes to fill memory)
+
+68  Latin · floor tom tumbao (2 bars)
+    32 steps · 57 bytes
+    Latin (90–200 BPM): a bar of the groove, then a bar ending in the floor toms high and low. (+9 ghost notes to fill memory)
+
+69  Latin · tom triplets (2 bars)
+    32 steps · 51 bytes
+    Latin (90–200 BPM): a bar of the groove, then a bar ending in toms in quarter-note triplets (tick-placed). (+9 ghost notes to fill memory)
+
+70  Metal · tom 16ths
+    16 steps · 36 bytes
+    Metal (120–200 BPM): one bar of the groove turning into toms in 16ths over double kicks.
+
+71  Metal · snare 32nds
+    16 steps · 40 bytes
+    Metal (120–200 BPM): one bar of the groove turning into snare in 32nds.
+
+72  Metal · blast
+    16 steps · 32 bytes
+    Metal (120–200 BPM): one bar of the groove turning into a blast: kick and snare on every 16th.
+
+73  Metal · triplet toms
+    16 steps · 48 bytes
+    Metal (120–200 BPM): one bar of the groove turning into toms in 6-stroke bursts.
+
+74  Metal · choke
+    16 steps · 27 bytes
+    Metal (120–200 BPM): one bar of the groove turning into crash and kick on 1, then silence.
+
+75  Metal · gallop (2 bars)
+    32 steps · 68 bytes
+    Metal (120–200 BPM): a bar of the groove, then a bar ending in a whole bar of gallops (8th + two 16ths) on the floor toms with the kick.
+
+76  Metal · tom roll down (2 bars)
+    32 steps · 80 bytes
+    Metal (120–200 BPM): a bar of the groove, then a bar ending in two of each tom in 32nds.
+
+77  Metal · half-time crash (2 bars)
+    32 steps · 57 bytes
+    Metal (120–200 BPM): a bar of the groove, then a bar ending in crash and snare on 3, the kicks thinning.
+
+78  Metal · snare-crash 8ths (2 bars)
+    32 steps · 60 bytes
+    Metal (120–200 BPM): a bar of the groove, then a bar ending in snare and crash on every 8th.
+
+79  Metal · triplet feel (2 bars)
+    32 steps · 66 bytes
+    Metal (120–200 BPM): a bar of the groove, then a bar ending in kick and toms in 8th triplets (tick-placed).
+
+80  Swing · triplet snare
+    16 steps · 22 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): one bar of the groove turning into an 8th triplet on the snare. (+3 ghost notes to fill memory)
+
+81  Swing · bomb
+    16 steps · 19 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): one bar of the groove turning into a "bomb": kick and crash on the "and" of 4. (+2 ghost notes to fill memory)
+
+82  Swing · tom triplet
+    16 steps · 22 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): one bar of the groove turning into high tom, low tom, floor tom in a triplet. (+3 ghost notes to fill memory)
+
+83  Swing · brush roll
+    16 steps · 40 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): one bar of the groove turning into a soft 12-stroke snare roll. (+3 ghost notes to fill memory)
+
+84  Swing · snare-kick
+    16 steps · 24 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): one bar of the groove turning into snare and kick trading swung 8ths. (+3 ghost notes to fill memory)
+
+85  Swing · trading fours (2 bars)
+    32 steps · 44 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): a bar of the groove, then a bar ending in a whole bar of triplet comping: snare and kick in 8th triplets, toms at the end. (+3 ghost notes to fill memory)
+
+86  Swing · shout chorus (2 bars)
+    32 steps · 38 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): a bar of the groove, then a bar ending in kick and crash hits on the "and"s. (+4 ghost notes to fill memory)
+
+87  Swing · brushes (2 bars)
+    32 steps · 48 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): a bar of the groove, then a bar ending in soft snare 16ths with accents. (+4 ghost notes to fill memory)
+
+88  Swing · tom solo (2 bars)
+    32 steps · 42 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): a bar of the groove, then a bar ending in toms in 8th triplets around the kit. (+4 ghost notes to fill memory)
+
+89  Swing · drag (2 bars)
+    32 steps · 44 bytes · shuffle HH 16:66%, SN 16:66%
+    Swing (100–200 BPM): a bar of the groove, then a bar ending in a drag: two soft 32nds and an accent, twice. (+4 ghost notes to fill memory)
+
+90  80s Electronic · synth toms
+    16 steps · 33 bytes
+    80s Electronic (110–125 BPM): one bar of the groove turning into the four toms down in 16ths.
+
+91  80s Electronic · clap 16ths
+    16 steps · 33 bytes
+    80s Electronic (110–125 BPM): one bar of the groove turning into claps on every 16th.
+
+92  80s Electronic · snare 32nds
+    16 steps · 41 bytes
+    80s Electronic (110–125 BPM): one bar of the groove turning into a 32nd snare roll.
+
+93  80s Electronic · gated hit
+    16 steps · 28 bytes
+    80s Electronic (110–125 BPM): one bar of the groove turning into snare, clap and crash together on the "and".
+
+94  80s Electronic · tom pairs
+    16 steps · 33 bytes
+    80s Electronic (110–125 BPM): one bar of the groove turning into high and low toms in pairs.
+
+95  80s Electronic · tom fill (2 bars)
+    32 steps · 60 bytes
+    80s Electronic (110–125 BPM): a bar of the groove, then a bar ending in a whole-bar tom fill, two of each in 8ths then 16ths.
+
+96  80s Electronic · snare build (2 bars)
+    32 steps · 63 bytes
+    80s Electronic (110–125 BPM): a bar of the groove, then a bar ending in snares in 8ths, then 16ths.
+
+97  80s Electronic · orchestra hits (2 bars)
+    32 steps · 60 bytes
+    80s Electronic (110–125 BPM): a bar of the groove, then a bar ending in crash and kick on a 3-3-2.
+
+98  80s Electronic · clap stutter (2 bars)
+    32 steps · 71 bytes
+    80s Electronic (110–125 BPM): a bar of the groove, then a bar ending in claps in triplets and 32nds.
+
+99  80s Electronic · tom 32nds (2 bars)
+    32 steps · 67 bytes
+    80s Electronic (110–125 BPM): a bar of the groove, then a bar ending in toms in 32nds, high to low.

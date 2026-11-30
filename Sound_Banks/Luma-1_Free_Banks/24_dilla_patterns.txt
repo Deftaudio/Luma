@@ -1,0 +1,419 @@
+Dilla-Style / Off-Grid — 100 patterns for the Luma-1
+====================================================
+
+Unquantised feel on a step sequencer, written fresh in the style of late-90s off-grid beatmaking: the Luma-1 places hits up to 5 ticks late or early (a tick is 1/12 of a 16th), so every snare drags behind the beat, the hats rush ahead and the kick wanders by a different amount each time. No LM-1 shuffle: the swing comes from those per-hit offsets.
+
+Tempo: 82–94 BPM. Kit: 24_dilla_kit.zip (synthesised, warm and dusty: thick kick, crunchy snare, dark hi-hat loop, soft clap, shaker, tambourine, toms, bongos, bell (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL bongo (CONGA slot) · CW bell (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Off-Grid
+    32 steps · 50 bytes
+    The template: the snare 3 ticks late on 2 and 4, 8th hats rushed 1–3 ticks early, the kick wandering (1 on time, the "a" of 2 late, the "and" of 3 early) — between straight and swung, never quantised.
+
+01  A Off-Grid · ghosts
+    32 steps · 86 bytes
+    A with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+02  A Off-Grid · fill
+    32 steps · 72 bytes
+    A, its last beat a fill: a snare drag, the loud snare 3 ticks late. (+13 ghost notes to fill memory)
+
+03  A Off-Grid · chorus
+    32 steps · 100 bytes
+    A for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+04  A Off-Grid · breakdown
+    32 steps · 42 bytes
+    A as a breakdown: the off-grid kick and hats only.
+
+05  B Drunk Kick
+    32 steps · 82 bytes
+    Kick hits drift late and early by a different amount every time (1, "e" of 2, "and" of 3, "a" of 4), snare late on 2 and 4, 16th hats rushed.
+
+06  B Drunk Kick · ghosts
+    32 steps · 120 bytes
+    B with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+07  B Drunk Kick · fill
+    32 steps · 98 bytes
+    B, its last beat a fill: an open hat rushed on the "and". (+13 ghost notes to fill memory)
+
+08  B Drunk Kick · chorus
+    32 steps · 130 bytes
+    B for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+09  B Drunk Kick · breakdown
+    32 steps · 74 bytes
+    B as a breakdown: the off-grid kick and hats only.
+
+10  C Lazy Clap
+    32 steps · 56 bytes
+    A clap 4 ticks behind the snare on 2 and 4 (a wide, smeared backbeat), kick 1 and the "and" of 3 late, hats rushed.
+
+11  C Lazy Clap · ghosts
+    32 steps · 94 bytes
+    C with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+12  C Lazy Clap · fill
+    32 steps · 76 bytes
+    C, its last beat a fill: a stop with a soft late snare on the "a". (+13 ghost notes to fill memory)
+
+13  C Lazy Clap · chorus
+    32 steps · 96 bytes
+    C for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+14  C Lazy Clap · breakdown
+    32 steps · 40 bytes
+    C as a breakdown: the off-grid kick and hats only.
+
+15  D Ghost Pocket
+    32 steps · 48 bytes
+    Soft ghost snares on the "e"s and "a"s, each at its own offset, around a late backbeat; kick 1, "a" of 1, "and" of 3.
+
+16  D Ghost Pocket · ghosts
+    32 steps · 86 bytes
+    D with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+17  D Ghost Pocket · fill
+    32 steps · 76 bytes
+    D, its last beat a fill: a shaker pushing early in 16ths. (+13 ghost notes to fill memory)
+
+18  D Ghost Pocket · chorus
+    32 steps · 98 bytes
+    D for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+19  D Ghost Pocket · breakdown
+    32 steps · 24 bytes
+    D as a breakdown: the off-grid kick and hats only.
+
+20  E Rim Stagger
+    32 steps · 82 bytes
+    Rims staggered off the grid on the "e" of 2 and the "a" of 3, kick 1 and the "and" of 2 early, snare late on 4, 16th hats rushed.
+
+21  E Rim Stagger · ghosts
+    32 steps · 118 bytes
+    E with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+22  E Rim Stagger · fill
+    32 steps · 104 bytes
+    E, its last beat a fill: toms high, low, low, each a little later. (+13 ghost notes to fill memory)
+
+23  E Rim Stagger · chorus
+    32 steps · 131 bytes
+    E for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+24  E Rim Stagger · breakdown
+    32 steps · 70 bytes
+    E as a breakdown: the off-grid kick and hats only.
+
+25  F Wonky Shaker
+    32 steps · 78 bytes
+    A shaker in 16ths pulled in and out of time, kick on 1 and the "a" of 2 late, snare late on 2/4.
+
+26  F Wonky Shaker · ghosts
+    32 steps · 112 bytes
+    F with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+27  F Wonky Shaker · fill
+    32 steps · 100 bytes
+    F, its last beat a fill: bongos high, high, low drifting late. (+13 ghost notes to fill memory)
+
+28  F Wonky Shaker · chorus
+    32 steps · 128 bytes
+    F for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+29  F Wonky Shaker · breakdown
+    32 steps · 18 bytes
+    F as a breakdown: the off-grid kick and hats only.
+
+30  G Stumble
+    32 steps · 56 bytes
+    The kick stumbles: two kicks on the "a" of 1 and 2 (one late, one early), snare on 2 and 4 late, hats on the 8ths rushed.
+
+31  G Stumble · ghosts
+    32 steps · 92 bytes
+    G with off-grid ghost snares and soft kicks, each at its own offset. (+12 ghost notes to fill memory)
+
+32  G Stumble · fill
+    32 steps · 78 bytes
+    G, its last beat a fill: an early kick on the "e", a late clap on the "and". (+13 ghost notes to fill memory)
+
+33  G Stumble · chorus
+    32 steps · 104 bytes
+    G for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+34  G Stumble · breakdown
+    32 steps · 48 bytes
+    G as a breakdown: the off-grid kick and hats only.
+
+35  H Soul Chop
+    32 steps · 44 bytes
+    Like chopped soul: kick 1 and the "and" of 3, snare late on 2/4, tambourine late on the "and"s, open hat on the "and" of 4 rushed.
+
+36  H Soul Chop · ghosts
+    32 steps · 82 bytes
+    H with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+37  H Soul Chop · fill
+    32 steps · 68 bytes
+    H, its last beat a fill: kicks on the "and" (late) and "a" (early). (+13 ghost notes to fill memory)
+
+38  H Soul Chop · chorus
+    32 steps · 78 bytes
+    H for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+39  H Soul Chop · breakdown
+    32 steps · 20 bytes
+    H as a breakdown: the off-grid kick and hats only.
+
+40  I Smeared Snare
+    32 steps · 56 bytes
+    The snare smeared over two ticks (32nd ratchet) and 2 ticks late, kick 1, "e" of 2, "and" of 3; hats rushed.
+
+41  I Smeared Snare · ghosts
+    32 steps · 94 bytes
+    I with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+42  I Smeared Snare · fill
+    32 steps · 78 bytes
+    I, its last beat a fill: rims on the "e" and "a", both late. (+13 ghost notes to fill memory)
+
+43  I Smeared Snare · chorus
+    32 steps · 106 bytes
+    I for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+44  I Smeared Snare · breakdown
+    32 steps · 40 bytes
+    I as a breakdown: the off-grid kick and hats only.
+
+45  J Bongo Drift
+    32 steps · 56 bytes
+    Bongos (CONGA slot) drifting a few ticks either side, kick 1 and the "and" of 3, snare late on 2/4.
+
+46  J Bongo Drift · ghosts
+    32 steps · 93 bytes
+    J with off-grid ghost snares and soft kicks, each at its own offset. (+14 ghost notes to fill memory)
+
+47  J Bongo Drift · fill
+    32 steps · 79 bytes
+    J, its last beat a fill: a clap smeared in 16th triplets. (+13 ghost notes to fill memory)
+
+48  J Bongo Drift · chorus
+    32 steps · 104 bytes
+    J for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+13 ghost notes to fill memory)
+
+49  J Bongo Drift · breakdown
+    32 steps · 20 bytes
+    J as a breakdown: the off-grid kick and hats only.
+
+50  K Half-Time Drift
+    32 steps · 72 bytes
+    Half-time: kick 1 and the "a" of 2 late, snare 4 ticks late on 3, 16th hats rushed.
+
+51  K Half-Time Drift · ghosts
+    32 steps · 110 bytes
+    K with off-grid ghost snares and soft kicks, each at its own offset. (+13 ghost notes to fill memory)
+
+52  K Half-Time Drift · fill
+    32 steps · 94 bytes
+    K, its last beat a fill: a snare drag, the loud snare 3 ticks late. (+13 ghost notes to fill memory)
+
+53  K Half-Time Drift · chorus
+    32 steps · 120 bytes
+    K for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+12 ghost notes to fill memory)
+
+54  K Half-Time Drift · breakdown
+    32 steps · 68 bytes
+    K as a breakdown: the off-grid kick and hats only.
+
+55  L Push Pull
+    32 steps · 52 bytes
+    The kick pushes (early) in bar 1 and pulls (late) in bar 2; snare late on 2 and 4; 8th hats with an open one on the "and" of 2.
+
+56  L Push Pull · ghosts
+    32 steps · 88 bytes
+    L with off-grid ghost snares and soft kicks, each at its own offset. (+12 ghost notes to fill memory)
+
+57  L Push Pull · fill
+    32 steps · 72 bytes
+    L, its last beat a fill: an open hat rushed on the "and". (+12 ghost notes to fill memory)
+
+58  L Push Pull · chorus
+    32 steps · 98 bytes
+    L for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+12 ghost notes to fill memory)
+
+59  L Push Pull · breakdown
+    32 steps · 44 bytes
+    L as a breakdown: the off-grid kick and hats only.
+
+60  M Clap Lag
+    32 steps · 52 bytes
+    Claps lagging behind the beat on the "and" of 2 and on 4, no snare, kick 1, "e" of 2, "a" of 3; hats rushed.
+
+61  M Clap Lag · ghosts
+    32 steps · 86 bytes
+    M with off-grid ghost snares and soft kicks, each at its own offset. (+12 ghost notes to fill memory)
+
+62  M Clap Lag · fill
+    32 steps · 72 bytes
+    M, its last beat a fill: a stop with a soft late snare on the "a". (+12 ghost notes to fill memory)
+
+63  M Clap Lag · chorus
+    32 steps · 92 bytes
+    M for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+12 ghost notes to fill memory)
+
+64  M Clap Lag · breakdown
+    32 steps · 44 bytes
+    M as a breakdown: the off-grid kick and hats only.
+
+65  N Quintuplet Feel
+    32 steps · 76 bytes
+    Hats that feel in fives: off-grid by 0, 2, 5, 3 and 1 ticks in turn, kick 1 and the "and" of 3, snare late on 2/4.
+
+66  N Quintuplet Feel · ghosts
+    32 steps · 108 bytes
+    N with off-grid ghost snares and soft kicks, each at its own offset. (+12 ghost notes to fill memory)
+
+67  N Quintuplet Feel · fill
+    32 steps · 98 bytes
+    N, its last beat a fill: a shaker pushing early in 16ths. (+12 ghost notes to fill memory)
+
+68  N Quintuplet Feel · chorus
+    32 steps · 124 bytes
+    N for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+12 ghost notes to fill memory)
+
+69  N Quintuplet Feel · breakdown
+    32 steps · 68 bytes
+    N as a breakdown: the off-grid kick and hats only.
+
+70  O Loose Toms
+    32 steps · 56 bytes
+    Toms tumble late (high on the "a" of 2, low on the "and" and "a" of 4), kick 1 and the "e" of 3, snare late on 2/4, hats rushed.
+
+71  O Loose Toms · ghosts
+    32 steps · 89 bytes
+    O with off-grid ghost snares and soft kicks, each at its own offset. (+12 ghost notes to fill memory)
+
+72  O Loose Toms · fill
+    32 steps · 77 bytes
+    O, its last beat a fill: toms high, low, low, each a little later. (+12 ghost notes to fill memory)
+
+73  O Loose Toms · chorus
+    32 steps · 103 bytes
+    O for the chorus: a late clap layered on every backbeat and a lagging tambourine on the "and"s. (+12 ghost notes to fill memory)
+
+74  O Loose Toms · breakdown
+    32 steps · 36 bytes
+    O as a breakdown: the off-grid kick and hats only.
+
+75  Fill · A stumbling kicks
+    16 steps · 46 bytes
+    One bar of A (Off-Grid) turning into kicks on the "and" (late) and "a" (early). (+12 ghost notes to fill memory)
+
+76  Fill · B rim lag
+    16 steps · 56 bytes
+    One bar of B (Drunk Kick) turning into rims on the "e" and "a", both late. (+12 ghost notes to fill memory)
+
+77  Fill · C clap smear
+    16 steps · 50 bytes
+    One bar of C (Lazy Clap) turning into a clap smeared in 16th triplets. (+12 ghost notes to fill memory)
+
+78  Fill · D late drag
+    16 steps · 46 bytes
+    One bar of D (Ghost Pocket) turning into a snare drag, the loud snare 3 ticks late. (+12 ghost notes to fill memory)
+
+79  Fill · E open hat
+    16 steps · 56 bytes
+    One bar of E (Rim Stagger) turning into an open hat rushed on the "and". (+12 ghost notes to fill memory)
+
+80  Fill · F stop
+    16 steps · 54 bytes
+    One bar of F (Wonky Shaker) turning into a stop with a soft late snare on the "a". (+12 ghost notes to fill memory)
+
+81  Fill · G shaker push
+    16 steps · 52 bytes
+    One bar of G (Stumble) turning into a shaker pushing early in 16ths. (+12 ghost notes to fill memory)
+
+82  Fill · H tom tumble
+    16 steps · 46 bytes
+    One bar of H (Soul Chop) turning into toms high, low, low, each a little later. (+12 ghost notes to fill memory)
+
+83  Fill · I bongo drift
+    16 steps · 50 bytes
+    One bar of I (Smeared Snare) turning into bongos high, high, low drifting late. (+12 ghost notes to fill memory)
+
+84  Fill · J kick + clap
+    16 steps · 48 bytes
+    One bar of J (Bongo Drift) turning into an early kick on the "e", a late clap on the "and". (+13 ghost notes to fill memory)
+
+85  Fill · K stumbling kicks
+    16 steps · 58 bytes
+    One bar of K (Half-Time Drift) turning into kicks on the "and" (late) and "a" (early). (+13 ghost notes to fill memory)
+
+86  Fill · L rim lag
+    16 steps · 50 bytes
+    One bar of L (Push Pull) turning into rims on the "e" and "a", both late. (+13 ghost notes to fill memory)
+
+87  Fill · M clap smear
+    16 steps · 52 bytes
+    One bar of M (Clap Lag) turning into a clap smeared in 16th triplets. (+13 ghost notes to fill memory)
+
+88  Intro · rushed hats
+    32 steps · 36 bytes
+    Rushed hats alone, a late snare on the last 4.
+
+89  Intro · kick drift
+    32 steps · 20 bytes
+    The wandering kick alone.
+
+90  Intro · shaker
+    32 steps · 64 bytes
+    The wonky shaker and a soft kick.
+
+91  Outro · stop
+    32 steps · 30 bytes
+    One bar of Off-Grid, then a late snare and silence.
+
+92  Outro · hats out
+    32 steps · 30 bytes
+    Hats only, rushing, fading to soft.
+
+93  Ending · loose
+    32 steps · 16 bytes
+    Kick + snare on 1 with the snare 5 ticks late, then silence.
+
+94  Breakdown · bongos
+    32 steps · 30 bytes
+    Drifting bongos alone.
+
+95  Breakdown · ghosts
+    32 steps · 32 bytes
+    Only the ghost snares and rushed hats.
+
+96  Straight vs late
+    32 steps · 44 bytes
+    A lesson in feel: bar 1 on the grid, bar 2 the same notes with the snare 4 ticks late and the hats rushed.
+
+97  Beat tape
+    32 steps · 104 bytes
+    Everything at once: drifting kick, late snare + clap, rushed 16th hats, lagging tambourine.
+
+98  Sloppy triplets
+    32 steps · 60 bytes
+    Hats in 16th triplets on every beat, kick drifting, snare late.
+
+99  Kick on the and
+    32 steps · 50 bytes
+    No kick on 1: kicks on the "and" of 1 and the "a" of 3 (late), snare late on 2/4, hats rushed.

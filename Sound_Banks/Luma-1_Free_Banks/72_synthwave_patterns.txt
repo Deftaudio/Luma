@@ -1,0 +1,419 @@
+Synthwave / Outrun — 100 patterns for the Luma-1
+================================================
+
+Synthwave and outrun (written fresh, in the 80s-revival style): huge gated snares, kick pulses on every 8th, 80s movie-style fills down four gated toms (rack in TOM, floor in CONGA), gated crashes, chase scenes, power-ballad slow burns and end-credit grooves.
+
+Tempo: 96–120 BPM (chases up to 130). Kit: 72_synthwave_kit.zip (synthesised: punchy kick, huge gated snare, bright hi-hat loop, clap, shaker, tambourine, gated rack tom (TOM slot), gated floor tom (CONGA slot), gated crash (COWBELL slot), rim).
+
+Voices: BD kick · SN gated snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL gated rack tom (TOM slot) · CH/CL gated floor tom (CONGA slot) · CW gated crash (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Outrun
+    32 steps · 42 bytes
+    The template: a huge gated snare on 2 and 4, kick on 1 and 3, 8th hats, and a movie-style tom run on beat 4 of bar 2 (rack high, rack low, floor high, floor low). (+3 ghost notes to fill memory)
+
+01  A Outrun · ghosts
+    32 steps · 94 bytes
+    A with soft hats and soft snare taps. (+31 ghost notes to fill memory)
+
+02  A Outrun · fill
+    32 steps · 93 bytes
+    A, its last beat a fill: rack high, rack low, floor high, floor low. (+37 ghost notes to fill memory)
+
+03  A Outrun · chorus
+    32 steps · 95 bytes
+    A for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+30 ghost notes to fill memory)
+
+04  A Outrun · breakdown
+    32 steps · 30 bytes
+    A as a breakdown: the kick and hats only — for the arpeggios.
+
+05  B Night Drive
+    32 steps · 73 bytes
+    Kick on every beat, gated snare on 2 and 4, 16th hats soft, a gated crash (COWBELL slot) on 1 of bar 1. (+4 ghost notes to fill memory)
+
+06  B Night Drive · ghosts
+    32 steps · 97 bytes
+    B with soft hats and soft snare taps. (+19 ghost notes to fill memory)
+
+07  B Night Drive · fill
+    32 steps · 92 bytes
+    B, its last beat a fill: a gated crash on the "and". (+25 ghost notes to fill memory)
+
+08  B Night Drive · chorus
+    32 steps · 98 bytes
+    B for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+16 ghost notes to fill memory)
+
+09  B Night Drive · breakdown
+    32 steps · 64 bytes
+    B as a breakdown: the kick and hats only — for the arpeggios.
+
+10  C Neon Pulse
+    32 steps · 40 bytes
+    A pulsing kick on every 8th (the bass line's shadow), gated snare 2/4, open hats on the "and" of 4. (+4 ghost notes to fill memory)
+
+11  C Neon Pulse · ghosts
+    32 steps · 96 bytes
+    C with soft hats and soft snare taps. (+34 ghost notes to fill memory)
+
+12  C Neon Pulse · fill
+    32 steps · 93 bytes
+    C, its last beat a fill: floor toms high, high, low, low. (+37 ghost notes to fill memory)
+
+13  C Neon Pulse · chorus
+    32 steps · 98 bytes
+    C for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+32 ghost notes to fill memory)
+
+14  C Neon Pulse · breakdown
+    32 steps · 32 bytes
+    C as a breakdown: the kick and hats only — for the arpeggios.
+
+15  D Training Montage
+    32 steps · 76 bytes
+    Energetic: kick 1, the "and" of 2 and 3, snare + clap on 2 and 4, 16th hats, tom fills on the "a" of 2 and 4. (+4 ghost notes to fill memory)
+
+16  D Training Montage · ghosts
+    32 steps · 96 bytes
+    D with soft hats and soft snare taps. (+17 ghost notes to fill memory)
+
+17  D Training Montage · fill
+    32 steps · 92 bytes
+    D, its last beat a fill: an open hat on the "and". (+22 ghost notes to fill memory)
+
+18  D Training Montage · chorus
+    32 steps · 102 bytes
+    D for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+16 ghost notes to fill memory)
+
+19  D Training Montage · breakdown
+    32 steps · 64 bytes
+    D as a breakdown: the kick and hats only — for the arpeggios.
+
+20  E Slow Burn
+    32 steps · 38 bytes
+    Half-time and cinematic: kick on 1, a giant gated snare on 3, 8th hats, floor toms on the "and" of 4. (+2 ghost notes to fill memory)
+
+21  E Slow Burn · ghosts
+    32 steps · 94 bytes
+    E with soft hats and soft snare taps. (+32 ghost notes to fill memory)
+
+22  E Slow Burn · fill
+    32 steps · 101 bytes
+    E, its last beat a fill: rack toms in triplets into a floor tom. (+37 ghost notes to fill memory)
+
+23  E Slow Burn · chorus
+    32 steps · 98 bytes
+    E for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+30 ghost notes to fill memory)
+
+24  E Slow Burn · breakdown
+    32 steps · 32 bytes
+    E as a breakdown: the kick and hats only — for the arpeggios.
+
+25  F Tom Cascade
+    32 steps · 53 bytes
+    An 80s movie fill: toms cascading in 16ths through bar 2 (rack high, rack low, floor high, floor low), the groove in bar 1. (+2 ghost notes to fill memory)
+
+26  F Tom Cascade · ghosts
+    32 steps · 91 bytes
+    F with soft hats and soft snare taps. (+26 ghost notes to fill memory)
+
+27  F Tom Cascade · fill
+    32 steps · 90 bytes
+    F, its last beat a fill: claps on the "and" and "a". (+31 ghost notes to fill memory)
+
+28  F Tom Cascade · chorus
+    32 steps · 93 bytes
+    F for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+26 ghost notes to fill memory)
+
+29  F Tom Cascade · breakdown
+    32 steps · 22 bytes
+    F as a breakdown: the kick and hats only — for the arpeggios.
+
+30  G Sunset Boulevard
+    32 steps · 52 bytes
+    Kick on 1 and the "a" of 2, gated snare 2/4, tambourine on the off-beats, 8th hats. (+4 ghost notes to fill memory)
+
+31  G Sunset Boulevard · ghosts
+    32 steps · 96 bytes
+    G with soft hats and soft snare taps. (+25 ghost notes to fill memory)
+
+32  G Sunset Boulevard · fill
+    32 steps · 92 bytes
+    G, its last beat a fill: kick and floor tom on the "and" and "a". (+29 ghost notes to fill memory)
+
+33  G Sunset Boulevard · chorus
+    32 steps · 98 bytes
+    G for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+30 ghost notes to fill memory)
+
+34  G Sunset Boulevard · breakdown
+    32 steps · 36 bytes
+    G as a breakdown: the kick and hats only — for the arpeggios.
+
+35  H Clap Wave
+    32 steps · 42 bytes
+    Claps doubling the snare and a clap on the "and" of 4, kick on every beat, open hats on the "and"s. (+4 ghost notes to fill memory)
+
+36  H Clap Wave · ghosts
+    32 steps · 98 bytes
+    H with soft hats and soft snare taps. (+34 ghost notes to fill memory)
+
+37  H Clap Wave · fill
+    32 steps · 103 bytes
+    H, its last beat a fill: the gated snare on every 16th. (+41 ghost notes to fill memory)
+
+38  H Clap Wave · chorus
+    32 steps · 98 bytes
+    H for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+32 ghost notes to fill memory)
+
+39  H Clap Wave · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: the kick and hats only — for the arpeggios.
+
+40  I Pursuit
+    32 steps · 82 bytes
+    A chase scene: kick on every 8th, snare on 2 and 4 with a 32nd flam, 16th hats, a crash on 1. (+6 ghost notes to fill memory)
+
+41  I Pursuit · ghosts
+    32 steps · 106 bytes
+    I with soft hats and soft snare taps. (+22 ghost notes to fill memory)
+
+42  I Pursuit · fill
+    32 steps · 104 bytes
+    I, its last beat a fill: a stop: just the hats. (+27 ghost notes to fill memory)
+
+43  I Pursuit · chorus
+    32 steps · 104 bytes
+    I for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+17 ghost notes to fill memory)
+
+44  I Pursuit · breakdown
+    32 steps · 64 bytes
+    I as a breakdown: the kick and hats only — for the arpeggios.
+
+45  J Power Ballad Wave
+    32 steps · 42 bytes
+    A synthwave ballad: kick on 1 and the "and" of 2, snare on 3, toms swelling on beat 4 of bar 2. (+2 ghost notes to fill memory)
+
+46  J Power Ballad Wave · ghosts
+    32 steps · 92 bytes
+    J with soft hats and soft snare taps. (+29 ghost notes to fill memory)
+
+47  J Power Ballad Wave · fill
+    32 steps · 106 bytes
+    J, its last beat a fill: a 32nd snare roll. (+39 ghost notes to fill memory)
+
+48  J Power Ballad Wave · chorus
+    32 steps · 97 bytes
+    J for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+28 ghost notes to fill memory)
+
+49  J Power Ballad Wave · breakdown
+    32 steps · 32 bytes
+    J as a breakdown: the kick and hats only — for the arpeggios.
+
+50  K Arcade Wave
+    32 steps · 74 bytes
+    Kick 1 and 3, snare 2/4, 16th hats with an open one on the "and" of 2, rack tom on the "a" of 4. (+4 ghost notes to fill memory)
+
+51  K Arcade Wave · ghosts
+    32 steps · 94 bytes
+    K with soft hats and soft snare taps. (+16 ghost notes to fill memory)
+
+52  K Arcade Wave · fill
+    32 steps · 92 bytes
+    K, its last beat a fill: rack high, rack low, floor high, floor low. (+21 ghost notes to fill memory)
+
+53  K Arcade Wave · chorus
+    32 steps · 98 bytes
+    K for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+15 ghost notes to fill memory)
+
+54  K Arcade Wave · breakdown
+    32 steps · 64 bytes
+    K as a breakdown: the kick and hats only — for the arpeggios.
+
+55  L Midnight
+    32 steps · 37 bytes
+    Sparse for the synths: kick on 1, gated snare on 4 only, 8th hats, a crash on 1 of bar 2. (+2 ghost notes to fill memory)
+
+56  L Midnight · ghosts
+    32 steps · 91 bytes
+    L with soft hats and soft snare taps. (+31 ghost notes to fill memory)
+
+57  L Midnight · fill
+    32 steps · 87 bytes
+    L, its last beat a fill: a gated crash on the "and". (+36 ghost notes to fill memory)
+
+58  L Midnight · chorus
+    32 steps · 94 bytes
+    L for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+29 ghost notes to fill memory)
+
+59  L Midnight · breakdown
+    32 steps · 32 bytes
+    L as a breakdown: the kick and hats only — for the arpeggios.
+
+60  M Dance Wave
+    32 steps · 72 bytes
+    Four on the floor, snare + clap on 2 and 4, open hats on every "and", tambourine 16ths. (+4 ghost notes to fill memory)
+
+61  M Dance Wave · ghosts
+    32 steps · 94 bytes
+    M with soft hats and soft snare taps. (+17 ghost notes to fill memory)
+
+62  M Dance Wave · fill
+    32 steps · 92 bytes
+    M, its last beat a fill: floor toms high, high, low, low. (+22 ghost notes to fill memory)
+
+63  M Dance Wave · chorus
+    32 steps · 104 bytes
+    M for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+23 ghost notes to fill memory)
+
+64  M Dance Wave · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: the kick and hats only — for the arpeggios.
+
+65  N Gated Toms
+    32 steps · 44 bytes
+    Gated toms as the groove: rack on the "and"s, floor on the beats, snare on 2 and 4. (+4 ghost notes to fill memory)
+
+66  N Gated Toms · ghosts
+    32 steps · 97 bytes
+    N with soft hats and soft snare taps. (+33 ghost notes to fill memory)
+
+67  N Gated Toms · fill
+    32 steps · 93 bytes
+    N, its last beat a fill: an open hat on the "and". (+38 ghost notes to fill memory)
+
+68  N Gated Toms · chorus
+    32 steps · 87 bytes
+    N for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+31 ghost notes to fill memory)
+
+69  N Gated Toms · breakdown
+    32 steps · 12 bytes
+    N as a breakdown: the kick and hats only — for the arpeggios.
+
+70  O End Credits
+    32 steps · 73 bytes
+    Everything big: kick on every beat, gated snare + clap, 16th hats, crash on 1, a four-tom fill on the last beat. (+3 ghost notes to fill memory)
+
+71  O End Credits · ghosts
+    32 steps · 95 bytes
+    O with soft hats and soft snare taps. (+18 ghost notes to fill memory)
+
+72  O End Credits · fill
+    32 steps · 102 bytes
+    O, its last beat a fill: rack toms in triplets into a floor tom. (+23 ghost notes to fill memory)
+
+73  O End Credits · chorus
+    32 steps · 95 bytes
+    O for the chorus: a gated crash on 1, a clap under the snare and tambourine on the off-beats. (+15 ghost notes to fill memory)
+
+74  O End Credits · breakdown
+    32 steps · 58 bytes
+    O as a breakdown: the kick and hats only — for the arpeggios.
+
+75  Fill · A gated snare 16ths
+    16 steps · 56 bytes
+    One bar of A (Outrun) turning into the gated snare on every 16th. (+22 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 49 bytes
+    One bar of B (Night Drive) turning into a stop: just the hats. (+14 ghost notes to fill memory)
+
+77  Fill · C snare 32nds
+    16 steps · 64 bytes
+    One bar of C (Neon Pulse) turning into a 32nd snare roll. (+22 ghost notes to fill memory)
+
+78  Fill · D four-tom run
+    16 steps · 48 bytes
+    One bar of D (Training Montage) turning into rack high, rack low, floor high, floor low. (+11 ghost notes to fill memory)
+
+79  Fill · E crash
+    16 steps · 45 bytes
+    One bar of E (Slow Burn) turning into a gated crash on the "and". (+20 ghost notes to fill memory)
+
+80  Fill · F floor toms
+    16 steps · 47 bytes
+    One bar of F (Tom Cascade) turning into floor toms high, high, low, low. (+18 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 46 bytes
+    One bar of G (Sunset Boulevard) turning into an open hat on the "and". (+16 ghost notes to fill memory)
+
+82  Fill · H tom triplets
+    16 steps · 55 bytes
+    One bar of H (Clap Wave) turning into rack toms in triplets into a floor tom. (+19 ghost notes to fill memory)
+
+83  Fill · I clap pair
+    16 steps · 51 bytes
+    One bar of I (Pursuit) turning into claps on the "and" and "a". (+14 ghost notes to fill memory)
+
+84  Fill · J kick + tom
+    16 steps · 46 bytes
+    One bar of J (Power Ballad Wave) turning into kick and floor tom on the "and" and "a". (+19 ghost notes to fill memory)
+
+85  Fill · K gated snare 16ths
+    16 steps · 56 bytes
+    One bar of K (Arcade Wave) turning into the gated snare on every 16th. (+16 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 46 bytes
+    One bar of L (Midnight) turning into a stop: just the hats. (+19 ghost notes to fill memory)
+
+87  Fill · M snare 32nds
+    16 steps · 64 bytes
+    One bar of M (Dance Wave) turning into a 32nd snare roll. (+16 ghost notes to fill memory)
+
+88  Intro · gated snare
+    32 steps · 16 bytes
+    The gated snare on 2 and 4 alone.
+
+89  Intro · tom roll
+    32 steps · 25 bytes
+    A big tom roll into the groove.
+
+90  Intro · pulse
+    32 steps · 32 bytes
+    The kick on every 8th and hats.
+
+91  Outro · outrun
+    32 steps · 23 bytes
+    One bar of Outrun, then kick + snare + crash on 1.
+
+92  Outro · fade
+    32 steps · 26 bytes
+    Kick and hats, thinning out.
+
+93  Ending · hit
+    32 steps · 14 bytes
+    Kick + gated snare + crash + floor tom on 1, silence.
+
+94  Breakdown · toms
+    32 steps · 32 bytes
+    Gated toms alone.
+
+95  Breakdown · hats
+    32 steps · 68 bytes
+    Hats and the snare on 4. (+2 ghost notes to fill memory)
+
+96  Build
+    32 steps · 136 bytes
+    Snare from 8ths to 16ths over a kick on every beat, crash on the last 1. (+51 ghost notes to fill memory)
+
+97  Hero shot
+    32 steps · 75 bytes
+    Stop-time hits: kick + snare + crash on 1, the "and" of 2 and 4, then the groove. (+28 ghost notes to fill memory)
+
+98  Retro machine
+    32 steps · 94 bytes
+    Pure 80s machine: kick, snare, hats at one level, no fills. (+39 ghost notes to fill memory)
+
+99  Tom solo
+    32 steps · 82 bytes
+    All four toms in 16ths over two bars. (+22 ghost notes to fill memory)

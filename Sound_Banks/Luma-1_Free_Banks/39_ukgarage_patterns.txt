@@ -1,0 +1,419 @@
+UK Garage / 2-Step — 100 patterns for the Luma-1
+================================================
+
+Late-90s UK garage and 2-step (written fresh): skippy kicks that skip beats 2 and 4, snare + clap on 2 and 4, hats and percussion shuffled hard (62–66%), and rimshots placed a tick or two off the grid — the swing comes from both.
+
+Tempo: 130–136 BPM. Kit: 39_ukgarage_kit.zip (synthesised: punchy kick, crisp snare, shuffling hi-hat loop, clap, shaker, tambourine, toms, bongos, tick (COWBELL slot), rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL bongo (CONGA slot) · CW tick (COWBELL slot) · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A 2-Step
+    32 steps · 76 bytes · shuffle HH 16:66%, BD 16:66%
+    The template: no kick on 2 and 4 — kick on 1 and the "a" of 2 in bar 1, 1 and the "and" of 3 in bar 2 — snare + clap on 2 and 4, shuffled 16th hats (66%), rims a tick or two late on the "e"s.
+
+01  A 2-Step · ghosts
+    32 steps · 96 bytes · shuffle HH 16:66%, BD 16:66%
+    A with off-grid ghost rims, shuffled ghost snares and soft kicks. (+4 ghost notes to fill memory)
+
+02  A 2-Step · fill
+    32 steps · 81 bytes · shuffle HH 16:66%, BD 16:66%
+    A, its last beat a fill: a shuffled snare drag into a loud snare. (+4 ghost notes to fill memory)
+
+03  A 2-Step · chorus
+    32 steps · 104 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    A for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+4 ghost notes to fill memory)
+
+04  A 2-Step · breakdown
+    32 steps · 76 bytes · shuffle HH 16:66%, BD 16:66%
+    A as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+05  B Skippy
+    32 steps · 72 bytes · shuffle CB 16:66%, BD 16:66%
+    Skippy kick in shuffled 16th pairs (1, the "e" of 2 … the "a" of 3), snare on 2 and 4, shaker 16ths, rims off the grid on the "a"s.
+
+06  B Skippy · ghosts
+    32 steps · 88 bytes · shuffle CB 16:66%, BD 16:66%
+    B with off-grid ghost rims, shuffled ghost snares and soft kicks. (+2 ghost notes to fill memory)
+
+07  B Skippy · fill
+    32 steps · 76 bytes · shuffle CB 16:66%, BD 16:66%
+    B, its last beat a fill: toms high then low. (+4 ghost notes to fill memory)
+
+08  B Skippy · chorus
+    32 steps · 100 bytes · shuffle CB 16:66%, BD 16:66%, TB 16:66%
+    B for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+4 ghost notes to fill memory)
+
+09  B Skippy · breakdown
+    32 steps · 72 bytes · shuffle CB 16:66%, BD 16:66%
+    B as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+10  C Bumpy
+    32 steps · 70 bytes · shuffle HH 16:66%, BD 16:66%, CP 16:66%
+    Bumpy bass-led kick (1, the "and" of 1, the "a" of 2, the "e" of 4), clap on 2 and 4 with a ghost clap on the "a" of 4, shuffled hats with an open one on the "and" of 2.
+
+11  C Bumpy · ghosts
+    32 steps · 90 bytes · shuffle HH 16:66%, BD 16:66%, CP 16:66%
+    C with off-grid ghost rims, shuffled ghost snares and soft kicks. (+4 ghost notes to fill memory)
+
+12  C Bumpy · fill
+    32 steps · 70 bytes · shuffle HH 16:66%, BD 16:66%, CP 16:66%
+    C, its last beat a fill: an open hat on the "and". (+4 ghost notes to fill memory)
+
+13  C Bumpy · chorus
+    32 steps · 92 bytes · shuffle HH 16:66%, BD 16:66%, CP 16:66%, TB 16:66%
+    C for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+4 ghost notes to fill memory)
+
+14  C Bumpy · breakdown
+    32 steps · 70 bytes · shuffle HH 16:66%, BD 16:66%, CP 16:66%
+    C as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+15  D Shuffle Rim
+    32 steps · 44 bytes · shuffle RM 16:66%
+    Rimshots in a shuffled line on the "e"s and "a"s, each at its own offset; kick 1 and the "and" of 3; snare + clap 2/4.
+
+16  D Shuffle Rim · ghosts
+    32 steps · 64 bytes · shuffle RM 16:66%
+    D with off-grid ghost rims, shuffled ghost snares and soft kicks. (+4 ghost notes to fill memory)
+
+17  D Shuffle Rim · fill
+    32 steps · 51 bytes · shuffle RM 16:66%
+    D, its last beat a fill: cowbell ticks on the "e" and "a". (+4 ghost notes to fill memory)
+
+18  D Shuffle Rim · chorus
+    32 steps · 90 bytes · shuffle RM 16:66%, TB 16:66%
+    D for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+4 ghost notes to fill memory)
+
+19  D Shuffle Rim · breakdown
+    32 steps · 34 bytes · shuffle RM 16:66%
+    D as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+20  E Garage Tamb
+    32 steps · 76 bytes · shuffle TB 16:66%, BD 16:66%
+    Shuffled 16th tambourine, kick 1, the "a" of 2 and the "and" of 3, snare on 2 and 4, open hat on the last "and".
+
+21  E Garage Tamb · ghosts
+    32 steps · 96 bytes · shuffle TB 16:66%, BD 16:66%
+    E with off-grid ghost rims, shuffled ghost snares and soft kicks. (+4 ghost notes to fill memory)
+
+22  E Garage Tamb · fill
+    32 steps · 80 bytes · shuffle TB 16:66%, BD 16:66%
+    E, its last beat a fill: rims on the "e", "and" and "a", off the grid. (+4 ghost notes to fill memory)
+
+23  E Garage Tamb · chorus
+    32 steps · 88 bytes · shuffle TB 16:66%, BD 16:66%
+    E for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+4 ghost notes to fill memory)
+
+24  E Garage Tamb · breakdown
+    32 steps · 66 bytes · shuffle TB 16:66%, BD 16:66%
+    E as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+25  F Sweet Step
+    32 steps · 72 bytes · shuffle HH 16:66%, SN 16:66%
+    Smooth vocal 2-step: kick on 1 and the "and" of 3, a soft snare ghost before 2 and 4, clap on 2 and 4, shuffled hats soft, conga on the "a" of 4.
+
+26  F Sweet Step · ghosts
+    32 steps · 89 bytes · shuffle HH 16:66%, SN 16:66%
+    F with off-grid ghost rims, shuffled ghost snares and soft kicks. (+4 ghost notes to fill memory)
+
+27  F Sweet Step · fill
+    32 steps · 77 bytes · shuffle HH 16:66%, SN 16:66%
+    F, its last beat a fill: bongos high, high, low, low. (+4 ghost notes to fill memory)
+
+28  F Sweet Step · chorus
+    32 steps · 102 bytes · shuffle HH 16:66%, SN 16:66%, TB 16:66%
+    F for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+5 ghost notes to fill memory)
+
+29  F Sweet Step · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%, SN 16:66%
+    F as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+30  G Broken 2-Step
+    32 steps · 70 bytes · shuffle HH 16:66%, BD 16:66%
+    Broken: kick 1 and the "e" of 3, snare on 2 and the "a" of 3 (displaced), clap on 4, shuffled 16th hats.
+
+31  G Broken 2-Step · ghosts
+    32 steps · 92 bytes · shuffle HH 16:66%, BD 16:66%
+    G with off-grid ghost rims, shuffled ghost snares and soft kicks. (+5 ghost notes to fill memory)
+
+32  G Broken 2-Step · fill
+    32 steps · 75 bytes · shuffle HH 16:66%, BD 16:66%
+    G, its last beat a fill: a 32nd kick on the "a". (+5 ghost notes to fill memory)
+
+33  G Broken 2-Step · chorus
+    32 steps · 100 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    G for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+5 ghost notes to fill memory)
+
+34  G Broken 2-Step · breakdown
+    32 steps · 66 bytes · shuffle HH 16:66%, BD 16:66%
+    G as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+35  H Bongo Step
+    32 steps · 48 bytes · shuffle CH 16:66%, CL 16:66%
+    Bongos (CONGA slot) shuffle between the hits, kick 1 and the "a" of 2, snare + clap 2/4.
+
+36  H Bongo Step · ghosts
+    32 steps · 70 bytes · shuffle CH 16:66%, CL 16:66%
+    H with off-grid ghost rims, shuffled ghost snares and soft kicks. (+5 ghost notes to fill memory)
+
+37  H Bongo Step · fill
+    32 steps · 57 bytes · shuffle CH 16:66%, CL 16:66%
+    H, its last beat a fill: shuffled kicks on the "and" and "a". (+5 ghost notes to fill memory)
+
+38  H Bongo Step · chorus
+    32 steps · 83 bytes · shuffle CH 16:66%, CL 16:66%, TB 16:66%
+    H for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+5 ghost notes to fill memory)
+
+39  H Bongo Step · breakdown
+    32 steps · 20 bytes · shuffle CH 16:66%, CL 16:66%
+    H as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+40  I Dark Garage
+    32 steps · 56 bytes · shuffle HH 16:66%, BD 16:66%
+    Darker: kick 1 and the "and" of 2, rim instead of snare on 2, snare + clap on 4, shuffled hats on the off-beats, a tom on the "a" of 4.
+
+41  I Dark Garage · ghosts
+    32 steps · 78 bytes · shuffle HH 16:66%, BD 16:66%
+    I with off-grid ghost rims, shuffled ghost snares and soft kicks. (+5 ghost notes to fill memory)
+
+42  I Dark Garage · fill
+    32 steps · 65 bytes · shuffle HH 16:66%, BD 16:66%
+    I, its last beat a fill: a stop: just the hats. (+5 ghost notes to fill memory)
+
+43  I Dark Garage · chorus
+    32 steps · 88 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    I for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+5 ghost notes to fill memory)
+
+44  I Dark Garage · breakdown
+    32 steps · 42 bytes · shuffle HH 16:66%, BD 16:66%
+    I as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+45  J Double Clap
+    32 steps · 72 bytes · shuffle CP 16:66%, CB 16:66%
+    Claps in shuffled pairs (2 and its "e", 4 and its "e"), kick 1 and the "and" of 3, shaker 16ths.
+
+46  J Double Clap · ghosts
+    32 steps · 94 bytes · shuffle CP 16:66%, CB 16:66%
+    J with off-grid ghost rims, shuffled ghost snares and soft kicks. (+5 ghost notes to fill memory)
+
+47  J Double Clap · fill
+    32 steps · 78 bytes · shuffle CP 16:66%, CB 16:66%
+    J, its last beat a fill: claps in 16th triplets on the "and". (+5 ghost notes to fill memory)
+
+48  J Double Clap · chorus
+    32 steps · 94 bytes · shuffle CP 16:66%, CB 16:66%, TB 16:66%
+    J for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+5 ghost notes to fill memory)
+
+49  J Double Clap · breakdown
+    32 steps · 72 bytes · shuffle CP 16:66%, CB 16:66%
+    J as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+50  K Stutter Step
+    32 steps · 80 bytes · shuffle HH 16:66%
+    Kick stutters in 32nds on the "a" of 2, snare + clap 2/4, shuffled hats, rims late.
+
+51  K Stutter Step · ghosts
+    32 steps · 102 bytes · shuffle HH 16:66%
+    K with off-grid ghost rims, shuffled ghost snares and soft kicks. (+5 ghost notes to fill memory)
+
+52  K Stutter Step · fill
+    32 steps · 87 bytes · shuffle HH 16:66%
+    K, its last beat a fill: a shuffled snare drag into a loud snare. (+5 ghost notes to fill memory)
+
+53  K Stutter Step · chorus
+    32 steps · 110 bytes · shuffle HH 16:66%, TB 16:66%
+    K for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+5 ghost notes to fill memory)
+
+54  K Stutter Step · breakdown
+    32 steps · 72 bytes · shuffle HH 16:66%
+    K as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+55  L Lighter
+    32 steps · 70 bytes · shuffle HH 16:66%, BD 16:66%
+    Light and sparse: kick on 1 only and the "a" of 3 in bar 2, clap on 2 and 4, shuffled hats, a cowbell tick on the "and" of 4.
+
+56  L Lighter · ghosts
+    32 steps · 92 bytes · shuffle HH 16:66%, BD 16:66%
+    L with off-grid ghost rims, shuffled ghost snares and soft kicks. (+5 ghost notes to fill memory)
+
+57  L Lighter · fill
+    32 steps · 74 bytes · shuffle HH 16:66%, BD 16:66%
+    L, its last beat a fill: toms high then low. (+5 ghost notes to fill memory)
+
+58  L Lighter · chorus
+    32 steps · 100 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    L for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+5 ghost notes to fill memory)
+
+59  L Lighter · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%, BD 16:66%
+    L as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+60  M Garage Rollers
+    32 steps · 76 bytes · shuffle HH 16:66%, BD 16:66%
+    Kick 1, the "a" of 1 and the "and" of 3, snare + clap 2/4 with a snare drag before 4, shuffled 16th hats.
+
+61  M Garage Rollers · ghosts
+    32 steps · 98 bytes · shuffle HH 16:66%, BD 16:66%
+    M with off-grid ghost rims, shuffled ghost snares and soft kicks. (+5 ghost notes to fill memory)
+
+62  M Garage Rollers · fill
+    32 steps · 79 bytes · shuffle HH 16:66%, BD 16:66%
+    M, its last beat a fill: an open hat on the "and". (+5 ghost notes to fill memory)
+
+63  M Garage Rollers · chorus
+    32 steps · 104 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    M for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+4 ghost notes to fill memory)
+
+64  M Garage Rollers · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%, BD 16:66%
+    M as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+65  N Tom Step
+    32 steps · 76 bytes · shuffle CB 16:66%, TL 16:66%
+    Toms answer on the "a" of 2 (high) and the "and"–"a" of 4 (low), kick 1 and the "and" of 3, clap 2/4, shuffled shaker.
+
+66  N Tom Step · ghosts
+    32 steps · 95 bytes · shuffle CB 16:66%, TL 16:66%
+    N with off-grid ghost rims, shuffled ghost snares and soft kicks. (+4 ghost notes to fill memory)
+
+67  N Tom Step · fill
+    32 steps · 77 bytes · shuffle CB 16:66%, TL 16:66%
+    N, its last beat a fill: cowbell ticks on the "e" and "a". (+4 ghost notes to fill memory)
+
+68  N Tom Step · chorus
+    32 steps · 102 bytes · shuffle CB 16:66%, TL 16:66%, TB 16:66%
+    N for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+4 ghost notes to fill memory)
+
+69  N Tom Step · breakdown
+    32 steps · 68 bytes · shuffle CB 16:66%, TL 16:66%
+    N as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+70  O 4x4 Garage
+    32 steps · 76 bytes · shuffle HH 16:66%
+    The 4/4 garage variant: kick on every beat, snare + clap 2/4, shuffled hats, open hats on the off-beats, rims off the grid.
+
+71  O 4x4 Garage · ghosts
+    32 steps · 96 bytes · shuffle HH 16:66%
+    O with off-grid ghost rims, shuffled ghost snares and soft kicks. (+4 ghost notes to fill memory)
+
+72  O 4x4 Garage · fill
+    32 steps · 81 bytes · shuffle HH 16:66%
+    O, its last beat a fill: rims on the "e", "and" and "a", off the grid. (+4 ghost notes to fill memory)
+
+73  O 4x4 Garage · chorus
+    32 steps · 104 bytes · shuffle HH 16:66%, TB 16:66%
+    O for the chorus: a shuffled tambourine, a clap on the "e" of 4 and an open hat on the last "and". (+4 ghost notes to fill memory)
+
+74  O 4x4 Garage · breakdown
+    32 steps · 76 bytes · shuffle HH 16:66%
+    O as a breakdown: the hats, rims and claps only — the kick and snare drop out.
+
+75  Fill · A kick skip
+    16 steps · 41 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of A (2-Step) turning into shuffled kicks on the "and" and "a". (+4 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 44 bytes · shuffle CB 16:66%, BD 16:66%
+    One bar of B (Skippy) turning into a stop: just the hats. (+4 ghost notes to fill memory)
+
+77  Fill · C clap triplets
+    16 steps · 39 bytes · shuffle HH 16:66%, BD 16:66%, CP 16:66%
+    One bar of C (Bumpy) turning into claps in 16th triplets on the "and". (+4 ghost notes to fill memory)
+
+78  Fill · D snare drag
+    16 steps · 31 bytes · shuffle RM 16:66%
+    One bar of D (Shuffle Rim) turning into a shuffled snare drag into a loud snare. (+4 ghost notes to fill memory)
+
+79  Fill · E tom drop
+    16 steps · 40 bytes · shuffle TB 16:66%, BD 16:66%
+    One bar of E (Garage Tamb) turning into toms high then low. (+4 ghost notes to fill memory)
+
+80  Fill · F open hat
+    16 steps · 35 bytes · shuffle HH 16:66%, SN 16:66%
+    One bar of F (Sweet Step) turning into an open hat on the "and". (+4 ghost notes to fill memory)
+
+81  Fill · G tick
+    16 steps · 38 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of G (Broken 2-Step) turning into cowbell ticks on the "e" and "a". (+4 ghost notes to fill memory)
+
+82  Fill · H rim run
+    16 steps · 33 bytes · shuffle CH 16:66%, CL 16:66%
+    One bar of H (Bongo Step) turning into rims on the "e", "and" and "a", off the grid. (+4 ghost notes to fill memory)
+
+83  Fill · I bongo run
+    16 steps · 34 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of I (Dark Garage) turning into bongos high, high, low, low. (+4 ghost notes to fill memory)
+
+84  Fill · J kick stutter
+    16 steps · 38 bytes · shuffle CP 16:66%, CB 16:66%
+    One bar of J (Double Clap) turning into a 32nd kick on the "a". (+4 ghost notes to fill memory)
+
+85  Fill · K kick skip
+    16 steps · 43 bytes · shuffle HH 16:66%
+    One bar of K (Stutter Step) turning into shuffled kicks on the "and" and "a". (+4 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 41 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of L (Lighter) turning into a stop: just the hats. (+4 ghost notes to fill memory)
+
+87  Fill · M clap triplets
+    16 steps · 43 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of M (Garage Rollers) turning into claps in 16th triplets on the "and". (+4 ghost notes to fill memory)
+
+88  Intro · hats
+    32 steps · 64 bytes · shuffle HH 16:66%
+    Shuffled hats alone.
+
+89  Intro · rims
+    32 steps · 88 bytes · shuffle RM 16:66%, CB 16:66%
+    Off-grid rims and a shaker.
+
+90  Intro · kick + clap
+    32 steps · 18 bytes · shuffle BD 16:66%
+    The 2-step kick and the claps.
+
+91  Outro · 2-step
+    32 steps · 45 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of 2-Step, then a kick + clap on 1.
+
+92  Outro · hats out
+    32 steps · 66 bytes · shuffle HH 16:66%
+    Hats and claps, the claps leaving in bar 2.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + snare + clap on 1 and an open hat, silence.
+
+94  Breakdown · bongos
+    32 steps · 76 bytes · shuffle CH 16:66%, CL 16:66%, CB 16:66%
+    Bongos and shaker.
+
+95  Breakdown · claps
+    32 steps · 24 bytes · shuffle CP 16:66%
+    Shuffled clap pairs alone.
+
+96  MC step
+    32 steps · 64 bytes · shuffle HH 16:66%, BD 16:66%
+    For the MC: kick 1 and the "a" of 2, snare on 4 only, shuffled hats.
+
+97  Rewind
+    32 steps · 70 bytes
+    A rewind: snare 32nds over bar 2, then a hit on 1.
+
+98  Full 2-step
+    32 steps · 88 bytes · shuffle HH 16:66%, TB 16:66%, BD 16:66%
+    Everything: 2-step kick, snare + clap 2/4, shuffled hats and tambourine, off-grid rims, bongos.
+
+99  Half-step
+    32 steps · 66 bytes · shuffle HH 16:66%, BD 16:66%
+    Half-time feel: kick 1 and the "a" of 2, snare + clap on 3, shuffled hats.

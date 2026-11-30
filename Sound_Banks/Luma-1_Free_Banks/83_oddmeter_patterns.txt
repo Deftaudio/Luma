@@ -1,0 +1,419 @@
+Polyrhythm / Odd Meter — 100 patterns for the Luma-1
+====================================================
+
+Odd meters and polyrhythms (written fresh): one-bar 5/4 (3+2 and 2+3), 9/8 (aksak 2+2+2+3 and 3+3+3), 11/8 (3+3+3+2 and 2+2+3+2+2), 13/8, 7/4 and 17/16 patterns; two-bar 7/8 (2+2+3 and 3+2+2) and 15/16; four-against-three, four-against-five, a dotted polymeter, 6/8–3/4 hemiola, and true three-against-four and quarter-note triplets placed with tick offsets.
+
+Tempo: 90–140 BPM (written at 112; count the 8ths). Kit: 83_oddmeter_kit.zip (synthesised: dry kick, snare, hi-hat loop, clap, shaker, tambourine, rack/floor tom (TOM slot), hand drum dum/tek (CONGA slot), woodblock (COWBELL slot), cross-stick).
+
+Voices: BD kick · SN snare · HH hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom high/low · CH/CL hand drum tek/dum (CONGA slot) · CW woodblock (COWBELL slot) · RM cross-stick
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Five Rock
+    20 steps · 40 bytes
+    One bar of 5/4 felt 3+2: kick on 1, the "and" of 2, 3 and 5; snare backbeat on 2 and 4 and the "and" of 5; hats in 8ths. (+10 ghost notes to fill memory)
+
+01  A Five Rock · ghosts
+    20 steps · 73 bytes
+    A with soft snares, hats and hand-drum teks. (+28 ghost notes to fill memory)
+
+02  A Five Rock · fill
+    20 steps · 75 bytes
+    A, its last beat a fill: high tom, high, low, low. (+34 ghost notes to fill memory)
+
+03  A Five Rock · chorus
+    20 steps · 74 bytes
+    A for the chorus: the tambourine on every 8th, the clap doubling the snare. (+25 ghost notes to fill memory)
+
+04  A Five Rock · breakdown
+    20 steps · 20 bytes
+    A as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+05  B Two-Three Five
+    20 steps · 41 bytes
+    One bar of 5/4 felt 2+3: kick on 1, 3 and the "and" of 4; snare on 5 only; quarter-note hats (loud on the beat, soft on the "and"); a cross-stick on 2 and a hand drum on 4. (+10 ghost notes to fill memory)
+
+06  B Two-Three Five · ghosts
+    20 steps · 70 bytes
+    B with soft snares, hats and hand-drum teks. (+26 ghost notes to fill memory)
+
+07  B Two-Three Five · fill
+    20 steps · 70 bytes
+    B, its last beat a fill: woodblock on every 16th. (+31 ghost notes to fill memory)
+
+08  B Two-Three Five · chorus
+    20 steps · 70 bytes
+    B for the chorus: the tambourine on every 8th, the clap doubling the snare. (+23 ghost notes to fill memory)
+
+09  B Two-Three Five · breakdown
+    20 steps · 21 bytes
+    B as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+10  C Seven Two-Two-Three
+    28 steps · 60 bytes
+    Two bars of 7/8 grouped 2+2+3: kick on groups 1 and 3, snare on group 2 and the last 8th of the long group (a 16th-triplet pair to finish), hats in 8ths. (+12 ghost notes to fill memory)
+
+11  C Seven Two-Two-Three · ghosts
+    28 steps · 112 bytes
+    C with soft snares, hats and hand-drum teks. (+45 ghost notes to fill memory)
+
+12  C Seven Two-Two-Three · fill
+    28 steps · 118 bytes
+    C, its last beat a fill: a 32nd snare roll. (+52 ghost notes to fill memory)
+
+13  C Seven Two-Two-Three · chorus
+    28 steps · 116 bytes
+    C for the chorus: the tambourine on every 8th, the clap doubling the snare. (+39 ghost notes to fill memory)
+
+14  C Seven Two-Two-Three · breakdown
+    28 steps · 28 bytes
+    C as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+15  D Seven Three-Two-Two
+    28 steps · 62 bytes
+    Two bars of 7/8 grouped 3+2+2: the woodblock marks the groups, kick on the long group, snare on the third group, hats in 8ths, a 16th snare pickup at the end. (+13 ghost notes to fill memory)
+
+16  D Seven Three-Two-Two · ghosts
+    28 steps · 110 bytes
+    D with soft snares, hats and hand-drum teks. (+41 ghost notes to fill memory)
+
+17  D Seven Three-Two-Two · fill
+    28 steps · 107 bytes
+    D, its last beat a fill: a kick and the tambourine loud-soft in 16ths. (+45 ghost notes to fill memory)
+
+18  D Seven Three-Two-Two · chorus
+    28 steps · 110 bytes
+    D for the chorus: the tambourine on every 8th, the clap doubling the snare. (+39 ghost notes to fill memory)
+
+19  D Seven Three-Two-Two · breakdown
+    28 steps · 34 bytes
+    D as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+20  E Nine Aksak
+    18 steps · 45 bytes
+    One bar of 9/8 grouped 2+2+2+3, on the hand drum: dum (low) on 1, 3 and the long group, tek (high) between; kick on 1 and the long group, snare on 2 and inside the long group, hats in 8ths. (+8 ghost notes to fill memory)
+
+21  E Nine Aksak · ghosts
+    18 steps · 69 bytes
+    E with soft snares, hats and hand-drum teks. (+21 ghost notes to fill memory)
+
+22  E Nine Aksak · fill
+    18 steps · 75 bytes
+    E, its last beat a fill: hand drum dum, tek, dum, tek. (+28 ghost notes to fill memory)
+
+23  E Nine Aksak · chorus
+    18 steps · 69 bytes
+    E for the chorus: the tambourine on every 8th, the clap doubling the snare. (+22 ghost notes to fill memory)
+
+24  E Nine Aksak · breakdown
+    18 steps · 29 bytes
+    E as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+25  F Nine Three-Three-Three
+    18 steps · 39 bytes
+    One bar of 9/8 as three dotted quarters: kick on 1 and 3 (and the "and" before 1), snare on 2, hats in 8ths loud on each group, the tambourine on the group starts. (+9 ghost notes to fill memory)
+
+26  F Nine Three-Three-Three · ghosts
+    18 steps · 63 bytes
+    F with soft snares, hats and hand-drum teks. (+21 ghost notes to fill memory)
+
+27  F Nine Three-Three-Three · fill
+    18 steps · 65 bytes
+    F, its last beat a fill: an 8th-note triplet: high tom, low, low. (+27 ghost notes to fill memory)
+
+28  F Nine Three-Three-Three · chorus
+    18 steps · 63 bytes
+    F for the chorus: the tambourine on every 8th, the clap doubling the snare. (+21 ghost notes to fill memory)
+
+29  F Nine Three-Three-Three · breakdown
+    18 steps · 21 bytes
+    F as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+30  G Eleven Three-Three-Three-Two
+    22 steps · 48 bytes
+    One bar of 11/8 grouped 3+3+3+2: the woodblock on each group, kick on 1, the middle of group 2 and group 3, snare on group 2, inside group 3 and the short group, hats in 8ths. (+11 ghost notes to fill memory)
+
+31  G Eleven Three-Three-Three-Two · ghosts
+    22 steps · 77 bytes
+    G with soft snares, hats and hand-drum teks. (+27 ghost notes to fill memory)
+
+32  G Eleven Three-Three-Three-Two · fill
+    22 steps · 82 bytes
+    G, its last beat a fill: two flams (clap a tick before the snare). (+33 ghost notes to fill memory)
+
+33  G Eleven Three-Three-Three-Two · chorus
+    22 steps · 77 bytes
+    G for the chorus: the tambourine on every 8th, the clap doubling the snare. (+25 ghost notes to fill memory)
+
+34  G Eleven Three-Three-Three-Two · breakdown
+    22 steps · 26 bytes
+    G as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+35  H Eleven Kopanica
+    22 steps · 49 bytes
+    One bar of 11/8 grouped 2+2+3+2+2, a hand-drum dance: dum on 1 and the long group, tek on the other 8ths, kick on 1 and the long group, tambourine on every group. (+16 ghost notes to fill memory)
+
+36  H Eleven Kopanica · ghosts
+    22 steps · 75 bytes
+    H with soft snares, hats and hand-drum teks. (+28 ghost notes to fill memory)
+
+37  H Eleven Kopanica · fill
+    22 steps · 87 bytes
+    H, its last beat a fill: an 8th-note triplet on the snare (ticks 0, 16, 32). (+39 ghost notes to fill memory)
+
+38  H Eleven Kopanica · chorus
+    22 steps · 75 bytes
+    H for the chorus: the tambourine on every 8th, the clap doubling the snare. (+33 ghost notes to fill memory)
+
+39  H Eleven Kopanica · breakdown
+    22 steps · 22 bytes
+    H as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+40  I Four Over Three
+    24 steps · 56 bytes
+    Two bars of 3/4: kick on every beat (3), the woodblock every three 16ths (4) — four against three — snare on 3, soft hats on 8ths. (+12 ghost notes to fill memory)
+
+41  I Four Over Three · ghosts
+    24 steps · 96 bytes
+    I with soft snares, hats and hand-drum teks. (+36 ghost notes to fill memory)
+
+42  I Four Over Three · fill
+    24 steps · 102 bytes
+    I, its last beat a fill: kick and snare alternating in 16ths. (+42 ghost notes to fill memory)
+
+43  I Four Over Three · chorus
+    24 steps · 96 bytes
+    I for the chorus: the tambourine on every 8th, the clap doubling the snare. (+32 ghost notes to fill memory)
+
+44  I Four Over Three · breakdown
+    24 steps · 36 bytes
+    I as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+45  J Dotted Polymeter
+    32 steps · 75 bytes
+    4/4 rock under toms every three 16ths (high, low alternating) that drift across the bar line: 11 tom hits over two bars of 8 beats. (+16 ghost notes to fill memory)
+
+46  J Dotted Polymeter · ghosts
+    32 steps · 120 bytes
+    J with soft snares, hats and hand-drum teks. (+43 ghost notes to fill memory)
+
+47  J Dotted Polymeter · fill
+    32 steps · 120 bytes
+    J, its last beat a fill: a stop: one beat of silence. (+52 ghost notes to fill memory)
+
+48  J Dotted Polymeter · chorus
+    32 steps · 120 bytes
+    J for the chorus: the tambourine on every 8th, the clap doubling the snare. (+39 ghost notes to fill memory)
+
+49  J Dotted Polymeter · breakdown
+    32 steps · 48 bytes
+    J as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+50  K Four Against Five
+    20 steps · 44 bytes
+    One bar of 5/4: the kick on all five beats, the hand drum every five 16ths (four hits) — four against five — hats in 16ths accented every five, snare on 3.
+
+51  K Four Against Five · ghosts
+    20 steps · 83 bytes
+    K with soft snares, hats and hand-drum teks. (+22 ghost notes to fill memory)
+
+52  K Four Against Five · fill
+    20 steps · 87 bytes
+    K, its last beat a fill: high tom, high, low, low. (+30 ghost notes to fill memory)
+
+53  K Four Against Five · chorus
+    20 steps · 87 bytes
+    K for the chorus: the tambourine on every 8th, the clap doubling the snare. (+21 ghost notes to fill memory)
+
+54  K Four Against Five · breakdown
+    20 steps · 44 bytes
+    K as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+55  L Fifteen Sixteen
+    30 steps · 60 bytes
+    Two bars of 15/16 grouped 4+4+4+3: a rock beat that drops one 16th from each bar — snare on 2 and the short group, kick pushing the next bar. (+14 ghost notes to fill memory)
+
+56  L Fifteen Sixteen · ghosts
+    30 steps · 113 bytes
+    L with soft snares, hats and hand-drum teks. (+47 ghost notes to fill memory)
+
+57  L Fifteen Sixteen · fill
+    30 steps · 113 bytes
+    L, its last beat a fill: woodblock on every 16th. (+52 ghost notes to fill memory)
+
+58  L Fifteen Sixteen · chorus
+    30 steps · 116 bytes
+    L for the chorus: the tambourine on every 8th, the clap doubling the snare. (+40 ghost notes to fill memory)
+
+59  L Fifteen Sixteen · breakdown
+    30 steps · 32 bytes
+    L as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+60  M Hemiola
+    24 steps · 48 bytes
+    A bar of 6/8 then a bar of 3/4 over the same twelve 16ths: two dotted beats (kick, snare) turn into three straight ones (kick, snare, snare), hat accents following. (+12 ghost notes to fill memory)
+
+61  M Hemiola · ghosts
+    24 steps · 94 bytes
+    M with soft snares, hats and hand-drum teks. (+41 ghost notes to fill memory)
+
+62  M Hemiola · fill
+    24 steps · 110 bytes
+    M, its last beat a fill: a 32nd snare roll. (+49 ghost notes to fill memory)
+
+63  M Hemiola · chorus
+    24 steps · 94 bytes
+    M for the chorus: the tambourine on every 8th, the clap doubling the snare. (+35 ghost notes to fill memory)
+
+64  M Hemiola · breakdown
+    24 steps · 24 bytes
+    M as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+65  N Thirteen Eight
+    26 steps · 57 bytes
+    One bar of 13/8 grouped 3+3+3+2+2: kick on the long groups, snare on the short ones, the woodblock on every group, hats in 8ths. (+13 ghost notes to fill memory)
+
+66  N Thirteen Eight · ghosts
+    26 steps · 89 bytes
+    N with soft snares, hats and hand-drum teks. (+30 ghost notes to fill memory)
+
+67  N Thirteen Eight · fill
+    26 steps · 89 bytes
+    N, its last beat a fill: a kick and the tambourine loud-soft in 16ths. (+35 ghost notes to fill memory)
+
+68  N Thirteen Eight · chorus
+    26 steps · 89 bytes
+    N for the chorus: the tambourine on every 8th, the clap doubling the snare. (+28 ghost notes to fill memory)
+
+69  N Thirteen Eight · breakdown
+    26 steps · 31 bytes
+    N as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+70  O Seven Four
+    28 steps · 56 bytes
+    One bar of 7/4 felt 4+3: kick on 1, the "and" of 2, 3, 5 and the "and" of 6; snare on 2, 4, 6 and 7; hats in 8ths. (+14 ghost notes to fill memory)
+
+71  O Seven Four · ghosts
+    28 steps · 91 bytes
+    O with soft snares, hats and hand-drum teks. (+34 ghost notes to fill memory)
+
+72  O Seven Four · fill
+    28 steps · 99 bytes
+    O, its last beat a fill: hand drum dum, tek, dum, tek. (+43 ghost notes to fill memory)
+
+73  O Seven Four · chorus
+    28 steps · 98 bytes
+    O for the chorus: the tambourine on every 8th, the clap doubling the snare. (+31 ghost notes to fill memory)
+
+74  O Seven Four · breakdown
+    28 steps · 28 bytes
+    O as a breakdown: kick and snare out; hats, shaker, tambourine, hand drum, toms and woodblock carry the meter.
+
+75  Fill · A triplet snare
+    20 steps · 80 bytes
+    Two bars of A (Five Rock), the second ending in an 8th-note triplet on the snare (ticks 0, 16, 32). (+36 ghost notes to fill memory)
+
+76  Fill · B kick + snare
+    20 steps · 77 bytes
+    Two bars of B (Two-Three Five), the second ending in kick and snare alternating in 16ths. (+33 ghost notes to fill memory)
+
+77  Fill · C stop
+    28 steps · 92 bytes
+    Two bars of C (Seven Two-Two-Three), the second ending in a stop: one beat of silence. (+44 ghost notes to fill memory)
+
+78  Fill · D tom run
+    28 steps · 105 bytes
+    Two bars of D (Seven Three-Two-Two), the second ending in high tom, high, low, low. (+45 ghost notes to fill memory)
+
+79  Fill · E woodblock 16ths
+    18 steps · 69 bytes
+    Two bars of E (Nine Aksak), the second ending in woodblock on every 16th. (+25 ghost notes to fill memory)
+
+80  Fill · F snare roll
+    18 steps · 81 bytes
+    Two bars of F (Nine Three-Three-Three), the second ending in a 32nd snare roll. (+30 ghost notes to fill memory)
+
+81  Fill · G tambourine
+    22 steps · 81 bytes
+    Two bars of G (Eleven Three-Three-Three-Two), the second ending in a kick and the tambourine loud-soft in 16ths. (+33 ghost notes to fill memory)
+
+82  Fill · H dum-tek
+    22 steps · 81 bytes
+    Two bars of H (Eleven Kopanica), the second ending in hand drum dum, tek, dum, tek. (+35 ghost notes to fill memory)
+
+83  Fill · I triplet toms
+    24 steps · 94 bytes
+    Two bars of I (Four Over Three), the second ending in an 8th-note triplet: high tom, low, low. (+38 ghost notes to fill memory)
+
+84  Fill · J flams
+    32 steps · 124 bytes
+    Two bars of J (Dotted Polymeter), the second ending in two flams (clap a tick before the snare). (+50 ghost notes to fill memory)
+
+85  Fill · K triplet snare
+    20 steps · 91 bytes
+    Two bars of K (Four Against Five), the second ending in an 8th-note triplet on the snare (ticks 0, 16, 32). (+32 ghost notes to fill memory)
+
+86  Fill · L kick + snare
+    30 steps · 116 bytes
+    Two bars of L (Fifteen Sixteen), the second ending in kick and snare alternating in 16ths. (+53 ghost notes to fill memory)
+
+87  Fill · M stop
+    24 steps · 79 bytes
+    Two bars of M (Hemiola), the second ending in a stop: one beat of silence. (+38 ghost notes to fill memory)
+
+88  Intro · count in five
+    20 steps · 11 bytes
+    One bar of 5/4 on the woodblock: every beat, loud on 1 and 4 (the 3+2).
+
+89  Intro · seven toms
+    28 steps · 30 bytes
+    Two bars of 7/8 (2+2+3) on the toms only.
+
+90  Intro · aksak
+    18 steps · 18 bytes
+    One bar of 9/8 (2+2+2+3) on the hand drum alone.
+
+91  Outro · five
+    20 steps · 16 bytes
+    One bar of 5/4: kick on 1 and 4, hats fading.
+
+92  Outro · nine
+    18 steps · 13 bytes
+    One bar of 9/8 (3+3+3): dotted-quarter kicks, the tambourine on the last.
+
+93  Ending · eleven
+    22 steps · 18 bytes
+    One bar of 11/8: kick and snare together on each group (3+3+3+2), then the last hit.
+
+94  Breakdown · four over three
+    24 steps · 24 bytes
+    The four-against-three alone: hand drum on the 3/4 beats, woodblock every three 16ths.
+
+95  Breakdown · seven hand drum
+    28 steps · 30 bytes
+    Two bars of 7/8 (2+2+3) on the hand drum: dum on the groups, tek between.
+
+96  True Three Against Four
+    32 steps · 124 bytes
+    4/4: the kick on the four beats, the high tom in half-note triplets (three evenly spaced hits per bar, placed with tick offsets), snare on 4. (+54 ghost notes to fill memory)
+
+97  Quarter Triplets
+    32 steps · 125 bytes
+    4/4: kick on 1 and 3, then the snare and toms in quarter-note triplets across bar 2 (six even hits, tick-placed). (+62 ghost notes to fill memory)
+
+98  Metric Modulation
+    32 steps · 110 bytes
+    Bar 1: hats in 8ths; bar 2: the hats move to dotted 8ths, the kick follows, so the pulse seems to slow down by a third. (+54 ghost notes to fill memory)
+
+99  Seventeen
+    17 steps · 63 bytes
+    One bar of 17/16 grouped 4+4+4+5: a 4/4 beat with an extra 16th, kick and snare splitting the five. (+30 ghost notes to fill memory)

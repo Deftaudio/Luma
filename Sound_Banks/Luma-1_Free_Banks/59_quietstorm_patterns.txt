@@ -1,0 +1,419 @@
+80s Quiet Storm R&B — 100 patterns for the Luma-1
+=================================================
+
+Slow, warm mid-80s quiet-storm R&B (written fresh): finger snaps on 2 and 4, rim clicks, soft kicks, a gently swung shaker (54%), soft congas and triangle — plus the stiff, one-level drum-machine ballad sound of the era.
+
+Tempo: 62–80 BPM. Kit: 59_quietstorm_kit.zip (synthesised, warm and soft: round kick, soft snare, soft hi-hat loop, finger snap (CLAPS slot), shaker, tambourine, soft toms, congas, triangle (COWBELL slot), rim click).
+
+Voices: BD kick · SN snare · HH hi-hat · CP finger snap (CLAPS slot) · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW triangle (COWBELL slot) · RM rim click
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Quiet Storm
+    32 steps · 80 bytes · shuffle CB 16:54%
+    The template: a soft kick on 1 and the "a" of 2, finger snap (CLAPS slot) on 2 and 4, rim click on the "and" of 4, soft swung shaker 16ths. (+4 ghost notes to fill memory)
+
+01  A Quiet Storm · ghosts
+    32 steps · 95 bytes · shuffle CB 16:54%
+    A with soft rims, soft snare ghosts and soft congas. (+12 ghost notes to fill memory)
+
+02  A Quiet Storm · fill
+    32 steps · 96 bytes · shuffle CB 16:54%
+    A, its last beat a fill: soft toms high then low. (+15 ghost notes to fill memory)
+
+03  A Quiet Storm · chorus
+    32 steps · 90 bytes · shuffle CB 16:54%
+    A for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+9 ghost notes to fill memory)
+
+04  A Quiet Storm · breakdown
+    32 steps · 68 bytes · shuffle CB 16:54%
+    A as a breakdown: snaps, rims and shaker only.
+
+05  B Slow Jam
+    32 steps · 36 bytes
+    Kick 1 and the "and" of 3, snare soft on 2 and loud on 4, snap layered on both, hats on the 8ths soft.
+
+06  B Slow Jam · ghosts
+    32 steps · 102 bytes
+    B with soft rims, soft snare ghosts and soft congas. (+31 ghost notes to fill memory)
+
+07  B Slow Jam · fill
+    32 steps · 97 bytes
+    B, its last beat a fill: a stop: just the shaker. (+33 ghost notes to fill memory)
+
+08  B Slow Jam · chorus
+    32 steps · 95 bytes
+    B for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+33 ghost notes to fill memory)
+
+09  B Slow Jam · breakdown
+    32 steps · 16 bytes
+    B as a breakdown: snaps, rims and shaker only.
+
+10  C Rim Ballad
+    32 steps · 50 bytes · shuffle CB 16:54%
+    Rims instead of a snare on 2 and 4, a soft kick on 1 and the "a" of 3, triangle (COWBELL slot) on the "and" of 4 in bar 2, shaker.
+
+11  C Rim Ballad · ghosts
+    32 steps · 84 bytes · shuffle CB 16:54%
+    C with soft rims, soft snare ghosts and soft congas. (+18 ghost notes to fill memory)
+
+12  C Rim Ballad · fill
+    32 steps · 86 bytes · shuffle CB 16:54%
+    C, its last beat a fill: snaps on the "and" and "a". (+21 ghost notes to fill memory)
+
+13  C Rim Ballad · chorus
+    32 steps · 88 bytes · shuffle CB 16:54%
+    C for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+18 ghost notes to fill memory)
+
+14  C Rim Ballad · breakdown
+    32 steps · 44 bytes · shuffle CB 16:54%
+    C as a breakdown: snaps, rims and shaker only.
+
+15  D Candlelight
+    32 steps · 20 bytes
+    Very sparse: kick on 1, snap on 2 and 4, a soft conga on the "a" of 4.
+
+16  D Candlelight · ghosts
+    32 steps · 92 bytes
+    D with soft rims, soft snare ghosts and soft congas. (+37 ghost notes to fill memory)
+
+17  D Candlelight · fill
+    32 steps · 83 bytes
+    D, its last beat a fill: an open hat on the "and". (+38 ghost notes to fill memory)
+
+18  D Candlelight · chorus
+    32 steps · 81 bytes
+    D for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+32 ghost notes to fill memory)
+
+19  D Candlelight · breakdown
+    32 steps · 16 bytes
+    D as a breakdown: snaps, rims and shaker only.
+
+20  E Smooth Kick
+    32 steps · 72 bytes · shuffle HH 16:54%
+    Kick 1, the "a" of 1 and 3, snare + snap on 2 and 4, soft 16th hats swung.
+
+21  E Smooth Kick · ghosts
+    32 steps · 108 bytes · shuffle HH 16:54%
+    E with soft rims, soft snare ghosts and soft congas. (+22 ghost notes to fill memory)
+
+22  E Smooth Kick · fill
+    32 steps · 108 bytes · shuffle HH 16:54%
+    E, its last beat a fill: a triangle on the "and". (+26 ghost notes to fill memory)
+
+23  E Smooth Kick · chorus
+    32 steps · 109 bytes · shuffle HH 16:54%
+    E for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+22 ghost notes to fill memory)
+
+24  E Smooth Kick · breakdown
+    32 steps · 16 bytes · shuffle HH 16:54%
+    E as a breakdown: snaps, rims and shaker only.
+
+25  F Conga Storm
+    32 steps · 40 bytes
+    Soft congas walking (high on the "e"s, low on the "a"s), kick 1 and the "and" of 3, snaps 2/4.
+
+26  F Conga Storm · ghosts
+    32 steps · 106 bytes
+    F with soft rims, soft snare ghosts and soft congas. (+36 ghost notes to fill memory)
+
+27  F Conga Storm · fill
+    32 steps · 110 bytes
+    F, its last beat a fill: soft congas high, low, high, low. (+42 ghost notes to fill memory)
+
+28  F Conga Storm · chorus
+    32 steps · 105 bytes
+    F for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+36 ghost notes to fill memory)
+
+29  F Conga Storm · breakdown
+    32 steps · 16 bytes
+    F as a breakdown: snaps, rims and shaker only.
+
+30  G Late Night Snap
+    32 steps · 80 bytes · shuffle CB 16:54%
+    The snap a few ticks late on 2 and 4, a soft snare ghost before 4, kick 1 and the "a" of 2, shaker.
+
+31  G Late Night Snap · ghosts
+    32 steps · 94 bytes · shuffle CB 16:54%
+    G with soft rims, soft snare ghosts and soft congas. (+8 ghost notes to fill memory)
+
+32  G Late Night Snap · fill
+    32 steps · 94 bytes · shuffle CB 16:54%
+    G, its last beat a fill: a soft kick on the "a". (+12 ghost notes to fill memory)
+
+33  G Late Night Snap · chorus
+    32 steps · 99 bytes · shuffle CB 16:54%
+    G for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+8 ghost notes to fill memory)
+
+34  G Late Night Snap · breakdown
+    32 steps · 72 bytes · shuffle CB 16:54%
+    G as a breakdown: snaps, rims and shaker only.
+
+35  H Tom Ballad
+    32 steps · 52 bytes · shuffle CB 16:54%
+    Soft toms on the "a" of 2 (high) and the "and" of 4 (low), kick 1, rims on 2 and 4, shaker.
+
+36  H Tom Ballad · ghosts
+    32 steps · 86 bytes · shuffle CB 16:54%
+    H with soft rims, soft snare ghosts and soft congas. (+18 ghost notes to fill memory)
+
+37  H Tom Ballad · fill
+    32 steps · 88 bytes · shuffle CB 16:54%
+    H, its last beat a fill: soft snares into a snap. (+19 ghost notes to fill memory)
+
+38  H Tom Ballad · chorus
+    32 steps · 90 bytes · shuffle CB 16:54%
+    H for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+18 ghost notes to fill memory)
+
+39  H Tom Ballad · breakdown
+    32 steps · 42 bytes · shuffle CB 16:54%
+    H as a breakdown: snaps, rims and shaker only.
+
+40  I Satin
+    32 steps · 25 bytes
+    Kick 1 and the "and" of 2, snap on 2 and 4 with a rim on the "a" of 4, triangle on 1 of bar 1.
+
+41  I Satin · ghosts
+    32 steps · 107 bytes
+    I with soft rims, soft snare ghosts and soft congas. (+43 ghost notes to fill memory)
+
+42  I Satin · fill
+    32 steps · 78 bytes
+    I, its last beat a fill: rims on the "e", "and" and "a". (+31 ghost notes to fill memory)
+
+43  I Satin · chorus
+    32 steps · 82 bytes
+    I for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+30 ghost notes to fill memory)
+
+44  I Satin · breakdown
+    32 steps · 18 bytes
+    I as a breakdown: snaps, rims and shaker only.
+
+45  J Drum Machine Storm
+    32 steps · 36 bytes
+    The mid-80s machine ballad: kick 1 and 3, snare + snap on 2 and 4, 8th hats at one level, a tambourine on 4.
+
+46  J Drum Machine Storm · ghosts
+    32 steps · 104 bytes
+    J with soft rims, soft snare ghosts and soft congas. (+32 ghost notes to fill memory)
+
+47  J Drum Machine Storm · fill
+    32 steps · 128 bytes
+    J, its last beat a fill: a soft tambourine shake. (+41 ghost notes to fill memory)
+
+48  J Drum Machine Storm · chorus
+    32 steps · 99 bytes
+    J for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+35 ghost notes to fill memory)
+
+49  J Drum Machine Storm · breakdown
+    32 steps · 16 bytes
+    J as a breakdown: snaps, rims and shaker only.
+
+50  K Whisper
+    32 steps · 68 bytes
+    Everything soft: kick, snap, rim and shaker at low level, a snare ghost on the "e" of 3.
+
+51  K Whisper · ghosts
+    32 steps · 96 bytes
+    K with soft rims, soft snare ghosts and soft congas. (+12 ghost notes to fill memory)
+
+52  K Whisper · fill
+    32 steps · 99 bytes
+    K, its last beat a fill: soft toms high then low. (+23 ghost notes to fill memory)
+
+53  K Whisper · chorus
+    32 steps · 89 bytes
+    K for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+14 ghost notes to fill memory)
+
+54  K Whisper · breakdown
+    32 steps · 68 bytes
+    K as a breakdown: snaps, rims and shaker only.
+
+55  L Bedroom Groove
+    32 steps · 76 bytes · shuffle HH 16:54%
+    Kick 1, the "a" of 1 and the "and" of 3, snap on 2 and 4, swung 16th hats, conga low on the "a" of 4.
+
+56  L Bedroom Groove · ghosts
+    32 steps · 108 bytes · shuffle HH 16:54%
+    L with soft rims, soft snare ghosts and soft congas. (+20 ghost notes to fill memory)
+
+57  L Bedroom Groove · fill
+    32 steps · 107 bytes · shuffle HH 16:54%
+    L, its last beat a fill: a stop: just the shaker. (+21 ghost notes to fill memory)
+
+58  L Bedroom Groove · chorus
+    32 steps · 109 bytes · shuffle HH 16:54%
+    L for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+20 ghost notes to fill memory)
+
+59  L Bedroom Groove · breakdown
+    32 steps · 16 bytes · shuffle HH 16:54%
+    L as a breakdown: snaps, rims and shaker only.
+
+60  M Rain
+    32 steps · 82 bytes · shuffle CB 16:54%, TB 16:54%
+    Shaker and tambourine 16ths soft like rain, kick on 1, snap on 4.
+
+61  M Rain · ghosts
+    32 steps · 98 bytes · shuffle CB 16:54%, TB 16:54%
+    M with soft rims, soft snare ghosts and soft congas. (+8 ghost notes to fill memory)
+
+62  M Rain · fill
+    32 steps · 98 bytes · shuffle CB 16:54%, TB 16:54%
+    M, its last beat a fill: snaps on the "and" and "a". (+12 ghost notes to fill memory)
+
+63  M Rain · chorus
+    32 steps · 101 bytes · shuffle CB 16:54%, TB 16:54%
+    M for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+8 ghost notes to fill memory)
+
+64  M Rain · breakdown
+    32 steps · 66 bytes · shuffle CB 16:54%, TB 16:54%
+    M as a breakdown: snaps, rims and shaker only.
+
+65  N Half-Time Storm
+    32 steps · 34 bytes
+    Half-time: kick on 1, snare + snap on 3, rims on the "and"s, soft hats.
+
+66  N Half-Time Storm · ghosts
+    32 steps · 90 bytes
+    N with soft rims, soft snare ghosts and soft congas. (+26 ghost notes to fill memory)
+
+67  N Half-Time Storm · fill
+    32 steps · 92 bytes
+    N, its last beat a fill: an open hat on the "and". (+34 ghost notes to fill memory)
+
+68  N Half-Time Storm · chorus
+    32 steps · 87 bytes
+    N for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+28 ghost notes to fill memory)
+
+69  N Half-Time Storm · breakdown
+    32 steps · 22 bytes
+    N as a breakdown: snaps, rims and shaker only.
+
+70  O Love Song
+    32 steps · 73 bytes · shuffle CB 16:54%
+    Everything warm: kick 1 and the "a" of 2, snare + snap 2/4, rim on the "and" of 4, swung shaker, triangle on the last "and".
+
+71  O Love Song · ghosts
+    32 steps · 87 bytes · shuffle CB 16:54%
+    O with soft rims, soft snare ghosts and soft congas. (+8 ghost notes to fill memory)
+
+72  O Love Song · fill
+    32 steps · 87 bytes · shuffle CB 16:54%
+    O, its last beat a fill: a triangle on the "and". (+12 ghost notes to fill memory)
+
+73  O Love Song · chorus
+    32 steps · 88 bytes · shuffle CB 16:54%
+    O for the chorus: a soft snare under the snaps, a tambourine on 2 and 4 and a triangle on the last "and". (+8 ghost notes to fill memory)
+
+74  O Love Song · breakdown
+    32 steps · 69 bytes · shuffle CB 16:54%
+    O as a breakdown: snaps, rims and shaker only.
+
+75  Fill · A snare ghosts
+    16 steps · 51 bytes · shuffle CB 16:54%
+    One bar of A (Quiet Storm) turning into soft snares into a snap. (+9 ghost notes to fill memory)
+
+76  Fill · B rim run
+    16 steps · 55 bytes
+    One bar of B (Slow Jam) turning into rims on the "e", "and" and "a". (+22 ghost notes to fill memory)
+
+77  Fill · C tamb shake
+    16 steps · 72 bytes · shuffle CB 16:54%
+    One bar of C (Rim Ballad) turning into a soft tambourine shake. (+16 ghost notes to fill memory)
+
+78  Fill · D soft toms
+    16 steps · 43 bytes
+    One bar of D (Candlelight) turning into soft toms high then low. (+20 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 57 bytes · shuffle HH 16:54%
+    One bar of E (Smooth Kick) turning into a stop: just the shaker. (+15 ghost notes to fill memory)
+
+80  Fill · F snap pair
+    16 steps · 58 bytes
+    One bar of F (Conga Storm) turning into snaps on the "and" and "a". (+24 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 52 bytes · shuffle CB 16:54%
+    One bar of G (Late Night Snap) turning into an open hat on the "and". (+11 ghost notes to fill memory)
+
+82  Fill · H triangle
+    16 steps · 49 bytes · shuffle CB 16:54%
+    One bar of H (Tom Ballad) turning into a triangle on the "and". (+15 ghost notes to fill memory)
+
+83  Fill · I conga roll
+    16 steps · 43 bytes
+    One bar of I (Satin) turning into soft congas high, low, high, low. (+17 ghost notes to fill memory)
+
+84  Fill · J kick pickup
+    16 steps · 57 bytes
+    One bar of J (Drum Machine Storm) turning into a soft kick on the "a". (+25 ghost notes to fill memory)
+
+85  Fill · K snare ghosts
+    16 steps · 55 bytes
+    One bar of K (Whisper) turning into soft snares into a snap. (+15 ghost notes to fill memory)
+
+86  Fill · L rim run
+    16 steps · 55 bytes · shuffle HH 16:54%
+    One bar of L (Bedroom Groove) turning into rims on the "e", "and" and "a". (+15 ghost notes to fill memory)
+
+87  Fill · M tamb shake
+    16 steps · 77 bytes · shuffle CB 16:54%, TB 16:54%
+    One bar of M (Rain) turning into a soft tambourine shake. (+12 ghost notes to fill memory)
+
+88  Intro · snaps
+    32 steps · 16 bytes
+    Finger snaps on 2 and 4 alone.
+
+89  Intro · shaker
+    32 steps · 66 bytes · shuffle CB 16:54%
+    Swung shaker and a triangle.
+
+90  Intro · rims
+    32 steps · 16 bytes
+    Rims and a soft kick.
+
+91  Outro · storm
+    32 steps · 43 bytes · shuffle CB 16:54%
+    One bar of Quiet Storm, then a soft kick and a triangle.
+
+92  Outro · snaps out
+    32 steps · 16 bytes
+    Snaps fading out.
+
+93  Ending · triangle
+    32 steps · 14 bytes
+    A kick and a triangle on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 26 bytes
+    Soft congas alone.
+
+95  Breakdown · shaker
+    32 steps · 80 bytes · shuffle CB 16:54%, TB 16:54%
+    Shaker and tambourine only.
+
+96  Key change
+    32 steps · 74 bytes
+    A lift into the last chorus: a soft snare roll in 16ths over bar 2, triangle on 1. (+21 ghost notes to fill memory)
+
+97  Ballad 6/8 feel
+    32 steps · 106 bytes
+    A 6/8 feel over 4/4: kick on 1 and the "a" of 2, snaps every three 16ths. (+48 ghost notes to fill memory)
+
+98  Machine ballad
+    32 steps · 98 bytes
+    Pure 80s machine: kick 1 and 3, snare 2 and 4, hats 8ths, all at one level. (+37 ghost notes to fill memory)
+
+99  Moonlight
+    32 steps · 76 bytes
+    Kick on 1, a rim on 3, a snap on 4, triangle on the "and" of 2 — almost nothing. (+34 ghost notes to fill memory)

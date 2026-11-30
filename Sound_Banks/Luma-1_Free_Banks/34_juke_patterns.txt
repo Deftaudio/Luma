@@ -1,0 +1,419 @@
+Ghetto House / Juke — 100 patterns for the Luma-1
+=================================================
+
+Chicago ghetto house and juke at 160 BPM (written fresh): rapid 16th kick runs and dotted-8th kicks, claps chopped into 32nds, triplets and 64th bursts, cowbell and tom rattles, 8th hats. Raw, repetitive and made for dancing.
+
+Tempo: 150–160 BPM. Kit: 34_juke_kit.zip (synthesised 808-style: booming kick, snare, tight hi-hat loop, sharp clap, shaker, tambourine, toms, congas, cowbell, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW cowbell · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Juke
+    32 steps · 48 bytes
+    The template at 160: rapid kick runs (1, "a" of 1, "and" of 2, 3, "a" of 3, "and" of 4), clap on 2 and 4 chopped into 32nds on the second, 8th hats.
+
+01  A Juke · ghosts
+    32 steps · 88 bytes
+    A with soft kicks in the runs, soft claps and rims. (+17 ghost notes to fill memory)
+
+02  A Juke · fill
+    32 steps · 85 bytes
+    A, its last beat a fill: kicks on every 16th. (+21 ghost notes to fill memory)
+
+03  A Juke · chorus
+    32 steps · 99 bytes
+    A for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+23 ghost notes to fill memory)
+
+04  A Juke · breakdown
+    32 steps · 40 bytes
+    A as a breakdown: the kick runs alone, with the hats.
+
+05  B Ghetto Jack
+    32 steps · 70 bytes
+    Ghetto house: kick 4/4 with extra 16ths on the "a"s, claps on 2 and 4 plus the "e" of 4, 16th hats.
+
+06  B Ghetto Jack · ghosts
+    32 steps · 92 bytes
+    B with soft kicks in the runs, soft claps and rims. (+9 ghost notes to fill memory)
+
+07  B Ghetto Jack · fill
+    32 steps · 87 bytes
+    B, its last beat a fill: a stop: one clap on the "a". (+17 ghost notes to fill memory)
+
+08  B Ghetto Jack · chorus
+    32 steps · 103 bytes
+    B for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+15 ghost notes to fill memory)
+
+09  B Ghetto Jack · breakdown
+    32 steps · 64 bytes
+    B as a breakdown: the kick runs alone, with the hats.
+
+10  C Chopped Clap
+    32 steps · 52 bytes
+    Claps chopped across the bar: 32nds on 2, a 16th triplet on the "a" of 3, single on 4; kick 1, "and" of 1, 3, "and" of 3.
+
+11  C Chopped Clap · ghosts
+    32 steps · 96 bytes
+    C with soft kicks in the runs, soft claps and rims. (+19 ghost notes to fill memory)
+
+12  C Chopped Clap · fill
+    32 steps · 100 bytes
+    C, its last beat a fill: a 64th snare burst on the "and". (+26 ghost notes to fill memory)
+
+13  C Chopped Clap · chorus
+    32 steps · 107 bytes
+    C for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+25 ghost notes to fill memory)
+
+14  C Chopped Clap · breakdown
+    32 steps · 32 bytes
+    C as a breakdown: the kick runs alone, with the hats.
+
+15  D Kick Machine
+    32 steps · 46 bytes
+    The kick in 16ths for a whole beat (beat 3), plus 1 and the "a" of 1; clap 2/4; cowbell on the off-beat 8ths.
+
+16  D Kick Machine · ghosts
+    32 steps · 88 bytes
+    D with soft kicks in the runs, soft claps and rims. (+19 ghost notes to fill memory)
+
+17  D Kick Machine · fill
+    32 steps · 88 bytes
+    D, its last beat a fill: an open hat on the "and" over kicks. (+24 ghost notes to fill memory)
+
+18  D Kick Machine · chorus
+    32 steps · 95 bytes
+    D for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+25 ghost notes to fill memory)
+
+19  D Kick Machine · breakdown
+    32 steps · 24 bytes
+    D as a breakdown: the kick runs alone, with the hats.
+
+20  E Booty Bounce
+    32 steps · 48 bytes
+    Bouncing ghetto-house kick ("x..x..x." twice), clap 2/4, open hat on the "and" of 4, tambourine 8ths.
+
+21  E Booty Bounce · ghosts
+    32 steps · 94 bytes
+    E with soft kicks in the runs, soft claps and rims. (+21 ghost notes to fill memory)
+
+22  E Booty Bounce · fill
+    32 steps · 99 bytes
+    E, its last beat a fill: toms in 32nds high then low. (+27 ghost notes to fill memory)
+
+23  E Booty Bounce · chorus
+    32 steps · 99 bytes
+    E for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+26 ghost notes to fill memory)
+
+24  E Booty Bounce · breakdown
+    32 steps · 24 bytes
+    E as a breakdown: the kick runs alone, with the hats.
+
+25  F Footwork Juke
+    32 steps · 38 bytes
+    Kick in dotted 8ths (every three 16ths) across the bar, clap on 2 and 4, rim triplets on the "and" of 2.
+
+26  F Footwork Juke · ghosts
+    32 steps · 80 bytes
+    F with soft kicks in the runs, soft claps and rims. (+19 ghost notes to fill memory)
+
+27  F Footwork Juke · fill
+    32 steps · 99 bytes
+    F, its last beat a fill: claps in 16th triplets on every 16th. (+26 ghost notes to fill memory)
+
+28  F Footwork Juke · chorus
+    32 steps · 99 bytes
+    F for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+25 ghost notes to fill memory)
+
+29  F Footwork Juke · breakdown
+    32 steps · 24 bytes
+    F as a breakdown: the kick runs alone, with the hats.
+
+30  G Tom Juke
+    32 steps · 56 bytes
+    Toms rattle in 32nds (high on the "a" of 2, low on the "a" of 4), kick runs 1, "a" of 1, 3, "and" of 3, clap 2/4.
+
+31  G Tom Juke · ghosts
+    32 steps · 97 bytes
+    G with soft kicks in the runs, soft claps and rims. (+19 ghost notes to fill memory)
+
+32  G Tom Juke · fill
+    32 steps · 93 bytes
+    G, its last beat a fill: rims on the "e", "and" and "a". (+24 ghost notes to fill memory)
+
+33  G Tom Juke · chorus
+    32 steps · 106 bytes
+    G for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+25 ghost notes to fill memory)
+
+34  G Tom Juke · breakdown
+    32 steps · 36 bytes
+    G as a breakdown: the kick runs alone, with the hats.
+
+35  H Stutter Kick
+    32 steps · 76 bytes
+    Kick stutters in 32nds on the "and" of 2 and the "e" of 4, clap 2/4, 16th hats.
+
+36  H Stutter Kick · ghosts
+    32 steps · 98 bytes
+    H with soft kicks in the runs, soft claps and rims. (+12 ghost notes to fill memory)
+
+37  H Stutter Kick · fill
+    32 steps · 105 bytes
+    H, its last beat a fill: claps chopped in 32nds. (+17 ghost notes to fill memory)
+
+38  H Stutter Kick · chorus
+    32 steps · 109 bytes
+    H for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+15 ghost notes to fill memory)
+
+39  H Stutter Kick · breakdown
+    32 steps · 72 bytes
+    H as a breakdown: the kick runs alone, with the hats.
+
+40  I Clap Storm
+    32 steps · 48 bytes
+    Claps on every 16th of beat 4 with a 64th burst on the last, kick 1, "a" of 1, "and" of 2, 3; snare on 2.
+
+41  I Clap Storm · ghosts
+    32 steps · 94 bytes
+    I with soft kicks in the runs, soft claps and rims. (+23 ghost notes to fill memory)
+
+42  I Clap Storm · fill
+    32 steps · 88 bytes
+    I, its last beat a fill: cowbell on every 16th. (+29 ghost notes to fill memory)
+
+43  I Clap Storm · chorus
+    32 steps · 102 bytes
+    I for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+29 ghost notes to fill memory)
+
+44  I Clap Storm · breakdown
+    32 steps · 20 bytes
+    I as a breakdown: the kick runs alone, with the hats.
+
+45  J Cowbell Juke
+    32 steps · 74 bytes
+    Cowbell 16ths with accents in 3-3-2, kick runs, clap 2/4.
+
+46  J Cowbell Juke · ghosts
+    32 steps · 102 bytes
+    J with soft kicks in the runs, soft claps and rims. (+18 ghost notes to fill memory)
+
+47  J Cowbell Juke · fill
+    32 steps · 101 bytes
+    J, its last beat a fill: kicks on the beat and "e", clap on the "and". (+20 ghost notes to fill memory)
+
+48  J Cowbell Juke · chorus
+    32 steps · 108 bytes
+    J for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+20 ghost notes to fill memory)
+
+49  J Cowbell Juke · breakdown
+    32 steps · 20 bytes
+    J as a breakdown: the kick runs alone, with the hats.
+
+50  K Half Juke
+    32 steps · 54 bytes
+    Half-time juke: kick runs on beats 1–2, clap on 3 only, chopped in 16th triplets, 8th hats.
+
+51  K Half Juke · ghosts
+    32 steps · 90 bytes
+    K with soft kicks in the runs, soft claps and rims. (+15 ghost notes to fill memory)
+
+52  K Half Juke · fill
+    32 steps · 94 bytes
+    K, its last beat a fill: kicks on every 16th. (+21 ghost notes to fill memory)
+
+53  K Half Juke · chorus
+    32 steps · 101 bytes
+    K for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+21 ghost notes to fill memory)
+
+54  K Half Juke · breakdown
+    32 steps · 44 bytes
+    K as a breakdown: the kick runs alone, with the hats.
+
+55  L Rim Juke
+    32 steps · 38 bytes
+    Rims on every "e" and "a" in bar 2, kick 4/4 plus the "a" of 2, clap 2/4.
+
+56  L Rim Juke · ghosts
+    32 steps · 68 bytes
+    L with soft kicks in the runs, soft claps and rims. (+14 ghost notes to fill memory)
+
+57  L Rim Juke · fill
+    32 steps · 70 bytes
+    L, its last beat a fill: a stop: one clap on the "a". (+23 ghost notes to fill memory)
+
+58  L Rim Juke · chorus
+    32 steps · 87 bytes
+    L for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+19 ghost notes to fill memory)
+
+59  L Rim Juke · breakdown
+    32 steps · 20 bytes
+    L as a breakdown: the kick runs alone, with the hats.
+
+60  M Snare Juke
+    32 steps · 76 bytes
+    Snare + clap 2/4 with a snare triplet on the "a" of 4, kick 1, "and" of 1, "a" of 2, 3, 16th hats.
+
+61  M Snare Juke · ghosts
+    32 steps · 98 bytes
+    M with soft kicks in the runs, soft claps and rims. (+13 ghost notes to fill memory)
+
+62  M Snare Juke · fill
+    32 steps · 97 bytes
+    M, its last beat a fill: a 64th snare burst on the "and". (+17 ghost notes to fill memory)
+
+63  M Snare Juke · chorus
+    32 steps · 109 bytes
+    M for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+15 ghost notes to fill memory)
+
+64  M Snare Juke · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: the kick runs alone, with the hats.
+
+65  N Party Juke
+    32 steps · 74 bytes
+    Kick 4/4 with runs on the "a"s, claps 2/4, open hats on the off-beats, tambourine 16ths.
+
+66  N Party Juke · ghosts
+    32 steps · 98 bytes
+    N with soft kicks in the runs, soft claps and rims. (+14 ghost notes to fill memory)
+
+67  N Party Juke · fill
+    32 steps · 99 bytes
+    N, its last beat a fill: an open hat on the "and" over kicks. (+19 ghost notes to fill memory)
+
+68  N Party Juke · chorus
+    32 steps · 109 bytes
+    N for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+17 ghost notes to fill memory)
+
+69  N Party Juke · breakdown
+    32 steps · 44 bytes
+    N as a breakdown: the kick runs alone, with the hats.
+
+70  O Conga Juke
+    32 steps · 48 bytes
+    Congas in 16th runs (high, high, low) between the claps, kick runs, clap 2/4.
+
+71  O Conga Juke · ghosts
+    32 steps · 88 bytes
+    O with soft kicks in the runs, soft claps and rims. (+21 ghost notes to fill memory)
+
+72  O Conga Juke · fill
+    32 steps · 96 bytes
+    O, its last beat a fill: toms in 32nds high then low. (+27 ghost notes to fill memory)
+
+73  O Conga Juke · chorus
+    32 steps · 102 bytes
+    O for the chorus: claps doubled with a snare, a tambourine on the off-beats and a 32nd clap chop on the last "a". (+27 ghost notes to fill memory)
+
+74  O Conga Juke · breakdown
+    32 steps · 16 bytes
+    O as a breakdown: the kick runs alone, with the hats.
+
+75  Fill · A clap chop
+    16 steps · 62 bytes
+    One bar of A (Juke) turning into claps chopped in 32nds. (+17 ghost notes to fill memory)
+
+76  Fill · B cowbell run
+    16 steps · 56 bytes
+    One bar of B (Ghetto Jack) turning into cowbell on every 16th. (+15 ghost notes to fill memory)
+
+77  Fill · C kick + clap
+    16 steps · 59 bytes
+    One bar of C (Chopped Clap) turning into kicks on the beat and "e", clap on the "and". (+18 ghost notes to fill memory)
+
+78  Fill · D kick run
+    16 steps · 56 bytes
+    One bar of D (Kick Machine) turning into kicks on every 16th. (+18 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 54 bytes
+    One bar of E (Booty Bounce) turning into a stop: one clap on the "a". (+20 ghost notes to fill memory)
+
+80  Fill · F snare 64ths
+    16 steps · 55 bytes
+    One bar of F (Footwork Juke) turning into a 64th snare burst on the "and". (+20 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 56 bytes
+    One bar of G (Tom Juke) turning into an open hat on the "and" over kicks. (+18 ghost notes to fill memory)
+
+82  Fill · H tom rattle
+    16 steps · 62 bytes
+    One bar of H (Stutter Kick) turning into toms in 32nds high then low. (+15 ghost notes to fill memory)
+
+83  Fill · I clap triplets
+    16 steps · 67 bytes
+    One bar of I (Clap Storm) turning into claps in 16th triplets on every 16th. (+20 ghost notes to fill memory)
+
+84  Fill · J rim run
+    16 steps · 53 bytes
+    One bar of J (Cowbell Juke) turning into rims on the "e", "and" and "a". (+12 ghost notes to fill memory)
+
+85  Fill · K clap chop
+    16 steps · 66 bytes
+    One bar of K (Half Juke) turning into claps chopped in 32nds. (+16 ghost notes to fill memory)
+
+86  Fill · L cowbell run
+    16 steps · 50 bytes
+    One bar of L (Rim Juke) turning into cowbell on every 16th. (+20 ghost notes to fill memory)
+
+87  Fill · M kick + clap
+    16 steps · 55 bytes
+    One bar of M (Snare Juke) turning into kicks on the beat and "e", clap on the "and". (+15 ghost notes to fill memory)
+
+88  Intro · kicks
+    32 steps · 24 bytes
+    The juke kick run alone.
+
+89  Intro · claps
+    32 steps · 20 bytes
+    Chopped claps alone.
+
+90  Intro · hats + cowbell
+    32 steps · 40 bytes
+    Hats and cowbell count in.
+
+91  Outro · kicks out
+    32 steps · 28 bytes
+    Kicks and claps, the claps stop after bar 1.
+
+92  Outro · claps
+    32 steps · 28 bytes
+    Claps alone, chopping to a stop.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + clap on 1, then silence.
+
+94  Breakdown · congas
+    32 steps · 42 bytes
+    Congas and claps only.
+
+95  Breakdown · cowbell
+    32 steps · 36 bytes
+    Cowbell 3-3-2 and hats.
+
+96  Kick frenzy
+    32 steps · 84 bytes
+    Kicks on every 16th of bar 2 under claps 2/4. (+21 ghost notes to fill memory)
+
+97  Clap frenzy
+    32 steps · 90 bytes
+    Claps on every 16th of bar 2, kick 4/4. (+28 ghost notes to fill memory)
+
+98  Triplet juke
+    32 steps · 112 bytes
+    Kick and claps in 16th triplets on the beats, hats 8ths. (+25 ghost notes to fill memory)
+
+99  Battle juke
+    32 steps · 98 bytes
+    Everything for a dance battle: kick runs, snare + clap 2/4 chopped, 16th hats, cowbell. (+15 ghost notes to fill memory)

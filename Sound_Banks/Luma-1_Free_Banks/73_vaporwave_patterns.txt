@@ -1,0 +1,419 @@
+Vaporwave — 100 patterns for the Luma-1
+=======================================
+
+Vaporwave (written fresh): 80s pop, smooth jazz, mall muzak and commercial beats played slow on a pitched-down kit, then chopped (hits repeated as 32nd and triplet stutters, loops that skip and repeat) and screwed (half-time, dragged, tape-warped). The kit itself is detuned down and saturated.
+
+Tempo: 60–90 BPM. Kit: 73_vaporwave_kit.zip (synthesised and pitched down: slowed kick, slowed snare, dull hi-hat loop, snap, shaker, tambourine, slowed toms, congas, bell (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP snap / clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW bell (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Vapor
+    32 steps · 34 bytes
+    The template: a slowed 80s-pop beat — kick on 1 and 3, snare on 2 and 4, 8th hats — played on a pitched-down kit, with the snare chopped (a 32nd repeat) on the last 4.
+
+01  A Vapor · ghosts
+    32 steps · 84 bytes
+    A with soft, late snares and soft hats. (+19 ghost notes to fill memory)
+
+02  A Vapor · fill
+    32 steps · 88 bytes
+    A, its last beat a fill: the snare chopped in 32nds. (+28 ghost notes to fill memory)
+
+03  A Vapor · chorus
+    32 steps · 96 bytes
+    A for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+25 ghost notes to fill memory)
+
+04  A Vapor · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: only the hats and percussion, like the sample filtered.
+
+05  B Mall Muzak
+    32 steps · 74 bytes · shuffle CB 16:58%
+    Soft and smooth: kick on 1 and the "a" of 2, snap on 2 and 4, shaker 16ths lightly swung, a triangle-like bell on the "and" of 4.
+
+06  B Mall Muzak · ghosts
+    32 steps · 134 bytes · shuffle CB 16:58%
+    B with soft, late snares and soft hats. (+26 ghost notes to fill memory)
+
+07  B Mall Muzak · fill
+    32 steps · 130 bytes · shuffle CB 16:58%
+    B, its last beat a fill: pitched-down toms high then low. (+32 ghost notes to fill memory)
+
+08  B Mall Muzak · chorus
+    32 steps · 142 bytes · shuffle CB 16:58%
+    B for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+30 ghost notes to fill memory)
+
+09  B Mall Muzak · breakdown
+    32 steps · 66 bytes · shuffle CB 16:58%
+    B as a breakdown: only the hats and percussion, like the sample filtered.
+
+10  C Screwed
+    32 steps · 28 bytes
+    Screwed: half-time (kick on 1, snare on 3), the kick chopped into 16th triplets on the "a" of 2.
+
+11  C Screwed · ghosts
+    32 steps · 96 bytes
+    C with soft, late snares and soft hats. (+28 ghost notes to fill memory)
+
+12  C Screwed · fill
+    32 steps · 87 bytes
+    C, its last beat a fill: snaps on the "and" and "a". (+28 ghost notes to fill memory)
+
+13  C Screwed · chorus
+    32 steps · 118 bytes
+    C for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+34 ghost notes to fill memory)
+
+14  C Screwed · breakdown
+    32 steps · 16 bytes
+    C as a breakdown: only the hats and percussion, like the sample filtered.
+
+15  D Chopped
+    32 steps · 32 bytes
+    Chopped: bar 2 repeats beat 1 of bar 1 four times — kick, snare and hat stuttering like a skipping sample.
+
+16  D Chopped · ghosts
+    32 steps · 84 bytes
+    D with soft, late snares and soft hats. (+20 ghost notes to fill memory)
+
+17  D Chopped · fill
+    32 steps · 86 bytes
+    D, its last beat a fill: an open hat on the "and". (+28 ghost notes to fill memory)
+
+18  D Chopped · chorus
+    32 steps · 96 bytes
+    D for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+25 ghost notes to fill memory)
+
+19  D Chopped · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: only the hats and percussion, like the sample filtered.
+
+20  E Plaza
+    32 steps · 52 bytes
+    Late-80s plaza pop: kick 1 and 3, snare + clap on 2 and 4, open hats on the "and"s, congas soft.
+
+21  E Plaza · ghosts
+    32 steps · 114 bytes
+    E with soft, late snares and soft hats. (+28 ghost notes to fill memory)
+
+22  E Plaza · fill
+    32 steps · 115 bytes
+    E, its last beat a fill: a snare and its later, softer echoes. (+34 ghost notes to fill memory)
+
+23  E Plaza · chorus
+    32 steps · 125 bytes
+    E for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+34 ghost notes to fill memory)
+
+24  E Plaza · breakdown
+    32 steps · 34 bytes
+    E as a breakdown: only the hats and percussion, like the sample filtered.
+
+25  F Slowed Funk
+    32 steps · 64 bytes
+    A funk groove slowed to a crawl: kick 1, the "and" of 1, the "a" of 2; ghost snares; snare 2/4; 16th hats.
+
+26  F Slowed Funk · ghosts
+    32 steps · 104 bytes
+    F with soft, late snares and soft hats. (+16 ghost notes to fill memory)
+
+27  F Slowed Funk · fill
+    32 steps · 108 bytes
+    F, its last beat a fill: the hat skipping in 32nds. (+22 ghost notes to fill memory)
+
+28  F Slowed Funk · chorus
+    32 steps · 118 bytes
+    F for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+20 ghost notes to fill memory)
+
+29  F Slowed Funk · breakdown
+    32 steps · 64 bytes
+    F as a breakdown: only the hats and percussion, like the sample filtered.
+
+30  G Stutter Snare
+    32 steps · 44 bytes
+    The snare stutters: a 16th-triplet repeat on 2 and a 32nd repeat on 4, kick 1 and 3, hats 8ths.
+
+31  G Stutter Snare · ghosts
+    32 steps · 96 bytes
+    G with soft, late snares and soft hats. (+20 ghost notes to fill memory)
+
+32  G Stutter Snare · fill
+    32 steps · 118 bytes
+    G, its last beat a fill: a slow tambourine shake. (+28 ghost notes to fill memory)
+
+33  G Stutter Snare · chorus
+    32 steps · 106 bytes
+    G for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+25 ghost notes to fill memory)
+
+34  G Stutter Snare · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: only the hats and percussion, like the sample filtered.
+
+35  H Hall
+    32 steps · 24 bytes
+    Echoing hall: kick on 1, snare on 3 with softer, later echoes on the "and" and "a" of 3, hats on the beats.
+
+36  H Hall · ghosts
+    32 steps · 86 bytes
+    H with soft, late snares and soft hats. (+25 ghost notes to fill memory)
+
+37  H Hall · fill
+    32 steps · 90 bytes
+    H, its last beat a fill: the kick in 16th triplets. (+32 ghost notes to fill memory)
+
+38  H Hall · chorus
+    32 steps · 106 bytes
+    H for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+31 ghost notes to fill memory)
+
+39  H Hall · breakdown
+    32 steps · 16 bytes
+    H as a breakdown: only the hats and percussion, like the sample filtered.
+
+40  I Tape Warp
+    32 steps · 40 bytes
+    Warped: every hit a little later than the last across the bar, like a stretched tape.
+
+41  I Tape Warp · ghosts
+    32 steps · 90 bytes
+    I with soft, late snares and soft hats. (+19 ghost notes to fill memory)
+
+42  I Tape Warp · fill
+    32 steps · 78 bytes
+    I, its last beat a fill: a stop: silence. (+20 ghost notes to fill memory)
+
+43  I Tape Warp · chorus
+    32 steps · 117 bytes
+    I for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+25 ghost notes to fill memory)
+
+44  I Tape Warp · breakdown
+    32 steps · 32 bytes
+    I as a breakdown: only the hats and percussion, like the sample filtered.
+
+45  J Smooth Jazz Vapor
+    32 steps · 56 bytes · shuffle HH 16:58%
+    Smooth jazz on a slowed tape: kick on 1 and the "a" of 2, rim on 2 and 4, ride-like hats, a soft snare on the "a" of 3.
+
+46  J Smooth Jazz Vapor · ghosts
+    32 steps · 90 bytes · shuffle HH 16:58%
+    J with soft, late snares and soft hats. (+12 ghost notes to fill memory)
+
+47  J Smooth Jazz Vapor · fill
+    32 steps · 90 bytes · shuffle HH 16:58%
+    J, its last beat a fill: a bell on the "and". (+19 ghost notes to fill memory)
+
+48  J Smooth Jazz Vapor · chorus
+    32 steps · 104 bytes · shuffle HH 16:58%
+    J for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+17 ghost notes to fill memory)
+
+49  J Smooth Jazz Vapor · breakdown
+    32 steps · 48 bytes · shuffle HH 16:58%
+    J as a breakdown: only the hats and percussion, like the sample filtered.
+
+50  K Commercial
+    32 steps · 40 bytes
+    A TV-commercial jingle beat: kick on every beat, clap on 2 and 4, tambourine 8ths.
+
+51  K Commercial · ghosts
+    32 steps · 120 bytes
+    K with soft, late snares and soft hats. (+34 ghost notes to fill memory)
+
+52  K Commercial · fill
+    32 steps · 119 bytes
+    K, its last beat a fill: the snare chopped in 32nds. (+40 ghost notes to fill memory)
+
+53  K Commercial · chorus
+    32 steps · 122 bytes
+    K for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+40 ghost notes to fill memory)
+
+54  K Commercial · breakdown
+    32 steps · 32 bytes
+    K as a breakdown: only the hats and percussion, like the sample filtered.
+
+55  L Screwed Toms
+    32 steps · 32 bytes
+    Pitched-down toms on the "a" of 2 and the "and"–"a" of 4, kick 1 and 3, snare 2/4, the last tom chopped in 32nds.
+
+56  L Screwed Toms · ghosts
+    32 steps · 108 bytes
+    L with soft, late snares and soft hats. (+34 ghost notes to fill memory)
+
+57  L Screwed Toms · fill
+    32 steps · 103 bytes
+    L, its last beat a fill: pitched-down toms high then low. (+40 ghost notes to fill memory)
+
+58  L Screwed Toms · chorus
+    32 steps · 126 bytes
+    L for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+40 ghost notes to fill memory)
+
+59  L Screwed Toms · breakdown
+    32 steps · 12 bytes
+    L as a breakdown: only the hats and percussion, like the sample filtered.
+
+60  M Loop Skip
+    32 steps · 44 bytes
+    A skipping loop: the second half of each bar repeats the first half's kick and snare one 16th early.
+
+61  M Loop Skip · ghosts
+    32 steps · 90 bytes
+    M with soft, late snares and soft hats. (+17 ghost notes to fill memory)
+
+62  M Loop Skip · fill
+    32 steps · 91 bytes
+    M, its last beat a fill: snaps on the "and" and "a". (+25 ghost notes to fill memory)
+
+63  M Loop Skip · chorus
+    32 steps · 104 bytes
+    M for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+23 ghost notes to fill memory)
+
+64  M Loop Skip · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: only the hats and percussion, like the sample filtered.
+
+65  N Empty Mall
+    32 steps · 17 bytes
+    Almost nothing: a soft kick on 1, a snap on 4, a bell on 1 of bar 2.
+
+66  N Empty Mall · ghosts
+    32 steps · 73 bytes
+    N with soft, late snares and soft hats. (+24 ghost notes to fill memory)
+
+67  N Empty Mall · fill
+    32 steps · 49 bytes
+    N, its last beat a fill: an open hat on the "and". (+16 ghost notes to fill memory)
+
+68  N Empty Mall · chorus
+    32 steps · 112 bytes
+    N for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+40 ghost notes to fill memory)
+
+69  N Empty Mall · breakdown
+    32 steps · 12 bytes
+    N as a breakdown: only the hats and percussion, like the sample filtered.
+
+70  O Full Vapor
+    32 steps · 74 bytes · shuffle CB 16:58%
+    Everything slowed: kick 1 and 3, snare + clap 2/4 with chops, open hats, shaker, congas.
+
+71  O Full Vapor · ghosts
+    32 steps · 122 bytes · shuffle CB 16:58%
+    O with soft, late snares and soft hats. (+20 ghost notes to fill memory)
+
+72  O Full Vapor · fill
+    32 steps · 120 bytes · shuffle CB 16:58%
+    O, its last beat a fill: a snare and its later, softer echoes. (+26 ghost notes to fill memory)
+
+73  O Full Vapor · chorus
+    32 steps · 130 bytes · shuffle CB 16:58%
+    O for the chorus: a clap under the snare, a tambourine on the off-beats and a chopped snare on the last 4. (+24 ghost notes to fill memory)
+
+74  O Full Vapor · breakdown
+    32 steps · 68 bytes · shuffle CB 16:58%
+    O as a breakdown: only the hats and percussion, like the sample filtered.
+
+75  Fill · A screw
+    16 steps · 50 bytes
+    One bar of A (Vapor) turning into the kick in 16th triplets. (+16 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 61 bytes · shuffle CB 16:58%
+    One bar of B (Mall Muzak) turning into a stop: silence. (+17 ghost notes to fill memory)
+
+77  Fill · C bell
+    16 steps · 38 bytes
+    One bar of C (Screwed) turning into a bell on the "and". (+11 ghost notes to fill memory)
+
+78  Fill · D chop
+    16 steps · 48 bytes
+    One bar of D (Chopped) turning into the snare chopped in 32nds. (+16 ghost notes to fill memory)
+
+79  Fill · E tom drop
+    16 steps · 57 bytes
+    One bar of E (Plaza) turning into pitched-down toms high then low. (+19 ghost notes to fill memory)
+
+80  Fill · F snap pair
+    16 steps · 51 bytes
+    One bar of F (Slowed Funk) turning into snaps on the "and" and "a". (+12 ghost notes to fill memory)
+
+81  Fill · G open hat
+    16 steps · 48 bytes
+    One bar of G (Stutter Snare) turning into an open hat on the "and". (+15 ghost notes to fill memory)
+
+82  Fill · H echo
+    16 steps · 46 bytes
+    One bar of H (Hall) turning into a snare and its later, softer echoes. (+16 ghost notes to fill memory)
+
+83  Fill · I skip
+    16 steps · 48 bytes
+    One bar of I (Tape Warp) turning into the hat skipping in 32nds. (+13 ghost notes to fill memory)
+
+84  Fill · J tamb shake
+    16 steps · 68 bytes · shuffle HH 16:58%
+    One bar of J (Smooth Jazz Vapor) turning into a slow tambourine shake. (+11 ghost notes to fill memory)
+
+85  Fill · K screw
+    16 steps · 61 bytes
+    One bar of K (Commercial) turning into the kick in 16th triplets. (+20 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 39 bytes
+    One bar of L (Screwed Toms) turning into a stop: silence. (+15 ghost notes to fill memory)
+
+87  Fill · M bell
+    16 steps · 46 bytes
+    One bar of M (Loop Skip) turning into a bell on the "and". (+14 ghost notes to fill memory)
+
+88  Intro · tape
+    32 steps · 66 bytes · shuffle CB 16:58%
+    Shaker and a bell, like a tape starting.
+
+89  Intro · slowed
+    32 steps · 16 bytes
+    The kick and snare alone, slowed.
+
+90  Intro · chop
+    32 steps · 32 bytes
+    A chopped snare repeating in 16ths.
+
+91  Outro · vapor
+    32 steps · 23 bytes
+    One bar of Vapor, then a soft kick and a bell.
+
+92  Outro · tape stop
+    32 steps · 16 bytes
+    Hits slowing to a stop — each later than the last.
+
+93  Ending · bell
+    32 steps · 14 bytes
+    A soft kick and a bell on 1, silence.
+
+94  Breakdown · congas
+    32 steps · 24 bytes
+    Soft congas alone.
+
+95  Breakdown · hats
+    32 steps · 18 bytes
+    Open hats on the "and"s alone.
+
+96  Chopped and screwed
+    32 steps · 106 bytes
+    The full treatment: half-time, the kick in triplets, the snare chopped in 32nds, hats skipping. (+33 ghost notes to fill memory)
+
+97  Lost transmission
+    32 steps · 34 bytes
+    Dropouts: one beat of kick and hats, one beat of silence, in turn. (+5 ghost notes to fill memory)
+
+98  Elevator
+    32 steps · 104 bytes
+    Elevator music: rim on 2 and 4, soft kick on 1, brushy shaker. (+20 ghost notes to fill memory)
+
+99  Slow dance
+    32 steps · 82 bytes
+    A slowed 80s slow dance: kick on 1, snare on 3, 8th hats soft. (+25 ghost notes to fill memory)

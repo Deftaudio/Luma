@@ -1,0 +1,419 @@
+New Jack Swing — 100 patterns for the Luma-1
+============================================
+
+Heavily swung 16ths (62–66%) on the kick, hats and percussion against a layered snare + clap backbeat, with the signature busy kick runs: 32nd doubles, triplet ratchets and stutters. Written fresh in the late-80s / early-90s style.
+
+Tempo: 96–112 BPM (Slow Jam Swing about 92). Kit: 15_newjack_kit.zip (synthesised: punchy kick with click, snare layered with a clap, clap, crisp hi-hat loop, shaker, tambourine, toms, timbales, cowbell chirp, rimshot).
+
+Voices: BD kick · SN snare + clap layer · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL timbale (CONGA slot) · CW cowbell chirp · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Jack Swing
+    32 steps · 68 bytes · shuffle BD 16:66%, HH 16:66%
+    The signature: a busy swung kick run (1, "e", "a" of 2, "and" of 3, "e" of 4), snare + clap stacked on 2 and 4, swung 16th hats with accents on the "and"s.
+
+01  A Jack Swing · ghosts
+    32 steps · 99 bytes · shuffle BD 16:66%, HH 16:66%
+    A with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+02  A Jack Swing · fill
+    32 steps · 92 bytes · shuffle BD 16:66%, HH 16:66%
+    A, its last beat a fill: a swung 16th kick run, the last a 32nd double. (+12 ghost notes to fill memory)
+
+03  A Jack Swing · chorus
+    32 steps · 104 bytes · shuffle BD 16:66%, HH 16:66%, TB 16:66%
+    A for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+04  A Jack Swing · breakdown
+    32 steps · 68 bytes · shuffle BD 16:66%, HH 16:66%
+    A as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+05  B Bounce
+    32 steps · 68 bytes · shuffle BD 16:66%, TB 16:66%
+    Bouncing kick in swung 16th pairs with a 32nd double on the "a" of 3, snare + clap 2/4, swung tambourine 16ths, open hat on the "and" of 4.
+
+06  B Bounce · ghosts
+    32 steps · 100 bytes · shuffle BD 16:66%, TB 16:66%
+    B with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+07  B Bounce · fill
+    32 steps · 97 bytes · shuffle BD 16:66%, TB 16:66%
+    B, its last beat a fill: claps in 32nds into a 6-stroke burst. (+12 ghost notes to fill memory)
+
+08  B Bounce · chorus
+    32 steps · 88 bytes · shuffle BD 16:66%, TB 16:66%
+    B for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+09  B Bounce · breakdown
+    32 steps · 36 bytes · shuffle BD 16:66%, TB 16:66%
+    B as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+10  C Stab Beat
+    32 steps · 70 bytes · shuffle HH 16:66%, BD 16:66%
+    Stabs with the band: kick and clap on the "and" of 2 and the "a" of 3, snare on 4 only, swung 16th hats.
+
+11  C Stab Beat · ghosts
+    32 steps · 103 bytes · shuffle HH 16:66%, BD 16:66%
+    C with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+12  C Stab Beat · fill
+    32 steps · 109 bytes · shuffle HH 16:66%, BD 16:66%
+    C, its last beat a fill: a rim buzz (12-stroke ratchet) on the "and". (+12 ghost notes to fill memory)
+
+13  C Stab Beat · chorus
+    32 steps · 109 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    C for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+14  C Stab Beat · breakdown
+    32 steps · 70 bytes · shuffle HH 16:66%, BD 16:66%
+    C as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+15  D Swing Snare Ghosts
+    32 steps · 50 bytes · shuffle SN 16:66%, BD 16:66%
+    Ghost-snare heavy: soft swung snares on the "e"s and "a"s around a snare + clap backbeat, kick on 1, the "a" of 1 and the "and" of 3.
+
+16  D Swing Snare Ghosts · ghosts
+    32 steps · 80 bytes · shuffle SN 16:66%, BD 16:66%
+    D with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+10 ghost notes to fill memory)
+
+17  D Swing Snare Ghosts · fill
+    32 steps · 71 bytes · shuffle SN 16:66%, BD 16:66%
+    D, its last beat a fill: cowbell chirps on the "e" and "a" over a kick on the "and". (+12 ghost notes to fill memory)
+
+18  D Swing Snare Ghosts · chorus
+    32 steps · 87 bytes · shuffle SN 16:66%, BD 16:66%, TB 16:66%
+    D for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+8 ghost notes to fill memory)
+
+19  D Swing Snare Ghosts · breakdown
+    32 steps · 42 bytes · shuffle SN 16:66%, BD 16:66%
+    D as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+20  E Hip-Hop Swing
+    32 steps · 66 bytes · shuffle HH 16:66%, BD 16:66%, RM 16:66%
+    Half-time hip-hop swing: kick 1, "a" of 1, "and" of 2; snare + clap on 3; rim clicks on the "e"s; swung 16th hats.
+
+21  E Hip-Hop Swing · ghosts
+    32 steps · 94 bytes · shuffle HH 16:66%, BD 16:66%, RM 16:66%
+    E with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+8 ghost notes to fill memory)
+
+22  E Hip-Hop Swing · fill
+    32 steps · 92 bytes · shuffle HH 16:66%, BD 16:66%, RM 16:66%
+    E, its last beat a fill: a timbale roll high to low. (+12 ghost notes to fill memory)
+
+23  E Hip-Hop Swing · chorus
+    32 steps · 98 bytes · shuffle HH 16:66%, BD 16:66%, RM 16:66%, TB 16:66%
+    E for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+24  E Hip-Hop Swing · breakdown
+    32 steps · 66 bytes · shuffle HH 16:66%, BD 16:66%, RM 16:66%
+    E as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+25  F Machine Gun Kick
+    32 steps · 56 bytes · shuffle HH 16:66%
+    The kick fires 32nd ratchets on the "a" of 2 and a triplet on the "a" of 4 — the busy kick run as a hook; snare + clap 2/4.
+
+26  F Machine Gun Kick · ghosts
+    32 steps · 88 bytes · shuffle HH 16:66%
+    F with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+27  F Machine Gun Kick · fill
+    32 steps · 76 bytes · shuffle HH 16:66%
+    F, its last beat a fill: swung tom 16ths, high, high, low, low. (+12 ghost notes to fill memory)
+
+28  F Machine Gun Kick · chorus
+    32 steps · 110 bytes · shuffle HH 16:66%, TB 16:66%
+    F for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+29  F Machine Gun Kick · breakdown
+    32 steps · 56 bytes · shuffle HH 16:66%
+    F as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+30  G Tamb Jack
+    32 steps · 79 bytes · shuffle TB 16:66%, BD 16:66%
+    Swung 16th tambourine leads, kick on 1, the "e" of 2 and 3; snare + clap 2/4; cowbell chirp on the "a" of 4.
+
+31  G Tamb Jack · ghosts
+    32 steps · 110 bytes · shuffle TB 16:66%, BD 16:66%
+    G with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+32  G Tamb Jack · fill
+    32 steps · 95 bytes · shuffle TB 16:66%, BD 16:66%
+    G, its last beat a fill: a 32nd snare drag into a loud snare + clap. (+12 ghost notes to fill memory)
+
+33  G Tamb Jack · chorus
+    32 steps · 100 bytes · shuffle TB 16:66%, BD 16:66%
+    G for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+34  G Tamb Jack · breakdown
+    32 steps · 22 bytes · shuffle TB 16:66%, BD 16:66%
+    G as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+35  H Open Hat Swing
+    32 steps · 44 bytes · shuffle HH 16:66%, BD 16:66%
+    Swung off-beat open hats closing on the beats, kick run 1-"e"-"and" of 2, snare + clap 2/4 with a 32nd clap ratchet before bar 2.
+
+36  H Open Hat Swing · ghosts
+    32 steps · 79 bytes · shuffle HH 16:66%, BD 16:66%
+    H with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+37  H Open Hat Swing · fill
+    32 steps · 76 bytes · shuffle HH 16:66%, BD 16:66%
+    H, its last beat a fill: snare + clap in 16th triplets. (+12 ghost notes to fill memory)
+
+38  H Open Hat Swing · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    H for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+39  H Open Hat Swing · breakdown
+    32 steps · 44 bytes · shuffle HH 16:66%, BD 16:66%
+    H as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+40  I Timbale Swing
+    32 steps · 42 bytes · shuffle CH 16:66%, CL 16:66%
+    Timbales (CONGA slot) play swung 16th fills between the backbeats; kick on 1 and the "and" of 3; snare + clap 2/4.
+
+41  I Timbale Swing · ghosts
+    32 steps · 78 bytes · shuffle CH 16:66%, CL 16:66%
+    I with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+42  I Timbale Swing · fill
+    32 steps · 63 bytes · shuffle CH 16:66%, CL 16:66%
+    I, its last beat a fill: a stop and a kick + clap stab on the "a". (+12 ghost notes to fill memory)
+
+43  I Timbale Swing · chorus
+    32 steps · 85 bytes · shuffle CH 16:66%, CL 16:66%, TB 16:66%
+    I for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+44  I Timbale Swing · breakdown
+    32 steps · 24 bytes · shuffle CH 16:66%, CL 16:66%
+    I as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+45  J Rim Jack
+    32 steps · 68 bytes · shuffle HH 16:66%, RM 16:66%, BD 16:66%
+    Rim clicks on every "a", kick on 1, "and" of 1 and "e" of 3, snare + clap 2/4, swung 16th hats with a soft-loud pulse.
+
+46  J Rim Jack · ghosts
+    32 steps · 96 bytes · shuffle HH 16:66%, RM 16:66%, BD 16:66%
+    J with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+8 ghost notes to fill memory)
+
+47  J Rim Jack · fill
+    32 steps · 89 bytes · shuffle HH 16:66%, RM 16:66%, BD 16:66%
+    J, its last beat a fill: open hat over a kick pair. (+12 ghost notes to fill memory)
+
+48  J Rim Jack · chorus
+    32 steps · 96 bytes · shuffle HH 16:66%, RM 16:66%, BD 16:66%, TB 16:66%
+    J for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+6 ghost notes to fill memory)
+
+49  J Rim Jack · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%, RM 16:66%, BD 16:66%
+    J as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+50  K Stutter Kick
+    32 steps · 44 bytes · shuffle HH 16:66%
+    The kick stutters in 16th triplets (ratchet x3) on the "and" of 2; snare + clap 2/4; hats on the 8ths with an open one on the "and" of 4.
+
+51  K Stutter Kick · ghosts
+    32 steps · 76 bytes · shuffle HH 16:66%
+    K with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+52  K Stutter Kick · fill
+    32 steps · 73 bytes · shuffle HH 16:66%
+    K, its last beat a fill: a swung 16th kick run, the last a 32nd double. (+12 ghost notes to fill memory)
+
+53  K Stutter Kick · chorus
+    32 steps · 100 bytes · shuffle HH 16:66%, TB 16:66%
+    K for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+54  K Stutter Kick · breakdown
+    32 steps · 44 bytes · shuffle HH 16:66%
+    K as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+55  L Slow Jam Swing
+    32 steps · 74 bytes · shuffle HH 16:66%, SN 16:66%
+    A 92 BPM slow jam: kick 1 and the "a" of 2, snare + clap on 2 and 4 with a ghost before each, swung 16th hats, finger-snap clap on the "and" of 4.
+
+56  L Slow Jam Swing · ghosts
+    32 steps · 105 bytes · shuffle HH 16:66%, SN 16:66%
+    L with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+57  L Slow Jam Swing · fill
+    32 steps · 104 bytes · shuffle HH 16:66%, SN 16:66%
+    L, its last beat a fill: claps in 32nds into a 6-stroke burst. (+12 ghost notes to fill memory)
+
+58  L Slow Jam Swing · chorus
+    32 steps · 110 bytes · shuffle HH 16:66%, SN 16:66%, TB 16:66%
+    L for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+59  L Slow Jam Swing · breakdown
+    32 steps · 74 bytes · shuffle HH 16:66%, SN 16:66%
+    L as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+60  M Dance Jack
+    32 steps · 70 bytes · shuffle BD 16:66%, TB 16:66%, HH 16:66%
+    The dance-floor version: four kicks with a swung 16th before 3, snare + clap 2/4, swung open hats on the off-beats, tambourine 16ths.
+
+61  M Dance Jack · ghosts
+    32 steps · 98 bytes · shuffle BD 16:66%, TB 16:66%, HH 16:66%
+    M with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+62  M Dance Jack · fill
+    32 steps · 105 bytes · shuffle BD 16:66%, TB 16:66%, HH 16:66%
+    M, its last beat a fill: a rim buzz (12-stroke ratchet) on the "and". (+12 ghost notes to fill memory)
+
+63  M Dance Jack · chorus
+    32 steps · 89 bytes · shuffle BD 16:66%, TB 16:66%, HH 16:66%
+    M for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+64  M Dance Jack · breakdown
+    32 steps · 40 bytes · shuffle BD 16:66%, TB 16:66%, HH 16:66%
+    M as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+65  N Break Beat Jack
+    32 steps · 70 bytes · shuffle HH 16:66%, BD 16:66%
+    A breakbeat-style jack: kick 1, "and" of 1, "a" of 2, snare on 2 and the "e" of 4 (displaced), clap on 4, swung 16th hats.
+
+66  N Break Beat Jack · ghosts
+    32 steps · 102 bytes · shuffle HH 16:66%, BD 16:66%
+    N with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+67  N Break Beat Jack · fill
+    32 steps · 88 bytes · shuffle HH 16:66%, BD 16:66%
+    N, its last beat a fill: cowbell chirps on the "e" and "a" over a kick on the "and". (+12 ghost notes to fill memory)
+
+68  N Break Beat Jack · chorus
+    32 steps · 108 bytes · shuffle HH 16:66%, BD 16:66%, TB 16:66%
+    N for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+69  N Break Beat Jack · breakdown
+    32 steps · 66 bytes · shuffle HH 16:66%, BD 16:66%
+    N as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+70  O Tom Jack
+    32 steps · 50 bytes · shuffle TH 16:66%, TL 16:66%, BD 16:66%
+    Toms answer the snare with swung 16th pairs (high on the "a" of 2, low on the "a" of 4); kick run 1-"e"; snare + clap 2/4.
+
+71  O Tom Jack · ghosts
+    32 steps · 85 bytes · shuffle TH 16:66%, TL 16:66%, BD 16:66%
+    O with swung kick ghosts, soft snare ghosts and rim clicks between the hits. (+12 ghost notes to fill memory)
+
+72  O Tom Jack · fill
+    32 steps · 74 bytes · shuffle TH 16:66%, TL 16:66%, BD 16:66%
+    O, its last beat a fill: a timbale roll high to low. (+12 ghost notes to fill memory)
+
+73  O Tom Jack · chorus
+    32 steps · 91 bytes · shuffle TH 16:66%, TL 16:66%, BD 16:66%, TB 16:66%
+    O for the chorus: a swung 16th tambourine, claps doubled on every backbeat and an open hat on the last "and". (+12 ghost notes to fill memory)
+
+74  O Tom Jack · breakdown
+    32 steps · 42 bytes · shuffle TH 16:66%, TL 16:66%, BD 16:66%
+    O as a breakdown: the kick run and the claps with a swung hat — the snare, toms and percussion drop out.
+
+75  Fill · A snare triplets
+    16 steps · 62 bytes · shuffle BD 16:66%, HH 16:66%
+    One bar of A (Jack Swing) turning into snare + clap in 16th triplets. (+12 ghost notes to fill memory)
+
+76  Fill · B stop + stab
+    16 steps · 51 bytes · shuffle BD 16:66%, TB 16:66%
+    One bar of B (Bounce) turning into a stop and a kick + clap stab on the "a". (+12 ghost notes to fill memory)
+
+77  Fill · C open hat + kicks
+    16 steps · 55 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of C (Stab Beat) turning into open hat over a kick pair. (+12 ghost notes to fill memory)
+
+78  Fill · D kick run
+    16 steps · 53 bytes · shuffle SN 16:66%, BD 16:66%
+    One bar of D (Swing Snare Ghosts) turning into a swung 16th kick run, the last a 32nd double. (+12 ghost notes to fill memory)
+
+79  Fill · E clap ratchet
+    16 steps · 66 bytes · shuffle HH 16:66%, BD 16:66%, RM 16:66%
+    One bar of E (Hip-Hop Swing) turning into claps in 32nds into a 6-stroke burst. (+12 ghost notes to fill memory)
+
+80  Fill · F rim buzz
+    16 steps · 64 bytes · shuffle HH 16:66%
+    One bar of F (Machine Gun Kick) turning into a rim buzz (12-stroke ratchet) on the "and". (+12 ghost notes to fill memory)
+
+81  Fill · G chirp + kick
+    16 steps · 54 bytes · shuffle TB 16:66%, BD 16:66%
+    One bar of G (Tamb Jack) turning into cowbell chirps on the "e" and "a" over a kick on the "and". (+12 ghost notes to fill memory)
+
+82  Fill · H timbale roll
+    16 steps · 48 bytes · shuffle HH 16:66%, BD 16:66%
+    One bar of H (Open Hat Swing) turning into a timbale roll high to low. (+12 ghost notes to fill memory)
+
+83  Fill · I tom swing
+    16 steps · 46 bytes · shuffle CH 16:66%, CL 16:66%
+    One bar of I (Timbale Swing) turning into swung tom 16ths, high, high, low, low. (+12 ghost notes to fill memory)
+
+84  Fill · J snare drag
+    16 steps · 57 bytes · shuffle HH 16:66%, RM 16:66%, BD 16:66%
+    One bar of J (Rim Jack) turning into a 32nd snare drag into a loud snare + clap. (+13 ghost notes to fill memory)
+
+85  Fill · K snare triplets
+    16 steps · 54 bytes · shuffle HH 16:66%
+    One bar of K (Stutter Kick) turning into snare + clap in 16th triplets. (+12 ghost notes to fill memory)
+
+86  Fill · L stop + stab
+    16 steps · 51 bytes · shuffle HH 16:66%, SN 16:66%
+    One bar of L (Slow Jam Swing) turning into a stop and a kick + clap stab on the "a". (+12 ghost notes to fill memory)
+
+87  Fill · M open hat + kicks
+    16 steps · 53 bytes · shuffle BD 16:66%, TB 16:66%, HH 16:66%
+    One bar of M (Dance Jack) turning into open hat over a kick pair. (+12 ghost notes to fill memory)
+
+88  Intro · swing hats
+    32 steps · 64 bytes · shuffle HH 16:66%, BD 16:66%
+    Swung 16th hats alone, a kick run on the last beat of bar 2.
+
+89  Intro · claps + kick
+    32 steps · 20 bytes
+    Snare + clap on 2 and 4 with a kick on 1, nothing else.
+
+90  Intro · timbale call
+    32 steps · 28 bytes · shuffle CH 16:66%, CL 16:66%
+    Swung timbales call out the groove for two bars.
+
+91  Outro · stop
+    32 steps · 41 bytes · shuffle BD 16:66%, HH 16:66%
+    One bar of Jack Swing, then a kick + snare + clap on 1 and silence.
+
+92  Outro · kick run out
+    32 steps · 34 bytes · shuffle BD 16:66%
+    Only the swung kick run and a hat, ending on a single clap.
+
+93  Ending · stab hits
+    32 steps · 18 bytes
+    Band stabs: kick + snare + clap on 1, the "and" of 2 and the "a" of 3, then silence.
+
+94  Breakdown · claps
+    32 steps · 42 bytes · shuffle CP 16:66%, TB 16:66%
+    Swung claps on 2, 4 and every "a", with a tambourine.
+
+95  Breakdown · kick solo
+    32 steps · 34 bytes · shuffle BD 16:66%
+    The swung kick run alone with 32nd and triplet ratchets.
+
+96  Dance break
+    32 steps · 72 bytes · shuffle HH 16:66%, CW 16:66%
+    Four-on-the-floor kick, snare + clap 2/4, swung 16th hats and cowbell chirps: a dance break.
+
+97  Build · snare + clap
+    32 steps · 68 bytes · shuffle SN 16:66%
+    Two-bar build: snare + clap 8ths, then swung 16ths, then 32nds into the chorus.
+
+98  Rap verse
+    32 steps · 30 bytes · shuffle RM 16:66%, BD 16:66%
+    Sparse for a rap verse: kick 1 and the "a" of 2, snare + clap on 3, swung rim clicks.
+
+99  Triplet jack
+    32 steps · 52 bytes
+    Kick and hats in 16th triplets (ratchet x3) on every beat, snare + clap 2/4: the swing pushed to triplets.

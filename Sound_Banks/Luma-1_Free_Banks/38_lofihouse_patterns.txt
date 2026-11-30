@@ -1,0 +1,419 @@
+Lo-Fi House — 100 patterns for the Luma-1
+=========================================
+
+Tape-warped, saturated house with a loose feel (written fresh, in the style of 2010s lo-fi house): four-on-the-floor under claps, hats and percussion that drift a few ticks early and late, 58% swing on the shakers and hats, and a kit that is detuned, low-passed and driven like a worn cassette.
+
+Tempo: 115–124 BPM. Kit: 38_lofihouse_kit.zip (synthesised, tape-warped and saturated: driven kick, snare, dull hi-hat loop, clap, shaker, tambourine, toms, congas, bell (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL conga · CW bell (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Tape House
+    32 steps · 88 bytes · shuffle CB 16:58%
+    The template: a saturated kick 4/4, clap on 2 and 4 a tick or two late, open hats on the off-beats drifting early and late, a swung shaker.
+
+01  A Tape House · ghosts
+    32 steps · 118 bytes · shuffle CB 16:58%
+    A with loose ghost claps, soft rims and soft congas. (+11 ghost notes to fill memory)
+
+02  A Tape House · fill
+    32 steps · 98 bytes · shuffle CB 16:58%
+    A, its last beat a fill: a snare drag, the loud snare late. (+11 ghost notes to fill memory)
+
+03  A Tape House · chorus
+    32 steps · 124 bytes · shuffle CB 16:58%, TB 16:58%
+    A for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+11 ghost notes to fill memory)
+
+04  A Tape House · breakdown
+    32 steps · 80 bytes · shuffle CB 16:58%
+    A as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+05  B Warped
+    32 steps · 76 bytes · shuffle HH 16:58%
+    Everything slightly off: kick on time, snare on 2 early and 4 late, swung 16th hats with a wobble, a tambourine on the "and" of 4.
+
+06  B Warped · ghosts
+    32 steps · 106 bytes · shuffle HH 16:58%
+    B with loose ghost claps, soft rims and soft congas. (+11 ghost notes to fill memory)
+
+07  B Warped · fill
+    32 steps · 83 bytes · shuffle HH 16:58%
+    B, its last beat a fill: an open hat on the "and". (+10 ghost notes to fill memory)
+
+08  B Warped · chorus
+    32 steps · 111 bytes · shuffle HH 16:58%, TB 16:58%
+    B for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+09  B Warped · breakdown
+    32 steps · 68 bytes · shuffle HH 16:58%
+    B as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+10  C Dusty Jack
+    32 steps · 74 bytes · shuffle HH 16:58%
+    Jacking claps (2, the "e" of 2, 4) loose, kick 4/4, swung closed hats.
+
+11  C Dusty Jack · ghosts
+    32 steps · 102 bytes · shuffle HH 16:58%
+    C with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+12  C Dusty Jack · fill
+    32 steps · 103 bytes · shuffle HH 16:58%
+    C, its last beat a fill: a tambourine shake on the beat. (+10 ghost notes to fill memory)
+
+13  C Dusty Jack · chorus
+    32 steps · 108 bytes · shuffle HH 16:58%, TB 16:58%
+    C for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+14  C Dusty Jack · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%
+    C as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+15  D Bedroom
+    32 steps · 66 bytes · shuffle CB 16:58%
+    Soft and warm: kick 4/4, rim on 2 and 4, a 16th shaker swung, a bell on the "a" of 4 a little late.
+
+16  D Bedroom · ghosts
+    32 steps · 92 bytes · shuffle CB 16:58%
+    D with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+17  D Bedroom · fill
+    32 steps · 77 bytes · shuffle CB 16:58%
+    D, its last beat a fill: bells on the "e" and "a". (+10 ghost notes to fill memory)
+
+18  D Bedroom · chorus
+    32 steps · 100 bytes · shuffle CB 16:58%, TB 16:58%
+    D for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+19  D Bedroom · breakdown
+    32 steps · 66 bytes · shuffle CB 16:58%
+    D as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+20  E Skippy Tape
+    32 steps · 40 bytes · shuffle HH 16:58%
+    A skipping kick (4/4 plus the "a" of 2 late), clap 2/4, open hats swung.
+
+21  E Skippy Tape · ghosts
+    32 steps · 71 bytes · shuffle HH 16:58%
+    E with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+22  E Skippy Tape · fill
+    32 steps · 58 bytes · shuffle HH 16:58%
+    E, its last beat a fill: toms high then low, drifting. (+10 ghost notes to fill memory)
+
+23  E Skippy Tape · chorus
+    32 steps · 90 bytes · shuffle HH 16:58%, TB 16:58%
+    E for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+24  E Skippy Tape · breakdown
+    32 steps · 18 bytes · shuffle HH 16:58%
+    E as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+25  F Conga Haze
+    32 steps · 72 bytes · shuffle CB 16:58%
+    Hazy congas wandering off the grid, kick 4/4, clap on 4, shaker.
+
+26  F Conga Haze · ghosts
+    32 steps · 96 bytes · shuffle CB 16:58%
+    F with loose ghost claps, soft rims and soft congas. (+8 ghost notes to fill memory)
+
+27  F Conga Haze · fill
+    32 steps · 87 bytes · shuffle CB 16:58%
+    F, its last beat a fill: congas high, low, high, low. (+10 ghost notes to fill memory)
+
+28  F Conga Haze · chorus
+    32 steps · 108 bytes · shuffle CB 16:58%, TB 16:58%
+    F for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+29  F Conga Haze · breakdown
+    32 steps · 56 bytes · shuffle CB 16:58%
+    F as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+30  G VHS
+    32 steps · 56 bytes
+    Kick 4/4, snare + clap on 2 and 4 smeared (clap 3 ticks after the snare), 8th hats loose.
+
+31  G VHS · ghosts
+    32 steps · 88 bytes
+    G with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+32  G VHS · fill
+    32 steps · 72 bytes
+    G, its last beat a fill: kicks on the beat and the "a" (late). (+10 ghost notes to fill memory)
+
+33  G VHS · chorus
+    32 steps · 107 bytes · shuffle TB 16:58%
+    G for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+34  G VHS · breakdown
+    32 steps · 34 bytes
+    G as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+35  H Tom Wobble
+    32 steps · 74 bytes · shuffle HH 16:58%
+    Toms wobble in on the "a" of 2 (high, late) and the "and" of 4 (low, early), kick 4/4, clap 2/4, swung hats.
+
+36  H Tom Wobble · ghosts
+    32 steps · 102 bytes · shuffle HH 16:58%
+    H with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+37  H Tom Wobble · fill
+    32 steps · 85 bytes · shuffle HH 16:58%
+    H, its last beat a fill: claps on the "e", "and" and "a", loose. (+10 ghost notes to fill memory)
+
+38  H Tom Wobble · chorus
+    32 steps · 108 bytes · shuffle HH 16:58%, TB 16:58%
+    H for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+39  H Tom Wobble · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%
+    H as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+40  I Saturated
+    32 steps · 76 bytes · shuffle HH 16:58%
+    Hard and saturated: kick 4/4 with an extra on the "a" of 4, snare + clap 2/4, 16th hats, tambourine on the beats.
+
+41  I Saturated · ghosts
+    32 steps · 104 bytes · shuffle HH 16:58%
+    I with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+42  I Saturated · fill
+    32 steps · 90 bytes · shuffle HH 16:58%
+    I, its last beat a fill: a stop: just the shaker. (+10 ghost notes to fill memory)
+
+43  I Saturated · chorus
+    32 steps · 112 bytes · shuffle HH 16:58%, TB 16:58%
+    I for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+44  I Saturated · breakdown
+    32 steps · 72 bytes · shuffle HH 16:58%
+    I as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+45  J Loose Rims
+    32 steps · 54 bytes
+    Rims on the "e"s and "a"s at a different offset each, kick 4/4, clap on 4, open hat on the "and" of 2.
+
+46  J Loose Rims · ghosts
+    32 steps · 84 bytes
+    J with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+47  J Loose Rims · fill
+    32 steps · 75 bytes
+    J, its last beat a fill: a 32nd snare roll on the "and". (+10 ghost notes to fill memory)
+
+48  J Loose Rims · chorus
+    32 steps · 101 bytes · shuffle TB 16:58%
+    J for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+49  J Loose Rims · breakdown
+    32 steps · 38 bytes
+    J as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+50  K Wonky Kick
+    32 steps · 76 bytes · shuffle CB 16:58%
+    The kick itself drifts: 1 on time, 2 early, 3 late, 4 on time; clap 2/4; swung shaker.
+
+51  K Wonky Kick · ghosts
+    32 steps · 104 bytes · shuffle CB 16:58%
+    K with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+52  K Wonky Kick · fill
+    32 steps · 87 bytes · shuffle CB 16:58%
+    K, its last beat a fill: a snare drag, the loud snare late. (+10 ghost notes to fill memory)
+
+53  K Wonky Kick · chorus
+    32 steps · 112 bytes · shuffle CB 16:58%, TB 16:58%
+    K for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+54  K Wonky Kick · breakdown
+    32 steps · 64 bytes · shuffle CB 16:58%
+    K as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+55  L Cassette
+    32 steps · 38 bytes · shuffle SN 16:58%, HH 16:58%
+    Sparse: kick 4/4, clap on 4, a soft snare on the "a" of 2, hats on the off-beats.
+
+56  L Cassette · ghosts
+    32 steps · 68 bytes · shuffle SN 16:58%, HH 16:58%
+    L with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+57  L Cassette · fill
+    32 steps · 54 bytes · shuffle SN 16:58%, HH 16:58%
+    L, its last beat a fill: an open hat on the "and". (+10 ghost notes to fill memory)
+
+58  L Cassette · chorus
+    32 steps · 88 bytes · shuffle SN 16:58%, HH 16:58%, TB 16:58%
+    L for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+59  L Cassette · breakdown
+    32 steps · 18 bytes · shuffle SN 16:58%, HH 16:58%
+    L as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+60  M Dub Tape
+    32 steps · 42 bytes
+    A clap echo: clap on 4, then softer and later on the "and" and "a" of 4; kick 4/4; open hats.
+
+61  M Dub Tape · ghosts
+    32 steps · 74 bytes
+    M with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+62  M Dub Tape · fill
+    32 steps · 77 bytes
+    M, its last beat a fill: a tambourine shake on the beat. (+10 ghost notes to fill memory)
+
+63  M Dub Tape · chorus
+    32 steps · 92 bytes · shuffle TB 16:58%
+    M for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+64  M Dub Tape · breakdown
+    32 steps · 18 bytes
+    M as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+65  N Broken Tape
+    32 steps · 76 bytes · shuffle HH 16:58%
+    Broken kick (1, the "and" of 2, the "e" of 3), snare late on 2 and 4, swung 16th hats.
+
+66  N Broken Tape · ghosts
+    32 steps · 104 bytes · shuffle HH 16:58%
+    N with loose ghost claps, soft rims and soft congas. (+10 ghost notes to fill memory)
+
+67  N Broken Tape · fill
+    32 steps · 87 bytes · shuffle HH 16:58%
+    N, its last beat a fill: bells on the "e" and "a". (+10 ghost notes to fill memory)
+
+68  N Broken Tape · chorus
+    32 steps · 112 bytes · shuffle HH 16:58%, TB 16:58%
+    N for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+10 ghost notes to fill memory)
+
+69  N Broken Tape · breakdown
+    32 steps · 64 bytes · shuffle HH 16:58%
+    N as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+70  O Summer Haze
+    32 steps · 64 bytes · shuffle TB 16:58%
+    Kick 4/4, clap 2/4, tambourine swung 16ths, congas on the "e" of 3 and the "a" of 4, open hat on the last "and".
+
+71  O Summer Haze · ghosts
+    32 steps · 92 bytes · shuffle TB 16:58%
+    O with loose ghost claps, soft rims and soft congas. (+11 ghost notes to fill memory)
+
+72  O Summer Haze · fill
+    32 steps · 77 bytes · shuffle TB 16:58%
+    O, its last beat a fill: toms high then low, drifting. (+11 ghost notes to fill memory)
+
+73  O Summer Haze · chorus
+    32 steps · 85 bytes · shuffle TB 16:58%
+    O for the chorus: a swung tambourine, a late clap on the "a" of 4 and an open hat on the last "and". (+11 ghost notes to fill memory)
+
+74  O Summer Haze · breakdown
+    32 steps · 46 bytes · shuffle TB 16:58%
+    O as a breakdown: only the hats, shaker and percussion — like the tape running without the kick.
+
+75  Fill · A clap run
+    16 steps · 57 bytes · shuffle CB 16:58%
+    One bar of A (Tape House) turning into claps on the "e", "and" and "a", loose. (+11 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 53 bytes · shuffle HH 16:58%
+    One bar of B (Warped) turning into a stop: just the shaker. (+11 ghost notes to fill memory)
+
+77  Fill · C snare 32nds
+    16 steps · 56 bytes · shuffle HH 16:58%
+    One bar of C (Dusty Jack) turning into a 32nd snare roll on the "and". (+11 ghost notes to fill memory)
+
+78  Fill · D late drag
+    16 steps · 46 bytes · shuffle CB 16:58%
+    One bar of D (Bedroom) turning into a snare drag, the loud snare late. (+11 ghost notes to fill memory)
+
+79  Fill · E open hat
+    16 steps · 38 bytes · shuffle HH 16:58%
+    One bar of E (Skippy Tape) turning into an open hat on the "and". (+11 ghost notes to fill memory)
+
+80  Fill · F tamb shake
+    16 steps · 69 bytes · shuffle CB 16:58%
+    One bar of F (Conga Haze) turning into a tambourine shake on the beat. (+11 ghost notes to fill memory)
+
+81  Fill · G bell
+    16 steps · 46 bytes
+    One bar of G (VHS) turning into bells on the "e" and "a". (+11 ghost notes to fill memory)
+
+82  Fill · H tom drift
+    16 steps · 49 bytes · shuffle HH 16:58%
+    One bar of H (Tom Wobble) turning into toms high then low, drifting. (+11 ghost notes to fill memory)
+
+83  Fill · I conga roll
+    16 steps · 55 bytes · shuffle HH 16:58%
+    One bar of I (Saturated) turning into congas high, low, high, low. (+11 ghost notes to fill memory)
+
+84  Fill · J kick double
+    16 steps · 44 bytes
+    One bar of J (Loose Rims) turning into kicks on the beat and the "a" (late). (+11 ghost notes to fill memory)
+
+85  Fill · K clap run
+    16 steps · 54 bytes · shuffle CB 16:58%
+    One bar of K (Wonky Kick) turning into claps on the "e", "and" and "a", loose. (+11 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 43 bytes · shuffle SN 16:58%, HH 16:58%
+    One bar of L (Cassette) turning into a stop: just the shaker. (+11 ghost notes to fill memory)
+
+87  Fill · M snare 32nds
+    16 steps · 42 bytes
+    One bar of M (Dub Tape) turning into a 32nd snare roll on the "and". (+11 ghost notes to fill memory)
+
+88  Intro · tape
+    32 steps · 80 bytes · shuffle CB 16:58%
+    Swung shaker and loose open hats.
+
+89  Intro · kick
+    32 steps · 17 bytes
+    Saturated kick 4/4 alone, a clap on the last 4.
+
+90  Intro · rims
+    32 steps · 34 bytes
+    Loose rims alone.
+
+91  Outro · kick
+    32 steps · 40 bytes · shuffle CB 16:58%
+    Kick and shaker, the shaker leaving in bar 2.
+
+92  Outro · tape stop
+    32 steps · 16 bytes
+    Kicks getting later and later, then stopping.
+
+93  Ending · stop
+    32 steps · 14 bytes
+    Kick + clap on 1, then silence.
+
+94  Breakdown · congas
+    32 steps · 26 bytes
+    Hazy congas alone.
+
+95  Breakdown · hats
+    32 steps · 34 bytes
+    Loose 8th hats alone.
+
+96  Lo-fi jack
+    32 steps · 86 bytes · shuffle HH 16:58%
+    Everything: kick 4/4, jacking claps, swung hats, tambourine, congas — all loose.
+
+97  Wobble build
+    32 steps · 56 bytes
+    Snare building in 8ths then 16ths, drifting later each beat.
+
+98  Deep tape
+    32 steps · 66 bytes · shuffle CB 16:58%
+    Softer: kick 4/4, rims 2/4, swung shaker, a bell.
+
+99  Half-speed
+    32 steps · 28 bytes
+    Half-time: kick on 1 and 3, clap on 3 late, open hats.

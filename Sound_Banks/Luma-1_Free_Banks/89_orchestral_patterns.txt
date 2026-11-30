@@ -1,0 +1,419 @@
+Orchestral Percussion — 100 patterns for the Luma-1
+===================================================
+
+The orchestra's percussion section (written fresh): four timpani (two in TOM, two in CONGA) for fanfares, ostinatos and melodies, concert snare rolls and buzz rolls (64th, 6- and 12-stroke ratchets), ruffs and drags, bass drum with clash cymbals, a suspended cymbal rolled and let ring, tam-tam, triangle trills, tambourine and castanets — marches and cadences, a 3/4 ostinato, a waltz, a galop, a tarantella, a castanet dance, trailer hits, a funeral march, a storm and a 5/4 march.
+
+Tempo: 60–140 BPM (written at 96). Kit: 89_orchestral_kit.zip (synthesised: concert bass drum, concert snare, suspended-cymbal loop, clash cymbals, castanets, tambourine, timpani (TOM slot), low timpani (CONGA slot), tam-tam (COWBELL slot), triangle).
+
+Voices: BD concert bass drum · SN concert snare · HH suspended cymbal · CP clash cymbals · CB castanets (CABASA slot) · TB tambourine · TH/TL timpani high/low (TOM slot) · CH/CL low timpani high/low (CONGA slot) · CW tam-tam (COWBELL slot) · RM triangle
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A March
+    32 steps · 50 bytes
+    A street march: the snare with accents and soft taps, a 32nd roll into the next bar, bass drum and clash cymbals together on 1 and 3.
+
+01  A March · ghosts
+    32 steps · 91 bytes
+    A with soft snare taps, castanets and tambourine. (+21 ghost notes to fill memory)
+
+02  A March · fill
+    32 steps · 106 bytes
+    A, its last beat a fill: a 12-stroke timpani roll. (+28 ghost notes to fill memory)
+
+03  A March · chorus
+    32 steps · 93 bytes
+    A for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+14 ghost notes to fill memory)
+
+04  A March · breakdown
+    32 steps · 12 bytes
+    A as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+05  B Timpani Fanfare
+    32 steps · 28 bytes
+    A fanfare on the timpani: triplet pickups (placed with tick offsets) on the high drum into the low drum on 2 and 4, the lowest drum on 3, clash cymbals at the end.
+
+06  B Timpani Fanfare · ghosts
+    32 steps · 92 bytes
+    B with soft snare taps, castanets and tambourine. (+26 ghost notes to fill memory)
+
+07  B Timpani Fanfare · fill
+    32 steps · 92 bytes
+    B, its last beat a fill: the tam-tam. (+32 ghost notes to fill memory)
+
+08  B Timpani Fanfare · chorus
+    32 steps · 98 bytes
+    B for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+23 ghost notes to fill memory)
+
+09  B Timpani Fanfare · breakdown
+    32 steps · 28 bytes
+    B as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+10  C Snare Ostinato
+    24 steps · 40 bytes
+    Two bars of 3/4: a quiet snare ostinato (an accent on 1, a triplet, soft 16ths) over the lowest timpani on each downbeat.
+
+11  C Snare Ostinato · ghosts
+    24 steps · 67 bytes
+    C with soft snare taps, castanets and tambourine. (+11 ghost notes to fill memory)
+
+12  C Snare Ostinato · fill
+    24 steps · 71 bytes
+    C, its last beat a fill: all four timpani falling: high, low, lower, lowest. (+18 ghost notes to fill memory)
+
+13  C Snare Ostinato · chorus
+    24 steps · 67 bytes
+    C for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+7 ghost notes to fill memory)
+
+14  C Snare Ostinato · breakdown
+    24 steps · 12 bytes
+    C as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+15  D Waltz
+    24 steps · 15 bytes
+    Two bars of 3/4: the low timpani and a soft bass drum on 1, tambourine on 2 and 3, the triangle on 3 of bar 2.
+
+16  D Waltz · ghosts
+    24 steps · 63 bytes
+    D with soft snare taps, castanets and tambourine. (+18 ghost notes to fill memory)
+
+17  D Waltz · fill
+    24 steps · 52 bytes
+    D, its last beat a fill: a held rest. (+19 ghost notes to fill memory)
+
+18  D Waltz · chorus
+    24 steps · 66 bytes
+    D for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+18 ghost notes to fill memory)
+
+19  D Waltz · breakdown
+    24 steps · 13 bytes
+    D as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+20  E Military Cadence
+    32 steps · 74 bytes
+    A drum line cadence: snare 16ths with accents and taps, a 12-stroke buzz roll near the end, the bass drum on every beat.
+
+21  E Military Cadence · ghosts
+    32 steps · 118 bytes
+    E with soft snare taps, castanets and tambourine. (+27 ghost notes to fill memory)
+
+22  E Military Cadence · fill
+    32 steps · 121 bytes
+    E, its last beat a fill: bass drum and clash cymbals on the beat. (+33 ghost notes to fill memory)
+
+23  E Military Cadence · chorus
+    32 steps · 118 bytes
+    E for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+14 ghost notes to fill memory)
+
+24  E Military Cadence · breakdown
+    32 steps · 12 bytes
+    E as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+25  F Trailer Hits
+    32 steps · 23 bytes
+    Huge hits for a film trailer: bass drum and low timpani together, the tam-tam on 1, clash cymbals in bar 2, a suspended cymbal let ring.
+
+26  F Trailer Hits · ghosts
+    32 steps · 72 bytes
+    F with soft snare taps, castanets and tambourine. (+24 ghost notes to fill memory)
+
+27  F Trailer Hits · fill
+    32 steps · 63 bytes
+    F, its last beat a fill: timpani high, low, high, low. (+21 ghost notes to fill memory)
+
+28  F Trailer Hits · chorus
+    32 steps · 99 bytes
+    F for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+29 ghost notes to fill memory)
+
+29  F Trailer Hits · breakdown
+    32 steps · 18 bytes
+    F as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+30  G Timpani Roll
+    32 steps · 107 bytes
+    A timpani roll building: 64ths on each beat of bar 1, then 6-stroke and 12-stroke rolls, the bass drum and clash cymbals on 4 of bar 2.
+
+31  G Timpani Roll · ghosts
+    32 steps · 164 bytes
+    G with soft snare taps, castanets and tambourine. (+26 ghost notes to fill memory)
+
+32  G Timpani Roll · fill
+    32 steps · 170 bytes
+    G, its last beat a fill: the tambourine in 16ths with a 64th shake. (+28 ghost notes to fill memory)
+
+33  G Timpani Roll · chorus
+    32 steps · 171 bytes
+    G for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+24 ghost notes to fill memory)
+
+34  G Timpani Roll · breakdown
+    32 steps · 106 bytes
+    G as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+35  H Funeral March
+    32 steps · 25 bytes
+    Slow: the bass drum on 1 (and 3 in bar 2), the tam-tam on 1 of bar 1, a muffled snare drag (triplet) before 4, the low timpani on 3.
+
+36  H Funeral March · ghosts
+    32 steps · 81 bytes
+    H with soft snare taps, castanets and tambourine. (+24 ghost notes to fill memory)
+
+37  H Funeral March · fill
+    32 steps · 78 bytes
+    H, its last beat a fill: a ruff: two soft 32nds and an accent. (+25 ghost notes to fill memory)
+
+38  H Funeral March · chorus
+    32 steps · 101 bytes
+    H for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+25 ghost notes to fill memory)
+
+39  H Funeral March · breakdown
+    32 steps · 14 bytes
+    H as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+40  I Castanet Dance
+    24 steps · 46 bytes
+    Two bars of 6/8: castanets with triplet rattles, the tambourine on the dotted beats, a soft bass drum on 1.
+
+41  I Castanet Dance · ghosts
+    24 steps · 76 bytes
+    I with soft snare taps, castanets and tambourine. (+14 ghost notes to fill memory)
+
+42  I Castanet Dance · fill
+    24 steps · 90 bytes
+    I, its last beat a fill: castanets in 32nds. (+20 ghost notes to fill memory)
+
+43  I Castanet Dance · chorus
+    24 steps · 78 bytes
+    I for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+12 ghost notes to fill memory)
+
+44  I Castanet Dance · breakdown
+    24 steps · 46 bytes
+    I as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+45  J Galop
+    32 steps · 45 bytes
+    A fast galop in 2/4: the bass drum on the beats, clash cymbals on the off-beats, the snare rolling (32nds) into bar 2.
+
+46  J Galop · ghosts
+    32 steps · 109 bytes
+    J with soft snare taps, castanets and tambourine. (+32 ghost notes to fill memory)
+
+47  J Galop · fill
+    32 steps · 127 bytes
+    J, its last beat a fill: a triangle trill (12 strokes). (+35 ghost notes to fill memory)
+
+48  J Galop · chorus
+    32 steps · 109 bytes
+    J for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+28 ghost notes to fill memory)
+
+49  J Galop · breakdown
+    32 steps · 12 bytes
+    J as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+50  K Tarantella
+    24 steps · 44 bytes
+    Two bars of 6/8, fast: the tambourine in 8ths loud on the beats, castanets answering, the bass drum on the dotted beats.
+
+51  K Tarantella · ghosts
+    24 steps · 76 bytes
+    K with soft snare taps, castanets and tambourine. (+12 ghost notes to fill memory)
+
+52  K Tarantella · fill
+    24 steps · 96 bytes
+    K, its last beat a fill: a 12-stroke timpani roll. (+17 ghost notes to fill memory)
+
+53  K Tarantella · chorus
+    24 steps · 79 bytes
+    K for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+16 ghost notes to fill memory)
+
+54  K Tarantella · breakdown
+    24 steps · 40 bytes
+    K as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+55  L Overture
+    32 steps · 129 bytes
+    A snare roll growing from 64ths to a 12-stroke buzz, the suspended cymbal rolling under it and let ring, clash cymbals and the low timpani on 4 of bar 2.
+
+56  L Overture · ghosts
+    32 steps · 169 bytes
+    L with soft snare taps, castanets and tambourine. (+23 ghost notes to fill memory)
+
+57  L Overture · fill
+    32 steps · 170 bytes
+    L, its last beat a fill: the tam-tam. (+28 ghost notes to fill memory)
+
+58  L Overture · chorus
+    32 steps · 169 bytes
+    L for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+12 ghost notes to fill memory)
+
+59  L Overture · breakdown
+    32 steps · 43 bytes
+    L as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+60  M Battle
+    32 steps · 43 bytes
+    A battle ostinato on two timpani (low in a driving figure, high on the "a" of 1), the snare on 2 and 4, the bass drum on 1 and 3.
+
+61  M Battle · ghosts
+    32 steps · 91 bytes
+    M with soft snare taps, castanets and tambourine. (+25 ghost notes to fill memory)
+
+62  M Battle · fill
+    32 steps · 91 bytes
+    M, its last beat a fill: all four timpani falling: high, low, lower, lowest. (+30 ghost notes to fill memory)
+
+63  M Battle · chorus
+    32 steps · 93 bytes
+    M for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+25 ghost notes to fill memory)
+
+64  M Battle · breakdown
+    32 steps · 32 bytes
+    M as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+65  N Lullaby
+    32 steps · 18 bytes
+    Soft: the triangle on 1, a soft bass drum on 1 and 3, the tambourine soft on 2 and 4, the low timpani on the "and" of 4 in bar 2.
+
+66  N Lullaby · ghosts
+    32 steps · 74 bytes
+    N with soft snare taps, castanets and tambourine. (+23 ghost notes to fill memory)
+
+67  N Lullaby · fill
+    32 steps · 68 bytes
+    N, its last beat a fill: a held rest. (+28 ghost notes to fill memory)
+
+68  N Lullaby · chorus
+    32 steps · 86 bytes
+    N for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+23 ghost notes to fill memory)
+
+69  N Lullaby · breakdown
+    32 steps · 18 bytes
+    N as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+70  O Finale
+    32 steps · 51 bytes
+    The whole section: bass drum and clash cymbals, the snare with a 6-stroke roll, the timpani on the beats, the tambourine in 8ths, the triangle on 2 and 4, the tam-tam on the last beat.
+
+71  O Finale · ghosts
+    32 steps · 101 bytes
+    O with soft snare taps, castanets and tambourine. (+19 ghost notes to fill memory)
+
+72  O Finale · fill
+    32 steps · 101 bytes
+    O, its last beat a fill: bass drum and clash cymbals on the beat. (+26 ghost notes to fill memory)
+
+73  O Finale · chorus
+    32 steps · 101 bytes
+    O for the chorus: the tambourine in 8ths, clash cymbals on 1, the triangle on every beat. (+25 ghost notes to fill memory)
+
+74  O Finale · breakdown
+    32 steps · 36 bytes
+    O as a breakdown: snare, bass drum and clash cymbals out; timpani, castanets, tambourine, triangle, cymbal and tam-tam stay.
+
+75  Fill · A snare ruff
+    16 steps · 46 bytes
+    One bar of A (March) turning into a ruff: two soft 32nds and an accent. (+14 ghost notes to fill memory)
+
+76  Fill · B castanet roll
+    16 steps · 54 bytes
+    One bar of B (Timpani Fanfare) turning into castanets in 32nds. (+15 ghost notes to fill memory)
+
+77  Fill · C triangle trill
+    12 steps · 56 bytes
+    One bar of C (Snare Ostinato) turning into a triangle trill (12 strokes). (+10 ghost notes to fill memory)
+
+78  Fill · D timpani roll
+    12 steps · 51 bytes
+    One bar of D (Waltz) turning into a 12-stroke timpani roll. (+11 ghost notes to fill memory)
+
+79  Fill · E gong
+    16 steps · 48 bytes
+    One bar of E (Military Cadence) turning into the tam-tam. (+17 ghost notes to fill memory)
+
+80  Fill · F four timpani
+    16 steps · 34 bytes
+    One bar of F (Trailer Hits) turning into all four timpani falling: high, low, lower, lowest. (+11 ghost notes to fill memory)
+
+81  Fill · G fermata
+    16 steps · 46 bytes
+    One bar of G (Timpani Roll) turning into a held rest. (+10 ghost notes to fill memory)
+
+82  Fill · H cymbal crash
+    16 steps · 38 bytes
+    One bar of H (Funeral March) turning into bass drum and clash cymbals on the beat. (+11 ghost notes to fill memory)
+
+83  Fill · I timpani pair
+    12 steps · 38 bytes
+    One bar of I (Castanet Dance) turning into timpani high, low, high, low. (+9 ghost notes to fill memory)
+
+84  Fill · J tambourine shake
+    16 steps · 56 bytes
+    One bar of J (Galop) turning into the tambourine in 16ths with a 64th shake. (+17 ghost notes to fill memory)
+
+85  Fill · K snare ruff
+    12 steps · 39 bytes
+    One bar of K (Tarantella) turning into a ruff: two soft 32nds and an accent. (+9 ghost notes to fill memory)
+
+86  Fill · L castanet roll
+    16 steps · 70 bytes
+    One bar of L (Overture) turning into castanets in 32nds. (+16 ghost notes to fill memory)
+
+87  Fill · M triangle trill
+    16 steps · 68 bytes
+    One bar of M (Battle) turning into a triangle trill (12 strokes). (+17 ghost notes to fill memory)
+
+88  Intro · cymbal swell
+    32 steps · 50 bytes
+    The suspended cymbal rolled with soft mallets, swelling and let ring.
+
+89  Intro · timpani
+    32 steps · 38 bytes
+    The timpani alone: low, high, low, then a roll.
+
+90  Intro · snare roll
+    32 steps · 136 bytes
+    A snare roll from soft to loud (64ths, 6 strokes, 12 strokes), into the downbeat.
+
+91  Outro · gong
+    32 steps · 13 bytes
+    The bass drum and the tam-tam together, then the cymbal ringing.
+
+92  Outro · timpani
+    32 steps · 14 bytes
+    Timpani falling through all four notes and slowing.
+
+93  Ending · final chord
+    16 steps · 7 bytes
+    Everything on 1: bass drum, clash cymbals, low timpani and tam-tam.
+
+94  Breakdown · castanets
+    24 steps · 46 bytes
+    Castanets and tambourine alone, in 6/8.
+
+95  Breakdown · triangle
+    32 steps · 32 bytes
+    The triangle and soft tambourine alone.
+
+96  Five-Four March
+    20 steps · 56 bytes
+    One bar of 5/4 (3+2): the snare with accents, the bass drum on 1 and 4, the timpani on 3. (+16 ghost notes to fill memory)
+
+97  Four Timpani
+    32 steps · 86 bytes
+    A melody on all four timpani (two in TOM, two in CONGA, never on the same tick), the bass drum on 1. (+30 ghost notes to fill memory)
+
+98  Drum Corps
+    32 steps · 112 bytes
+    Rudiments: flams (clash cymbal a tick early on the accents), a paradiddle in 16ths, a drag and a 12-stroke roll. (+23 ghost notes to fill memory)
+
+99  Storm
+    32 steps · 182 bytes
+    A storm: timpani rolls rising and falling, thunder (bass drum and tam-tam), cymbal rolls. (+25 ghost notes to fill memory)

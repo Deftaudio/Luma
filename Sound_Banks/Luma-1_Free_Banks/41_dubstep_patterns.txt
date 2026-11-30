@@ -1,0 +1,419 @@
+Dubstep (early, 2005-era) — 100 patterns for the Luma-1
+=======================================================
+
+Early South London dubstep (written fresh): half-time at 140 BPM with the snare on beat 3, sparse percussion — rims, tabla-like hits, metal clanks, swung or triplet hats — and long gaps for the sub bass and wobble. Sub hits sit in the TOM slot.
+
+Tempo: 138–142 BPM, half-time feel. Kit: 41_dubstep_kit.zip (synthesised: deep kick, big snare with a dark room tail, dark hi-hat loop, clap, shaker, tambourine, sub hit (TOM slot), tabla-like perc (CONGA slot), metal clank (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL sub hit (TOM slot) · CH/CL tabla-like perc (CONGA slot) · CW metal clank (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Half-Step
+    32 steps · 29 bytes
+    The template: kick on 1, snare on 3 (half-time at 140), a rim on the "a" of 2, hats on the off-beat 8ths, a sub hit on the "and" of 4 in bar 2 — mostly space.
+
+01  A Half-Step · ghosts
+    32 steps · 97 bytes
+    A with soft rims, ghost snares and soft hats off the grid. (+30 ghost notes to fill memory)
+
+02  A Half-Step · fill
+    32 steps · 96 bytes
+    A, its last beat a fill: a 32nd snare drag. (+34 ghost notes to fill memory)
+
+03  A Half-Step · chorus
+    32 steps · 112 bytes · shuffle CB 16:66%
+    A for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+25 ghost notes to fill memory)
+
+04  A Half-Step · breakdown
+    32 steps · 26 bytes
+    A as a breakdown: only the snare on 3 and the percussion.
+
+05  B Skank
+    32 steps · 70 bytes · shuffle HH 16:66%
+    A skanking kick (1 and the "a" of 2 in bar 2), snare on 3, swung 16th hats (66%), a clank on the "e" of 4.
+
+06  B Skank · ghosts
+    32 steps · 110 bytes · shuffle HH 16:66%
+    B with soft rims, ghost snares and soft hats off the grid. (+17 ghost notes to fill memory)
+
+07  B Skank · fill
+    32 steps · 105 bytes · shuffle HH 16:66%
+    B, its last beat a fill: a stop: silence. (+25 ghost notes to fill memory)
+
+08  B Skank · chorus
+    32 steps · 93 bytes · shuffle HH 16:66%, CB 16:66%
+    B for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+10 ghost notes to fill memory)
+
+09  B Skank · breakdown
+    32 steps · 68 bytes · shuffle HH 16:66%
+    B as a breakdown: only the snare on 3 and the percussion.
+
+10  C Dread
+    32 steps · 32 bytes
+    Dark and slow: kick on 1 and the "and" of 3, snare on 3, hats in 16th triplets on beat 4, sub hits low on the "and" of 2.
+
+11  C Dread · ghosts
+    32 steps · 94 bytes
+    C with soft rims, ghost snares and soft hats off the grid. (+28 ghost notes to fill memory)
+
+12  C Dread · fill
+    32 steps · 84 bytes
+    C, its last beat a fill: rims in triplets on the "and". (+28 ghost notes to fill memory)
+
+13  C Dread · chorus
+    32 steps · 111 bytes · shuffle CB 16:66%
+    C for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+24 ghost notes to fill memory)
+
+14  C Dread · breakdown
+    32 steps · 24 bytes
+    C as a breakdown: only the snare on 3 and the percussion.
+
+15  D Tabla Step
+    32 steps · 38 bytes
+    Tabla-like percussion (CONGA slot) high and low in a triplet-ish line, kick 1, snare on 3, off-beat hats.
+
+16  D Tabla Step · ghosts
+    32 steps · 106 bytes
+    D with soft rims, ghost snares and soft hats off the grid. (+33 ghost notes to fill memory)
+
+17  D Tabla Step · fill
+    32 steps · 104 bytes
+    D, its last beat a fill: a clap on the "e". (+39 ghost notes to fill memory)
+
+18  D Tabla Step · chorus
+    32 steps · 124 bytes · shuffle CB 16:66%
+    D for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+25 ghost notes to fill memory)
+
+19  D Tabla Step · breakdown
+    32 steps · 36 bytes
+    D as a breakdown: only the snare on 3 and the percussion.
+
+20  E Wobble Room
+    32 steps · 16 bytes
+    Leaves room for the wobble: kick on 1 and the "a" of 3 in bar 2, snare on 3, one rim on the "e" of 2, nothing else.
+
+21  E Wobble Room · ghosts
+    32 steps · 82 bytes
+    E with soft rims, ghost snares and soft hats off the grid. (+30 ghost notes to fill memory)
+
+22  E Wobble Room · fill
+    32 steps · 90 bytes
+    E, its last beat a fill: hats in 16th triplets. (+33 ghost notes to fill memory)
+
+23  E Wobble Room · chorus
+    32 steps · 99 bytes · shuffle CB 16:66%
+    E for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+25 ghost notes to fill memory)
+
+24  E Wobble Room · breakdown
+    32 steps · 16 bytes
+    E as a breakdown: only the snare on 3 and the percussion.
+
+25  F Shuffled Half
+    32 steps · 65 bytes · shuffle CB 16:66%
+    Swung shaker 16ths, kick 1 and the "and" of 2, snare on 3, a clap on 3 of bar 2.
+
+26  F Shuffled Half · ghosts
+    32 steps · 115 bytes · shuffle CB 16:66%
+    F with soft rims, ghost snares and soft hats off the grid. (+19 ghost notes to fill memory)
+
+27  F Shuffled Half · fill
+    32 steps · 115 bytes · shuffle CB 16:66%
+    F, its last beat a fill: clanks on the "e" and "a". (+27 ghost notes to fill memory)
+
+28  F Shuffled Half · chorus
+    32 steps · 117 bytes · shuffle CB 16:66%
+    F for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+25 ghost notes to fill memory)
+
+29  F Shuffled Half · breakdown
+    32 steps · 14 bytes · shuffle CB 16:66%
+    F as a breakdown: only the snare on 3 and the percussion.
+
+30  G Sub Pressure
+    32 steps · 38 bytes
+    Sub hits (TOM slot) on 1 (low) and the "a" of 2 (high), kick with them on 1, snare on 3, hats on the 8ths.
+
+31  G Sub Pressure · ghosts
+    32 steps · 108 bytes
+    G with soft rims, ghost snares and soft hats off the grid. (+32 ghost notes to fill memory)
+
+32  G Sub Pressure · fill
+    32 steps · 112 bytes
+    G, its last beat a fill: a 64th snare burst on the "and". (+38 ghost notes to fill memory)
+
+33  G Sub Pressure · chorus
+    32 steps · 121 bytes · shuffle CB 16:66%
+    G for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+24 ghost notes to fill memory)
+
+34  G Sub Pressure · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: only the snare on 3 and the percussion.
+
+35  H Rim Shot Step
+    32 steps · 44 bytes · shuffle HH 16:62%, RM 16:62%
+    Rims on the "e" of 1 and the "a" of 3, kick 1 and the "and" of 3, snare on 3, swung hats on the off-beats.
+
+36  H Rim Shot Step · ghosts
+    32 steps · 88 bytes · shuffle HH 16:62%, RM 16:62%
+    H with soft rims, ghost snares and soft hats off the grid. (+18 ghost notes to fill memory)
+
+37  H Rim Shot Step · fill
+    32 steps · 90 bytes · shuffle HH 16:62%, RM 16:62%
+    H, its last beat a fill: sub hits high then low. (+26 ghost notes to fill memory)
+
+38  H Rim Shot Step · chorus
+    32 steps · 99 bytes · shuffle HH 16:62%, RM 16:62%, CB 16:66%
+    H for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+10 ghost notes to fill memory)
+
+39  H Rim Shot Step · breakdown
+    32 steps · 38 bytes · shuffle HH 16:62%, RM 16:62%
+    H as a breakdown: only the snare on 3 and the percussion.
+
+40  I Snare Drag
+    32 steps · 28 bytes
+    A 32nd snare drag into 3, kick on 1 and the "a" of 2, off-beat hats.
+
+41  I Snare Drag · ghosts
+    32 steps · 96 bytes
+    I with soft rims, ghost snares and soft hats off the grid. (+30 ghost notes to fill memory)
+
+42  I Snare Drag · fill
+    32 steps · 99 bytes
+    I, its last beat a fill: tabla high, high, low. (+36 ghost notes to fill memory)
+
+43  I Snare Drag · chorus
+    32 steps · 110 bytes · shuffle CB 16:66%
+    I for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+22 ghost notes to fill memory)
+
+44  I Snare Drag · breakdown
+    32 steps · 26 bytes
+    I as a breakdown: only the snare on 3 and the percussion.
+
+45  J Clank
+    32 steps · 28 bytes
+    Metal clanks in 3-3-2 against the half-time beat: kick 1, snare on 3, clanks on 1, the "a" of 1, the "and" of 2 …
+
+46  J Clank · ghosts
+    32 steps · 96 bytes
+    J with soft rims, ghost snares and soft hats off the grid. (+32 ghost notes to fill memory)
+
+47  J Clank · fill
+    32 steps · 94 bytes
+    J, its last beat a fill: a kick on the "a". (+37 ghost notes to fill memory)
+
+48  J Clank · chorus
+    32 steps · 109 bytes · shuffle CB 16:66%
+    J for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+24 ghost notes to fill memory)
+
+49  J Clank · breakdown
+    32 steps · 26 bytes
+    J as a breakdown: only the snare on 3 and the percussion.
+
+50  K Halftime Roll
+    32 steps · 68 bytes
+    Kick 1 and the "and" of 3, snare on 3, hats in 16ths with 32nd rolls on the "a" of 4.
+
+51  K Halftime Roll · ghosts
+    32 steps · 80 bytes
+    K with soft rims, ghost snares and soft hats off the grid. (+2 ghost notes to fill memory)
+
+52  K Halftime Roll · fill
+    32 steps · 80 bytes
+    K, its last beat a fill: a 32nd snare drag. (+10 ghost notes to fill memory)
+
+53  K Halftime Roll · chorus
+    32 steps · 115 bytes · shuffle CB 16:66%
+    K for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+8 ghost notes to fill memory)
+
+54  K Halftime Roll · breakdown
+    32 steps · 68 bytes
+    K as a breakdown: only the snare on 3 and the percussion.
+
+55  L Garage Half
+    32 steps · 78 bytes · shuffle HH 16:66%
+    From UK garage: shuffled 16th hats, a 2-step kick (1 and the "a" of 2), snare + clap on 3, rims off the grid.
+
+56  L Garage Half · ghosts
+    32 steps · 118 bytes · shuffle HH 16:66%
+    L with soft rims, ghost snares and soft hats off the grid. (+16 ghost notes to fill memory)
+
+57  L Garage Half · fill
+    32 steps · 114 bytes · shuffle HH 16:66%
+    L, its last beat a fill: a stop: silence. (+24 ghost notes to fill memory)
+
+58  L Garage Half · chorus
+    32 steps · 99 bytes · shuffle HH 16:66%, CB 16:66%
+    L for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+10 ghost notes to fill memory)
+
+59  L Garage Half · breakdown
+    32 steps · 72 bytes · shuffle HH 16:66%
+    L as a breakdown: only the snare on 3 and the percussion.
+
+60  M Tabla Roll
+    32 steps · 44 bytes
+    Tabla-like percussion rolling in 16th triplets on beat 4, kick on 1, snare on 3, off-beat hats.
+
+61  M Tabla Roll · ghosts
+    32 steps · 116 bytes
+    M with soft rims, ghost snares and soft hats off the grid. (+32 ghost notes to fill memory)
+
+62  M Tabla Roll · fill
+    32 steps · 110 bytes
+    M, its last beat a fill: rims in triplets on the "and". (+38 ghost notes to fill memory)
+
+63  M Tabla Roll · chorus
+    32 steps · 127 bytes · shuffle CB 16:66%
+    M for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+24 ghost notes to fill memory)
+
+64  M Tabla Roll · breakdown
+    32 steps · 42 bytes
+    M as a breakdown: only the snare on 3 and the percussion.
+
+65  N Steppers
+    32 steps · 32 bytes
+    A steppers feel: kick on every beat, snare on 3 louder than everything, rims on the "and"s, hats off.
+
+66  N Steppers · ghosts
+    32 steps · 104 bytes
+    N with soft rims, ghost snares and soft hats off the grid. (+32 ghost notes to fill memory)
+
+67  N Steppers · fill
+    32 steps · 101 bytes
+    N, its last beat a fill: a clap on the "e". (+38 ghost notes to fill memory)
+
+68  N Steppers · chorus
+    32 steps · 116 bytes · shuffle CB 16:66%
+    N for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+24 ghost notes to fill memory)
+
+69  N Steppers · breakdown
+    32 steps · 22 bytes
+    N as a breakdown: only the snare on 3 and the percussion.
+
+70  O Deep Space
+    32 steps · 18 bytes
+    Very sparse: kick on 1 of bar 1, snare on 3 of both bars, a sub low on the "and" of 3, a single clank on the "a" of 4.
+
+71  O Deep Space · ghosts
+    32 steps · 76 bytes
+    O with soft rims, ghost snares and soft hats off the grid. (+26 ghost notes to fill memory)
+
+72  O Deep Space · fill
+    32 steps · 87 bytes
+    O, its last beat a fill: hats in 16th triplets. (+32 ghost notes to fill memory)
+
+73  O Deep Space · chorus
+    32 steps · 96 bytes · shuffle CB 16:66%
+    O for the chorus: a clap layered on the snare, swung shaker 16ths and a sub hit on the last "a". (+24 ghost notes to fill memory)
+
+74  O Deep Space · breakdown
+    32 steps · 18 bytes
+    O as a breakdown: only the snare on 3 and the percussion.
+
+75  Fill · A sub drop
+    16 steps · 56 bytes
+    One bar of A (Half-Step) turning into sub hits high then low. (+23 ghost notes to fill memory)
+
+76  Fill · B tabla roll
+    16 steps · 61 bytes · shuffle HH 16:66%
+    One bar of B (Skank) turning into tabla high, high, low. (+18 ghost notes to fill memory)
+
+77  Fill · C kick pickup
+    16 steps · 39 bytes
+    One bar of C (Dread) turning into a kick on the "a". (+15 ghost notes to fill memory)
+
+78  Fill · D snare drag
+    16 steps · 59 bytes
+    One bar of D (Tabla Step) turning into a 32nd snare drag. (+22 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 42 bytes
+    One bar of E (Wobble Room) turning into a stop: silence. (+19 ghost notes to fill memory)
+
+80  Fill · F rim triplets
+    16 steps · 68 bytes · shuffle CB 16:66%
+    One bar of F (Shuffled Half) turning into rims in triplets on the "and". (+20 ghost notes to fill memory)
+
+81  Fill · G clap
+    16 steps · 59 bytes
+    One bar of G (Sub Pressure) turning into a clap on the "e". (+24 ghost notes to fill memory)
+
+82  Fill · H hat triplets
+    16 steps · 62 bytes · shuffle HH 16:62%, RM 16:62%
+    One bar of H (Rim Shot Step) turning into hats in 16th triplets. (+18 ghost notes to fill memory)
+
+83  Fill · I clank
+    16 steps · 56 bytes
+    One bar of I (Snare Drag) turning into clanks on the "e" and "a". (+23 ghost notes to fill memory)
+
+84  Fill · J snare 64ths
+    16 steps · 62 bytes
+    One bar of J (Clank) turning into a 64th snare burst on the "and". (+24 ghost notes to fill memory)
+
+85  Fill · K sub drop
+    16 steps · 46 bytes
+    One bar of K (Halftime Roll) turning into sub hits high then low. (+12 ghost notes to fill memory)
+
+86  Fill · L tabla roll
+    16 steps · 66 bytes · shuffle HH 16:66%
+    One bar of L (Garage Half) turning into tabla high, high, low. (+17 ghost notes to fill memory)
+
+87  Fill · M kick pickup
+    16 steps · 54 bytes
+    One bar of M (Tabla Roll) turning into a kick on the "a". (+23 ghost notes to fill memory)
+
+88  Intro · snare on 3
+    32 steps · 18 bytes
+    The snare on 3 alone, a rim on the "a" of 2.
+
+89  Intro · tabla
+    32 steps · 20 bytes
+    Tabla-like percussion alone.
+
+90  Intro · hats
+    32 steps · 66 bytes · shuffle HH 16:66%
+    Swung hats and a sub hit.
+
+91  Outro · half-step
+    32 steps · 21 bytes
+    One bar of Half-Step, then a kick + sub on 1.
+
+92  Outro · snare out
+    32 steps · 14 bytes
+    The snare on 3 alone, then nothing.
+
+93  Ending · sub
+    32 steps · 16 bytes
+    Kick + snare on 1, a sub low on the "and" of 2, silence.
+
+94  Breakdown · clanks
+    32 steps · 24 bytes
+    Metal clanks in 3-3-2 alone.
+
+95  Breakdown · rims
+    32 steps · 26 bytes
+    Rims and hats only.
+
+96  Drop
+    32 steps · 72 bytes · shuffle HH 16:66%
+    The drop: kick + sub on 1, snare + clap on 3, swung 16th hats, clank on the "a" of 4.
+
+97  Triplet step
+    32 steps · 108 bytes
+    Everything in triplets: kick triplet on 1, snare on 3, hat triplets on every beat. (+30 ghost notes to fill memory)
+
+98  Double time
+    32 steps · 86 bytes
+    Double-time switch: snare on 2 and 4 for bar 2. (+30 ghost notes to fill memory)
+
+99  Dub siren
+    32 steps · 92 bytes
+    Clanks and rims echoing softer and later, kick on 1, snare on 3. (+30 ghost notes to fill memory)

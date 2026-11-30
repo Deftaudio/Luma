@@ -1,0 +1,419 @@
+Body Percussion / Beatbox — 100 patterns for the Luma-1
+=======================================================
+
+Mouth and body (written fresh): a mouth kick, an inward K-snare, "ts" hats, breath, lip "pf" rimshots, lip rolls, throat bass, tongue clicks and cheek pops, with claps, finger snaps, chest and thigh slaps and stomps — beatbox grooves and breakbeats, hand-on-body patting, stepping, clapping games, 12-count palmas, a battle routine and call and response.
+
+Tempo: 80–110 BPM (written at 92). Kit: 88_beatbox_kit.zip (synthesised from mouth and body sounds: mouth kick, K-snare, "ts" hi-hat loop, hand clap, breath, finger snap, chest/thigh slap (TOM slot), tongue click / cheek pop (CONGA slot), stomp (COWBELL slot), lip "pf").
+
+Voices: BD mouth kick · SN inward K-snare · HH "ts" · CP clap · CB breath "ch" (CABASA slot) · TB finger snap (TAMB slot) · TH/TL chest/thigh slap (TOM slot) · CH/CL tongue click/cheek pop (CONGA slot) · CW stomp (COWBELL slot) · RM lip "pf"
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Boom Ts Kah
+    32 steps · 32 bytes
+    The first beat anyone learns, written fresh: mouth kick on 1, the "and" of 2 and 3 (pushed in bar 2), the K-snare on 2 and 4, "ts" in 8ths loud on the beat.
+
+01  A Boom Ts Kah · ghosts
+    32 steps · 96 bytes
+    A with soft "ts", soft Ks and breaths. (+27 ghost notes to fill memory)
+
+02  A Boom Ts Kah · fill
+    32 steps · 106 bytes
+    A, its last beat a fill: K-snares in 16ths, a 32nd on the "and". (+34 ghost notes to fill memory)
+
+03  A Boom Ts Kah · chorus
+    32 steps · 105 bytes
+    A for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+32 ghost notes to fill memory)
+
+04  A Boom Ts Kah · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+05  B Inward K
+    32 steps · 64 bytes
+    An inward K-snare on 2 and 4, lip "pf" rimshots on the "a"s, a syncopated mouth kick, "ts" in 16ths.
+
+06  B Inward K · ghosts
+    32 steps · 106 bytes
+    B with soft "ts", soft Ks and breaths. (+21 ghost notes to fill memory)
+
+07  B Inward K · fill
+    32 steps · 104 bytes
+    B, its last beat a fill: chest, thigh, chest, thigh. (+22 ghost notes to fill memory)
+
+08  B Inward K · chorus
+    32 steps · 117 bytes
+    B for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+22 ghost notes to fill memory)
+
+09  B Inward K · breakdown
+    32 steps · 64 bytes
+    B as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+10  C Lip Roll
+    32 steps · 76 bytes
+    A lip roll (a soft 12-stroke buzz on the mouth kick) on 3, the kick on 1 and the "a" of 4, K-snare on 2 and 4, "ts" on the off-beats.
+
+11  C Lip Roll · ghosts
+    32 steps · 142 bytes
+    C with soft "ts", soft Ks and breaths. (+27 ghost notes to fill memory)
+
+12  C Lip Roll · fill
+    32 steps · 139 bytes
+    C, its last beat a fill: finger snaps loud, soft, loud, soft. (+31 ghost notes to fill memory)
+
+13  C Lip Roll · chorus
+    32 steps · 153 bytes
+    C for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+34 ghost notes to fill memory)
+
+14  C Lip Roll · breakdown
+    32 steps · 18 bytes
+    C as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+15  D Hambone
+    32 steps · 34 bytes
+    Hand-on-body patting: the thigh in a 3-3-2 figure, the chest on the "and" of 2 and 4, a clap on 2 and 4.
+
+16  D Hambone · ghosts
+    32 steps · 75 bytes
+    D with soft "ts", soft Ks and breaths. (+20 ghost notes to fill memory)
+
+17  D Hambone · fill
+    32 steps · 75 bytes
+    D, its last beat a fill: cheek pop, tongue click, cheek pop. (+26 ghost notes to fill memory)
+
+18  D Hambone · chorus
+    32 steps · 87 bytes
+    D for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+27 ghost notes to fill memory)
+
+19  D Hambone · breakdown
+    32 steps · 34 bytes
+    D as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+20  E Stepping
+    32 steps · 36 bytes
+    Step-team style: stomps and claps trading in syncopation, a chest slap on the "a" of 2.
+
+21  E Stepping · ghosts
+    32 steps · 97 bytes
+    E with soft "ts", soft Ks and breaths. (+28 ghost notes to fill memory)
+
+22  E Stepping · fill
+    32 steps · 93 bytes
+    E, its last beat a fill: claps on every 16th. (+33 ghost notes to fill memory)
+
+23  E Stepping · chorus
+    32 steps · 97 bytes
+    E for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+34 ghost notes to fill memory)
+
+24  E Stepping · breakdown
+    32 steps · 36 bytes
+    E as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+25  F Clapping Game
+    32 steps · 40 bytes
+    A playground clapping game: thigh pats on the beats, claps on the "and"s, finger snaps on the "a" of 1 and 3.
+
+26  F Clapping Game · ghosts
+    32 steps · 83 bytes
+    F with soft "ts", soft Ks and breaths. (+20 ghost notes to fill memory)
+
+27  F Clapping Game · fill
+    32 steps · 86 bytes
+    F, its last beat a fill: two stomps. (+27 ghost notes to fill memory)
+
+28  F Clapping Game · chorus
+    32 steps · 85 bytes
+    F for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+26 ghost notes to fill memory)
+
+29  F Clapping Game · breakdown
+    32 steps · 40 bytes
+    F as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+30  G Palmas
+    24 steps · 24 bytes
+    Two bars of 12 counts in 8ths: claps on the accents (3, 6, 8, 10, 12), soft muffled claps (finger snaps, soft) on the other counts, a stomp on 12.
+
+31  G Palmas · ghosts
+    24 steps · 62 bytes
+    G with soft "ts", soft Ks and breaths. (+16 ghost notes to fill memory)
+
+32  G Palmas · fill
+    24 steps · 55 bytes
+    G, its last beat a fill: a breath in: one beat of silence. (+18 ghost notes to fill memory)
+
+33  G Palmas · chorus
+    24 steps · 66 bytes
+    G for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+23 ghost notes to fill memory)
+
+34  G Palmas · breakdown
+    24 steps · 24 bytes
+    G as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+35  H Finger Snaps
+    32 steps · 40 bytes
+    Snaps on 2 and 4, a soft mouth kick on 1 and the "and" of 3, "ts" soft in 8ths, a cheek pop on the "a" of 4.
+
+36  H Finger Snaps · ghosts
+    32 steps · 82 bytes
+    H with soft "ts", soft Ks and breaths. (+16 ghost notes to fill memory)
+
+37  H Finger Snaps · fill
+    32 steps · 104 bytes
+    H, its last beat a fill: a lip roll (12-stroke buzz on the kick). (+24 ghost notes to fill memory)
+
+38  H Finger Snaps · chorus
+    32 steps · 93 bytes
+    H for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+23 ghost notes to fill memory)
+
+39  H Finger Snaps · breakdown
+    32 steps · 40 bytes
+    H as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+40  I Click Rolls
+    32 steps · 66 bytes
+    Tongue clicks in 16ths with 32nd and triplet rolls, mouth kick on 1 and 3, K-snare on 4.
+
+41  I Click Rolls · ghosts
+    32 steps · 117 bytes
+    I with soft "ts", soft Ks and breaths. (+25 ghost notes to fill memory)
+
+42  I Click Rolls · fill
+    32 steps · 113 bytes
+    I, its last beat a fill: tongue clicks in 32nds. (+30 ghost notes to fill memory)
+
+43  I Click Rolls · chorus
+    32 steps · 121 bytes
+    I for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+32 ghost notes to fill memory)
+
+44  I Click Rolls · breakdown
+    32 steps · 60 bytes
+    I as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+45  J Body Drum Circle
+    32 steps · 32 bytes
+    The whole body: thigh in a broken 8th figure, chest on 2 and 4, claps on the "and" of 2 and 4, stomps on 1 and 3.
+
+46  J Body Drum Circle · ghosts
+    32 steps · 82 bytes
+    J with soft "ts", soft Ks and breaths. (+23 ghost notes to fill memory)
+
+47  J Body Drum Circle · fill
+    32 steps · 87 bytes
+    J, its last beat a fill: breath "ch" soft and loud in 16ths. (+27 ghost notes to fill memory)
+
+48  J Body Drum Circle · chorus
+    32 steps · 86 bytes
+    J for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+29 ghost notes to fill memory)
+
+49  J Body Drum Circle · breakdown
+    32 steps · 32 bytes
+    J as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+50  K Stomp Clap
+    32 steps · 28 bytes
+    Two stomps and a clap: stomps on 1 and the "and" of 1 and on 3 and its "and", a clap on 2 and 4, snaps on the "a" of 4.
+
+51  K Stomp Clap · ghosts
+    32 steps · 88 bytes
+    K with soft "ts", soft Ks and breaths. (+27 ghost notes to fill memory)
+
+52  K Stomp Clap · fill
+    32 steps · 99 bytes
+    K, its last beat a fill: K-snares in 16ths, a 32nd on the "and". (+35 ghost notes to fill memory)
+
+53  K Stomp Clap · chorus
+    32 steps · 96 bytes
+    K for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+33 ghost notes to fill memory)
+
+54  K Stomp Clap · breakdown
+    32 steps · 28 bytes
+    K as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+55  L Throat Bass
+    32 steps · 44 bytes
+    A throat bass line on the mouth kick (with 32nd and triplet stutters), K-snare on 2 and 4, "ts" on the off-beats.
+
+56  L Throat Bass · ghosts
+    32 steps · 118 bytes
+    L with soft "ts", soft Ks and breaths. (+33 ghost notes to fill memory)
+
+57  L Throat Bass · fill
+    32 steps · 109 bytes
+    L, its last beat a fill: chest, thigh, chest, thigh. (+35 ghost notes to fill memory)
+
+58  L Throat Bass · chorus
+    32 steps · 129 bytes
+    L for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+38 ghost notes to fill memory)
+
+59  L Throat Bass · breakdown
+    32 steps · 18 bytes
+    L as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+60  M Human Breakbeat
+    32 steps · 64 bytes
+    A breakbeat by mouth: "ts" in 16ths, a broken kick, the K-snare on 2 and 4 with soft Ks between, lip "pf" on the "a" of 4.
+
+61  M Human Breakbeat · ghosts
+    32 steps · 104 bytes
+    M with soft "ts", soft Ks and breaths. (+20 ghost notes to fill memory)
+
+62  M Human Breakbeat · fill
+    32 steps · 103 bytes
+    M, its last beat a fill: finger snaps loud, soft, loud, soft. (+21 ghost notes to fill memory)
+
+63  M Human Breakbeat · chorus
+    32 steps · 115 bytes
+    M for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+21 ghost notes to fill memory)
+
+64  M Human Breakbeat · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+65  N Cheek Pops
+    24 steps · 31 bytes
+    Two bars of 6/8: cheek pops and tongue clicks in a rolling figure, the mouth kick on the dotted beats, a K-snare on the second.
+
+66  N Cheek Pops · ghosts
+    24 steps · 79 bytes
+    N with soft "ts", soft Ks and breaths. (+22 ghost notes to fill memory)
+
+67  N Cheek Pops · fill
+    24 steps · 78 bytes
+    N, its last beat a fill: cheek pop, tongue click, cheek pop. (+27 ghost notes to fill memory)
+
+68  N Cheek Pops · chorus
+    24 steps · 85 bytes
+    N for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+28 ghost notes to fill memory)
+
+69  N Cheek Pops · breakdown
+    24 steps · 26 bytes
+    N as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+70  O Full Beatbox
+    32 steps · 69 bytes
+    Everything at once: mouth kick, K-snare, "ts" in 16ths, breath "ch" on the off-beats, lip "pf", tongue clicks and cheek pops answering.
+
+71  O Full Beatbox · ghosts
+    32 steps · 111 bytes
+    O with soft "ts", soft Ks and breaths. (+21 ghost notes to fill memory)
+
+72  O Full Beatbox · fill
+    32 steps · 106 bytes
+    O, its last beat a fill: claps on every 16th. (+21 ghost notes to fill memory)
+
+73  O Full Beatbox · chorus
+    32 steps · 122 bytes
+    O for the chorus: claps doubling the loud K-snares, a stomp on 1, snaps soft on the "and"s. (+22 ghost notes to fill memory)
+
+74  O Full Beatbox · breakdown
+    32 steps · 69 bytes
+    O as a breakdown: mouth kick and K-snare out; "ts", breath, snaps, slaps, clicks, pops, claps and stomps stay.
+
+75  Fill · A lip roll
+    16 steps · 70 bytes
+    One bar of A (Boom Ts Kah) turning into a lip roll (12-stroke buzz on the kick). (+17 ghost notes to fill memory)
+
+76  Fill · B click roll
+    16 steps · 60 bytes
+    One bar of B (Inward K) turning into tongue clicks in 32nds. (+15 ghost notes to fill memory)
+
+77  Fill · C breath
+    16 steps · 68 bytes
+    One bar of C (Lip Roll) turning into breath "ch" soft and loud in 16ths. (+13 ghost notes to fill memory)
+
+78  Fill · D K roll
+    16 steps · 57 bytes
+    One bar of D (Hambone) turning into K-snares in 16ths, a 32nd on the "and". (+19 ghost notes to fill memory)
+
+79  Fill · E chest-thigh
+    16 steps · 52 bytes
+    One bar of E (Stepping) turning into chest, thigh, chest, thigh. (+20 ghost notes to fill memory)
+
+80  Fill · F snaps
+    16 steps · 51 bytes
+    One bar of F (Clapping Game) turning into finger snaps loud, soft, loud, soft. (+17 ghost notes to fill memory)
+
+81  Fill · G pops
+    12 steps · 39 bytes
+    One bar of G (Palmas) turning into cheek pop, tongue click, cheek pop. (+15 ghost notes to fill memory)
+
+82  Fill · H claps
+    16 steps · 43 bytes
+    One bar of H (Finger Snaps) turning into claps on every 16th. (+13 ghost notes to fill memory)
+
+83  Fill · I stomps
+    16 steps · 63 bytes
+    One bar of I (Click Rolls) turning into two stomps. (+21 ghost notes to fill memory)
+
+84  Fill · J stop
+    16 steps · 41 bytes
+    One bar of J (Body Drum Circle) turning into a breath in: one beat of silence. (+16 ghost notes to fill memory)
+
+85  Fill · K lip roll
+    16 steps · 74 bytes
+    One bar of K (Stomp Clap) turning into a lip roll (12-stroke buzz on the kick). (+21 ghost notes to fill memory)
+
+86  Fill · L click roll
+    16 steps · 62 bytes
+    One bar of L (Throat Bass) turning into tongue clicks in 32nds. (+21 ghost notes to fill memory)
+
+87  Fill · M breath
+    16 steps · 54 bytes
+    One bar of M (Human Breakbeat) turning into breath "ch" soft and loud in 16ths. (+11 ghost notes to fill memory)
+
+88  Intro · ts
+    32 steps · 48 bytes
+    "ts" alone in 8ths, then 16ths.
+
+89  Intro · claps
+    32 steps · 16 bytes
+    Claps on 2 and 4, stomps joining in bar 2.
+
+90  Intro · breath
+    32 steps · 44 bytes
+    Breathing in rhythm: "ch" soft and loud, a lip roll at the end.
+
+91  Outro · snaps
+    32 steps · 16 bytes
+    Finger snaps on 2 and 4, getting softer.
+
+92  Outro · thighs
+    32 steps · 20 bytes
+    Thigh pats slowing down.
+
+93  Ending · stomp
+    16 steps · 6 bytes
+    A stomp, a clap and a chest slap together on 1.
+
+94  Breakdown · clicks & pops
+    32 steps · 36 bytes
+    Tongue clicks and cheek pops alone.
+
+95  Breakdown · body
+    32 steps · 32 bytes
+    Thigh, chest and claps without the mouth.
+
+96  Battle Routine
+    32 steps · 148 bytes
+    A showcase: kick and K-snare in 16th triplets, lip rolls, click rolls, a stop on the last beat. (+34 ghost notes to fill memory)
+
+97  Mouth Drill
+    32 steps · 110 bytes
+    Half-time: mouth kick slides (stuttered), the K-snare on 3, "ts" in triplets and 32nds. (+26 ghost notes to fill memory)
+
+98  Five Body
+    20 steps · 45 bytes
+    One bar of 5/4 on the body: thigh on the beats, chest on 2 and 5, claps on 4. (+19 ghost notes to fill memory)
+
+99  Call & Response
+    32 steps · 88 bytes
+    Bar 1: the mouth (kick, K, "ts"); bar 2: the body answers (thigh, chest, clap, stomp). (+31 ghost notes to fill memory)

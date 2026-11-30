@@ -1,0 +1,419 @@
+Afrobeats / Amapiano — 100 patterns for the Luma-1
+==================================================
+
+South African amapiano and West African afrobeats (written fresh). Grooves A–H are amapiano — a soft four-on-the-floor, swung shakers (58–62%), rims and claps, and the log drum (a tuned, woody bass percussion in the TOM slot, at two pitches) playing bass lines. I–O are afrobeats — 3-3-2 kicks, rim backbeats, shakers and congas.
+
+Tempo: Amapiano 110–115 BPM, afrobeats 100–110 BPM. Kit: 48_amapiano_kit.zip (synthesised: soft kick, snare, hi-hat loop, clap, shaker, tambourine, log drum (TOM slot), conga, bell, rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL log drum high/low (TOM slot) · CH/CL conga · CW bell · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Log Drum
+    32 steps · 74 bytes · shuffle CB 16:58%, RM 16:58%
+    Amapiano template: a soft kick 4/4, log drum (TOM slot) playing a bass line — low on the "a" of 1 and the "and" of 3, high on the "e" of 4 — shaker 16ths swung, a rim on the "and" of 2 and 4.
+
+01  A Log Drum · ghosts
+    32 steps · 94 bytes · shuffle CB 16:58%, RM 16:58%
+    A with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+02  A Log Drum · fill
+    32 steps · 80 bytes · shuffle CB 16:58%, RM 16:58%
+    A, its last beat a fill: the log drum low, low, high, high. (+4 ghost notes to fill memory)
+
+03  A Log Drum · chorus
+    32 steps · 101 bytes · shuffle CB 16:58%, RM 16:58%, TB 16:58%
+    A for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+3 ghost notes to fill memory)
+
+04  A Log Drum · breakdown
+    32 steps · 74 bytes · shuffle CB 16:58%, RM 16:58%
+    A as a breakdown: the log drum and the shakers only.
+
+05  B Piano Shuffle
+    32 steps · 82 bytes · shuffle CB 16:62%, TB 16:62%
+    Swung shaker and tambourine (62%), kick on 1 and 3 only, clap on 4, log drum high on the "a" of 2 and low on the "a" of 4.
+
+06  B Piano Shuffle · ghosts
+    32 steps · 100 bytes · shuffle CB 16:62%, TB 16:62%
+    B with soft rims, soft log-drum notes and congas. (+3 ghost notes to fill memory)
+
+07  B Piano Shuffle · fill
+    32 steps · 84 bytes · shuffle CB 16:62%, TB 16:62%
+    B, its last beat a fill: a stop: just the shaker. (+3 ghost notes to fill memory)
+
+08  B Piano Shuffle · chorus
+    32 steps · 122 bytes · shuffle CB 16:62%, TB 16:58%
+    B for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+3 ghost notes to fill memory)
+
+09  B Piano Shuffle · breakdown
+    32 steps · 80 bytes · shuffle CB 16:62%, TB 16:62%
+    B as a breakdown: the log drum and the shakers only.
+
+10  C Log Line
+    32 steps · 78 bytes · shuffle CB 16:58%
+    The log drum plays a longer line (low on 1, the "a" of 1, the "and" of 2; high on the "e" of 3 and the "and" of 4), kick on 1 and 3, shaker swung.
+
+11  C Log Line · ghosts
+    32 steps · 96 bytes · shuffle CB 16:58%
+    C with soft rims, soft log-drum notes and congas. (+3 ghost notes to fill memory)
+
+12  C Log Line · fill
+    32 steps · 99 bytes · shuffle CB 16:58%
+    C, its last beat a fill: a tambourine shake. (+3 ghost notes to fill memory)
+
+13  C Log Line · chorus
+    32 steps · 104 bytes · shuffle CB 16:58%, TB 16:58%
+    C for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+3 ghost notes to fill memory)
+
+14  C Log Line · breakdown
+    32 steps · 78 bytes · shuffle CB 16:58%
+    C as a breakdown: the log drum and the shakers only.
+
+15  D Private School
+    32 steps · 68 bytes · shuffle CB 16:58%, RM 16:58%
+    Softer and jazzy: kick 4/4 soft, rims on every "a", a clap on 4, shaker swung, log drum low on the "and" of 2.
+
+16  D Private School · ghosts
+    32 steps · 86 bytes · shuffle CB 16:58%, RM 16:58%
+    D with soft rims, soft log-drum notes and congas. (+3 ghost notes to fill memory)
+
+17  D Private School · fill
+    32 steps · 69 bytes · shuffle CB 16:58%, RM 16:58%
+    D, its last beat a fill: the log drum high then low. (+3 ghost notes to fill memory)
+
+18  D Private School · chorus
+    32 steps · 92 bytes · shuffle CB 16:58%, RM 16:58%, TB 16:58%
+    D for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+3 ghost notes to fill memory)
+
+19  D Private School · breakdown
+    32 steps · 66 bytes · shuffle CB 16:58%, RM 16:58%
+    D as a breakdown: the log drum and the shakers only.
+
+20  E Yanos
+    32 steps · 84 bytes · shuffle HH 16:58%
+    Kick 4/4, claps on 2 and 4 a tick late, swung 16th hats soft, log drum low on the "a"s of 1 and 3, a conga on the "e" of 2.
+
+21  E Yanos · ghosts
+    32 steps · 104 bytes · shuffle HH 16:58%
+    E with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+22  E Yanos · fill
+    32 steps · 90 bytes · shuffle HH 16:58%
+    E, its last beat a fill: congas high, low, high, low. (+4 ghost notes to fill memory)
+
+23  E Yanos · chorus
+    32 steps · 105 bytes · shuffle HH 16:58%, TB 16:58%
+    E for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+24  E Yanos · breakdown
+    32 steps · 16 bytes · shuffle HH 16:58%
+    E as a breakdown: the log drum and the shakers only.
+
+25  F Log Stutter
+    32 steps · 80 bytes · shuffle CB 16:58%
+    The log drum stutters in 16th triplets on the "a" of 2, kick 4/4, shaker swung, clap on 4.
+
+26  F Log Stutter · ghosts
+    32 steps · 100 bytes · shuffle CB 16:58%
+    F with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+27  F Log Stutter · fill
+    32 steps · 84 bytes · shuffle CB 16:58%
+    F, its last beat a fill: rims on the "e", "and" and "a". (+4 ghost notes to fill memory)
+
+28  F Log Stutter · chorus
+    32 steps · 107 bytes · shuffle CB 16:58%, TB 16:58%
+    F for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+29  F Log Stutter · breakdown
+    32 steps · 78 bytes · shuffle CB 16:58%
+    F as a breakdown: the log drum and the shakers only.
+
+30  G Tambourine Piano
+    32 steps · 76 bytes · shuffle TB 16:58%
+    Tambourine 16ths swung leading, kick on 1 and 3, rim on 2 and 4, log drum high-low on the "and" and "a" of 4.
+
+31  G Tambourine Piano · ghosts
+    32 steps · 96 bytes · shuffle TB 16:58%
+    G with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+32  G Tambourine Piano · fill
+    32 steps · 75 bytes · shuffle TB 16:58%
+    G, its last beat a fill: an open hat on the "and". (+4 ghost notes to fill memory)
+
+33  G Tambourine Piano · chorus
+    32 steps · 84 bytes · shuffle TB 16:58%
+    G for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+34  G Tambourine Piano · breakdown
+    32 steps · 72 bytes · shuffle TB 16:58%
+    G as a breakdown: the log drum and the shakers only.
+
+35  H Deep Piano
+    32 steps · 71 bytes · shuffle CB 16:58%
+    Very sparse: kick on 1, log drum low on the "and" of 2 and the "a" of 3, swung shaker, a clap on 4 of bar 2.
+
+36  H Deep Piano · ghosts
+    32 steps · 91 bytes · shuffle CB 16:58%
+    H with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+37  H Deep Piano · fill
+    32 steps · 76 bytes · shuffle CB 16:58%
+    H, its last beat a fill: log drum triplets on the "and". (+4 ghost notes to fill memory)
+
+38  H Deep Piano · chorus
+    32 steps · 98 bytes · shuffle CB 16:58%, TB 16:58%
+    H for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+39  H Deep Piano · breakdown
+    32 steps · 70 bytes · shuffle CB 16:58%
+    H as a breakdown: the log drum and the shakers only.
+
+40  I Afrobeats
+    32 steps · 88 bytes · shuffle CB 16:58%
+    Afrobeats template: a 3-3-2 kick (1, the "a" of 1, the "and" of 2 … like a slow dembow), rim on 2 and 4, shaker 16ths, congas on the "e"s.
+
+41  I Afrobeats · ghosts
+    32 steps · 105 bytes · shuffle CB 16:58%
+    I with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+42  I Afrobeats · fill
+    32 steps · 91 bytes · shuffle CB 16:58%
+    I, its last beat a fill: claps on the "and" and "a". (+5 ghost notes to fill memory)
+
+43  I Afrobeats · chorus
+    32 steps · 117 bytes · shuffle CB 16:58%, TB 16:58%
+    I for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+44  I Afrobeats · breakdown
+    32 steps · 64 bytes · shuffle CB 16:58%
+    I as a breakdown: the log drum and the shakers only.
+
+45  J Afro Swing
+    32 steps · 72 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    Swung (62%): kick 1, the "a" of 1 and 3, clap on 2 and 4, swung hats and shaker, a conga low on the "a" of 4.
+
+46  J Afro Swing · ghosts
+    32 steps · 92 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    J with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+47  J Afro Swing · fill
+    32 steps · 73 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    J, its last beat a fill: kicks on the "and" and "a". (+4 ghost notes to fill memory)
+
+48  J Afro Swing · chorus
+    32 steps · 113 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%, TB 16:58%
+    J for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+49  J Afro Swing · breakdown
+    32 steps · 34 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    J as a breakdown: the log drum and the shakers only.
+
+50  K Afro Pop
+    32 steps · 34 bytes · shuffle TB 16:58%
+    Pop afrobeats: 3-3-2 kick, snare on 4 with a rim on 2, tambourine on the off-beats, toms low on the "and" of 4.
+
+51  K Afro Pop · ghosts
+    32 steps · 54 bytes · shuffle TB 16:58%
+    K with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+52  K Afro Pop · fill
+    32 steps · 46 bytes · shuffle TB 16:58%
+    K, its last beat a fill: the log drum low, low, high, high. (+4 ghost notes to fill memory)
+
+53  K Afro Pop · chorus
+    32 steps · 78 bytes · shuffle TB 16:58%
+    K for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+54  K Afro Pop · breakdown
+    32 steps · 22 bytes · shuffle TB 16:58%
+    K as a breakdown: the log drum and the shakers only.
+
+55  L Afro Percs
+    32 steps · 44 bytes
+    Percussion forward: congas high-low in 16ths around the beat, cowbell-like rim on the "and"s, kick 1 and 3, clap 4.
+
+56  L Afro Percs · ghosts
+    32 steps · 64 bytes
+    L with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+57  L Afro Percs · fill
+    32 steps · 56 bytes
+    L, its last beat a fill: a stop: just the shaker. (+4 ghost notes to fill memory)
+
+58  L Afro Percs · chorus
+    32 steps · 89 bytes · shuffle TB 16:58%
+    L for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+59  L Afro Percs · breakdown
+    32 steps · 18 bytes
+    L as a breakdown: the log drum and the shakers only.
+
+60  M Afro Bounce
+    32 steps · 80 bytes · shuffle CB 16:58%
+    A bouncing kick (1, the "e" of 2, the "and" of 3, the "a" of 4), clap 2/4, swung shaker, log drum low on the "a" of 2.
+
+61  M Afro Bounce · ghosts
+    32 steps · 100 bytes · shuffle CB 16:58%
+    M with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+62  M Afro Bounce · fill
+    32 steps · 101 bytes · shuffle CB 16:58%
+    M, its last beat a fill: a tambourine shake. (+4 ghost notes to fill memory)
+
+63  M Afro Bounce · chorus
+    32 steps · 105 bytes · shuffle CB 16:58%, TB 16:58%
+    M for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+64  M Afro Bounce · breakdown
+    32 steps · 68 bytes · shuffle CB 16:58%
+    M as a breakdown: the log drum and the shakers only.
+
+65  N Afro Fusion
+    32 steps · 54 bytes
+    Kick 4/4 with the 3-3-2 accents, rim on 2, snare + clap on 4, hats 8ths, congas on the "a"s.
+
+66  N Afro Fusion · ghosts
+    32 steps · 74 bytes
+    N with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+67  N Afro Fusion · fill
+    32 steps · 59 bytes
+    N, its last beat a fill: the log drum high then low. (+4 ghost notes to fill memory)
+
+68  N Afro Fusion · chorus
+    32 steps · 97 bytes · shuffle TB 16:58%
+    N for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+69  N Afro Fusion · breakdown
+    32 steps · 14 bytes
+    N as a breakdown: the log drum and the shakers only.
+
+70  O Log + Afro
+    32 steps · 80 bytes · shuffle CB 16:58%
+    Amapiano meets afrobeats: 3-3-2 kick, log drum answering high on the "e" of 2 and low on the "and" of 4, shaker swung, clap on 4.
+
+71  O Log + Afro · ghosts
+    32 steps · 98 bytes · shuffle CB 16:58%
+    O with soft rims, soft log-drum notes and congas. (+4 ghost notes to fill memory)
+
+72  O Log + Afro · fill
+    32 steps · 86 bytes · shuffle CB 16:58%
+    O, its last beat a fill: congas high, low, high, low. (+4 ghost notes to fill memory)
+
+73  O Log + Afro · chorus
+    32 steps · 107 bytes · shuffle CB 16:58%, TB 16:58%
+    O for the chorus: a clap on 2 and 4, a swung tambourine and a low log drum on the "and" of 2 in bar 2. (+4 ghost notes to fill memory)
+
+74  O Log + Afro · breakdown
+    32 steps · 70 bytes · shuffle CB 16:58%
+    O as a breakdown: the log drum and the shakers only.
+
+75  Fill · A log triplets
+    16 steps · 41 bytes · shuffle CB 16:58%, RM 16:58%
+    One bar of A (Log Drum) turning into log drum triplets on the "and". (+4 ghost notes to fill memory)
+
+76  Fill · B clap pair
+    16 steps · 41 bytes · shuffle CB 16:62%, TB 16:62%
+    One bar of B (Piano Shuffle) turning into claps on the "and" and "a". (+4 ghost notes to fill memory)
+
+77  Fill · C kick pickup
+    16 steps · 42 bytes · shuffle CB 16:58%
+    One bar of C (Log Line) turning into kicks on the "and" and "a". (+4 ghost notes to fill memory)
+
+78  Fill · D log run
+    16 steps · 41 bytes · shuffle CB 16:58%, RM 16:58%
+    One bar of D (Private School) turning into the log drum low, low, high, high. (+4 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 48 bytes · shuffle HH 16:58%
+    One bar of E (Yanos) turning into a stop: just the shaker. (+4 ghost notes to fill memory)
+
+80  Fill · F tamb shake
+    16 steps · 62 bytes · shuffle CB 16:58%
+    One bar of F (Log Stutter) turning into a tambourine shake. (+4 ghost notes to fill memory)
+
+81  Fill · G log slide
+    16 steps · 39 bytes · shuffle TB 16:58%
+    One bar of G (Tambourine Piano) turning into the log drum high then low. (+4 ghost notes to fill memory)
+
+82  Fill · H conga roll
+    16 steps · 43 bytes · shuffle CB 16:58%
+    One bar of H (Deep Piano) turning into congas high, low, high, low. (+4 ghost notes to fill memory)
+
+83  Fill · I rim run
+    16 steps · 48 bytes · shuffle CB 16:58%
+    One bar of I (Afrobeats) turning into rims on the "e", "and" and "a". (+4 ghost notes to fill memory)
+
+84  Fill · J open hat
+    16 steps · 35 bytes · shuffle HH 16:62%, CB 16:62%, BD 16:62%
+    One bar of J (Afro Swing) turning into an open hat on the "and". (+4 ghost notes to fill memory)
+
+85  Fill · K log triplets
+    16 steps · 27 bytes · shuffle TB 16:58%
+    One bar of K (Afro Pop) turning into log drum triplets on the "and". (+4 ghost notes to fill memory)
+
+86  Fill · L clap pair
+    16 steps · 30 bytes
+    One bar of L (Afro Percs) turning into claps on the "and" and "a". (+4 ghost notes to fill memory)
+
+87  Fill · M kick pickup
+    16 steps · 41 bytes · shuffle CB 16:58%
+    One bar of M (Afro Bounce) turning into kicks on the "and" and "a". (+4 ghost notes to fill memory)
+
+88  Intro · shaker
+    32 steps · 64 bytes · shuffle CB 16:58%
+    Swung shaker alone.
+
+89  Intro · log drum
+    32 steps · 20 bytes
+    The log-drum line alone.
+
+90  Intro · kick + rim
+    32 steps · 32 bytes
+    Kick 4/4 and rims on the "and"s.
+
+91  Outro · log drum
+    32 steps · 43 bytes · shuffle CB 16:58%, RM 16:58%
+    One bar of Log Drum, then the log drum low on 1.
+
+92  Outro · shaker out
+    32 steps · 44 bytes · shuffle CB 16:58%
+    Shaker and kick, thinning out.
+
+93  Ending · log
+    32 steps · 18 bytes
+    Kick + clap on 1, the log drum low on the "and" of 2, silence.
+
+94  Breakdown · log drum
+    32 steps · 26 bytes
+    Log drum stutters alone.
+
+95  Breakdown · percussion
+    32 steps · 34 bytes
+    Congas and rims.
+
+96  Log drop
+    32 steps · 82 bytes · shuffle CB 16:58%
+    The drop: kick + log drum low on 1, kick 4/4, log drum line, shaker, claps.
+
+97  Groove · amapiano
+    32 steps · 94 bytes · shuffle CB 16:58%, TB 16:58%
+    Everything: kick 4/4, swung shaker and tambourine, rims, claps, log drum.
+
+98  Groove · afrobeats
+    32 steps · 96 bytes · shuffle CB 16:58%
+    Everything: 3-3-2 kick, rim on 2 and 4, shaker, congas, tambourine.
+
+99  Log solo
+    32 steps · 42 bytes
+    The log drum in 16ths high and low over a soft kick.

@@ -1,0 +1,419 @@
+Metallic / Junk Percussion — 100 patterns for the Luma-1
+========================================================
+
+Junkyard percussion (written fresh): an oil drum, a trash-can lid, a rattling chain, a spring, a can of nails, bottle caps, two pipes, two tin cans, a brake drum and a bolt on a pipe, all crushed down — street bucket drumming, stomps, a brake-drum clave, a factory press out of step, a scrap march, a work song, tin-can conversations in 6/8 and pipe tunes in 5/4.
+
+Tempo: 90–130 BPM (written at 104). Kit: 87_junk_kit.zip (synthesised metal and junk, crushed to 8 bits: oil drum, trash-can lid, chain-rattle hi-hat loop, spring boing, can of nails, bottle caps, pipe (TOM slot), tin can (CONGA slot), brake drum (COWBELL slot), bolt).
+
+Voices: BD oil drum · SN trash-can lid · HH chain rattle · CP spring boing · CB can of nails (CABASA slot) · TB bottle caps (TAMB slot) · TH/TL pipe high/low (TOM slot) · CH/CL tin can high/low (CONGA slot) · CW brake drum (COWBELL slot) · RM bolt
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Bucket Busker
+    32 steps · 46 bytes
+    Street bucket drumming: the oil drum in a busy 16th figure, the lid on 2 and 4 (and the last 16th of bar 2), bolt taps on the rim filling the gaps.
+
+01  A Bucket Busker · ghosts
+    32 steps · 82 bytes
+    A with soft lid taps, nails and bottle caps. (+20 ghost notes to fill memory)
+
+02  A Bucket Busker · fill
+    32 steps · 88 bytes
+    A, its last beat a fill: the lid in 16ths, a triplet and a 32nd at the end. (+21 ghost notes to fill memory)
+
+03  A Bucket Busker · chorus
+    32 steps · 99 bytes
+    A for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+17 ghost notes to fill memory)
+
+04  A Bucket Busker · breakdown
+    32 steps · 24 bytes
+    A as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+05  B Junkyard Stomp
+    32 steps · 34 bytes
+    A stomp on every beat (oil drum), the lid on 2 and 4, the brake drum on the off-beats, a spring boing at the end of bar 2.
+
+06  B Junkyard Stomp · ghosts
+    32 steps · 92 bytes
+    B with soft lid taps, nails and bottle caps. (+28 ghost notes to fill memory)
+
+07  B Junkyard Stomp · fill
+    32 steps · 83 bytes
+    B, its last beat a fill: a spring boing on the "and". (+33 ghost notes to fill memory)
+
+08  B Junkyard Stomp · chorus
+    32 steps · 101 bytes
+    B for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+18 ghost notes to fill memory)
+
+09  B Junkyard Stomp · breakdown
+    32 steps · 20 bytes
+    B as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+10  C Pipe Tune
+    32 steps · 48 bytes
+    A tune on two lengths of pipe (high and low), the oil drum on 1 and 3, the can of nails in 8ths.
+
+11  C Pipe Tune · ghosts
+    32 steps · 90 bytes
+    C with soft lid taps, nails and bottle caps. (+20 ghost notes to fill memory)
+
+12  C Pipe Tune · fill
+    32 steps · 98 bytes
+    C, its last beat a fill: the can of nails in 32nds. (+25 ghost notes to fill memory)
+
+13  C Pipe Tune · chorus
+    32 steps · 107 bytes
+    C for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+18 ghost notes to fill memory)
+
+14  C Pipe Tune · breakdown
+    32 steps · 48 bytes
+    C as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+15  D Brake Drum Clave
+    32 steps · 30 bytes
+    The brake drum playing a 3-2 clave, tin cans in a tumbao (high on the "e" of 1 and 3, low on the "and" of 2 and 4), the oil drum on 1 and 3.
+
+16  D Brake Drum Clave · ghosts
+    32 steps · 86 bytes
+    D with soft lid taps, nails and bottle caps. (+29 ghost notes to fill memory)
+
+17  D Brake Drum Clave · fill
+    32 steps · 89 bytes
+    D, its last beat a fill: the oil drum, then bolt taps. (+32 ghost notes to fill memory)
+
+18  D Brake Drum Clave · chorus
+    32 steps · 103 bytes
+    D for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+18 ghost notes to fill memory)
+
+19  D Brake Drum Clave · breakdown
+    32 steps · 24 bytes
+    D as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+20  E Can Shuffle
+    32 steps · 64 bytes · shuffle CB 16:62%, HH 16:62%
+    A shuffle on the can of nails (16ths, swung 62%) and the chain, the oil drum on 1, the "and" of 2 and 3, the lid on 2 and 4.
+
+21  E Can Shuffle · ghosts
+    32 steps · 111 bytes · shuffle CB 16:62%, HH 16:62%
+    E with soft lid taps, nails and bottle caps. (+20 ghost notes to fill memory)
+
+22  E Can Shuffle · fill
+    32 steps · 109 bytes · shuffle CB 16:62%, HH 16:62%
+    E, its last beat a fill: the tin cans high, high, low, low. (+26 ghost notes to fill memory)
+
+23  E Can Shuffle · chorus
+    32 steps · 118 bytes · shuffle CB 16:62%, HH 16:62%
+    E for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+26 ghost notes to fill memory)
+
+24  E Can Shuffle · breakdown
+    32 steps · 64 bytes · shuffle CB 16:62%, HH 16:62%
+    E as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+25  F Factory Floor
+    32 steps · 75 bytes
+    A machine: bolt taps in 16ths, the oil drum on the beats, the brake drum every three 16ths like a press out of step, the lid on 4, a boing at the end.
+
+26  F Factory Floor · ghosts
+    32 steps · 101 bytes
+    F with soft lid taps, nails and bottle caps. (+18 ghost notes to fill memory)
+
+27  F Factory Floor · fill
+    32 steps · 101 bytes
+    F, its last beat a fill: the oil drum on every 16th. (+18 ghost notes to fill memory)
+
+28  F Factory Floor · chorus
+    32 steps · 90 bytes
+    F for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+10 ghost notes to fill memory)
+
+29  F Factory Floor · breakdown
+    32 steps · 75 bytes
+    F as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+30  G Spring Loaded
+    32 steps · 50 bytes
+    Springs boinging on the "a" of 1 and 3, the oil drum syncopated, the lid on 2 and 4, bottle caps in 8ths.
+
+31  G Spring Loaded · ghosts
+    32 steps · 94 bytes
+    G with soft lid taps, nails and bottle caps. (+20 ghost notes to fill memory)
+
+32  G Spring Loaded · fill
+    32 steps · 96 bytes
+    G, its last beat a fill: the chain rattled in 16ths, a 32nd on the "and". (+25 ghost notes to fill memory)
+
+33  G Spring Loaded · chorus
+    32 steps · 104 bytes
+    G for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+10 ghost notes to fill memory)
+
+34  G Spring Loaded · breakdown
+    32 steps · 40 bytes
+    G as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+35  H Oil Drum Dub
+    32 steps · 28 bytes
+    Half-time: the oil drum on 1 and the "and" of 3, the lid on 3, the bolt echoing after it (late and softer), the chain on the off-beats.
+
+36  H Oil Drum Dub · ghosts
+    32 steps · 87 bytes
+    H with soft lid taps, nails and bottle caps. (+28 ghost notes to fill memory)
+
+37  H Oil Drum Dub · fill
+    32 steps · 89 bytes
+    H, its last beat a fill: the pipes high, low, high, low. (+34 ghost notes to fill memory)
+
+38  H Oil Drum Dub · chorus
+    32 steps · 103 bytes
+    H for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+18 ghost notes to fill memory)
+
+39  H Oil Drum Dub · breakdown
+    32 steps · 22 bytes
+    H as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+40  I Scrap March
+    32 steps · 54 bytes
+    A march on the lid: 16ths with accents and a 32nd drag into 4, the oil drum on every beat, the brake drum on 1.
+
+41  I Scrap March · ghosts
+    32 steps · 95 bytes
+    I with soft lid taps, nails and bottle caps. (+22 ghost notes to fill memory)
+
+42  I Scrap March · fill
+    32 steps · 95 bytes
+    I, its last beat a fill: the brake drum on every 16th. (+26 ghost notes to fill memory)
+
+43  I Scrap March · chorus
+    32 steps · 104 bytes
+    I for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+18 ghost notes to fill memory)
+
+44  I Scrap March · breakdown
+    32 steps · 12 bytes
+    I as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+45  J Hubcap Heavy
+    32 steps · 41 bytes
+    Heavy: a busy oil drum, the lid on 2 and 4, the brake drum on every beat like a ride bell, the nails on the off-beats.
+
+46  J Hubcap Heavy · ghosts
+    32 steps · 91 bytes
+    J with soft lid taps, nails and bottle caps. (+24 ghost notes to fill memory)
+
+47  J Hubcap Heavy · fill
+    32 steps · 87 bytes
+    J, its last beat a fill: a stop: one beat of silence. (+29 ghost notes to fill memory)
+
+48  J Hubcap Heavy · chorus
+    32 steps · 108 bytes
+    J for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+18 ghost notes to fill memory)
+
+49  J Hubcap Heavy · breakdown
+    32 steps · 32 bytes
+    J as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+50  K Tin Can Talk
+    24 steps · 28 bytes
+    Two bars of 6/8: two tin cans in conversation (high asks, low answers), the oil drum on the dotted beats, the lid on the second half.
+
+51  K Tin Can Talk · ghosts
+    24 steps · 74 bytes
+    K with soft lid taps, nails and bottle caps. (+25 ghost notes to fill memory)
+
+52  K Tin Can Talk · fill
+    24 steps · 79 bytes
+    K, its last beat a fill: the lid in 16ths, a triplet and a 32nd at the end. (+27 ghost notes to fill memory)
+
+53  K Tin Can Talk · chorus
+    24 steps · 86 bytes
+    K for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+15 ghost notes to fill memory)
+
+54  K Tin Can Talk · breakdown
+    24 steps · 24 bytes
+    K as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+55  L Chain Gang
+    32 steps · 66 bytes
+    A work song: the chain shaken in 16ths with accents, stomps on 1 and 3, the lid on 2 and 4, the brake drum ringing like a hammer on 4.
+
+56  L Chain Gang · ghosts
+    32 steps · 93 bytes
+    L with soft lid taps, nails and bottle caps. (+18 ghost notes to fill memory)
+
+57  L Chain Gang · fill
+    32 steps · 91 bytes
+    L, its last beat a fill: a spring boing on the "and". (+20 ghost notes to fill memory)
+
+58  L Chain Gang · chorus
+    32 steps · 103 bytes
+    L for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+18 ghost notes to fill memory)
+
+59  L Chain Gang · breakdown
+    32 steps · 66 bytes
+    L as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+60  M Rattle & Bang
+    32 steps · 84 bytes
+    Bottle caps rattling in 16ths, the oil drum all over the place, the lid on 2 and 4 with triplet and 32nd rattles.
+
+61  M Rattle & Bang · ghosts
+    32 steps · 115 bytes
+    M with soft lid taps, nails and bottle caps. (+18 ghost notes to fill memory)
+
+62  M Rattle & Bang · fill
+    32 steps · 115 bytes
+    M, its last beat a fill: the can of nails in 32nds. (+20 ghost notes to fill memory)
+
+63  M Rattle & Bang · chorus
+    32 steps · 122 bytes
+    M for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+10 ghost notes to fill memory)
+
+64  M Rattle & Bang · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+65  N Pipe Five
+    20 steps · 22 bytes
+    One bar of 5/4 (3+2) on the pipes: high and low in a falling figure, the oil drum on 1 and 4, the lid on 3 and 5.
+
+66  N Pipe Five · ghosts
+    20 steps · 61 bytes
+    N with soft lid taps, nails and bottle caps. (+17 ghost notes to fill memory)
+
+67  N Pipe Five · fill
+    20 steps · 61 bytes
+    N, its last beat a fill: the oil drum, then bolt taps. (+22 ghost notes to fill memory)
+
+68  N Pipe Five · chorus
+    20 steps · 76 bytes
+    N for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+14 ghost notes to fill memory)
+
+69  N Pipe Five · breakdown
+    20 steps · 18 bytes
+    N as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+70  O Junkyard Orchestra
+    32 steps · 85 bytes
+    Everything in the yard: oil drum, lid, the nails in 16ths, bottle caps on the off-beats, the brake drum on the beats, pipes and cans answering, a boing at the end.
+
+71  O Junkyard Orchestra · ghosts
+    32 steps · 111 bytes
+    O with soft lid taps, nails and bottle caps. (+14 ghost notes to fill memory)
+
+72  O Junkyard Orchestra · fill
+    32 steps · 111 bytes
+    O, its last beat a fill: the tin cans high, high, low, low. (+18 ghost notes to fill memory)
+
+73  O Junkyard Orchestra · chorus
+    32 steps · 113 bytes
+    O for the chorus: the can of nails in 16ths, bottle caps on the off-beats, the brake drum on 1. (+18 ghost notes to fill memory)
+
+74  O Junkyard Orchestra · breakdown
+    32 steps · 85 bytes
+    O as a breakdown: oil drum and lid out; chain, nails, caps, pipes, cans, brake drum and bolts keep going.
+
+75  Fill · A pipes
+    16 steps · 55 bytes
+    One bar of A (Bucket Busker) turning into the pipes high, low, high, low. (+19 ghost notes to fill memory)
+
+76  Fill · B brake drums
+    16 steps · 57 bytes
+    One bar of B (Junkyard Stomp) turning into the brake drum on every 16th. (+24 ghost notes to fill memory)
+
+77  Fill · C stop
+    16 steps · 53 bytes
+    One bar of C (Pipe Tune) turning into a stop: one beat of silence. (+21 ghost notes to fill memory)
+
+78  Fill · D lid roll
+    16 steps · 62 bytes
+    One bar of D (Brake Drum Clave) turning into the lid in 16ths, a triplet and a 32nd at the end. (+24 ghost notes to fill memory)
+
+79  Fill · E boing
+    16 steps · 67 bytes · shuffle CB 16:62%, HH 16:62%
+    One bar of E (Can Shuffle) turning into a spring boing on the "and". (+23 ghost notes to fill memory)
+
+80  Fill · F nails
+    16 steps · 64 bytes
+    One bar of F (Factory Floor) turning into the can of nails in 32nds. (+13 ghost notes to fill memory)
+
+81  Fill · G bolts
+    16 steps · 58 bytes
+    One bar of G (Spring Loaded) turning into the oil drum, then bolt taps. (+18 ghost notes to fill memory)
+
+82  Fill · H cans
+    16 steps · 57 bytes
+    One bar of H (Oil Drum Dub) turning into the tin cans high, high, low, low. (+24 ghost notes to fill memory)
+
+83  Fill · I oil drum
+    16 steps · 61 bytes
+    One bar of I (Scrap March) turning into the oil drum on every 16th. (+21 ghost notes to fill memory)
+
+84  Fill · J chain
+    16 steps · 61 bytes
+    One bar of J (Hubcap Heavy) turning into the chain rattled in 16ths, a 32nd on the "and". (+22 ghost notes to fill memory)
+
+85  Fill · K pipes
+    12 steps · 46 bytes
+    One bar of K (Tin Can Talk) turning into the pipes high, low, high, low. (+18 ghost notes to fill memory)
+
+86  Fill · L brake drums
+    16 steps · 57 bytes
+    One bar of L (Chain Gang) turning into the brake drum on every 16th. (+17 ghost notes to fill memory)
+
+87  Fill · M stop
+    16 steps · 54 bytes
+    One bar of M (Rattle & Bang) turning into a stop: one beat of silence. (+16 ghost notes to fill memory)
+
+88  Intro · bolts
+    32 steps · 40 bytes
+    Bolt taps alone in 16ths, accents building.
+
+89  Intro · pipes
+    32 steps · 24 bytes
+    The pipe tune alone.
+
+90  Intro · stomp
+    32 steps · 16 bytes
+    Stomps on every beat, the lid joining in bar 2.
+
+91  Outro · rattle
+    32 steps · 40 bytes
+    Bottle caps and nails thinning out.
+
+92  Outro · brake drum
+    32 steps · 16 bytes
+    The brake drum on the beats, slowing to one hit.
+
+93  Ending · scrap heap
+    16 steps · 11 bytes
+    Everything on 1, a boing, a last bolt.
+
+94  Breakdown · cans
+    32 steps · 24 bytes
+    The tin cans and the brake drum clave alone.
+
+95  Breakdown · chain
+    32 steps · 64 bytes
+    The chain in 16ths and a stomp on 1.
+
+96  Bucket Solo
+    32 steps · 114 bytes
+    A bucket solo: oil drum and lid trading 16ths and triplets, bolts on the rim, a 12-stroke lid roll at the end. (+20 ghost notes to fill memory)
+
+97  Spring Chorus
+    32 steps · 92 bytes
+    Springs boinging in a 3-3-2, the oil drum under them, the nails in 8ths. (+25 ghost notes to fill memory)
+
+98  Hammer & Anvil
+    32 steps · 102 bytes
+    The brake drum as an anvil on every beat, the oil drum as the hammer on the "and"s, bolts ringing after. (+33 ghost notes to fill memory)
+
+99  Seven Scrap
+    28 steps · 84 bytes
+    Two bars of 7/8 (2+2+3) on the junk: oil drum on the groups, lid on the second 8ths, cans in the long group. (+30 ghost notes to fill memory)

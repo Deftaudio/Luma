@@ -1,0 +1,419 @@
+Hyperpop — 100 patterns for the Luma-1
+======================================
+
+Hyperpop (written fresh): pitched-up, distorted drums and chaotic fills at about 160 BPM — trap-style hat rolls, stutter edits (32nds, triplets, 64ths, 12-stroke buzzes), sudden half-time switches and drops, bubblegum toms, zaps and pings, nightcore drives and emo-pop energy.
+
+Tempo: 140–180 BPM. Kit: 77_hyperpop_kit.zip (synthesised, pitched up and distorted: crushed kick, pitched-up snare, crushed hi-hat loop, clap, shaker, tambourine, bubbly tom (TOM slot), zap (CONGA slot), ping (COWBELL slot), rim).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL bubbly tom (TOM slot) · CH/CL zap (CONGA slot) · CW ping (COWBELL slot) · RM rim
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Hyperpop
+    32 steps · 84 bytes
+    The template at 160: a distorted kick on 1, the "a" of 1 and the "and" of 3, a pitched-up snare on 2 and 4 (half-time in bar 2: on 3 only), 16th hats with a 32nd-triplet roll on the "a" of 4.
+
+01  A Hyperpop · ghosts
+    32 steps · 102 bytes
+    A with soft snares, zaps and hats in the gaps. (+15 ghost notes to fill memory)
+
+02  A Hyperpop · fill
+    32 steps · 114 bytes
+    A, its last beat a fill: snare bursts climbing 2-3-4-6. (+17 ghost notes to fill memory)
+
+03  A Hyperpop · chorus
+    32 steps · 114 bytes
+    A for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+16 ghost notes to fill memory)
+
+04  A Hyperpop · breakdown
+    32 steps · 84 bytes
+    A as a breakdown: everything drops but the hats and zaps.
+
+05  B Glitch Pop
+    32 steps · 46 bytes
+    Glitchy: the snare stutters in 32nds on 2, the kick in 16th triplets on the "and" of 3, claps on 4, hats 8ths.
+
+06  B Glitch Pop · ghosts
+    32 steps · 94 bytes
+    B with soft snares, zaps and hats in the gaps. (+25 ghost notes to fill memory)
+
+07  B Glitch Pop · fill
+    32 steps · 89 bytes
+    B, its last beat a fill: a dead stop. (+31 ghost notes to fill memory)
+
+08  B Glitch Pop · chorus
+    32 steps · 104 bytes
+    B for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+30 ghost notes to fill memory)
+
+09  B Glitch Pop · breakdown
+    32 steps · 32 bytes
+    B as a breakdown: everything drops but the hats and zaps.
+
+10  C Bubblegum
+    32 steps · 52 bytes
+    Bouncy and sugary: kick on every beat, clap on 2 and 4, bubbly toms (TOM slot) on the "a"s high and low, tambourine 16ths.
+
+11  C Bubblegum · ghosts
+    32 steps · 70 bytes
+    C with soft snares, zaps and hats in the gaps. (+13 ghost notes to fill memory)
+
+12  C Bubblegum · fill
+    32 steps · 91 bytes
+    C, its last beat a fill: a 12-stroke clap burst on the beat. (+19 ghost notes to fill memory)
+
+13  C Bubblegum · chorus
+    32 steps · 85 bytes
+    C for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+17 ghost notes to fill memory)
+
+14  C Bubblegum · breakdown
+    32 steps · 34 bytes
+    C as a breakdown: everything drops but the hats and zaps.
+
+15  D Breakdown Switch
+    32 steps · 26 bytes
+    Bar 1 frantic (kick on every 8th, snare 2/4), bar 2 half-time (kick on 1, snare on 3, a zap on the "a" of 4).
+
+16  D Breakdown Switch · ghosts
+    32 steps · 66 bytes
+    D with soft snares, zaps and hats in the gaps. (+22 ghost notes to fill memory)
+
+17  D Breakdown Switch · fill
+    32 steps · 74 bytes
+    D, its last beat a fill: kick and snare alternating in 32nds. (+27 ghost notes to fill memory)
+
+18  D Breakdown Switch · chorus
+    32 steps · 88 bytes
+    D for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+32 ghost notes to fill memory)
+
+19  D Breakdown Switch · breakdown
+    32 steps · 14 bytes
+    D as a breakdown: everything drops but the hats and zaps.
+
+20  E Pitch Zaps
+    32 steps · 84 bytes
+    Zaps (CONGA slot) high and low on the off-beats, kick on 1 and 3, snare on 2 and 4, hats in 16ths with a 64th roll on the "and" of 4.
+
+21  E Pitch Zaps · ghosts
+    32 steps · 102 bytes
+    E with soft snares, zaps and hats in the gaps. (+15 ghost notes to fill memory)
+
+22  E Pitch Zaps · fill
+    32 steps · 95 bytes
+    E, its last beat a fill: bubbly toms high, high, low, low. (+17 ghost notes to fill memory)
+
+23  E Pitch Zaps · chorus
+    32 steps · 106 bytes
+    E for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+16 ghost notes to fill memory)
+
+24  E Pitch Zaps · breakdown
+    32 steps · 84 bytes
+    E as a breakdown: everything drops but the hats and zaps.
+
+25  F Chaos Fill
+    32 steps · 76 bytes
+    A chaotic fill across bar 2: kick, snare, toms and zaps in bursts of 32nds, triplets and 64ths.
+
+26  F Chaos Fill · ghosts
+    32 steps · 105 bytes
+    F with soft snares, zaps and hats in the gaps. (+19 ghost notes to fill memory)
+
+27  F Chaos Fill · fill
+    32 steps · 108 bytes
+    F, its last beat a fill: a 64th kick burst on the "and". (+24 ghost notes to fill memory)
+
+28  F Chaos Fill · chorus
+    32 steps · 116 bytes
+    F for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+22 ghost notes to fill memory)
+
+29  F Chaos Fill · breakdown
+    32 steps · 40 bytes
+    F as a breakdown: everything drops but the hats and zaps.
+
+30  G Nightcore
+    32 steps · 36 bytes
+    Nightcore drive: kick on every beat, snare + clap on 2 and 4, open hats on the "and"s, all pitched up.
+
+31  G Nightcore · ghosts
+    32 steps · 84 bytes
+    G with soft snares, zaps and hats in the gaps. (+26 ghost notes to fill memory)
+
+32  G Nightcore · fill
+    32 steps · 91 bytes
+    G, its last beat a fill: bubbly toms in triplets. (+31 ghost notes to fill memory)
+
+33  G Nightcore · chorus
+    32 steps · 93 bytes
+    G for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+31 ghost notes to fill memory)
+
+34  G Nightcore · breakdown
+    32 steps · 18 bytes
+    G as a breakdown: everything drops but the hats and zaps.
+
+35  H Trap Pop
+    32 steps · 80 bytes
+    Trap-inflected: kick 1 and the "and" of 2, snare on 3, hats 16ths with triplet rolls on the "a"s of 2 and 4.
+
+36  H Trap Pop · ghosts
+    32 steps · 98 bytes
+    H with soft snares, zaps and hats in the gaps. (+15 ghost notes to fill memory)
+
+37  H Trap Pop · fill
+    32 steps · 94 bytes
+    H, its last beat a fill: zaps high, low, high, low. (+17 ghost notes to fill memory)
+
+38  H Trap Pop · chorus
+    32 steps · 110 bytes
+    H for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+16 ghost notes to fill memory)
+
+39  H Trap Pop · breakdown
+    32 steps · 80 bytes
+    H as a breakdown: everything drops but the hats and zaps.
+
+40  I Ping Pop
+    32 steps · 36 bytes
+    Pings (COWBELL slot) in 3-3-2, kick 1 and 3, clap on 2 and 4.
+
+41  I Ping Pop · ghosts
+    32 steps · 78 bytes
+    I with soft snares, zaps and hats in the gaps. (+23 ghost notes to fill memory)
+
+42  I Ping Pop · fill
+    32 steps · 118 bytes
+    I, its last beat a fill: hats in 32nd triplets on every 16th. (+27 ghost notes to fill memory)
+
+43  I Ping Pop · chorus
+    32 steps · 86 bytes
+    I for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+28 ghost notes to fill memory)
+
+44  I Ping Pop · breakdown
+    32 steps · 24 bytes
+    I as a breakdown: everything drops but the hats and zaps.
+
+45  J Stutter Kick
+    32 steps · 56 bytes
+    The kick stutters (32nds on the "a" of 1, 64ths on the "a" of 3), snare 2/4, hats 8ths.
+
+46  J Stutter Kick · ghosts
+    32 steps · 97 bytes
+    J with soft snares, zaps and hats in the gaps. (+23 ghost notes to fill memory)
+
+47  J Stutter Kick · fill
+    32 steps · 98 bytes
+    J, its last beat a fill: pings on every 16th. (+27 ghost notes to fill memory)
+
+48  J Stutter Kick · chorus
+    32 steps · 110 bytes
+    J for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+28 ghost notes to fill memory)
+
+49  J Stutter Kick · breakdown
+    32 steps · 32 bytes
+    J as a breakdown: everything drops but the hats and zaps.
+
+50  K Emo Pop
+    32 steps · 38 bytes
+    Pop-punk energy: kick on every 8th of bar 1, snare on 2 and 4, open hat on every "and", a tom run in bar 2.
+
+51  K Emo Pop · ghosts
+    32 steps · 79 bytes
+    K with soft snares, zaps and hats in the gaps. (+22 ghost notes to fill memory)
+
+52  K Emo Pop · fill
+    32 steps · 101 bytes
+    K, its last beat a fill: snare bursts climbing 2-3-4-6. (+26 ghost notes to fill memory)
+
+53  K Emo Pop · chorus
+    32 steps · 90 bytes
+    K for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+26 ghost notes to fill memory)
+
+54  K Emo Pop · breakdown
+    32 steps · 30 bytes
+    K as a breakdown: everything drops but the hats and zaps.
+
+55  L Bit Crush
+    32 steps · 58 bytes
+    Crushed: kick 1 and the "a" of 2, snare on 2 and 4 with 12-stroke buzzes on the second, hats 8ths.
+
+56  L Bit Crush · ghosts
+    32 steps · 100 bytes
+    L with soft snares, zaps and hats in the gaps. (+22 ghost notes to fill memory)
+
+57  L Bit Crush · fill
+    32 steps · 68 bytes
+    L, its last beat a fill: a dead stop. (+22 ghost notes to fill memory)
+
+58  L Bit Crush · chorus
+    32 steps · 112 bytes
+    L for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+26 ghost notes to fill memory)
+
+59  L Bit Crush · breakdown
+    32 steps · 32 bytes
+    L as a breakdown: everything drops but the hats and zaps.
+
+60  M Sugar Rush
+    32 steps · 44 bytes
+    Kick on every beat, snare on every "and" in bar 2, claps on 2 and 4, bubbly toms on the "e"s.
+
+61  M Sugar Rush · ghosts
+    32 steps · 78 bytes
+    M with soft snares, zaps and hats in the gaps. (+19 ghost notes to fill memory)
+
+62  M Sugar Rush · fill
+    32 steps · 97 bytes
+    M, its last beat a fill: a 12-stroke clap burst on the beat. (+26 ghost notes to fill memory)
+
+63  M Sugar Rush · chorus
+    32 steps · 90 bytes
+    M for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+24 ghost notes to fill memory)
+
+64  M Sugar Rush · breakdown
+    32 steps · 12 bytes
+    M as a breakdown: everything drops but the hats and zaps.
+
+65  N Digital Ballad
+    32 steps · 24 bytes
+    A slow hyperpop ballad: kick on 1, snare on 3, hats in 32nds on the "and" of 4, zaps soft.
+
+66  N Digital Ballad · ghosts
+    32 steps · 62 bytes
+    N with soft snares, zaps and hats in the gaps. (+19 ghost notes to fill memory)
+
+67  N Digital Ballad · fill
+    32 steps · 66 bytes
+    N, its last beat a fill: kick and snare alternating in 32nds. (+23 ghost notes to fill memory)
+
+68  N Digital Ballad · chorus
+    32 steps · 84 bytes
+    N for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+24 ghost notes to fill memory)
+
+69  N Digital Ballad · breakdown
+    32 steps · 22 bytes
+    N as a breakdown: everything drops but the hats and zaps.
+
+70  O Overload
+    32 steps · 102 bytes
+    Everything at once: kick on every 8th, snare + clap 2/4, 16th hats with rolls, zaps, pings, toms bursting.
+
+71  O Overload · ghosts
+    32 steps · 114 bytes
+    O with soft snares, zaps and hats in the gaps. (+9 ghost notes to fill memory)
+
+72  O Overload · fill
+    32 steps · 102 bytes
+    O, its last beat a fill: bubbly toms high, high, low, low. (+11 ghost notes to fill memory)
+
+73  O Overload · chorus
+    32 steps · 118 bytes
+    O for the chorus: a clap on 2 and 4, a tambourine on the off-beats and a ping on the last "a". (+10 ghost notes to fill memory)
+
+74  O Overload · breakdown
+    32 steps · 92 bytes
+    O as a breakdown: everything drops but the hats and zaps.
+
+75  Fill · A zap run
+    16 steps · 42 bytes
+    One bar of A (Hyperpop) turning into zaps high, low, high, low. (+9 ghost notes to fill memory)
+
+76  Fill · B hat spray
+    16 steps · 87 bytes
+    One bar of B (Glitch Pop) turning into hats in 32nd triplets on every 16th. (+14 ghost notes to fill memory)
+
+77  Fill · C ping run
+    16 steps · 37 bytes
+    One bar of C (Bubblegum) turning into pings on every 16th. (+9 ghost notes to fill memory)
+
+78  Fill · D snare climb
+    16 steps · 64 bytes
+    One bar of D (Breakdown Switch) turning into snare bursts climbing 2-3-4-6. (+15 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 41 bytes
+    One bar of E (Pitch Zaps) turning into a dead stop. (+11 ghost notes to fill memory)
+
+80  Fill · F clap 12s
+    16 steps · 62 bytes
+    One bar of F (Chaos Fill) turning into a 12-stroke clap burst on the beat. (+11 ghost notes to fill memory)
+
+81  Fill · G kick + snare
+    16 steps · 46 bytes
+    One bar of G (Nightcore) turning into kick and snare alternating in 32nds. (+14 ghost notes to fill memory)
+
+82  Fill · H bubble toms
+    16 steps · 46 bytes
+    One bar of H (Trap Pop) turning into bubbly toms high, high, low, low. (+9 ghost notes to fill memory)
+
+83  Fill · I kick 64ths
+    16 steps · 44 bytes
+    One bar of I (Ping Pop) turning into a 64th kick burst on the "and". (+15 ghost notes to fill memory)
+
+84  Fill · J tom triplets
+    16 steps · 58 bytes
+    One bar of J (Stutter Kick) turning into bubbly toms in triplets. (+15 ghost notes to fill memory)
+
+85  Fill · K zap run
+    16 steps · 40 bytes
+    One bar of K (Emo Pop) turning into zaps high, low, high, low. (+14 ghost notes to fill memory)
+
+86  Fill · L hat spray
+    16 steps · 81 bytes
+    One bar of L (Bit Crush) turning into hats in 32nd triplets on every 16th. (+13 ghost notes to fill memory)
+
+87  Fill · M ping run
+    16 steps · 37 bytes
+    One bar of M (Sugar Rush) turning into pings on every 16th. (+12 ghost notes to fill memory)
+
+88  Intro · zaps
+    32 steps · 18 bytes
+    Zaps alone.
+
+89  Intro · hats
+    32 steps · 84 bytes
+    16th hats with a roll at the end.
+
+90  Intro · glitch
+    32 steps · 60 bytes
+    A glitch: one 12-stroke snare burst, a kick, silence.
+
+91  Outro · hyperpop
+    32 steps · 49 bytes
+    One bar of Hyperpop, then a crushed hit on 1.
+
+92  Outro · melt
+    32 steps · 24 bytes
+    Kicks slowing from 8ths to one.
+
+93  Ending · crash
+    32 steps · 18 bytes
+    Everything on 1, then a zap on the "and" and silence.
+
+94  Breakdown · pings
+    32 steps · 48 bytes
+    Pings and tambourine.
+
+95  Breakdown · soft
+    32 steps · 16 bytes
+    A soft kick and soft zaps — the quiet before the drop.
+
+96  Drop
+    32 steps · 61 bytes
+    A beat of silence, then everything with a burst.
+
+97  Speed up
+    32 steps · 120 bytes
+    The hats speeding up: 8ths, 16ths, triplets, 32nds. (+20 ghost notes to fill memory)
+
+98  Autotune ballad
+    32 steps · 40 bytes
+    Very sparse: kick on 1, clap on 3, a zap on the "a" of 4. (+14 ghost notes to fill memory)
+
+99  Total chaos
+    32 steps · 128 bytes
+    Every voice bursting somewhere in the bar. (+24 ghost notes to fill memory)

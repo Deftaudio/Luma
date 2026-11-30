@@ -1,0 +1,419 @@
+Dub / Roots Reggae — 100 patterns for the Luma-1
+================================================
+
+Roots reggae and dub (written fresh): one drop (kick and cross-stick on 3 only), rockers (kick on 1 and 3) and steppers (kick on every beat), with cross-sticks, rims and triplet-leaning swung hats (66%), nyabinghi-style hand drums, tom rolls and dub echoes — hits repeated softer and later.
+
+Tempo: 65–80 BPM (steppers up to 90). Kit: 52_dub_kit.zip (synthesised: deep kick, tight snare, hi-hat loop, clap, shaker, tambourine, toms, hand drum (CONGA slot), bell, cross-stick).
+
+Voices: BD kick · SN snare · HH hi-hat · CP clap · CB shaker (CABASA slot) · TB tambourine · TH/TL tom · CH/CL hand drum (CONGA slot) · CW bell · RM cross-stick
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A One Drop
+    32 steps · 34 bytes · shuffle HH 16:66%
+    One drop: no kick on 1 — kick and cross-stick (RIMSHOT slot) together on 3 only, swung hats on the 8ths, a tom low on the "a" of 4 in bar 2.
+
+01  A One Drop · ghosts
+    32 steps · 91 bytes · shuffle HH 16:66%
+    A with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+02  A One Drop · fill
+    32 steps · 94 bytes · shuffle HH 16:66%
+    A, its last beat a fill: toms high, high, low, low. (+33 ghost notes to fill memory)
+
+03  A One Drop · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, CB 16:66%
+    A for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+04  A One Drop · dub
+    32 steps · 32 bytes · shuffle HH 16:66%
+    A as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+05  B One Drop Snare
+    32 steps · 64 bytes · shuffle HH 16:66%
+    One drop with the snare on 3 instead of the cross-stick, hats in swung 16ths with soft "e"s, a rim on the "and" of 4.
+
+06  B One Drop Snare · ghosts
+    32 steps · 122 bytes · shuffle HH 16:66%
+    B with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+07  B One Drop Snare · fill
+    32 steps · 118 bytes · shuffle HH 16:66%
+    B, its last beat a fill: a stop: just the hats. (+33 ghost notes to fill memory)
+
+08  B One Drop Snare · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, CB 16:66%
+    B for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+09  B One Drop Snare · dub
+    32 steps · 64 bytes · shuffle HH 16:66%
+    B as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+10  C Drop Pickup
+    32 steps · 68 bytes · shuffle HH 16:66%, CB 16:66%
+    One drop with a kick pickup on the "a" of 2 and a cross-stick on 3, swung hats, a shaker on the off-beats.
+
+11  C Drop Pickup · ghosts
+    32 steps · 96 bytes · shuffle HH 16:66%, CB 16:66%
+    C with soft cross-sticks, dub echoes and soft hand drums. (+12 ghost notes to fill memory)
+
+12  C Drop Pickup · fill
+    32 steps · 100 bytes · shuffle HH 16:66%, CB 16:66%
+    C, its last beat a fill: hand drums high, low, high, low. (+20 ghost notes to fill memory)
+
+13  C Drop Pickup · chorus
+    32 steps · 98 bytes · shuffle HH 16:66%, CB 16:66%
+    C for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+14  C Drop Pickup · dub
+    32 steps · 32 bytes · shuffle HH 16:66%, CB 16:66%
+    C as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+15  D Roots Rim
+    32 steps · 36 bytes · shuffle HH 16:66%, RM 16:66%
+    Roots: cross-sticks on 3 and the "a" of 4, kick on 3, open hat on the "and" of 2, swung closed hats.
+
+16  D Roots Rim · ghosts
+    32 steps · 94 bytes · shuffle HH 16:66%, RM 16:66%
+    D with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+17  D Roots Rim · fill
+    32 steps · 96 bytes · shuffle HH 16:66%, RM 16:66%
+    D, its last beat a fill: shaker on every 16th. (+33 ghost notes to fill memory)
+
+18  D Roots Rim · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, RM 16:66%, CB 16:66%
+    D for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+19  D Roots Rim · dub
+    32 steps · 36 bytes · shuffle HH 16:66%, RM 16:66%
+    D as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+20  E Heavy Drop
+    32 steps · 38 bytes · shuffle HH 16:66%
+    Heavy one drop: kick + snare + cross-stick on 3, toms rolling high-low on beat 4 of bar 2, hats 8ths swung.
+
+21  E Heavy Drop · ghosts
+    32 steps · 97 bytes · shuffle HH 16:66%
+    E with soft cross-sticks, dub echoes and soft hand drums. (+28 ghost notes to fill memory)
+
+22  E Heavy Drop · fill
+    32 steps · 88 bytes · shuffle HH 16:66%
+    E, its last beat a fill: a snare and its echoes, softer and later. (+31 ghost notes to fill memory)
+
+23  E Heavy Drop · chorus
+    32 steps · 98 bytes · shuffle HH 16:66%, CB 16:66%
+    E for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+24  E Heavy Drop · dub
+    32 steps · 32 bytes · shuffle HH 16:66%
+    E as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+25  F Rockers
+    32 steps · 32 bytes · shuffle HH 16:66%
+    Rockers: kick on 1 and 3, cross-stick on 3, hats swung 8ths with an open hat on the "and" of 4.
+
+26  F Rockers · ghosts
+    32 steps · 90 bytes · shuffle HH 16:66%
+    F with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+27  F Rockers · fill
+    32 steps · 88 bytes · shuffle HH 16:66%
+    F, its last beat a fill: an open hat on the "and". (+33 ghost notes to fill memory)
+
+28  F Rockers · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, CB 16:66%
+    F for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+29  F Rockers · dub
+    32 steps · 32 bytes · shuffle HH 16:66%
+    F as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+30  G Rockers Snare
+    32 steps · 68 bytes · shuffle HH 16:66%
+    Rockers with the snare on 2 and 4, kick 1 and 3, a rim on the "a" of 2, hats 16ths swung.
+
+31  G Rockers Snare · ghosts
+    32 steps · 124 bytes · shuffle HH 16:66%
+    G with soft cross-sticks, dub echoes and soft hand drums. (+26 ghost notes to fill memory)
+
+32  G Rockers Snare · fill
+    32 steps · 119 bytes · shuffle HH 16:66%
+    G, its last beat a fill: a snare drag on the "a". (+30 ghost notes to fill memory)
+
+33  G Rockers Snare · chorus
+    32 steps · 98 bytes · shuffle HH 16:66%, CB 16:66%
+    G for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+34  G Rockers Snare · dub
+    32 steps · 68 bytes · shuffle HH 16:66%
+    G as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+35  H Militant
+    32 steps · 44 bytes · shuffle HH 16:66%
+    Militant rockers: kick 1 and 3, a snare roll in 16th triplets on the "a" of 4, cross-stick on 3, hats 8ths.
+
+36  H Militant · ghosts
+    32 steps · 102 bytes · shuffle HH 16:66%
+    H with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+37  H Militant · fill
+    32 steps · 99 bytes · shuffle HH 16:66%
+    H, its last beat a fill: a snare in 16th triplets on the "and". (+33 ghost notes to fill memory)
+
+38  H Militant · chorus
+    32 steps · 101 bytes · shuffle HH 16:66%, CB 16:66%
+    H for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+39  H Militant · dub
+    32 steps · 32 bytes · shuffle HH 16:66%
+    H as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+40  I Rockers Percussion
+    32 steps · 76 bytes · shuffle CH 16:66%, CL 16:66%, CB 16:66%
+    Kick 1 and 3, cross-stick on 3, congas (repeater drum) high on the "e"s and low on the "a"s, shaker.
+
+41  I Rockers Percussion · ghosts
+    32 steps · 128 bytes · shuffle CH 16:66%, CL 16:66%, CB 16:66%
+    I with soft cross-sticks, dub echoes and soft hand drums. (+24 ghost notes to fill memory)
+
+42  I Rockers Percussion · fill
+    32 steps · 130 bytes · shuffle CH 16:66%, CL 16:66%, CB 16:66%
+    I, its last beat a fill: cross-sticks on the "e", "and" and "a". (+32 ghost notes to fill memory)
+
+43  I Rockers Percussion · chorus
+    32 steps · 130 bytes · shuffle CH 16:66%, CL 16:66%, CB 16:66%
+    I for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+30 ghost notes to fill memory)
+
+44  I Rockers Percussion · dub
+    32 steps · 14 bytes · shuffle CH 16:66%, CL 16:66%, CB 16:66%
+    I as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+45  J Flying Cymbal
+    32 steps · 32 bytes · shuffle HH 16:66%
+    The "flying" open hat on every off-beat, kick 1 and 3, snare on 3.
+
+46  J Flying Cymbal · ghosts
+    32 steps · 90 bytes · shuffle HH 16:66%
+    J with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+47  J Flying Cymbal · fill
+    32 steps · 89 bytes · shuffle HH 16:66%
+    J, its last beat a fill: a kick on the "a". (+33 ghost notes to fill memory)
+
+48  J Flying Cymbal · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, CB 16:66%
+    J for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+49  J Flying Cymbal · dub
+    32 steps · 32 bytes · shuffle HH 16:66%
+    J as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+50  K Steppers
+    32 steps · 32 bytes · shuffle HH 16:66%
+    Steppers: kick on every beat, cross-stick on 3, hats in swung 8ths.
+
+51  K Steppers · ghosts
+    32 steps · 90 bytes · shuffle HH 16:66%
+    K with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+52  K Steppers · fill
+    32 steps · 92 bytes · shuffle HH 16:66%
+    K, its last beat a fill: toms high, high, low, low. (+33 ghost notes to fill memory)
+
+53  K Steppers · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, CB 16:66%
+    K for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+54  K Steppers · dub
+    32 steps · 32 bytes · shuffle HH 16:66%
+    K as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+55  L Steppers Snare
+    32 steps · 32 bytes · shuffle HH 16:66%
+    Kick on every beat, snare on 3 with a rim on 2 and 4, open hat on the "and" of 4.
+
+56  L Steppers Snare · ghosts
+    32 steps · 90 bytes · shuffle HH 16:66%
+    L with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+57  L Steppers Snare · fill
+    32 steps · 90 bytes · shuffle HH 16:66%
+    L, its last beat a fill: a stop: just the hats. (+33 ghost notes to fill memory)
+
+58  L Steppers Snare · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, CB 16:66%
+    L for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+18 ghost notes to fill memory)
+
+59  L Steppers Snare · dub
+    32 steps · 32 bytes · shuffle HH 16:66%
+    L as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+60  M Dub Steppers
+    32 steps · 40 bytes · shuffle HH 16:66%
+    Dub: kick on every beat, snare on 3 with a softer, later echo on the "and" and "a" of 3, swung hats.
+
+61  M Dub Steppers · ghosts
+    32 steps · 90 bytes · shuffle HH 16:66%
+    M with soft cross-sticks, dub echoes and soft hand drums. (+23 ghost notes to fill memory)
+
+62  M Dub Steppers · fill
+    32 steps · 94 bytes · shuffle HH 16:66%
+    M, its last beat a fill: hand drums high, low, high, low. (+30 ghost notes to fill memory)
+
+63  M Dub Steppers · chorus
+    32 steps · 94 bytes · shuffle HH 16:66%, CB 16:66%
+    M for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+14 ghost notes to fill memory)
+
+64  M Dub Steppers · dub
+    32 steps · 32 bytes · shuffle HH 16:66%
+    M as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+65  N Steppers Toms
+    32 steps · 28 bytes
+    Kick on every beat, cross-stick on 3, toms on the "a" of 2 (high) and the "and"–"a" of 4 (low).
+
+66  N Steppers Toms · ghosts
+    32 steps · 86 bytes
+    N with soft cross-sticks, dub echoes and soft hand drums. (+27 ghost notes to fill memory)
+
+67  N Steppers Toms · fill
+    32 steps · 87 bytes
+    N, its last beat a fill: shaker on every 16th. (+32 ghost notes to fill memory)
+
+68  N Steppers Toms · chorus
+    32 steps · 116 bytes · shuffle CB 16:66%
+    N for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+30 ghost notes to fill memory)
+
+69  N Steppers Toms · dub
+    32 steps · 14 bytes
+    N as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+70  O Nyabinghi Steppers
+    32 steps · 32 bytes
+    Nyabinghi-style hand drums (CONGA slot) — low on every beat, high on the "and" of 2 and 4 — under kick on every beat and a cross-stick on 3.
+
+71  O Nyabinghi Steppers · ghosts
+    32 steps · 90 bytes
+    O with soft cross-sticks, dub echoes and soft hand drums. (+23 ghost notes to fill memory)
+
+72  O Nyabinghi Steppers · fill
+    32 steps · 88 bytes
+    O, its last beat a fill: a snare and its echoes, softer and later. (+28 ghost notes to fill memory)
+
+73  O Nyabinghi Steppers · chorus
+    32 steps · 121 bytes · shuffle CB 16:66%
+    O for the chorus: a shaker on the off-beats, open hats on the "and" of 2 and 4 and a tom low on the last "a". (+26 ghost notes to fill memory)
+
+74  O Nyabinghi Steppers · dub
+    32 steps · 14 bytes
+    O as a dub: everything but the hats and the cross-stick dropped out, dub-style.
+
+75  Fill · A snare triplets
+    16 steps · 75 bytes · shuffle HH 16:66%
+    One bar of A (One Drop) turning into a snare in 16th triplets on the "and". (+32 ghost notes to fill memory)
+
+76  Fill · B rim run
+    16 steps · 73 bytes · shuffle HH 16:66%
+    One bar of B (One Drop Snare) turning into cross-sticks on the "e", "and" and "a". (+25 ghost notes to fill memory)
+
+77  Fill · C kick pickup
+    16 steps · 62 bytes · shuffle HH 16:66%, CB 16:66%
+    One bar of C (Drop Pickup) turning into a kick on the "a". (+20 ghost notes to fill memory)
+
+78  Fill · D tom roll
+    16 steps · 72 bytes · shuffle HH 16:66%, RM 16:66%
+    One bar of D (Roots Rim) turning into toms high, high, low, low. (+30 ghost notes to fill memory)
+
+79  Fill · E stop
+    16 steps · 72 bytes · shuffle HH 16:66%
+    One bar of E (Heavy Drop) turning into a stop: just the hats. (+32 ghost notes to fill memory)
+
+80  Fill · F drum run
+    16 steps · 72 bytes · shuffle HH 16:66%
+    One bar of F (Rockers) turning into hand drums high, low, high, low. (+30 ghost notes to fill memory)
+
+81  Fill · G shaker
+    16 steps · 76 bytes · shuffle HH 16:66%
+    One bar of G (Rockers Snare) turning into shaker on every 16th. (+25 ghost notes to fill memory)
+
+82  Fill · H dub echo
+    16 steps · 71 bytes · shuffle HH 16:66%
+    One bar of H (Militant) turning into a snare and its echoes, softer and later. (+30 ghost notes to fill memory)
+
+83  Fill · I open hat
+    16 steps · 80 bytes · shuffle CH 16:66%, CL 16:66%, CB 16:66%
+    One bar of I (Rockers Percussion) turning into an open hat on the "and". (+28 ghost notes to fill memory)
+
+84  Fill · J snare flam
+    16 steps · 73 bytes · shuffle HH 16:66%
+    One bar of J (Flying Cymbal) turning into a snare drag on the "a". (+31 ghost notes to fill memory)
+
+85  Fill · K snare triplets
+    16 steps · 75 bytes · shuffle HH 16:66%
+    One bar of K (Steppers) turning into a snare in 16th triplets on the "and". (+32 ghost notes to fill memory)
+
+86  Fill · L rim run
+    16 steps · 73 bytes · shuffle HH 16:66%
+    One bar of L (Steppers Snare) turning into cross-sticks on the "e", "and" and "a". (+31 ghost notes to fill memory)
+
+87  Fill · M kick pickup
+    16 steps · 72 bytes · shuffle HH 16:66%
+    One bar of M (Dub Steppers) turning into a kick on the "a". (+31 ghost notes to fill memory)
+
+88  Intro · cross-stick
+    32 steps · 32 bytes · shuffle HH 16:66%
+    Cross-stick on 3 and hats.
+
+89  Intro · drum roll
+    32 steps · 26 bytes
+    A tom and snare roll into the one drop.
+
+90  Intro · hand drums
+    32 steps · 24 bytes
+    Hand drums alone.
+
+91  Outro · one drop
+    32 steps · 22 bytes · shuffle HH 16:66%
+    One bar of One Drop, then a kick + cross-stick on 3.
+
+92  Outro · echo
+    32 steps · 20 bytes
+    A snare on 3 with echoes fading into bar 2.
+
+93  Ending · stop
+    32 steps · 16 bytes
+    Kick + snare on 1, a tom on the "and", silence.
+
+94  Breakdown · hats
+    32 steps · 32 bytes · shuffle HH 16:66%
+    Swung hats alone.
+
+95  Breakdown · bass only
+    32 steps · 14 bytes
+    Only the kick on 3 — room for the bass line.
+
+96  Dub siren
+    32 steps · 66 bytes
+    Cross-sticks echoing over the bar, kick on 3. (+23 ghost notes to fill memory)
+
+97  Lovers rock
+    32 steps · 112 bytes · shuffle CB 16:66%
+    Lighter: one drop with a soft snare and shaker 16ths. (+28 ghost notes to fill memory)
+
+98  Drop to steppers
+    32 steps · 32 bytes · shuffle HH 16:66%
+    One drop in bar 1, steppers in bar 2.
+
+99  Full roots
+    32 steps · 102 bytes · shuffle HH 16:66%, CB 16:66%
+    Everything: one drop, swung hats, shaker, hand drums, toms. (+16 ghost notes to fill memory)

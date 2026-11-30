@@ -1,0 +1,419 @@
+Italo Disco — 100 patterns for the Luma-1
+=========================================
+
+Four-on-the-floor kick, off-beat open hats and claps, with synth-tom rolls on the fill bars and syn-perc zaps: the mid-80s Euro dance sound, written fresh. Fills use ratcheted tom runs, 32nd snare rolls and crash stops.
+
+Tempo: 116–128 BPM. Kit: 16_italo_kit.zip (synthesised: thumpy kick, clap-snare, bright hi-hat loop (open with the decay pot), clap, cabasa, tambourine, pitch-swept synth toms, syn-perc zaps, crash, rimshot).
+
+Voices: BD kick · SN snare · HH hi-hat (decay pot long: open off-beats) · CP clap · CB cabasa · TB tambourine · TH/TL synth tom · CH/CL syn-perc zap (CONGA slot) · CW crash (COWBELL slot) · RM rimshot
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Italo Classic
+    32 steps · 68 bytes
+    The template: four-on-the-floor kick, open hat on every off-beat, clap + snare on 2 and 4, 16th cabasa accented on the beats.
+
+01  A Italo Classic · ghosts
+    32 steps · 92 bytes
+    A with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+14 ghost notes to fill memory)
+
+02  A Italo Classic · fill
+    32 steps · 102 bytes
+    A, its last beat a fill: a synth-tom roll falling high → low in ratcheted 16ths. (+21 ghost notes to fill memory)
+
+03  A Italo Classic · chorus
+    32 steps · 97 bytes
+    A for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+6 ghost notes to fill memory)
+
+04  A Italo Classic · breakdown
+    32 steps · 32 bytes
+    A as a breakdown: only the kick and the off-beat open hats remain.
+
+05  B Octave Pulse
+    32 steps · 68 bytes
+    For octave-bass tracks: four kicks plus a 16th before beat 1 of bar 2, open off-beat hats, closed 16th hats softly in between, claps 2/4.
+
+06  B Octave Pulse · ghosts
+    32 steps · 92 bytes
+    B with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+12 ghost notes to fill memory)
+
+07  B Octave Pulse · fill
+    32 steps · 89 bytes
+    B, its last beat a fill: a crash and kick on the "and", a snare on the "a". (+18 ghost notes to fill memory)
+
+08  B Octave Pulse · chorus
+    32 steps · 97 bytes
+    B for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+6 ghost notes to fill memory)
+
+09  B Octave Pulse · breakdown
+    32 steps · 64 bytes
+    B as a breakdown: only the kick and the off-beat open hats remain.
+
+10  C Synth Tom Disco
+    32 steps · 52 bytes
+    Synth toms (pitch-swept) play a riff on the "a"s — high in bar 1, low in bar 2 — over the four-on-the-floor kick, open hats and claps.
+
+11  C Synth Tom Disco · ghosts
+    32 steps · 88 bytes
+    C with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+17 ghost notes to fill memory)
+
+12  C Synth Tom Disco · fill
+    32 steps · 88 bytes
+    C, its last beat a fill: high tom, low tom, snare, snare. (+22 ghost notes to fill memory)
+
+13  C Synth Tom Disco · chorus
+    32 steps · 89 bytes
+    C for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+14 ghost notes to fill memory)
+
+14  C Synth Tom Disco · breakdown
+    32 steps · 32 bytes
+    C as a breakdown: only the kick and the off-beat open hats remain.
+
+15  D Space Disco
+    32 steps · 48 bytes
+    Spacey and driving: kick on the beats, snare only on 4, syn-perc zaps (CONGA slot) on the "e"s, open hats on the off-beats.
+
+16  D Space Disco · ghosts
+    32 steps · 84 bytes
+    D with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+17 ghost notes to fill memory)
+
+17  D Space Disco · fill
+    32 steps · 85 bytes
+    D, its last beat a fill: everything stops but a crash on the beat. (+25 ghost notes to fill memory)
+
+18  D Space Disco · chorus
+    32 steps · 89 bytes
+    D for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+14 ghost notes to fill memory)
+
+19  D Space Disco · breakdown
+    32 steps · 32 bytes
+    D as a breakdown: only the kick and the off-beat open hats remain.
+
+20  E Clap Train
+    32 steps · 70 bytes
+    Claps on every beat 2 and 4 plus a 16th clap pair on the "a" of 4, kick four-on-the-floor, 16th cabasa, open hats.
+
+21  E Clap Train · ghosts
+    32 steps · 93 bytes
+    E with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+14 ghost notes to fill memory)
+
+22  E Clap Train · fill
+    32 steps · 101 bytes
+    E, its last beat a fill: synth-tom triplets on every 8th. (+21 ghost notes to fill memory)
+
+23  E Clap Train · chorus
+    32 steps · 97 bytes
+    E for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+6 ghost notes to fill memory)
+
+24  E Clap Train · breakdown
+    32 steps · 32 bytes
+    E as a breakdown: only the kick and the off-beat open hats remain.
+
+25  F Hi-NRG Lite
+    32 steps · 76 bytes
+    Faster and brighter: kick on the beats, snare + clap 2/4, closed 16th hats with the off-beats open, tambourine on the off-beat 8ths.
+
+26  F Hi-NRG Lite · ghosts
+    32 steps · 96 bytes
+    F with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+8 ghost notes to fill memory)
+
+27  F Hi-NRG Lite · fill
+    32 steps · 102 bytes
+    F, its last beat a fill: claps in 32nds across the beat. (+14 ghost notes to fill memory)
+
+28  F Hi-NRG Lite · chorus
+    32 steps · 105 bytes
+    F for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+6 ghost notes to fill memory)
+
+29  F Hi-NRG Lite · breakdown
+    32 steps · 64 bytes
+    F as a breakdown: only the kick and the off-beat open hats remain.
+
+30  G Robot Love
+    32 steps · 42 bytes
+    Mechanical: kick on the beats, rimshot 16th figure (3-3-2-3-3-2), clap on 4 only, open hats off-beat.
+
+31  G Robot Love · ghosts
+    32 steps · 84 bytes
+    G with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+20 ghost notes to fill memory)
+
+32  G Robot Love · fill
+    32 steps · 107 bytes
+    G, its last beat a fill: a low-tom buzz (12-stroke ratchet) on the last 16th. (+28 ghost notes to fill memory)
+
+33  G Robot Love · chorus
+    32 steps · 93 bytes
+    G for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+14 ghost notes to fill memory)
+
+34  G Robot Love · breakdown
+    32 steps · 32 bytes
+    G as a breakdown: only the kick and the off-beat open hats remain.
+
+35  H Tom Answer
+    32 steps · 42 bytes
+    Each bar answered by a tom pair on the "and" and "a" of 4 (high in bar 1, low in bar 2); kick, open hats and claps keep the pulse.
+
+36  H Tom Answer · ghosts
+    32 steps · 87 bytes
+    H with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+20 ghost notes to fill memory)
+
+37  H Tom Answer · fill
+    32 steps · 97 bytes
+    H, its last beat a fill: a snare roll from 16ths to 32nds to a 6-stroke burst. (+24 ghost notes to fill memory)
+
+38  H Tom Answer · chorus
+    32 steps · 91 bytes
+    H for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+14 ghost notes to fill memory)
+
+39  H Tom Answer · breakdown
+    32 steps · 32 bytes
+    H as a breakdown: only the kick and the off-beat open hats remain.
+
+40  I Moroder Drive
+    32 steps · 68 bytes
+    Sequencer drive: kick on every 8th (the off-beats soft), open hat on the off-beats, snare + clap on 2 and 4, cabasa 16ths.
+
+41  I Moroder Drive · ghosts
+    32 steps · 92 bytes
+    I with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+15 ghost notes to fill memory)
+
+42  I Moroder Drive · fill
+    32 steps · 93 bytes
+    I, its last beat a fill: syn-perc zaps sweeping down with a clap on the end. (+20 ghost notes to fill memory)
+
+43  I Moroder Drive · chorus
+    32 steps · 97 bytes
+    I for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+6 ghost notes to fill memory)
+
+44  I Moroder Drive · breakdown
+    32 steps · 32 bytes
+    I as a breakdown: only the kick and the off-beat open hats remain.
+
+45  J Night Ride
+    32 steps · 44 bytes
+    Mid-tempo Italo: kick on the beats, gated snare on 2 and 4 with a flam, syn-perc on the off-beat 16ths, open hat on the "and" of 4 only.
+
+46  J Night Ride · ghosts
+    32 steps · 100 bytes
+    J with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+30 ghost notes to fill memory)
+
+47  J Night Ride · fill
+    32 steps · 99 bytes
+    J, its last beat a fill: an open hat on the "e" and "a" over the kick. (+36 ghost notes to fill memory)
+
+48  J Night Ride · chorus
+    32 steps · 111 bytes
+    J for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+24 ghost notes to fill memory)
+
+49  J Night Ride · breakdown
+    32 steps · 20 bytes
+    J as a breakdown: only the kick and the off-beat open hats remain.
+
+50  K Cowbell Disco
+    32 steps · 80 bytes
+    Four-on-the-floor with a crash-cymbal swell on 1 of bar 1, open hats, claps 2/4 and a tambourine 16th line.
+
+51  K Cowbell Disco · ghosts
+    32 steps · 100 bytes
+    K with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+8 ghost notes to fill memory)
+
+52  K Cowbell Disco · fill
+    32 steps · 108 bytes
+    K, its last beat a fill: a synth-tom roll falling high → low in ratcheted 16ths. (+16 ghost notes to fill memory)
+
+53  K Cowbell Disco · chorus
+    32 steps · 100 bytes
+    K for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+14 ghost notes to fill memory)
+
+54  K Cowbell Disco · breakdown
+    32 steps · 32 bytes
+    K as a breakdown: only the kick and the off-beat open hats remain.
+
+55  L Half-Time Italo
+    32 steps · 42 bytes
+    A half-time breakdown groove: kick on 1 and 3, snare + clap on 3, open hats on every off-beat, syn-perc zaps.
+
+56  L Half-Time Italo · ghosts
+    32 steps · 78 bytes
+    L with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+18 ghost notes to fill memory)
+
+57  L Half-Time Italo · fill
+    32 steps · 80 bytes
+    L, its last beat a fill: a crash and kick on the "and", a snare on the "a". (+23 ghost notes to fill memory)
+
+58  L Half-Time Italo · chorus
+    32 steps · 87 bytes
+    L for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+14 ghost notes to fill memory)
+
+59  L Half-Time Italo · breakdown
+    32 steps · 24 bytes
+    L as a breakdown: only the kick and the off-beat open hats remain.
+
+60  M Electric Dreams
+    32 steps · 64 bytes
+    Kick on the beats with a syncopated extra on the "a" of 2, snare 2/4, closed 16th hats with accents, open hat on the "and" of 2 and 4.
+
+61  M Electric Dreams · ghosts
+    32 steps · 88 bytes
+    M with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+12 ghost notes to fill memory)
+
+62  M Electric Dreams · fill
+    32 steps · 88 bytes
+    M, its last beat a fill: high tom, low tom, snare, snare. (+18 ghost notes to fill memory)
+
+63  M Electric Dreams · chorus
+    32 steps · 97 bytes
+    M for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+6 ghost notes to fill memory)
+
+64  M Electric Dreams · breakdown
+    32 steps · 64 bytes
+    M as a breakdown: only the kick and the off-beat open hats remain.
+
+65  N Laser Show
+    32 steps · 68 bytes
+    Syn-perc zaps on every 16th "e" and "a", kick four-on-the-floor, clap 2/4, open hats off-beat — busy but mechanical.
+
+66  N Laser Show · ghosts
+    32 steps · 88 bytes
+    N with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+13 ghost notes to fill memory)
+
+67  N Laser Show · fill
+    32 steps · 88 bytes
+    N, its last beat a fill: everything stops but a crash on the beat. (+18 ghost notes to fill memory)
+
+68  N Laser Show · chorus
+    32 steps · 89 bytes
+    N for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+14 ghost notes to fill memory)
+
+69  N Laser Show · breakdown
+    32 steps · 32 bytes
+    N as a breakdown: only the kick and the off-beat open hats remain.
+
+70  O Euro Stomp
+    32 steps · 73 bytes
+    Stomping: kick on the beats, snare + clap on 2 and 4 with 32nd snare ratchets before the second, crash on 1, open hats, cabasa.
+
+71  O Euro Stomp · ghosts
+    32 steps · 97 bytes
+    O with soft off-beat kicks, closed-hat ghosts and tambourine grace notes. (+13 ghost notes to fill memory)
+
+72  O Euro Stomp · fill
+    32 steps · 105 bytes
+    O, its last beat a fill: synth-tom triplets on every 8th. (+21 ghost notes to fill memory)
+
+73  O Euro Stomp · chorus
+    32 steps · 101 bytes
+    O for the chorus: a crash on 1, claps doubling the snare and a 16th tambourine. (+6 ghost notes to fill memory)
+
+74  O Euro Stomp · breakdown
+    32 steps · 32 bytes
+    O as a breakdown: only the kick and the off-beat open hats remain.
+
+75  Fill · A snare roll
+    16 steps · 59 bytes
+    One bar of A (Italo Classic) turning into a snare roll from 16ths to 32nds to a 6-stroke burst. (+10 ghost notes to fill memory)
+
+76  Fill · B syn-perc sweep
+    16 steps · 49 bytes
+    One bar of B (Octave Pulse) turning into syn-perc zaps sweeping down with a clap on the end. (+12 ghost notes to fill memory)
+
+77  Fill · C open hat lift
+    16 steps · 46 bytes
+    One bar of C (Synth Tom Disco) turning into an open hat on the "e" and "a" over the kick. (+13 ghost notes to fill memory)
+
+78  Fill · D tom roll down
+    16 steps · 54 bytes
+    One bar of D (Space Disco) turning into a synth-tom roll falling high → low in ratcheted 16ths. (+13 ghost notes to fill memory)
+
+79  Fill · E crash + kick
+    16 steps · 46 bytes
+    One bar of E (Clap Train) turning into a crash and kick on the "and", a snare on the "a". (+12 ghost notes to fill memory)
+
+80  Fill · F tom + snare
+    16 steps · 47 bytes
+    One bar of F (Hi-NRG Lite) turning into high tom, low tom, snare, snare. (+8 ghost notes to fill memory)
+
+81  Fill · G break
+    16 steps · 47 bytes
+    One bar of G (Robot Love) turning into everything stops but a crash on the beat. (+18 ghost notes to fill memory)
+
+82  Fill · H tom triplets
+    16 steps · 55 bytes
+    One bar of H (Tom Answer) turning into synth-tom triplets on every 8th. (+18 ghost notes to fill memory)
+
+83  Fill · I clap roll
+    16 steps · 58 bytes
+    One bar of I (Moroder Drive) turning into claps in 32nds across the beat. (+13 ghost notes to fill memory)
+
+84  Fill · J tom 12-stroke
+    16 steps · 75 bytes
+    One bar of J (Night Ride) turning into a low-tom buzz (12-stroke ratchet) on the last 16th. (+23 ghost notes to fill memory)
+
+85  Fill · K snare roll
+    16 steps · 60 bytes
+    One bar of K (Cowbell Disco) turning into a snare roll from 16ths to 32nds to a 6-stroke burst. (+6 ghost notes to fill memory)
+
+86  Fill · L syn-perc sweep
+    16 steps · 45 bytes
+    One bar of L (Half-Time Italo) turning into syn-perc zaps sweeping down with a clap on the end. (+13 ghost notes to fill memory)
+
+87  Fill · M open hat lift
+    16 steps · 48 bytes
+    One bar of M (Electric Dreams) turning into an open hat on the "e" and "a" over the kick. (+13 ghost notes to fill memory)
+
+88  Intro · kick and hats
+    32 steps · 32 bytes
+    Four-on-the-floor kick and off-beat open hats only.
+
+89  Intro · tom count
+    32 steps · 18 bytes
+    A synth-tom count: high on the beats of bar 1, low on bar 2, then a crash pickup.
+
+90  Intro · syn-perc
+    32 steps · 56 bytes
+    Syn-perc zaps over a lone kick, hats entering in bar 2.
+
+91  Outro · crash stop
+    32 steps · 41 bytes
+    One bar of Italo Classic, then a crash + kick + clap on 1.
+
+92  Outro · hats fade
+    32 steps · 28 bytes
+    Kick and open hats thinning out to a final hat.
+
+93  Ending · tom avalanche
+    32 steps · 58 bytes
+    Two bars of descending synth-tom 16ths ending on a crash.
+
+94  Breakdown · claps and cabasa
+    32 steps · 68 bytes
+    Claps on 2 and 4 and 16th cabasa: the drop before the last chorus.
+
+95  Breakdown · kick only
+    32 steps · 32 bytes
+    Four-on-the-floor kick with a soft off-beat kick: just the pulse.
+
+96  Tom fill bar
+    32 steps · 77 bytes
+    A full fill bar: a synth-tom melody in 16ths with ratchets, then kick + crash on 1. (+26 ghost notes to fill memory)
+
+97  Build · snare 16ths
+    32 steps · 98 bytes
+    Two-bar build: snare 8ths, then 16ths, then 32nds, kick on the beats, crash on the last 16th. (+18 ghost notes to fill memory)
+
+98  Clap stomp
+    32 steps · 83 bytes
+    Claps on every beat with the kick, open hats off-beat: a stomping chorus lift. (+25 ghost notes to fill memory)
+
+99  Double-time hats
+    32 steps · 92 bytes
+    Kick on the beats, open hats on every 16th "and", closed on the rest: a double-time shimmer. (+18 ghost notes to fill memory)

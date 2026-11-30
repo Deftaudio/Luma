@@ -1,0 +1,419 @@
+Latin / Salsa Programming — 100 patterns for the Luma-1
+=======================================================
+
+Salsa and Latin programming (written fresh, on traditional rhythms): every pattern is one clave cycle (two bars) — son clave 3-2 or 2-3, or rumba clave — with the conga tumbao, cáscara on the timbale shell, the mambo bell, güiro, timbale abanicos and fills, and the anticipated bass on the kick; plus cha-cha, bolero, songo, guaguancó, mozambique and pachanga.
+
+Tempo: 90–110 BPM in 4/4 (salsa is often felt in 2 at 180–220). Kit: 53_salsa_kit.zip (synthesised: soft kick, snare, hi-hat loop, clap, güiro (CABASA slot), cáscara (TAMB slot), timbales (TOM slot), congas, mambo bell (COWBELL slot), clave (RIMSHOT slot)).
+
+Voices: BD kick (bass) · SN snare · HH hi-hat · CP clap · CB güiro (CABASA slot) · TB cáscara (TAMB slot) · TH/TL timbale high/low (TOM slot) · CH/CL conga slap/open (CONGA slot) · CW mambo bell (COWBELL slot) · RM clave (RIMSHOT slot)
+
+Pattern memory: 7064 of 7064 bytes used (0 free).
+
+Chain 1: 88 00 01 00 02 03 03 75 05 06 05 07 08 08 04 09 03 02 91
+Chain 2: 89 10 11 10 12 13 13 76 15 16 15 17 18 18 14 19 13 12 92
+Chain 3: 90 20 21 20 22 23 23 77 25 26 25 27 28 28 24 29 23 22 93
+Chain 4: 88 30 31 30 32 33 33 78 35 36 35 37 38 38 34 39 33 32 91
+Chain 5: 89 40 41 40 42 43 43 79 45 46 45 47 48 48 44 49 43 42 92
+Chain 6: 90 50 51 50 52 53 53 80 55 56 55 57 58 58 54 59 53 52 93
+Chain 7: 88 60 61 60 62 63 63 81 65 66 65 67 68 68 64 69 63 62 91
+Chain 8: 89 70 71 70 72 73 73 82 00 01 00 02 03 03 74 04 73 72 92
+
+00  A Salsa 3-2
+    32 steps · 76 bytes
+    The template: son clave 3-2 on the clave (RIMSHOT slot), conga tumbao (slap on 2, open tones on 4 and the "and" of 4), cáscara on the tambourine slot, bass-drum on the "and" of 2 and 4 (anticipated bass), güiro on the beats.
+
+01  A Salsa 3-2 · ghosts
+    32 steps · 102 bytes
+    A with soft conga heel-toe strokes and soft cáscara. (+8 ghost notes to fill memory)
+
+02  A Salsa 3-2 · fill
+    32 steps · 107 bytes
+    A, its last beat a fill: a timbale roll (64ths) into a hit on the "a". (+17 ghost notes to fill memory)
+
+03  A Salsa 3-2 · chorus
+    32 steps · 114 bytes
+    A for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+14 ghost notes to fill memory)
+
+04  A Salsa 3-2 · breakdown
+    32 steps · 24 bytes
+    A as a breakdown: the clave and the congas only.
+
+05  B Mambo Bell
+    32 steps · 48 bytes
+    Mambo section: the bell (COWBELL slot) on every beat with accents on 1 and 3 and fills on the "and"s, clave 3-2, tumbao, kick on the "and" of 2 and 4.
+
+06  B Mambo Bell · ghosts
+    32 steps · 92 bytes
+    B with soft conga heel-toe strokes and soft cáscara. (+16 ghost notes to fill memory)
+
+07  B Mambo Bell · fill
+    32 steps · 93 bytes
+    B, its last beat a fill: the bell on every 16th. (+22 ghost notes to fill memory)
+
+08  B Mambo Bell · chorus
+    32 steps · 128 bytes
+    B for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+22 ghost notes to fill memory)
+
+09  B Mambo Bell · breakdown
+    32 steps · 24 bytes
+    B as a breakdown: the clave and the congas only.
+
+10  C Salsa 2-3
+    32 steps · 76 bytes
+    Son clave 2-3, cáscara, tumbao with an extra open tone on the "a" of 2, güiro.
+
+11  C Salsa 2-3 · ghosts
+    32 steps · 102 bytes
+    C with soft conga heel-toe strokes and soft cáscara. (+8 ghost notes to fill memory)
+
+12  C Salsa 2-3 · fill
+    32 steps · 98 bytes
+    C, its last beat a fill: a kick and a timbale low on the "and". (+16 ghost notes to fill memory)
+
+13  C Salsa 2-3 · chorus
+    32 steps · 110 bytes
+    C for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+12 ghost notes to fill memory)
+
+14  C Salsa 2-3 · breakdown
+    32 steps · 26 bytes
+    C as a breakdown: the clave and the congas only.
+
+15  D Rumba Clave
+    32 steps · 56 bytes
+    Rumba clave 3-2 (the third note delayed to the "and" of 4), tumbao, a soft kick on 1 and 3, cáscara.
+
+16  D Rumba Clave · ghosts
+    32 steps · 83 bytes
+    D with soft conga heel-toe strokes and soft cáscara. (+8 ghost notes to fill memory)
+
+17  D Rumba Clave · fill
+    32 steps · 83 bytes
+    D, its last beat a fill: timbale high on the "e" and "a". (+16 ghost notes to fill memory)
+
+18  D Rumba Clave · chorus
+    32 steps · 114 bytes
+    D for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+14 ghost notes to fill memory)
+
+19  D Rumba Clave · breakdown
+    32 steps · 24 bytes
+    D as a breakdown: the clave and the congas only.
+
+20  E Timbale Abanico
+    32 steps · 34 bytes
+    A timbale roll (abanico) into bar 1 on the "a" of 4 with a 32nd ratchet, clave 3-2, bell, tumbao.
+
+21  E Timbale Abanico · ghosts
+    32 steps · 91 bytes
+    E with soft conga heel-toe strokes and soft cáscara. (+23 ghost notes to fill memory)
+
+22  E Timbale Abanico · fill
+    32 steps · 95 bytes
+    E, its last beat a fill: congas slap, open, slap, open. (+29 ghost notes to fill memory)
+
+23  E Timbale Abanico · chorus
+    32 steps · 128 bytes
+    E for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+29 ghost notes to fill memory)
+
+24  E Timbale Abanico · breakdown
+    32 steps · 24 bytes
+    E as a breakdown: the clave and the congas only.
+
+25  F Cha-Cha
+    32 steps · 38 bytes
+    Cha-cha-chá: güiro long-short-short on the beats, cowbell on the beats, congas on 4 and its "and", a kick on 1.
+
+26  F Cha-Cha · ghosts
+    32 steps · 96 bytes
+    F with soft conga heel-toe strokes and soft cáscara. (+23 ghost notes to fill memory)
+
+27  F Cha-Cha · fill
+    32 steps · 94 bytes
+    F, its last beat a fill: cáscara on every 16th. (+29 ghost notes to fill memory)
+
+28  F Cha-Cha · chorus
+    32 steps · 128 bytes
+    F for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+29 ghost notes to fill memory)
+
+29  F Cha-Cha · breakdown
+    32 steps · 20 bytes
+    F as a breakdown: the clave and the congas only.
+
+30  G Bolero
+    32 steps · 40 bytes
+    Bolero: soft and slow — maracas-like shaker in 8ths, bongó-ish conga on the "and"s, clave 2-3, a soft kick on 1 and 3.
+
+31  G Bolero · ghosts
+    32 steps · 64 bytes
+    G with soft conga heel-toe strokes and soft cáscara. (+6 ghost notes to fill memory)
+
+32  G Bolero · fill
+    32 steps · 80 bytes
+    G, its last beat a fill: a 32nd snare roll. (+15 ghost notes to fill memory)
+
+33  G Bolero · chorus
+    32 steps · 106 bytes
+    G for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+12 ghost notes to fill memory)
+
+34  G Bolero · breakdown
+    32 steps · 27 bytes
+    G as a breakdown: the clave and the congas only.
+
+35  H Songo
+    32 steps · 64 bytes
+    Songo: the kick and snare play off the clave (kick on the "a" of 1 and the "and" of 3, snare on the "and" of 2 and 4), cáscara-like rims, tumbao.
+
+36  H Songo · ghosts
+    32 steps · 90 bytes
+    H with soft conga heel-toe strokes and soft cáscara. (+8 ghost notes to fill memory)
+
+37  H Songo · fill
+    32 steps · 91 bytes
+    H, its last beat a fill: timbales high, high, low, low. (+15 ghost notes to fill memory)
+
+38  H Songo · chorus
+    32 steps · 114 bytes
+    H for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+14 ghost notes to fill memory)
+
+39  H Songo · breakdown
+    32 steps · 24 bytes
+    H as a breakdown: the clave and the congas only.
+
+40  I Montuno
+    32 steps · 75 bytes
+    Montuno section: bell on the beats, clave 3-2, tumbao, timbale high on the "a" of 4 in bar 2, güiro 16ths.
+
+41  I Montuno · ghosts
+    32 steps · 127 bytes
+    I with soft conga heel-toe strokes and soft cáscara. (+23 ghost notes to fill memory)
+
+42  I Montuno · fill
+    32 steps · 119 bytes
+    I, its last beat a fill: a stop: the clave alone. (+29 ghost notes to fill memory)
+
+43  I Montuno · chorus
+    32 steps · 128 bytes
+    I for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+29 ghost notes to fill memory)
+
+44  I Montuno · breakdown
+    32 steps · 24 bytes
+    I as a breakdown: the clave and the congas only.
+
+45  J Guaguancó
+    32 steps · 54 bytes
+    Guaguancó feel: rumba clave, congas talking (high on the "e" of 2 and the "a" of 3, low on 4 and its "and"), cáscara on the tambourine slot.
+
+46  J Guaguancó · ghosts
+    32 steps · 81 bytes
+    J with soft conga heel-toe strokes and soft cáscara. (+8 ghost notes to fill memory)
+
+47  J Guaguancó · fill
+    32 steps · 102 bytes
+    J, its last beat a fill: a long güiro scrape on the beat. (+17 ghost notes to fill memory)
+
+48  J Guaguancó · chorus
+    32 steps · 110 bytes
+    J for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+12 ghost notes to fill memory)
+
+49  J Guaguancó · breakdown
+    32 steps · 27 bytes
+    J as a breakdown: the clave and the congas only.
+
+50  K Latin Jazz
+    32 steps · 59 bytes
+    Latin jazz: cáscara, clave 2-3, a soft kick on the "and" of 2 and 4, snare ghosts on the "a"s.
+
+51  K Latin Jazz · ghosts
+    32 steps · 87 bytes
+    K with soft conga heel-toe strokes and soft cáscara. (+10 ghost notes to fill memory)
+
+52  K Latin Jazz · fill
+    32 steps · 94 bytes
+    K, its last beat a fill: a timbale roll (64ths) into a hit on the "a". (+18 ghost notes to fill memory)
+
+53  K Latin Jazz · chorus
+    32 steps · 114 bytes
+    K for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+16 ghost notes to fill memory)
+
+54  K Latin Jazz · breakdown
+    32 steps · 18 bytes
+    K as a breakdown: the clave and the congas only.
+
+55  L Mozambique
+    32 steps · 55 bytes
+    Mozambique-style: bell on every 8th with accents, kick on 1 and the "and" of 2, congas on the "e"s and "and"s, clave 3-2.
+
+56  L Mozambique · ghosts
+    32 steps · 95 bytes
+    L with soft conga heel-toe strokes and soft cáscara. (+14 ghost notes to fill memory)
+
+57  L Mozambique · fill
+    32 steps · 99 bytes
+    L, its last beat a fill: the bell on every 16th. (+21 ghost notes to fill memory)
+
+58  L Mozambique · chorus
+    32 steps · 126 bytes
+    L for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+18 ghost notes to fill memory)
+
+59  L Mozambique · breakdown
+    32 steps · 34 bytes
+    L as a breakdown: the clave and the congas only.
+
+60  M Salsa Dura
+    32 steps · 34 bytes
+    Hard salsa: bell on the beats, clave 3-2, tumbao, timbale fills on beat 4 of bar 2 (high, high, low, low), kick anticipations.
+
+61  M Salsa Dura · ghosts
+    32 steps · 90 bytes
+    M with soft conga heel-toe strokes and soft cáscara. (+23 ghost notes to fill memory)
+
+62  M Salsa Dura · fill
+    32 steps · 80 bytes
+    M, its last beat a fill: a kick and a timbale low on the "and". (+26 ghost notes to fill memory)
+
+63  M Salsa Dura · chorus
+    32 steps · 129 bytes
+    M for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+29 ghost notes to fill memory)
+
+64  M Salsa Dura · breakdown
+    32 steps · 22 bytes
+    M as a breakdown: the clave and the congas only.
+
+65  N Descarga
+    32 steps · 86 bytes
+    A jam: congas in 16ths around the tumbao, clave 3-2, cáscara, güiro.
+
+66  N Descarga · ghosts
+    32 steps · 104 bytes
+    N with soft conga heel-toe strokes and soft cáscara. (+5 ghost notes to fill memory)
+
+67  N Descarga · fill
+    32 steps · 99 bytes
+    N, its last beat a fill: timbale high on the "e" and "a". (+11 ghost notes to fill memory)
+
+68  N Descarga · chorus
+    32 steps · 108 bytes
+    N for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+8 ghost notes to fill memory)
+
+69  N Descarga · breakdown
+    32 steps · 36 bytes
+    N as a breakdown: the clave and the congas only.
+
+70  O Salsa Pop
+    32 steps · 30 bytes
+    Salsa for a dance-floor mix: kick on every beat, clap on 2 and 4, clave 3-2, tumbao, bell on the beats.
+
+71  O Salsa Pop · ghosts
+    32 steps · 87 bytes
+    O with soft conga heel-toe strokes and soft cáscara. (+23 ghost notes to fill memory)
+
+72  O Salsa Pop · fill
+    32 steps · 90 bytes
+    O, its last beat a fill: congas slap, open, slap, open. (+29 ghost notes to fill memory)
+
+73  O Salsa Pop · chorus
+    32 steps · 128 bytes
+    O for the chorus: the mambo bell on the beats, güiro 16ths and a timbale high on the "a" of 4. (+29 ghost notes to fill memory)
+
+74  O Salsa Pop · breakdown
+    32 steps · 24 bytes
+    O as a breakdown: the clave and the congas only.
+
+75  Fill · A timbale run
+    16 steps · 50 bytes
+    One bar of A (Salsa 3-2) turning into timbales high, high, low, low. (+8 ghost notes to fill memory)
+
+76  Fill · B stop
+    16 steps · 50 bytes
+    One bar of B (Mambo Bell) turning into a stop: the clave alone. (+16 ghost notes to fill memory)
+
+77  Fill · C güiro
+    16 steps · 69 bytes
+    One bar of C (Salsa 2-3) turning into a long güiro scrape on the beat. (+10 ghost notes to fill memory)
+
+78  Fill · D abanico
+    16 steps · 49 bytes
+    One bar of D (Rumba Clave) turning into a timbale roll (64ths) into a hit on the "a". (+10 ghost notes to fill memory)
+
+79  Fill · E bell
+    16 steps · 52 bytes
+    One bar of E (Timbale Abanico) turning into the bell on every 16th. (+18 ghost notes to fill memory)
+
+80  Fill · F kick + timbale
+    16 steps · 36 bytes
+    One bar of F (Cha-Cha) turning into a kick and a timbale low on the "and". (+11 ghost notes to fill memory)
+
+81  Fill · G timbale accent
+    16 steps · 37 bytes
+    One bar of G (Bolero) turning into timbale high on the "e" and "a". (+9 ghost notes to fill memory)
+
+82  Fill · H conga run
+    16 steps · 45 bytes
+    One bar of H (Songo) turning into congas slap, open, slap, open. (+8 ghost notes to fill memory)
+
+83  Fill · I cáscara run
+    16 steps · 62 bytes
+    One bar of I (Montuno) turning into cáscara on every 16th. (+15 ghost notes to fill memory)
+
+84  Fill · J snare roll
+    16 steps · 53 bytes
+    One bar of J (Guaguancó) turning into a 32nd snare roll. (+10 ghost notes to fill memory)
+
+85  Fill · K timbale run
+    16 steps · 48 bytes
+    One bar of K (Latin Jazz) turning into timbales high, high, low, low. (+9 ghost notes to fill memory)
+
+86  Fill · L stop
+    16 steps · 50 bytes
+    One bar of L (Mozambique) turning into a stop: the clave alone. (+14 ghost notes to fill memory)
+
+87  Fill · M güiro
+    16 steps · 69 bytes
+    One bar of M (Salsa Dura) turning into a long güiro scrape on the beat. (+19 ghost notes to fill memory)
+
+88  Intro · clave 3-2
+    32 steps · 18 bytes
+    The son clave 3-2 alone.
+
+89  Intro · tumbao
+    32 steps · 24 bytes
+    The conga tumbao and clave.
+
+90  Intro · timbales
+    32 steps · 24 bytes
+    A timbale call: high, high, low, then a roll.
+
+91  Outro · salsa
+    32 steps · 45 bytes
+    One bar of Salsa 3-2, then everything on 1.
+
+92  Outro · clave
+    32 steps · 30 bytes
+    The clave and güiro, fading to the clave.
+
+93  Ending · cierre
+    32 steps · 20 bytes
+    The classic ending stab: hits on 1, the "and" of 2 and 4 of bar 1, then 1 of bar 2.
+
+94  Breakdown · congas
+    32 steps · 30 bytes
+    Congas talking alone.
+
+95  Breakdown · cáscara
+    32 steps · 47 bytes
+    Cáscara and clave.
+
+96  Mambo break
+    32 steps · 49 bytes
+    Kick + timbale + bell on the clave hits, nothing else. (+13 ghost notes to fill memory)
+
+97  Timbale solo
+    32 steps · 96 bytes
+    Timbales in 16ths high and low with rolls, over the clave. (+21 ghost notes to fill memory)
+
+98  Pachanga
+    32 steps · 106 bytes
+    Pachanga: bell on the "and"s, güiro, congas, clave 2-3. (+23 ghost notes to fill memory)
+
+99  Full orquesta
+    32 steps · 102 bytes
+    Everything: clave 3-2, tumbao, bell, cáscara, güiro, kick anticipations, timbale fill. (+14 ghost notes to fill memory)
