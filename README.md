@@ -1,8 +1,8 @@
 # Luma
 
-Software, firmware and sound content for the **[Luma-1 Drum Computer](https://github.com/joebritt/luma1)** (an open-source remake of the Linn LM-1) and the **Luma-mu** Eurorack module.
+Software, firmware and sound content for the **[Luma-1 Drum Computer](https://deftaudio.com/luma1)** (an open-source remake of the Linn LM-1) and the **Luma-mu** Eurorack module.
 
-The centrepiece is **[LumaTools](https://luma.tools)**, a browser app for converting samples, building banks and editing patterns. It runs in the browser, with nothing to install.
+The centrepiece is **https://luma.tools**, a browser app for converting samples, building banks and editing patterns. It runs in the browser, with nothing to install.
 
 ## Repository contents
 
@@ -14,7 +14,7 @@ The centrepiece is **[LumaTools](https://luma.tools)**, a browser app for conver
 | [`Sound_Banks/`](Sound_Banks/)                     | 87 free sample and pattern banks for the Luma-1, and matching ROMs for the Luma-mu |
 | [`LM-1 FSK Generator/`](LM-1%20FSK%20Generator/)   | Generator for LM-1 FSK tape-sync tones                                             |
 
-## LumaTools
+## LumaTools (Development version)
 
 A web app that works alongside the Luma-1 and the Luma-mu. Use it online at **https://deftaudio.github.io/Luma/Luma.tools_dev/public/luma1/**.
 
