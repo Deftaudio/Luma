@@ -16,13 +16,23 @@
 </div>
 
 <div class="advanced-notes">
+  <p><b>Firmware files.</b> The .uf2 files for the PicoROM ROM, MIDI and DAC firmware are on GitHub:
+    <a id="mu_firmware_link" href="https://github.com/Deftaudio/Luma/tree/main/Luma-mu" target="_blank" rel="noopener">Luma-mu firmware updates</a>.</p>
   <p>Firmware Update Mode is sent over the PicoROM's USB serial port, so it works
     while the PicoROM runs the <b>original PicoROM firmware</b> or the <b>PicoROM MIDI firmware</b>. From either one you can
     install any of the three.</p>
   <p><b>The PicoROM DAC firmware can't be switched from here.</b> It is a USB audio device with no serial port, so this
-    button can't reach it. To leave the DAC firmware, put the PicoROM in firmware update mode by hand: with the Luma-Mu
-    off, jumper the two pads marked <b>USB</b> and <b>GND</b> next to the RP2040, power on, and remove the jumper once the
-    RPI-RP2 drive shows up.</p>
+    button can't reach it. Put it in firmware update mode with the Luma-Mu's voice knob, right after power-on:</p>
+  <ol>
+    <li>Unplug the PicoROM's USB cable. Set the voice knob to <b>0</b> and turn on the Eurorack system.</li>
+    <li>Within <b>3 seconds</b>, turn the knob <b>0 → 7 → 0 → 7 → 5</b> and leave it on 5.</li>
+    <li>After a moment on 5, both LEDs light: the PicoROM is in firmware update mode. Plug the USB cable in, and the
+      RPI-RP2 drive appears.</li>
+  </ol>
+  <p>The USB cable must be unplugged when the rack powers on: USB keeps the PicoROM powered while the rack is off, so turning
+    the rack on is then not a power-on and the 3 seconds never start. Only the knob's turning points count, not the numbers
+    it passes on the way. If you don't copy a file, the next power-on starts the DAC firmware as before. DAC firmware from
+    before this gesture still needs the <b>USB</b> and <b>GND</b> pads next to the RP2040 jumpered while powering on.</p>
 </div>
 
 <p id="app_status" class="note" role="status" aria-live="polite">Ready.</p>
@@ -34,7 +44,7 @@
 the PicoROM ROM firmware, the PicoROM MIDI firmware or the PicoROM DAC firmware. It restarts by itself when the copy is done.</p>
 <p><b>The bank stored on the PicoROM may be lost</b> when you change its firmware. Save your bank first (Save Bank or Save ROM
 in the Sample Editor), and write it to the PicoROM again afterwards.</p>
-<p>After the DAC firmware, coming back takes the USB–GND jumper (see below the button).
+<p>Coming back from the DAC firmware takes a voice-knob sequence at power-on (see below the button).
 Unplugging the PicoROM before copying anything restarts it as it was.</p>
 <form method="dialog" class="toolbar-group"><button class="ctl-1" value="cancel" autofocus>Cancel</button><button class="red_button" value="boot">Enter FW Update Mode</button></form></dialog>
 </body></html>

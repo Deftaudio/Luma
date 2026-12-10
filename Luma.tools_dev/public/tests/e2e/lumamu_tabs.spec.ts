@@ -36,6 +36,14 @@ test('Advanced shows FW Update Mode and the note on the DAC firmware, sized to i
   await expect(adv.locator('#usb_boot_picorom')).toHaveText('PicoROM FW Update Mode');
   await expect(adv.locator('#advanced_page')).toContainText('original PicoROM firmware');
   await expect(adv.locator('#advanced_page')).toContainText('DAC firmware');
+  // Leaving the DAC firmware: the voice-knob sequence right after power-on, with USB unplugged
+  await expect(adv.locator('#advanced_page ol li')).toHaveCount(3);
+  await expect(adv.locator('#advanced_page')).toContainText('0 → 7 → 0 → 7 → 5');
+  await expect(adv.locator('#advanced_page')).toContainText('3 seconds');
+  // Where the firmware files are, opening in a new tab
+  const link = adv.locator('#mu_firmware_link');
+  await expect(link).toHaveAttribute('href', 'https://github.com/Deftaudio/Luma/tree/main/Luma-mu');
+  await expect(link).toHaveAttribute('target', '_blank');
   // The frame takes its page's height (not the 480 px default)
   await expect.poll(() => page.locator('#mu_advanced_frame').evaluate(f => parseInt((f as HTMLElement).style.height))).toBeLessThan(400);
   await expect(page.locator('#sample_editor_tab')).toBeHidden();
