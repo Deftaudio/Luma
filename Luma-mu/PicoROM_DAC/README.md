@@ -130,11 +130,22 @@ In the Live ROM and Sampler voices, core 1 watches the address bus and presents 
 1. Enter BOOTSEL mode: bridge the `USB` and `GND` pads on the header near the RP2040 while powering on (see PicoROM's INSTALL.md). A board still running PicoROM firmware can also be sent to BOOTSEL with `picorom firmware`.
 2. Copy one `.uf2` file onto the `RPI-RP2` drive.
 
-Once this firmware is installed, you need the pad bridge for every later update.
+Once this firmware is installed, you can update it without the pad bridge by using the update gesture.
 
-## 
+### Update gesture
+
+1. Unplug USB from the PicoROM, so that the board is fully powered down. Then set Luma-mu's voice knob to **0** and turn on the Eurorack system.
+2. Within **3 seconds**, turn the knob **0 → 7 → 0 → 7 → 5** and leave it on 5.
+3. After 0.3 s on 5, both LEDs light and the board enters update mode. Plug USB back in (if it isn't already), and the `RPI-RP2` drive appears. Copy the new `.uf2` onto it.
+
+**Disconnect USB before you power on the Eurorack system.** While USB is plugged in, it keeps the Luma DAC powered even with the rack off. Turning the rack on is then not a power-on for the Luma DAC, so the 3-second gesture window never opens. You can plug USB in right after turning the rack on, or wait until after the gesture.
+
+Positions the knob passes through on the way don't count; only the turning points do. If you don't copy a file, the board stays in update mode until the next power cycle, then starts this firmware as usual. To change the gesture or its timing, edit `update_gesture.h`.
+
+## Files
 
 - `main.c`: USB audio, rate tracking, voice modes and effects (core 0), and the output engine (core 1).
+- `update_gesture.h`: the voice-knob update gesture.
 - `board.h`: POG pin map, including the address bus.
 - `dac_out.pio`: the pacer, latch, follow and TCA5405 state machines.
 - `usb_descriptors.c/.h`, `tusb_config.h`: the UAC2 adaptive speaker descriptor.
