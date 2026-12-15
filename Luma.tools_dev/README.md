@@ -168,6 +168,12 @@ the footer):
 
 Releasing a new version (npm and the extension): see [mcp/luma-beats/README.md](mcp/luma-beats/README.md#releasing).
 
+## Mac app
+
+`desktop/` packages luma.tools as a standalone Mac app that doesn't need Chrome: one universal
+build for Intel and Apple Silicon, macOS 10.13 or newer. `cd desktop && npm install && npm run dist`.
+Google sign-in and Drive aren't available in the app. See [desktop/README.md](desktop/README.md).
+
 ## Testing
 This project has an automated End-to-End test suite using Playwright. See [testing.md](testing.md) for details on how to install and run the tests.
 
